@@ -118,6 +118,7 @@ export default function App() {
 
         <footer className="app-footer">
           <span>NEXORIA <span className="footer-separator">·</span> WISSEN · DENKEN · LERNEN · ENTDECKEN</span>
+          <span>UPDATE-TEST 01</span>
           <span><Icon name="shield" size={13} /> Lokal auf diesem Gerät</span>
         </footer>
       </div>
