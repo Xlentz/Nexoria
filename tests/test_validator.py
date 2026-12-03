@@ -1,0 +1,49 @@
+import json, sys, unittest
+from pathlib import Path
+BASE = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(BASE/"scripts"))
+from validate_content import Draft202012Validator, FormatChecker, load_json, validate_record
+
+class ContentTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.schema = load_json(BASE/"schemas/content.schema.json")
+        cls.registry = load_json(BASE/"public/content/registry/category-registry.json")
+        cls.categories = {x["id"]:x for x in cls.registry["categories"]}
+        cls.validator = Draft202012Validator(cls.schema, format_checker=FormatChecker())
+        cls.example = load_json(BASE/"examples/example-single-choice.json")
+    def clone(self):
+        return json.loads(json.dumps(self.example))
+    def test_valid_draft(self):
+        self.assertEqual(validate_record(self.example,self.validator,self.categories),[])
+    def test_unknown_category(self):
+        x=self.clone(); x["categoryId"]="knowledge.not-real"
+        self.assertTrue(validate_record(x,self.validator,self.categories))
+    def test_domain_mismatch(self):
+        x=self.clone(); x["domain"]="thinking"
+        self.assertTrue(validate_record(x,self.validator,self.categories))
+    def test_invalid_age_range(self):
+        x=self.clone(); x["ageRange"]={"min":12,"max":8}
+        self.assertTrue(validate_record(x,self.validator,self.categories))
+    def test_published_without_review(self):
+        x=self.clone(); x["status"]="published"
+        self.assertTrue(validate_record(x,self.validator,self.categories))
+    def test_published_with_failed_check(self):
+        x=self.clone(); x["status"]="published"
+        x["review"]={"reviewedAt":"2026-12-03","reviewer":"Redaktion","checks":{
+          "factual":True,"didactic":True,"answerLogic":True,"duplicates":False,"technical":True}}
+        self.assertTrue(validate_record(x,self.validator,self.categories))
+    def test_duplicate_option_ids(self):
+        x=self.clone(); x["payload"]["options"][1]["id"]=x["payload"]["options"][0]["id"]
+        self.assertTrue(validate_record(x,self.validator,self.categories))
+
+    def test_nature_environment_pilot_records(self):
+        pilot = load_json(BASE/"public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json")
+        self.assertEqual(len(pilot), 20)
+        ids = [record["id"] for record in pilot]
+        self.assertEqual(len(ids), len(set(ids)))
+        for record in pilot:
+            self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
+
+if __name__ == "__main__":
+    unittest.main()

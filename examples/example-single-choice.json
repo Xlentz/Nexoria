@@ -2,6 +2,7 @@
   "schemaVersion": "1.0",
   "id": "nexoria:knowledge:7d3b1b8a-7b6f-4f4e-9f2d-3d5f8b1e2c10",
   "contentVersion": 1,
+  "locale": "de-DE",
   "domain": "knowledge",
   "categoryId": "knowledge.nature-environment",
   "contentType": "single-choice",
@@ -9,17 +10,38 @@
   "prompt": "Welches Tier hat einen Rüssel?",
   "explanation": "Elefanten besitzen einen langen, beweglichen Rüssel.",
   "difficulty": "easy",
-  "ageRange": {"min": 8, "max": 10},
+  "ageRange": {
+    "min": 8,
+    "max": 10
+  },
   "learningObjective": "Tiere anhand grundlegender Merkmale unterscheiden",
   "hints": [],
-  "source": null,
+  "sources": [
+    {
+      "label": "Elefanten – Tierlexikon",
+      "url": "https://example.org/elefanten",
+      "checkedAt": "2026-12-03",
+      "publisher": "Beispielverlag"
+    }
+  ],
   "status": "draft",
   "payload": {
     "options": [
-      {"id": "elefant", "text": "Elefant"},
-      {"id": "tiger", "text": "Tiger"},
-      {"id": "igel", "text": "Igel"}
+      {
+        "id": "elefant",
+        "text": "Elefant"
+      },
+      {
+        "id": "tiger",
+        "text": "Tiger"
+      },
+      {
+        "id": "igel",
+        "text": "Igel"
+      }
     ],
-    "correctOptionIds": ["elefant"]
+    "correctOptionIds": [
+      "elefant"
+    ]
   }
 }

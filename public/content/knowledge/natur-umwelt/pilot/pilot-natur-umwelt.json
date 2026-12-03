@@ -1,0 +1,1149 @@
+[
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:7a51153b-fe57-4aab-ab3d-43396a0bddf3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Kombination nennt die Energiequelle und die beiden Ausgangsstoffe der Fotosynthese?",
+    "explanation": "Chlorophyll in den Chloroplasten nimmt Lichtenergie auf. Die Pflanze verwendet Wasser und Kohlenstoffdioxid, um daraus energiereiche organische Stoffe aufzubauen. Dabei wird Sauerstoff frei.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Grundstoffe der Fotosynthese benennen",
+    "hints": [
+      "Denke daran, was Pflanzen aus Luft und Boden aufnehmen."
+    ],
+    "sources": [
+      {
+        "label": "Fotosynthese und Zellatmung",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-fotosynthese-und-zellatmung-100.html",
+        "publisher": "SWR – planet schule",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Lichtenergie, Wasser und Kohlenstoffdioxid"
+        },
+        {
+          "id": "b",
+          "text": "Sauerstoff, Zucker und Dunkelheit"
+        },
+        {
+          "id": "c",
+          "text": "Wärme, Sauerstoff und Mineralstoffe"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:86afcfa6-2bd5-44e5-a921-42aede5d4bd0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe erfüllt eine Wildbiene beim Besuch einer Blüte?",
+    "explanation": "Beim Blütenbesuch können Pollen an ihrem Körper haften bleiben und zu einer anderen Blüte derselben Pflanzenart gelangen. Diese Übertragung nennt man Bestäubung. Auch andere Insekten können bestäuben.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Die Rolle von Bestäubern für Pflanzen erkennen",
+    "hints": [
+      "Suche das Tier, das Blüten besucht."
+    ],
+    "sources": [
+      {
+        "label": "HuMI – Hummel-Monitoring und Information",
+        "url": "https://www.bfn.de/projektsteckbriefe/humi-hummel-monitoring-und-information",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie kann Pollen von einer Blüte zu einer anderen übertragen."
+        },
+        {
+          "id": "b",
+          "text": "Sie stellt den Nektar her, den die Blüte anbietet."
+        },
+        {
+          "id": "c",
+          "text": "Sie bildet aus den Blütenblättern die Samen der Pflanze."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:7e818fac-919f-4142-95ea-ee507f08b5e8",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wohin gehört eine leere Zeitung in der üblichen Mülltrennung in Deutschland?",
+    "explanation": "Zeitungen bestehen überwiegend aus Papier und gehören in die Altpapiersammlung. So kann das Papier als Rohstoff wiederverwertet werden.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Papierabfälle richtig zuordnen",
+    "hints": [
+      "Zeitung ist kein Bioabfall und keine Verpackung aus Glas."
+    ],
+    "sources": [
+      {
+        "label": "Mit richtiger Mülltrennung Ressourcen schonen und Umwelt schützen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Abfälle im Haushalt",
+        "url": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "In die Papiertonne beziehungsweise Altpapiersammlung."
+        },
+        {
+          "id": "b",
+          "text": "In die Gelbe Tonne beziehungsweise den Gelben Sack."
+        },
+        {
+          "id": "c",
+          "text": "In die Biotonne."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:177acee4-eaf2-4416-8d0e-c71ab6edb735",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie nennt man den Vorgang, bei dem flüssiges Wasser zu Wasserdampf wird?",
+    "explanation": "Verdunstung ist der Übergang von flüssigem Wasser in den gasförmigen Zustand. Wärmeenergie unterstützt diesen Vorgang.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Einen grundlegenden Prozess des Wasserkreislaufs benennen",
+    "hints": [
+      "Das Wasser verschwindet nicht, sondern geht in die Luft über."
+    ],
+    "sources": [
+      {
+        "label": "Wasser als Ressource",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/ressourcen-abfall/wasser-als-ressource",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "DAS-Handlungsfeld Wasserhaushalt und Wasserwirtschaft",
+        "url": "https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/wasserhaushalt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Verdunstung",
+      "acceptedAnswers": [
+        "Verdunstung"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:b34eee63-f2d2-43cf-b81a-439320481202",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne jedem Abfall die passende Sammlung zu.",
+    "explanation": "Papier, organische Küchenabfälle, Glasverpackungen und andere leere Verpackungen werden getrennt gesammelt. Die genaue örtliche Ausgestaltung kann kommunal variieren.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Alltagsabfälle nach Material und Entsorgungsweg unterscheiden",
+    "hints": [],
+    "sources": [
+      {
+        "label": "Mit richtiger Mülltrennung Ressourcen schonen und Umwelt schützen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Abfälle im Haushalt",
+        "url": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "zeitung",
+          "text": "Zeitung"
+        },
+        {
+          "id": "bananenschale",
+          "text": "Bananenschale"
+        },
+        {
+          "id": "glasflasche",
+          "text": "Leere Glasflasche"
+        },
+        {
+          "id": "joghurtbecher",
+          "text": "Leerer Kunststoff-Joghurtbecher"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "papier",
+          "text": "Papiertonne"
+        },
+        {
+          "id": "bio",
+          "text": "Biotonne"
+        },
+        {
+          "id": "glas",
+          "text": "Altglascontainer"
+        },
+        {
+          "id": "gelb",
+          "text": "Gelbe Tonne / Gelber Sack (regional ggf. Wertstofftonne)"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "zeitung",
+          "rightId": "papier"
+        },
+        {
+          "leftId": "bananenschale",
+          "rightId": "bio"
+        },
+        {
+          "leftId": "glasflasche",
+          "rightId": "glas"
+        },
+        {
+          "leftId": "joghurtbecher",
+          "rightId": "gelb"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:1f7100d3-2d57-4253-a753-de075f661807",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum kann es den Hochwasserschutz verschlechtern, wenn ein Fluss begradigt und seine Ufer befestigt werden?",
+    "explanation": "Durch Begradigung, Eintiefung und Uferverbau kann Wasser schneller abfließen. Außerdem wird die Verbindung zu natürlichen Überschwemmungsflächen der Aue geschwächt, die Wasser zwischenspeichern könnten.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Menschliche Eingriffe in den Wasserkreislauf erklären",
+    "hints": [
+      "Überlege, was ein Fluss mit natürlichen Auen leisten kann."
+    ],
+    "sources": [
+      {
+        "label": "Gewässerrenaturierung: Start",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/fluesse/verbesserungsmassnahmen/gewaesserrenaturierung-start",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Wasser kann schneller abfließen und natürliche Rückhalteräume der Aue gehen teilweise verloren."
+        },
+        {
+          "id": "b",
+          "text": "Der Fluss erhält dadurch mehr Platz, sich bei Hochwasser in der Aue auszubreiten."
+        },
+        {
+          "id": "c",
+          "text": "Die Befestigung sorgt dafür, dass Hochwasserwellen grundsätzlich langsamer werden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:4f5d7c87-2a55-4e97-88da-bed3d00aab06",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt Biodiversität vollständig?",
+    "explanation": "Biodiversität umfasst drei Ebenen: die Vielfalt der Arten, die genetische Vielfalt innerhalb der Arten und die Vielfalt der Ökosysteme beziehungsweise Lebensräume.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Die drei Ebenen biologischer Vielfalt unterscheiden",
+    "hints": [
+      "Der Begriff ist weiter als reine Artenvielfalt."
+    ],
+    "sources": [
+      {
+        "label": "Begriffserläuterungen: Biologische Vielfalt",
+        "url": "https://www.bfn.de/begriffserlaeuterungen",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Biologische Vielfalt in Deutschland",
+        "url": "https://www.bfn.de/thema/biologische-vielfalt",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur die Anzahl verschiedener Tierarten"
+        },
+        {
+          "id": "b",
+          "text": "Artenvielfalt, genetische Vielfalt und Vielfalt der Ökosysteme"
+        },
+        {
+          "id": "c",
+          "text": "Nur die Anzahl der Pflanzen in einem Gebiet"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:d7aa5e85-3dd8-439a-9c13-4c8421037c36",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage zum natürlichen Treibhauseffekt ist richtig?",
+    "explanation": "Der natürliche Treibhauseffekt hält einen Teil der von der Erde abgegebenen Wärmestrahlung in der Atmosphäre zurück. Ohne ihn wäre die Erde im globalen Mittel viel kälter. Problematisch ist die zusätzliche Verstärkung durch menschliche Treibhausgasemissionen.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Natürlichen und menschengemachten Treibhauseffekt unterscheiden",
+    "hints": [],
+    "sources": [
+      {
+        "label": "Klima und Treibhauseffekt",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Treibhausgas-Emissionen",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/treibhausgas-emissionen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er entsteht erst durch Treibhausgase, die Menschen seit der Industrialisierung freisetzen."
+        },
+        {
+          "id": "b",
+          "text": "Er hält einen Teil der von der Erde abgegebenen Wärmestrahlung in der Atmosphäre zurück und macht die Erde lebensfreundlich."
+        },
+        {
+          "id": "c",
+          "text": "Er verhindert vollständig, dass Wärmestrahlung von der Erde ins Weltall gelangt."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:017c6580-61f4-4ade-b9c9-b92a231b3b1c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie heißt die Vielfalt der Gene innerhalb einer Art als eine Ebene der Biodiversität?",
+    "explanation": "Biodiversität umfasst neben Arten- und Ökosystemvielfalt auch genetische Unterschiede innerhalb einer Art. Diese Unterschiede können wichtig sein, damit Populationen auf Umweltveränderungen reagieren können.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Genetische Vielfalt als Biodiversitätsebene benennen",
+    "hints": [
+      "Es geht um Unterschiede innerhalb derselben Art."
+    ],
+    "sources": [
+      {
+        "label": "Begriffserläuterungen: Biologische Vielfalt",
+        "url": "https://www.bfn.de/begriffserlaeuterungen",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Genetische Vielfalt",
+      "acceptedAnswers": [
+        "Genetische Vielfalt",
+        "genetische diversität",
+        "genetische vielfalt"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:4978aa15-c8b7-49a3-8c8a-5023b4e2bf3d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "ordering",
+    "title": null,
+    "prompt": "Bringe die vereinfachten Schritte des Wasserkreislaufs in eine sinnvolle Reihenfolge – beginnend mit der Verdunstung.",
+    "explanation": "Durch Sonneneinstrahlung und andere Energiezufuhr verdunstet Wasser. In kühleren Luftschichten kondensiert Wasserdampf, Wolken entstehen und Wasser fällt als Niederschlag. Danach versickert es oder fließt ab.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Den Wasserkreislauf in vereinfachter Form beschreiben",
+    "hints": [
+      "Wolken entstehen nach der Verdunstung, Regen folgt auf die Wolkenbildung."
+    ],
+    "sources": [
+      {
+        "label": "Wasser als Ressource",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/ressourcen-abfall/wasser-als-ressource",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Verdunstung",
+        "url": "https://www.umweltbundesamt.de/service/glossar/verdunstung",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "items": [
+        {
+          "id": "verdunstung",
+          "text": "Wasser verdunstet durch Energiezufuhr."
+        },
+        {
+          "id": "kondensation",
+          "text": "Wasserdampf kühlt ab und kondensiert zu Wolkentröpfchen."
+        },
+        {
+          "id": "niederschlag",
+          "text": "Wasser fällt als Niederschlag zur Erde."
+        },
+        {
+          "id": "rueckfluss",
+          "text": "Wasser versickert oder fließt über Gewässer zurück."
+        }
+      ],
+      "correctOrderIds": [
+        "verdunstung",
+        "kondensation",
+        "niederschlag",
+        "rueckfluss"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:33364107-6ffd-4163-b68e-ebbb51f10639",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne jeder Bodenfunktion die passende Beschreibung zu.",
+    "explanation": "Böden speichern Wasser, können Schadstoffe filtern beziehungsweise binden, sind Lebensraum für zahlreiche Organismen und speichern Kohlenstoff unter anderem im Humus.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Mehrere ökologische Bodenfunktionen unterscheiden",
+    "hints": [],
+    "sources": [
+      {
+        "label": "Bodenfunktionen",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Entwicklung des Bodens",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/entwicklung-des-bodens",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "wasser",
+          "text": "Wasserspeicher"
+        },
+        {
+          "id": "filter",
+          "text": "Filterfunktion"
+        },
+        {
+          "id": "lebensraum",
+          "text": "Lebensraum"
+        },
+        {
+          "id": "kohlenstoff",
+          "text": "Kohlenstoffspeicher"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "regen",
+          "text": "Bremst den Abfluss und gibt Wasser verzögert weiter."
+        },
+        {
+          "id": "schadstoff",
+          "text": "Kann bestimmte Schadstoffe binden oder zurückhalten."
+        },
+        {
+          "id": "organismen",
+          "text": "Bietet Lebensbedingungen für zahlreiche Bodenlebewesen."
+        },
+        {
+          "id": "humus",
+          "text": "Speichert Kohlenstoff in organischer Substanz."
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "wasser",
+          "rightId": "regen"
+        },
+        {
+          "leftId": "filter",
+          "rightId": "schadstoff"
+        },
+        {
+          "leftId": "lebensraum",
+          "rightId": "organismen"
+        },
+        {
+          "leftId": "kohlenstoff",
+          "rightId": "humus"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:51f689cc-2632-446b-ab51-63f23072e2e5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist ein stark versiegelter Boden bei heftigem Regen problematisch?",
+    "explanation": "Auf versiegelten Flächen kann Wasser kaum in den Boden eindringen. Es fließt stärker oberirdisch ab. Das kann die Kanalisation belasten und das Risiko von Überflutungen erhöhen.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Folgen der Bodenversiegelung für den Wasserhaushalt erklären",
+    "hints": [
+      "Denk an Asphalt im Vergleich zu einem unversiegelten Boden."
+    ],
+    "sources": [
+      {
+        "label": "Bodenfunktionen",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "DAS-Handlungsfeld Boden",
+        "url": "https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/boden",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Regenwasser kann schlechter versickern; dadurch nimmt der Oberflächenabfluss häufig zu."
+        },
+        {
+          "id": "b",
+          "text": "Das Wasser wird stärker im Boden gespeichert und bildet deshalb automatisch mehr Grundwasser."
+        },
+        {
+          "id": "c",
+          "text": "Die Versiegelung vergrößert die Poren im Boden und beschleunigt die natürliche Filterung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:2f058810-ec18-4b62-ac6e-ab19073670f4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt die Rolle von Moorböden im Kohlenstoffhaushalt am treffendsten?",
+    "explanation": "In Torf ist viel Kohlenstoff gespeichert. Werden Moorböden entwässert und trocknen aus, kann der Torf zersetzt werden und Kohlenstoffdioxid freisetzen. Höhere Wasserstände können zugleich andere Treibhausgasprozesse wie Methan beeinflussen; die Klimawirkung ist daher differenziert zu betrachten.",
+    "difficulty": "hard",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Landnutzung und Treibhausgasbilanz von Mooren analysieren",
+    "hints": [
+      "Achte auf den Unterschied zwischen Kohlenstoffspeicherung und Emissionen bei Entwässerung."
+    ],
+    "sources": [
+      {
+        "label": "Emissionen der Landnutzung, -änderung und Forstwirtschaft",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/klima/treibhausgas-emissionen-in-deutschland/emissionen-der-landnutzung-aenderung",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Werden Moorböden entwässert, kann Torf mit Sauerstoff in Kontakt kommen und gespeicherten Kohlenstoff als CO₂ freisetzen."
+        },
+        {
+          "id": "b",
+          "text": "Durch Entwässerung wird Torf dauerhaft vor Zersetzung geschützt, weil kein Sauerstoff mehr in den Boden gelangt."
+        },
+        {
+          "id": "c",
+          "text": "Moorböden speichern Kohlenstoff nur in lebenden Pflanzen, nicht im Torf."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:a235d098-956c-43f5-9025-806390536f72",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Schlussfolgerung zur Verstärkung des Treibhauseffekts ist wissenschaftlich am besten begründet?",
+    "explanation": "Treibhausgase wie Kohlendioxid absorbieren einen Teil der langwelligen Infrarotstrahlung, die von der erwärmten Erdoberfläche ausgeht, und senden Strahlung wieder aus. Steigen ihre Konzentrationen durch menschliche Aktivitäten, verringert sich zunächst die ins Weltall abgegebene Wärmestrahlung. Das Energieungleichgewicht führt zu einer Erwärmung, bis sich ein neues Gleichgewicht einstellt.",
+    "difficulty": "hard",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Natürlichen Treibhauseffekt und anthropogene Verstärkung fachlich differenzieren",
+    "hints": [],
+    "sources": [
+      {
+        "label": "Wie funktioniert der Treibhauseffekt?",
+        "url": "https://www.umweltbundesamt.de/service/uba-fragen/wie-funktioniert-der-treibhauseffekt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Klima und Treibhauseffekt",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/klimawandel/klima-treibhauseffekt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die zusätzliche Erwärmung wird hauptsächlich dadurch verursacht, dass die Sonne seit der Industrialisierung immer mehr Energie abstrahlt."
+        },
+        {
+          "id": "b",
+          "text": "Zusätzliche menschliche Treibhausgasemissionen verstärken den natürlichen Effekt, weil mehr langwellige Wärmestrahlung absorbiert und wieder ausgesendet wird."
+        },
+        {
+          "id": "c",
+          "text": "Der natürliche Treibhauseffekt wird durch zusätzliche Treibhausgase schwächer, weil dadurch mehr Wärmestrahlung direkt ins Weltall entweicht."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:59f99f31-ba8e-43ea-bf6b-26a46805d83d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie heißt der Prozess, bei dem Pflanzen mithilfe von Lichtenergie Kohlenstoffdioxid in organische Stoffe einbauen?",
+    "explanation": "Bei der Fotosynthese wird Lichtenergie genutzt, um aus Wasser und Kohlenstoffdioxid energiereiche organische Stoffe aufzubauen. Dabei wird Sauerstoff freigesetzt.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Fotosynthese als biologischen und klimarelevanten Prozess benennen",
+    "hints": [
+      "Der gesuchte Prozess findet in grünen Pflanzenteilen statt."
+    ],
+    "sources": [
+      {
+        "label": "Fotosynthese und Zellatmung",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-fotosynthese-und-zellatmung-100.html",
+        "publisher": "SWR – planet schule",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Fotosynthese",
+      "acceptedAnswers": [
+        "Fotosynthese",
+        "photosynthese"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:a1cb7add-dc77-4d55-9b1f-94620640c7ba",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie heißt der Vorgang, bei dem Wasser Bodenmaterial abträgt und verlagert?",
+    "explanation": "Wassererosion ist eine Form der Bodenerosion. Dabei löst fließendes Wasser Bodenpartikel und transportiert sie an andere Stellen. Der besonders fruchtbare Oberboden kann dadurch verloren gehen.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Bodenerosion definieren",
+    "hints": [
+      "Gesucht ist nicht die Bodenbildung, sondern der Verlust von Bodenmaterial."
+    ],
+    "sources": [
+      {
+        "label": "DAS-Handlungsfeld Boden",
+        "url": "https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/boden",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Entwicklung des Bodens",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/entwicklung-des-bodens",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Wassererosion",
+      "acceptedAnswers": [
+        "Wassererosion",
+        "Bodenerosion durch Wasser"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:1b633fef-9df6-4392-a18c-bfaac0a165d4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "ordering",
+    "title": null,
+    "prompt": "Ordne die Glieder dieser vereinfachten Nahrungskette im Wald vom Produzenten bis zum Konsumenten dritter Ordnung.",
+    "explanation": "Die Buche ist ein Produzent: Sie baut mithilfe der Fotosynthese organische Stoffe auf. Die Raupe frisst Pflanzenmaterial und ist ein Konsument erster Ordnung. Die Eidechse frisst die Raupe und ist ein Konsument zweiter Ordnung. Ein Vogel, der die Eidechse frisst, ist in diesem Beispiel Konsument dritter Ordnung. In der Natur sind viele Nahrungsketten miteinander zu Nahrungsnetzen verbunden.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Produzenten und Konsumenten verschiedener Ordnung in einer einfachen Nahrungskette unterscheiden",
+    "hints": [
+      "Beginne mit dem Lebewesen, das seine organischen Stoffe selbst durch Fotosynthese aufbaut."
+    ],
+    "sources": [
+      {
+        "label": "Biologie – Energiekreislauf: Große Waldbewohner",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-grosse-waldbewohner/hintergrund-energiekreislauf-106.html",
+        "publisher": "SWR – planet schule",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "items": [
+        {
+          "id": "buche",
+          "text": "Buche – stellt durch Fotosynthese organische Stoffe her."
+        },
+        {
+          "id": "raupe",
+          "text": "Raupe – frisst Blätter der Buche."
+        },
+        {
+          "id": "eidechse",
+          "text": "Eidechse – frisst die Raupe."
+        },
+        {
+          "id": "vogel",
+          "text": "Vogel – frisst in diesem Beispiel die Eidechse."
+        }
+      ],
+      "correctOrderIds": [
+        "buche",
+        "raupe",
+        "eidechse",
+        "vogel"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:5b8254f4-6902-46a1-9225-33daac1f3fc3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne den Umweltbegriffen die fachlich passende Beschreibung zu.",
+    "explanation": "Biodiversität umfasst mehrere Ebenen biologischer Vielfalt. Humus ist umgewandelte organische Bodensubstanz. Infiltration bezeichnet das Eindringen von Wasser in den Boden. Eine Kohlenstoffsenke nimmt netto Kohlenstoff auf und speichert ihn.",
+    "difficulty": "hard",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Zentrale ökologische Fachbegriffe korrekt zuordnen",
+    "hints": [],
+    "sources": [
+      {
+        "label": "Begriffserläuterungen: Biologische Vielfalt",
+        "url": "https://www.bfn.de/begriffserlaeuterungen",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Bodenfunktionen",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Emissionen der Landnutzung, -änderung und Forstwirtschaft",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/klima/treibhausgas-emissionen-in-deutschland/emissionen-der-landnutzung-aenderung",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "biodiv",
+          "text": "Biodiversität"
+        },
+        {
+          "id": "humus",
+          "text": "Humus"
+        },
+        {
+          "id": "infiltration",
+          "text": "Infiltration"
+        },
+        {
+          "id": "senke",
+          "text": "Kohlenstoffsenke"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "bio",
+          "text": "Vielfalt der Gene, Arten und Ökosysteme."
+        },
+        {
+          "id": "organisch",
+          "text": "Umgewandelte organische Substanz im Boden."
+        },
+        {
+          "id": "bodenwasser",
+          "text": "Eindringen von Wasser in den Boden."
+        },
+        {
+          "id": "speicher",
+          "text": "System, das netto Kohlenstoff aufnimmt und speichert."
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "biodiv",
+          "rightId": "bio"
+        },
+        {
+          "leftId": "humus",
+          "rightId": "organisch"
+        },
+        {
+          "leftId": "infiltration",
+          "rightId": "bodenwasser"
+        },
+        {
+          "leftId": "senke",
+          "rightId": "speicher"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:5787ac74-1207-43d3-964a-4431214de436",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum kann die Aussage „Mehr Bäume lösen den Klimawandel“ fachlich nicht als vollständige Lösung gelten?",
+    "explanation": "Wälder und Böden können Kohlenstoff speichern und sind für den Klimaschutz wichtig. Ihre Speicherleistung ist jedoch begrenzt und kann durch Brände, Dürre, Schädlinge oder Landnutzungsänderungen beeinträchtigt werden. Sie ersetzt nicht die notwendige Verringerung fossiler Treibhausgasemissionen.",
+    "difficulty": "hard",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Rolle und Grenzen natürlicher Kohlenstoffsenken bewerten",
+    "hints": [],
+    "sources": [
+      {
+        "label": "Emissionen der Landnutzung, -änderung und Forstwirtschaft",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/klima/treibhausgas-emissionen-in-deutschland/emissionen-der-landnutzung-aenderung",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Treibhausgas-Emissionen",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/treibhausgas-emissionen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil neu gepflanzte Wälder die Emissionen aus der Nutzung fossiler Energieträger grundsätzlich vollständig ausgleichen können."
+        },
+        {
+          "id": "b",
+          "text": "Weil Wälder zwar Kohlenstoff speichern, ihre Speicherleistung aber begrenzt und gefährdet ist und Emissionsminderungen nicht ersetzt."
+        },
+        {
+          "id": "c",
+          "text": "Weil Wälder Kohlenstoff nur in Blättern speichern, nicht aber in Holz oder Böden."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.0",
+    "id": "nexoria:knowledge:2fe4cd09-790c-4120-8254-12f95a151424",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage zur Mülltrennung ist richtig?",
+    "explanation": "Altglascontainer sind für Behälterglas vorgesehen. Fenster- und Spiegelglas sowie Trinkgläser und Keramik haben andere Materialeigenschaften und stören das Recycling von Behälterglas.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 15,
+      "max": 120
+    },
+    "learningObjective": "Grenzen der Altglassammlung erkennen",
+    "hints": [],
+    "sources": [
+      {
+        "label": "Altglas richtig trennen und entsorgen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/altglas-richtig-trennen-entsorgen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      },
+      {
+        "label": "Mit richtiger Mülltrennung Ressourcen schonen und Umwelt schützen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-03"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Trinkgläser und Fensterglas können mit Flaschen gesammelt werden, weil sie ebenfalls aus Glas bestehen."
+        },
+        {
+          "id": "b",
+          "text": "Nur farblose Glasverpackungen gehören in Altglascontainer; braune und grüne Flaschen gehören in den Restmüll."
+        },
+        {
+          "id": "c",
+          "text": "Altglascontainer sind für Behälterglas wie Flaschen und Konservengläser vorgesehen; Fenster- und Spiegelglas gehören nicht hinein."
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ]
+    }
+  }
+]

@@ -18,6 +18,8 @@ const staticAssets = [
   './icons/icon-512.png',
   './icons/icon-maskable-512.png',
   './images/nexoria-logo.svg',
+  './content/registry/category-registry.json',
+  './content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json',
   ...refs,
 ];
 const uniqueAssets = [...new Set(staticAssets)];

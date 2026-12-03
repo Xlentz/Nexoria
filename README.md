@@ -92,3 +92,45 @@ src/
 ```
 
 Die Cache-Version des Service Workers wird aus `package.json` gelesen. Bei einem neuen Release ist deshalb die Projektversion zu erhöhen, damit alte Nexoria-Shell-Caches gezielt abgelöst werden.
+
+---
+
+## Pilot-Integration V0.2.0 – Natur & Umwelt
+
+Diese Projektversion enthält die erste interaktive Wissenswelt als ausdrücklich gekennzeichnete Pilotvorschau. Die übrigen Wissenswelten sowie Denken und Lernen bleiben unverändert Platzhalter.
+
+### Pilot starten
+
+Nach lokalem Start (`npm install`, `npm run dev`) im Browser öffnen:
+
+```text
+http://localhost:5173/?pilot=1#wissen
+```
+
+Auf GitHub Pages lautet der Pfad entsprechend:
+
+```text
+https://xlentz.github.io/Nexoria/?pilot=1#wissen
+```
+
+Die normale Navigation „Wissen“ zeigt zunächst die Kategorie-Karte. Von dort lässt sich die Pilotvorschau öffnen.
+
+### Was der Pilot kann
+
+- 20 Aufgaben aus einer externen JSON-Datei laden
+- Single Choice, Kurzantwort, Sortieren und Zuordnen bedienen
+- Antworten prüfen und Erklärungen/Quellen anzeigen
+- ein Ergebnis für die aktuelle Sitzung anzeigen
+
+Die Aufgaben stehen weiterhin auf `draft`. Es gibt keine dauerhafte Fortschrittsspeicherung. Die JSON-Datei liegt öffentlich im statischen Content-Verzeichnis; `draft` ist kein Zugriffsschutz.
+
+### Prüfungen
+
+```bash
+python scripts/validate_content.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json
+python -m unittest discover -s tests -v
+npm run typecheck
+npm run build
+```
+
+`npm run build` muss vor dem Deployment in einer Umgebung mit vollständig installierten NPM-Abhängigkeiten erfolgreich durchlaufen. In der Erstellungsumgebung konnte `npm ci` nicht vollständig abgeschlossen werden; ein vollständiger Vite-Build ist daher hier nicht bestätigt.

@@ -1,13 +1,15 @@
 {
   "name": "nexoria",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build && node scripts/generate-sw.mjs",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "validate:content": "python scripts/validate_content.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json",
+    "test:content": "python -m unittest discover -s tests -v"
   },
   "dependencies": {
     "react": "^18.3.1",

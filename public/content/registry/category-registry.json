@@ -1,0 +1,78 @@
+{
+  "registryVersion": "1.0",
+  "status": "pilot",
+  "categories": [
+    {
+      "id": "knowledge.nature-environment",
+      "domain": "knowledge",
+      "label": "Natur & Umwelt",
+      "active": true
+    },
+    {
+      "id": "knowledge.numbers-mathematics",
+      "domain": "knowledge",
+      "label": "Zahlen & Mathematik",
+      "active": true
+    },
+    {
+      "id": "knowledge.history-world",
+      "domain": "knowledge",
+      "label": "Geschichte & Welt",
+      "active": true
+    },
+    {
+      "id": "knowledge.science-space",
+      "domain": "knowledge",
+      "label": "Wissenschaft & Weltall",
+      "active": true
+    },
+    {
+      "id": "knowledge.technology-digital",
+      "domain": "knowledge",
+      "label": "Technik & Digitales",
+      "active": true
+    },
+    {
+      "id": "knowledge.sport-movement",
+      "domain": "knowledge",
+      "label": "Sport & Bewegung",
+      "active": true
+    },
+    {
+      "id": "knowledge.language-communication",
+      "domain": "knowledge",
+      "label": "Sprache & Kommunikation",
+      "active": true
+    },
+    {
+      "id": "thinking.logic-reasoning",
+      "domain": "thinking",
+      "label": "Logik & Schlussfolgern",
+      "active": true
+    },
+    {
+      "id": "thinking.patterns-sequences",
+      "domain": "thinking",
+      "label": "Muster & Reihen",
+      "active": true
+    },
+    {
+      "id": "thinking.spatial",
+      "domain": "thinking",
+      "label": "Räumliches Denken",
+      "active": true
+    },
+    {
+      "id": "thinking.strategy-planning",
+      "domain": "thinking",
+      "label": "Strategie & Planung",
+      "active": true
+    },
+    {
+      "id": "thinking.brain-teasers",
+      "domain": "thinking",
+      "label": "Knobelaufgaben",
+      "active": true
+    }
+  ]
+}

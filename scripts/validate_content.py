@@ -1,70 +1,103 @@
 #!/usr/bin/env python3
-"""Validate Nexoria normalized content JSON. Requires: pip install jsonschema."""
+"""Nexoria Content 1.0 validator. Install: python -m pip install jsonschema"""
 import json, sys
 from pathlib import Path
 try:
     from jsonschema import Draft202012Validator, FormatChecker
 except ImportError:
-    sys.exit("Fehlende Abhängigkeit: pip install jsonschema")
+    raise SystemExit("Fehlende Abhängigkeit: python -m pip install jsonschema")
+BASE = Path(__file__).resolve().parents[1]
+SCHEMA_PATH = BASE / "schemas/content.schema.json"
+REGISTRY_PATH = BASE / "public/content/registry/category-registry.json"
 
-SCHEMA_PATH = Path(__file__).with_name("content.schema.json")
+def load_json(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
 
-def validate_record(record, validator):
+def validate_record(record, validator, categories):
+    if not isinstance(record, dict):
+        return ["Datensatz muss ein JSON-Objekt sein."]
     errors = sorted(validator.iter_errors(record), key=lambda e: list(map(str, e.absolute_path)))
     issues = [f"Schema {'.'.join(map(str, e.absolute_path)) or '<root>'}: {e.message}" for e in errors]
-    if not isinstance(record, dict):
+    domain, category_id = record.get("domain"), record.get("categoryId")
+    category = categories.get(category_id)
+    if category is None:
+        issues.append(f"Unbekannte Kategorie: {category_id!r}.")
+    elif category["domain"] != domain:
+        issues.append("Kategorie-Domain passt nicht zum domain-Feld.")
+    elif not category.get("active", False):
+        issues.append("Kategorie ist nicht aktiv.")
+    age = record.get("ageRange")
+    if isinstance(age, dict) and isinstance(age.get("min"), int) and isinstance(age.get("max"), int):
+        if age["min"] > age["max"]:
+            issues.append("ageRange.min darf nicht größer als ageRange.max sein.")
+    if record.get("status") == "published":
+        checks = (record.get("review") or {}).get("checks", {})
+        keys = ("factual","didactic","answerLogic","duplicates","technical")
+        if any(checks.get(k) is not True for k in keys):
+            issues.append("Veröffentlichung blockiert: nicht alle Prüfungen sind ausdrücklich bestanden.")
+    payload, typ = record.get("payload"), record.get("contentType")
+    if not isinstance(payload, dict):
         return issues
-    domain, category = record.get("domain"), record.get("categoryId", "")
-    if isinstance(category, str) and domain and not category.startswith(domain + "."):
-        issues.append("Semantik: categoryId-Präfix muss zum domain-Wert passen.")
-    payload = record.get("payload", {})
-    typ = record.get("contentType")
-    if typ == "single-choice" and isinstance(payload, dict):
-        ids = [x.get("id") for x in payload.get("options", []) if isinstance(x, dict)]
-        if len(ids) != len(set(ids)): issues.append("Semantik: Options-IDs sind nicht eindeutig.")
-        if payload.get("correctOptionIds", [None])[0] not in ids: issues.append("Semantik: richtige Options-ID existiert nicht.")
-    if typ == "ordering" and isinstance(payload, dict):
-        ids = [x.get("id") for x in payload.get("items", []) if isinstance(x, dict)]
-        if len(ids) != len(set(ids)): issues.append("Semantik: Element-IDs sind nicht eindeutig.")
-        if set(payload.get("correctOrderIds", [])) != set(ids): issues.append("Semantik: correctOrderIds muss jedes Element genau einmal enthalten.")
-    if typ == "matching" and isinstance(payload, dict):
+    if typ == "single-choice":
+        options = payload.get("options", [])
+        ids = [x.get("id") for x in options if isinstance(x, dict)]
+        if len(ids) != len(set(ids)):
+            issues.append("Options-IDs sind nicht eindeutig.")
+        correct = payload.get("correctOptionIds", [])
+        if len(correct) != 1 or (correct and correct[0] not in ids):
+            issues.append("Single Choice benötigt genau eine existierende richtige Options-ID.")
+    elif typ == "ordering":
+        items = payload.get("items", [])
+        ids = [x.get("id") for x in items if isinstance(x, dict)]
+        correct = payload.get("correctOrderIds", [])
+        if len(ids) != len(set(ids)):
+            issues.append("Sortier-Element-IDs sind nicht eindeutig.")
+        if len(correct) != len(set(correct)) or set(correct) != set(ids):
+            issues.append("correctOrderIds muss jedes Element genau einmal enthalten.")
+    elif typ == "matching":
         left = [x.get("id") for x in payload.get("leftItems", []) if isinstance(x, dict)]
         right = [x.get("id") for x in payload.get("rightItems", []) if isinstance(x, dict)]
-        if len(left) != len(set(left)) or len(right) != len(set(right)): issues.append("Semantik: IDs in Matching-Seiten müssen eindeutig sein.")
+        if len(left) != len(set(left)) or len(right) != len(set(right)):
+            issues.append("Matching-Element-IDs müssen je Seite eindeutig sein.")
         pairs = payload.get("correctPairs", [])
+        left_refs, right_refs = [], []
         for i, pair in enumerate(pairs):
-            if pair.get("leftId") not in left or pair.get("rightId") not in right:
-                issues.append(f"Semantik: correctPairs[{i}] verweist auf unbekannte Element-ID.")
-    age = record.get("ageRange", {})
-    if isinstance(age, dict) and isinstance(age.get("min"), int) and isinstance(age.get("max"), int) and age["min"] > age["max"]:
-        issues.append("Semantik: ageRange.min darf nicht größer als ageRange.max sein.")
+            lid, rid = pair.get("leftId"), pair.get("rightId")
+            if lid not in left or rid not in right:
+                issues.append(f"correctPairs[{i}] verweist auf unbekannte Element-ID.")
+            left_refs.append(lid); right_refs.append(rid)
+        if len(left_refs) != len(set(left_refs)) or len(right_refs) != len(set(right_refs)):
+            issues.append("Pilot-Matching ist 1:1: jede Seite darf höchstens einmal zugeordnet sein.")
+        if set(left_refs) != set(left) or set(right_refs) != set(right):
+            issues.append("Pilot-Matching muss alle Elemente beider Seiten genau einmal zuordnen.")
     return issues
 
 def main():
     if len(sys.argv) < 2:
-        sys.exit("Aufruf: python validate_content.py <datei.json> [weitere.json ...]")
-    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
+        raise SystemExit("Aufruf: python scripts/validate_content.py <datei.json> [weitere.json ...]")
+    schema = load_json(SCHEMA_PATH)
+    registry = load_json(REGISTRY_PATH)
+    categories = {x["id"]: x for x in registry["categories"]}
     validator = Draft202012Validator(schema, format_checker=FormatChecker())
-    failed = False
-    seen = {}
+    seen, failed = {}, False
     for filename in sys.argv[1:]:
         try:
-            data = json.loads(Path(filename).read_text(encoding="utf-8"))
+            data = load_json(filename)
         except Exception as exc:
             print(f"FEHLER {filename}: JSON nicht lesbar: {exc}"); failed = True; continue
         records = data if isinstance(data, list) else [data]
-        for i, record in enumerate(records):
-            path = f"{filename}[{i}]" if isinstance(data, list) else filename
-            issues = validate_record(record, validator)
-            rid = record.get("id") if isinstance(record, dict) else None
-            if rid:
-                if rid in seen: issues.append(f"Duplikat-ID: bereits in {seen[rid]}")
-                else: seen[rid] = path
+        for index, record in enumerate(records):
+            label = f"{filename}[{index}]" if isinstance(data, list) else filename
+            issues = validate_record(record, validator, categories)
+            cid = record.get("id") if isinstance(record, dict) else None
+            if cid:
+                if cid in seen: issues.append(f"Doppelte Content-ID; zuerst gefunden in {seen[cid]}.")
+                else: seen[cid] = label
             if issues:
                 failed = True
-                for issue in issues: print(f"FEHLER {path}: {issue}")
-            else: print(f"OK {path}")
-    if failed: sys.exit(1)
+                for issue in issues: print(f"FEHLER {label}: {issue}")
+            else: print(f"OK {label}")
+    if failed: raise SystemExit(1)
     print("Validierung erfolgreich.")
-
-if __name__ == "__main__": main()
+if __name__ == "__main__":
+    main()
