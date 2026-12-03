@@ -108,7 +108,7 @@ export default function App() {
         <main className="main-content" id="main-content" tabIndex={-1} key={activePage}>
           <div className="mobile-page-label"><span className="mobile-page-symbol" />{pageTitle}</div>
           {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} />}
-          {activePage === 'wissen' && <KnowledgePage />}
+          {activePage === 'wissen' && <KnowledgePage profile={profile} />}
           {activePage === 'denken' && <ThinkingPage />}
           {activePage === 'lernen' && <LearningPage />}
           {activePage === 'profil' && (

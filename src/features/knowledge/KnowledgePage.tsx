@@ -1,5 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
+import type { UserProfile } from '../../types';
+import { getRecentTaskResults, saveTaskResult, getCompetencePerformance, saveCompetencePerformance, type DifficultyLevel } from '../../storage/learning';
+import { decideAdaptiveDifficulty, orderTasksByDifficulty, preferredDifficulty, PILOT_COMPETENCE_ID } from '../../engine/adaptiveDifficulty';
 
 const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
 
@@ -10,7 +13,7 @@ function getPilotUrl() {
 }
 const CATEGORY_ID = 'knowledge.nature-environment';
 
-type Difficulty = 'easy' | 'medium' | 'hard';
+type Difficulty = DifficultyLevel;
 type Option = { id: string; text: string };
 type Source = { label: string; url: string; publisher?: string | null; checkedAt: string };
 type SingleChoicePayload = { options: Option[]; correctOptionIds: string[] };
@@ -70,7 +73,7 @@ function difficultyLabel(value: Difficulty) {
   return value === 'easy' ? 'Einfach' : value === 'medium' ? 'Mittel' : 'Anspruchsvoll';
 }
 
-export function KnowledgePage() {
+export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [pilotMode, setPilotMode] = useState(() => new URLSearchParams(window.location.search).get('pilot') === '1');
   const [tasks, setTasks] = useState<ContentTask[]>([]);
   const [loading, setLoading] = useState(false);
@@ -86,8 +89,12 @@ export function KnowledgePage() {
   const [matching, setMatching] = useState<Record<string, string>>({});
   const [result, setResult] = useState<boolean | null>(null);
   const [showHint, setShowHint] = useState(false);
+  const [hintUsed, setHintUsed] = useState(false);
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
+  const [adaptiveLevel, setAdaptiveLevel] = useState<DifficultyLevel>('easy');
+  const [learningStorageWarning, setLearningStorageWarning] = useState('');
+  const [savingResult, setSavingResult] = useState(false);
 
   useEffect(() => {
     if (!pilotMode) return;
@@ -105,8 +112,22 @@ export function KnowledgePage() {
           isRecord(item.payload) && typeof item.prompt === 'string' && typeof item.explanation === 'string'
         );
         if (valid.length !== data.length || valid.length === 0) throw new Error('Die Pilotdatei enthält ungültige oder nicht unterstützte Aufgaben.');
-        // Jede Sitzung erhält eine eigene Aufgabenreihenfolge.
-        if (!cancelled) setTasks(shuffleArray(valid));
+        // Lernstand des Pilot-Kompetenzbereichs laden; bei leerer Historie Einstieg auf easy.
+        let level: DifficultyLevel = 'easy';
+        try {
+          const performance = await getCompetencePerformance(PILOT_COMPETENCE_ID);
+          if (performance) level = performance.currentDifficulty;
+        } catch {
+          if (!cancelled) setLearningStorageWarning('Lernhistorie ist in diesem Browser nicht verfügbar. Die Aufgaben werden ohne dauerhafte Anpassung ausgewählt.');
+        }
+        if (!cancelled) {
+          setTaskIndex(0);
+          setScore(0);
+          setFinished(false);
+          setAdaptiveLevel(level);
+          const target = preferredDifficulty(profile.difficultyPreference, level);
+          setTasks(orderTasksByDifficulty(valid, target));
+        }
       })
       .catch((error: unknown) => {
         if (!cancelled) setLoadError(error instanceof Error ? error.message : 'Unbekannter Ladefehler.');
@@ -115,7 +136,7 @@ export function KnowledgePage() {
         if (!cancelled) setLoading(false);
       });
     return () => { cancelled = true; };
-  }, [pilotMode]);
+  }, [pilotMode, profile.difficultyPreference]);
 
   function finishOrderingDrag() {
     draggingIndexRef.current = null;
@@ -152,9 +173,10 @@ export function KnowledgePage() {
     setMatching({});
     setResult(null);
     setShowHint(false);
+    setHintUsed(false);
   }, [task, orderedItems]);
 
-  function checkAnswer() {
+  async function checkAnswer() {
     if (!task || !currentPayload || result !== null) return;
     let correct = false;
     if (task.contentType === 'single-choice') {
@@ -173,14 +195,48 @@ export function KnowledgePage() {
     }
     setResult(correct);
     if (correct) setScore((value) => value + 1);
+    setSavingResult(true);
+    try {
+      const completedAt = new Date().toISOString();
+      await saveTaskResult({
+        id: `${task.id}:${completedAt}`, taskId: task.id, competenceId: PILOT_COMPETENCE_ID,
+        difficulty: task.difficulty, outcome: correct ? (hintUsed ? 'correct_supported' : 'correct_independent') : 'incorrect',
+        attemptCount: 1, hintCount: hintUsed ? 1 : 0, completedAt, modelVersion: 1,
+      });
+      const recent = await getRecentTaskResults(PILOT_COMPETENCE_ID, 8);
+      const decision = decideAdaptiveDifficulty(adaptiveLevel, recent);
+      if (profile.difficultyPreference === 'adaptive') {
+        setAdaptiveLevel(decision.difficulty);
+        await saveCompetencePerformance({
+          competenceId: PILOT_COMPETENCE_ID, currentDifficulty: decision.difficulty,
+          consecutiveIncorrect: recent.slice(0, 3).every((item) => item.outcome === 'incorrect') ? 3 : (recent[0]?.outcome === 'incorrect' ? 1 : 0),
+          lastAdjustmentAt: decision.difficulty !== adaptiveLevel ? completedAt : (await getCompetencePerformance(PILOT_COMPETENCE_ID))?.lastAdjustmentAt ?? null,
+          performanceModelVersion: 1, updatedAt: completedAt,
+        });
+      }
+    } catch {
+      setLearningStorageWarning('Dein Ergebnis wurde angezeigt, konnte aber nicht dauerhaft für die Schwierigkeitsanpassung gespeichert werden.');
+    } finally {
+      setSavingResult(false);
+    }
   }
 
-  function nextTask() {
+  async function nextTask() {
     if (taskIndex >= tasks.length - 1) {
       setFinished(true);
       return;
     }
-    setTaskIndex((value) => value + 1);
+    const nextIndex = taskIndex + 1;
+    const remaining = tasks.slice(nextIndex);
+    let target = preferredDifficulty(profile.difficultyPreference, adaptiveLevel);
+    if (profile.difficultyPreference === 'adaptive') {
+      try {
+        const recent = await getRecentTaskResults(PILOT_COMPETENCE_ID, 8);
+        target = decideAdaptiveDifficulty(adaptiveLevel, recent).difficulty;
+      } catch { /* use last known level */ }
+    }
+    setTasks([...tasks.slice(0, nextIndex), ...orderTasksByDifficulty(remaining, target)]);
+    setTaskIndex(nextIndex);
   }
 
   function exitPilot() {
@@ -202,6 +258,7 @@ export function KnowledgePage() {
         </div>
         {loading && <section className="panel pilot-panel"><p>Die Aufgaben werden geladen …</p></section>}
         {loadError && <section className="panel pilot-panel" role="alert"><h2>Inhalt konnte nicht geladen werden</h2><p>{loadError}</p><button className="secondary-action" onClick={() => window.location.reload()}>Erneut versuchen</button></section>}
+        {learningStorageWarning && <p className="field-hint" role="status">{learningStorageWarning}</p>}
         {!loading && !loadError && tasks.length > 0 && !finished && task && (
           <section className="pilot-panel" aria-labelledby="pilot-task-title">
             <div className="pilot-progress-row">
@@ -280,7 +337,7 @@ export function KnowledgePage() {
               </div>
             )}
 
-            {task.hints.length > 0 && <div className="hint-area"><button className="text-action" onClick={() => setShowHint((value) => !value)}>{showHint ? 'Hinweis ausblenden' : 'Hinweis anzeigen'}</button>{showHint && <p>{task.hints[0]}</p>}</div>}
+            {task.hints.length > 0 && <div className="hint-area"><button className="text-action" onClick={() => { setShowHint((value) => !value); setHintUsed(true); }}>{showHint ? 'Hinweis ausblenden' : 'Hinweis anzeigen'}</button>{showHint && <p>{task.hints[0]}</p>}</div>}
 
             {result === null ? (
               <button className="primary-action" onClick={checkAnswer} disabled={
@@ -293,13 +350,13 @@ export function KnowledgePage() {
                 <strong>{result ? 'Richtig beantwortet.' : 'Noch nicht richtig.'}</strong>
                 <p>{task.explanation}</p>
                 <div className="source-list">{task.sources.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">Quelle: {source.label}{source.publisher ? ` · ${source.publisher}` : ''}</a>)}</div>
-                <button className="primary-action" onClick={nextTask}>{taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
+                <button className="primary-action" onClick={nextTask} disabled={savingResult}>{savingResult ? 'Ergebnis wird gespeichert …' : taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
               </div>
             )}
           </section>
         )}
         {!loading && !loadError && finished && (
-          <section className="panel pilot-result"><div className="card-overline">PILOT DURCHGESPIELT</div><h2>Dein Ergebnis</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Vorschau. Der Lernfortschritt wird in dieser Pilotversion noch nicht dauerhaft gespeichert.</p><button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>Noch einmal starten</button></section>
+          <section className="panel pilot-result"><div className="card-overline">PILOT DURCHGESPIELT</div><h2>Dein Ergebnis</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Sitzung. Deine Aufgabenergebnisse werden lokal gespeichert und fließen – bei automatischer Einstellung – in die schrittweise Schwierigkeitsauswahl ein.</p><button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>Noch einmal starten</button></section>
         )}
       </>
     );
@@ -316,7 +373,7 @@ export function KnowledgePage() {
         setPilotMode(true);
       }}>Pilotaufgaben öffnen</button>
       </section>
-      <div className="knowledge-note"><strong>Hinweis zur Vorschau</strong><p>Die Aufgaben befinden sich noch im Entwurfsstatus. Antworten und Ergebnisse werden nicht dauerhaft gespeichert und zählen noch nicht zum persönlichen Lernfortschritt.</p></div>
+      <div className="knowledge-note"><strong>Hinweis zur Vorschau</strong><p>Die Aufgaben befinden sich noch im Entwurfsstatus. Die Pilot-Lernhistorie wird lokal gespeichert und ist noch nicht Teil einer vollständigen Lernstands- oder Wiederholungsübersicht.</p></div>
       <EmptyPanel icon="layers" title="Weitere Wissenswelten folgen" text="Die übrigen sechs Wissenswelten werden schrittweise ergänzt. Die Inhalte bleiben modular und unabhängig von der App-Oberfläche erweiterbar." />
     </>
   );

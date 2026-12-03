@@ -138,3 +138,8 @@ npm run build
 ## Version 0.2.6 – adaptive difficulty foundation
 
 V0.2.6 adds the profile preference for difficulty selection (default: automatic), a loss-preserving migration from profile schema v1 to v2, and a local IndexedDB foundation for future learning history. The adaptive engine is **not active yet**; this release does not change task selection or automatically adjust difficulty. See `docs/RELEASE-NOTES-V0.2.6.md`.
+
+
+## Release V0.3.0
+
+V0.3.0 ergänzt die adaptive Schwierigkeitssteuerung für den Pilot Natur & Umwelt sowie die funktionierende Textgrößen-Skalierung. Details und Grenzen: `docs/RELEASE-NOTES-V0.3.0.md`.
