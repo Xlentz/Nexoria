@@ -90,6 +90,24 @@ export async function getRecentTaskResults(competenceId: string, limit = 8): Pro
   });
 }
 
+
+export async function getAllTaskResults(competenceId?: string): Promise<StoredTaskResult[]> {
+  const database = await openLearningDatabase();
+  return new Promise((resolve, reject) => {
+    const transaction = database.transaction(RESULTS_STORE, 'readonly');
+    const store = transaction.objectStore(RESULTS_STORE);
+    const request = competenceId
+      ? store.index('by-competence-and-date').getAll(IDBKeyRange.bound([competenceId, ''], [competenceId, '\\uffff']))
+      : store.getAll();
+    request.onsuccess = () => {
+      const results = (request.result as StoredTaskResult[])
+        .sort((a, b) => b.completedAt.localeCompare(a.completedAt));
+      resolve(results);
+    };
+    request.onerror = () => reject(request.error ?? new Error('Lernhistorie konnte nicht gelesen werden.'));
+  });
+}
+
 export async function saveCompetencePerformance(performance: StoredCompetencePerformance): Promise<void> {
   const database = await openLearningDatabase();
   await new Promise<void>((resolve, reject) => {

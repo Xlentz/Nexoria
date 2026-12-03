@@ -458,3 +458,19 @@ button:disabled { cursor: not-allowed; opacity: .5; }
   .answer-option { align-items: flex-start; font-size: calc(12px * var(--font-scale)); }
   .task-prompt { margin-top: 20px; }
 }
+
+/* V0.3.1 – sichtbare lokale Lernhistorie */
+.history-stats { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:14px 0; }
+.history-stats > div { display:flex; flex-direction:column; gap:3px; padding:11px 12px; border:1px solid var(--border,rgba(150,180,210,.18)); border-radius:12px; }
+.history-stats strong { font-size:1.35rem; }
+.history-stats small,.history-entry-copy small { color:var(--muted,#9aacc0); }
+.learning-history-panel { margin-top:22px; padding:22px; }
+.learning-history-list { list-style:none; padding:0; margin:14px 0 0; display:grid; gap:0; }
+.learning-history-list li { display:flex; align-items:center; gap:12px; padding:12px 0; border-top:1px solid var(--border,rgba(150,180,210,.14)); }
+.history-result-dot { width:10px; height:10px; flex:0 0 10px; border-radius:50%; background:#35c99a; }
+.history-result-dot.is-incorrect { background:#e87979; }
+.history-result-dot.is-supported { background:#e8b65b; }
+.history-entry-copy { display:flex; flex-direction:column; gap:3px; min-width:0; }
+.history-entry-copy strong { font-size:.96rem; }
+.history-entry-copy small { font-size:.82rem; }
+@media (max-width:520px) { .learning-history-panel { padding:17px; } .history-stats { gap:7px; } .history-stats > div { padding:9px; } }
