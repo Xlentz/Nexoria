@@ -27,8 +27,9 @@ def validate_record(record, validator, categories):
     elif not category.get("active", False):
         issues.append("Kategorie ist nicht aktiv.")
     age = record.get("ageRange")
-    if isinstance(age, dict) and isinstance(age.get("min"), int) and isinstance(age.get("max"), int):
-        if age["min"] > age["max"]:
+    if isinstance(age, dict) and isinstance(age.get("min"), int):
+        maximum = age.get("max")
+        if maximum is not None and isinstance(maximum, int) and age["min"] > maximum:
             issues.append("ageRange.min darf nicht größer als ageRange.max sein.")
     if record.get("status") == "published":
         checks = (record.get("review") or {}).get("checks", {})

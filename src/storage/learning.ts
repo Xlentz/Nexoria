@@ -1,0 +1,112 @@
+/** Local learning-history foundation. No learning data is uploaded or synced. */
+export type TaskOutcome = 'correct_independent' | 'correct_supported' | 'incorrect';
+export type DifficultyLevel = 'easy' | 'medium' | 'hard';
+
+export interface StoredTaskResult {
+  id: string;
+  taskId: string;
+  competenceId: string;
+  difficulty: DifficultyLevel;
+  outcome: TaskOutcome;
+  attemptCount: number;
+  hintCount: number;
+  completedAt: string;
+  modelVersion: 1;
+}
+
+export interface StoredCompetencePerformance {
+  competenceId: string;
+  currentDifficulty: DifficultyLevel;
+  consecutiveIncorrect: number;
+  lastAdjustmentAt: string | null;
+  performanceModelVersion: 1;
+  updatedAt: string;
+}
+
+const DATABASE_NAME = 'nexoria-learning';
+const DATABASE_VERSION = 1;
+const RESULTS_STORE = 'task-results';
+const PERFORMANCE_STORE = 'competence-performance';
+
+let databasePromise: Promise<IDBDatabase> | null = null;
+
+function openLearningDatabase(): Promise<IDBDatabase> {
+  if (typeof indexedDB === 'undefined') return Promise.reject(new Error('IndexedDB ist in diesem Browser nicht verfügbar.'));
+  if (databasePromise) return databasePromise;
+
+  databasePromise = new Promise((resolve, reject) => {
+    const request = indexedDB.open(DATABASE_NAME, DATABASE_VERSION);
+    request.onupgradeneeded = () => {
+      const database = request.result;
+      if (!database.objectStoreNames.contains(RESULTS_STORE)) {
+        const store = database.createObjectStore(RESULTS_STORE, { keyPath: 'id' });
+        store.createIndex('by-competence-and-date', ['competenceId', 'completedAt'], { unique: false });
+        store.createIndex('by-task', 'taskId', { unique: false });
+      }
+      if (!database.objectStoreNames.contains(PERFORMANCE_STORE)) {
+        database.createObjectStore(PERFORMANCE_STORE, { keyPath: 'competenceId' });
+      }
+    };
+    request.onsuccess = () => {
+      request.result.onversionchange = () => request.result.close();
+      resolve(request.result);
+    };
+    request.onerror = () => {
+      databasePromise = null;
+      reject(request.error ?? new Error('Lernspeicher konnte nicht geöffnet werden.'));
+    };
+    request.onblocked = () => {
+      databasePromise = null;
+      reject(new Error('Der Lernspeicher ist durch einen anderen App-Tab blockiert.'));
+    };
+  });
+  return databasePromise;
+}
+
+export async function saveTaskResult(result: StoredTaskResult): Promise<void> {
+  const database = await openLearningDatabase();
+  await new Promise<void>((resolve, reject) => {
+    const transaction = database.transaction(RESULTS_STORE, 'readwrite');
+    transaction.objectStore(RESULTS_STORE).put(result);
+    transaction.oncomplete = () => resolve();
+    transaction.onerror = () => reject(transaction.error ?? new Error('Aufgabenergebnis konnte nicht gespeichert werden.'));
+    transaction.onabort = () => reject(transaction.error ?? new Error('Speichern des Aufgabenergebnisses wurde abgebrochen.'));
+  });
+}
+
+export async function getRecentTaskResults(competenceId: string, limit = 8): Promise<StoredTaskResult[]> {
+  const database = await openLearningDatabase();
+  return new Promise((resolve, reject) => {
+    const transaction = database.transaction(RESULTS_STORE, 'readonly');
+    const request = transaction.objectStore(RESULTS_STORE).index('by-competence-and-date')
+      .getAll(IDBKeyRange.bound([competenceId, ''], [competenceId, '\uffff']));
+    request.onsuccess = () => {
+      const results = (request.result as StoredTaskResult[])
+        .sort((a, b) => b.completedAt.localeCompare(a.completedAt))
+        .slice(0, Math.max(1, limit));
+      resolve(results);
+    };
+    request.onerror = () => reject(request.error ?? new Error('Lernhistorie konnte nicht gelesen werden.'));
+  });
+}
+
+export async function saveCompetencePerformance(performance: StoredCompetencePerformance): Promise<void> {
+  const database = await openLearningDatabase();
+  await new Promise<void>((resolve, reject) => {
+    const transaction = database.transaction(PERFORMANCE_STORE, 'readwrite');
+    transaction.objectStore(PERFORMANCE_STORE).put(performance);
+    transaction.oncomplete = () => resolve();
+    transaction.onerror = () => reject(transaction.error ?? new Error('Kompetenzprofil konnte nicht gespeichert werden.'));
+    transaction.onabort = () => reject(transaction.error ?? new Error('Speichern des Kompetenzprofils wurde abgebrochen.'));
+  });
+}
+
+export async function getCompetencePerformance(competenceId: string): Promise<StoredCompetencePerformance | null> {
+  const database = await openLearningDatabase();
+  return new Promise((resolve, reject) => {
+    const transaction = database.transaction(PERFORMANCE_STORE, 'readonly');
+    const request = transaction.objectStore(PERFORMANCE_STORE).get(competenceId);
+    request.onsuccess = () => resolve((request.result as StoredCompetencePerformance | undefined) ?? null);
+    request.onerror = () => reject(request.error ?? new Error('Kompetenzprofil konnte nicht gelesen werden.'));
+  });
+}

@@ -1,11 +1,13 @@
 export type PageId = 'start' | 'wissen' | 'denken' | 'lernen' | 'profil';
 export type ThemePreference = 'dark' | 'light' | 'system';
 export type TextScale = 'normal' | 'large' | 'largest';
+export type DifficultyPreference = 'adaptive' | 'easy' | 'balanced' | 'challenging';
 
 export const AVATAR_OPTIONS = ['🧭', '🚀', '🦊', '🐬', '🦉', '🐼', '🦁', '🐢', '🦋', '🐙', '🌟', '🎨'] as const;
 
 export interface UserProfile {
-  schemaVersion: 1;
+  schemaVersion: 2;
+  difficultyPreference: DifficultyPreference;
   name: string;
   avatar: string;
   theme: ThemePreference;
@@ -13,7 +15,8 @@ export interface UserProfile {
 }
 
 export const DEFAULT_PROFILE: UserProfile = {
-  schemaVersion: 1,
+  schemaVersion: 2,
+  difficultyPreference: 'adaptive',
   name: '',
   avatar: '🧭',
   theme: 'dark',

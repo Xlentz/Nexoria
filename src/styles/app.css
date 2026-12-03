@@ -268,6 +268,14 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .text-scale-options { display: flex; flex-wrap: wrap; gap: 8px; }
 .scale-option { padding: 9px 13px; border: 1px solid var(--line); border-radius: 10px; color: var(--muted); background: var(--bg-soft); font-size: 11px; font-weight: 700; cursor: pointer; }
 .scale-option.selected { border-color: var(--teal); color: var(--text); background: rgba(36, 203, 208, .1); }
+.difficulty-preference-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.difficulty-preference-option { display: flex; align-items: flex-start; gap: 12px; min-height: 76px; padding: 14px; border: 1px solid var(--line); border-radius: 14px; color: var(--muted); background: var(--bg-soft); text-align: left; cursor: pointer; }
+.difficulty-preference-option.selected { border-color: var(--teal); background: rgba(36, 203, 208, .08); }
+.difficulty-preference-radio { flex: 0 0 auto; width: 16px; height: 16px; margin-top: 2px; border: 1px solid var(--line-strong); border-radius: 50%; }
+.difficulty-preference-option.selected .difficulty-preference-radio { border: 5px solid var(--teal); }
+.difficulty-preference-option strong { display: block; margin-bottom: 5px; color: var(--text); font-size: 12px; }
+.difficulty-preference-option small { display: block; color: var(--faint); font-size: 10px; line-height: 1.45; }
+.difficulty-note { display: block; margin-top: 14px; line-height: 1.55; }
 .local-data-note { display: flex; align-items: center; gap: 12px; max-width: 870px; padding: 16px 18px; border: 1px solid rgba(36, 203, 208, .18); border-radius: 16px; background: rgba(36, 203, 208, .06); }
 .local-status-dot { flex: 0 0 auto; width: 9px; height: 9px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 12px rgba(36, 203, 208, .35); }
 .local-status-dot.unavailable { background: #ed9e4b; box-shadow: none; }
@@ -359,6 +367,7 @@ button:disabled { cursor: not-allowed; opacity: .5; }
   .profile-avatar-large { width: 62px; height: 62px; border-radius: 18px; font-size: 31px; }
   .settings-panel { padding: 18px 15px; }
   .theme-options { grid-template-columns: 1fr; }
+  .difficulty-preference-options { grid-template-columns: 1fr; }
   .theme-option { grid-template-columns: 23px 70px 1fr; align-items: center; min-height: 0; gap: 8px; padding: 12px; }
   .theme-option small { font-size: 9px; }
   .field-row-heading { align-items: flex-start; flex-direction: column; gap: 5px; }

@@ -25,6 +25,9 @@ class ContentTests(unittest.TestCase):
     def test_invalid_age_range(self):
         x=self.clone(); x["ageRange"]={"min":12,"max":8}
         self.assertTrue(validate_record(x,self.validator,self.categories))
+    def test_open_ended_age_range(self):
+        x=self.clone(); x["ageRange"]={"min":15}
+        self.assertEqual(validate_record(x,self.validator,self.categories),[])
     def test_published_without_review(self):
         x=self.clone(); x["status"]="published"
         self.assertTrue(validate_record(x,self.validator,self.categories))

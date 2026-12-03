@@ -30,7 +30,7 @@ type ContentTask = {
   prompt: string;
   explanation: string;
   difficulty: Difficulty;
-  ageRange: { min: number; max: number };
+  ageRange: { min: number; max?: number };
   learningObjective: string;
   hints: string[];
   sources: Source[];
@@ -209,7 +209,7 @@ export function KnowledgePage() {
               <span className="difficulty-pill">{difficultyLabel(task.difficulty)}</span>
             </div>
             <div className="progress-track" aria-label={`${taskIndex + 1} von ${tasks.length} Aufgaben`}><span style={{ width: `${((taskIndex + 1) / tasks.length) * 100}%` }} /></div>
-            <div className="task-meta">{task.ageRange.max >= 100 ? `ab ${task.ageRange.min} Jahren` : `${task.ageRange.min}–${task.ageRange.max} Jahre`} <span>·</span> {task.learningObjective}</div>
+            <div className="task-meta">{task.ageRange.max == null ? `ab ${task.ageRange.min} Jahren` : `${task.ageRange.min}–${task.ageRange.max} Jahre`} <span>·</span> {task.learningObjective}</div>
             <h3 className="task-prompt">{task.prompt}</h3>
 
             {task.contentType === 'single-choice' && (

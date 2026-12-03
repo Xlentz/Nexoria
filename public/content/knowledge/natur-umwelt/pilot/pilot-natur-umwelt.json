@@ -36,16 +36,27 @@
         },
         {
           "id": "b",
-          "text": "Sauerstoff, Zucker und Dunkelheit"
+          "text": "Lichtenergie, Wasser und Sauerstoff"
         },
         {
           "id": "c",
-          "text": "Wärme, Sauerstoff und Mineralstoffe"
+          "text": "Lichtenergie, Kohlenstoffdioxid und Zucker"
         }
       ],
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -95,6 +106,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -150,6 +172,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -197,6 +230,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -287,6 +331,17 @@
           "rightId": "gelb"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -336,6 +391,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -391,6 +457,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -403,7 +480,7 @@
     "contentType": "single-choice",
     "title": null,
     "prompt": "Welche Aussage zum natürlichen Treibhauseffekt ist richtig?",
-    "explanation": "Der natürliche Treibhauseffekt hält einen Teil der von der Erde abgegebenen Wärmestrahlung in der Atmosphäre zurück. Ohne ihn wäre die Erde im globalen Mittel viel kälter. Problematisch ist die zusätzliche Verstärkung durch menschliche Treibhausgasemissionen.",
+    "explanation": "Der natürliche Treibhauseffekt entsteht, weil Treibhausgase einen Teil der langwelligen Wärmestrahlung der Erdoberfläche absorbieren und in alle Richtungen wieder abstrahlen. Dadurch entweicht weniger Energie unmittelbar ins Weltall. Der natürliche Effekt macht die Erde lebensfreundlich; zusätzliche menschliche Treibhausgasemissionen verstärken ihn.",
     "difficulty": "medium",
     "ageRange": {
       "min": 11,
@@ -434,7 +511,7 @@
         },
         {
           "id": "b",
-          "text": "Er hält einen Teil der von der Erde abgegebenen Wärmestrahlung in der Atmosphäre zurück und macht die Erde lebensfreundlich."
+          "text": "Treibhausgase absorbieren einen Teil der Wärmestrahlung der Erde und geben sie auch zurück in Richtung Erdoberfläche ab."
         },
         {
           "id": "c",
@@ -444,6 +521,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -487,6 +575,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -499,7 +598,7 @@
     "contentType": "ordering",
     "title": null,
     "prompt": "Bringe die vereinfachten Schritte des Wasserkreislaufs in eine sinnvolle Reihenfolge – beginnend mit der Verdunstung.",
-    "explanation": "Durch Sonneneinstrahlung und andere Energiezufuhr verdunstet Wasser. In kühleren Luftschichten kondensiert Wasserdampf, Wolken entstehen und Wasser fällt als Niederschlag. Danach versickert es oder fließt ab.",
+    "explanation": "Durch Energiezufuhr verdunstet Wasser. Wasserdampf wird mit der Luft transportiert, kühlt ab und kann zu Wolkentröpfchen kondensieren. Aus Wolken fällt Niederschlag. Ein Teil des Wassers versickert und wird im Boden gespeichert, ein anderer Teil fließt über Bäche und Flüsse weiter. Das ist ein vereinfachtes Modell: In der Natur laufen viele Teilprozesse gleichzeitig und über unterschiedliche Wege ab.",
     "difficulty": "medium",
     "ageRange": {
       "min": 11,
@@ -507,7 +606,7 @@
     },
     "learningObjective": "Den Wasserkreislauf in vereinfachter Form beschreiben",
     "hints": [
-      "Wolken entstehen nach der Verdunstung, Regen folgt auf die Wolkenbildung."
+      "Nach der Verdunstung kann Wasserdampf abkühlen und Wolken bilden. Niederschlag fällt danach; anschließend versickert Wasser oder fließt ab."
     ],
     "sources": [
       {
@@ -532,15 +631,15 @@
         },
         {
           "id": "kondensation",
-          "text": "Wasserdampf kühlt ab und kondensiert zu Wolkentröpfchen."
+          "text": "Wasserdampf steigt auf, kühlt ab und kondensiert zu kleinen Wassertröpfchen."
         },
         {
           "id": "niederschlag",
-          "text": "Wasser fällt als Niederschlag zur Erde."
+          "text": "Wassertröpfchen vereinigen sich; Wasser fällt als Niederschlag zur Erde."
         },
         {
           "id": "rueckfluss",
-          "text": "Wasser versickert oder fließt über Gewässer zurück."
+          "text": "Wasser versickert, wird gespeichert oder fließt über Bäche und Flüsse weiter Richtung Meer."
         }
       ],
       "correctOrderIds": [
@@ -549,6 +648,17 @@
         "niederschlag",
         "rueckfluss"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -639,6 +749,17 @@
           "rightId": "humus"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -694,6 +815,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -709,8 +841,7 @@
     "explanation": "In Torf ist viel Kohlenstoff gespeichert. Werden Moorböden entwässert und trocknen aus, kann der Torf zersetzt werden und Kohlenstoffdioxid freisetzen. Höhere Wasserstände können zugleich andere Treibhausgasprozesse wie Methan beeinflussen; die Klimawirkung ist daher differenziert zu betrachten.",
     "difficulty": "hard",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Landnutzung und Treibhausgasbilanz von Mooren analysieren",
     "hints": [
@@ -743,6 +874,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -758,8 +900,7 @@
     "explanation": "Treibhausgase wie Kohlendioxid absorbieren einen Teil der langwelligen Infrarotstrahlung, die von der erwärmten Erdoberfläche ausgeht, und senden Strahlung wieder aus. Steigen ihre Konzentrationen durch menschliche Aktivitäten, verringert sich zunächst die ins Weltall abgegebene Wärmestrahlung. Das Energieungleichgewicht führt zu einer Erwärmung, bis sich ein neues Gleichgewicht einstellt.",
     "difficulty": "hard",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Natürlichen Treibhauseffekt und anthropogene Verstärkung fachlich differenzieren",
     "hints": [],
@@ -796,6 +937,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -811,8 +963,7 @@
     "explanation": "Bei der Fotosynthese wird Lichtenergie genutzt, um aus Wasser und Kohlenstoffdioxid energiereiche organische Stoffe aufzubauen. Dabei wird Sauerstoff freigesetzt.",
     "difficulty": "medium",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Fotosynthese als biologischen und klimarelevanten Prozess benennen",
     "hints": [
@@ -838,6 +989,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -853,8 +1015,7 @@
     "explanation": "Wassererosion ist eine Form der Bodenerosion. Dabei löst fließendes Wasser Bodenpartikel und transportiert sie an andere Stellen. Der besonders fruchtbare Oberboden kann dadurch verloren gehen.",
     "difficulty": "medium",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Bodenerosion definieren",
     "hints": [
@@ -886,6 +1047,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -901,8 +1073,7 @@
     "explanation": "Die Buche ist ein Produzent: Sie baut mithilfe der Fotosynthese organische Stoffe auf. Die Raupe frisst Pflanzenmaterial und ist ein Konsument erster Ordnung. Die Eidechse frisst die Raupe und ist ein Konsument zweiter Ordnung. Ein Vogel, der die Eidechse frisst, ist in diesem Beispiel Konsument dritter Ordnung. In der Natur sind viele Nahrungsketten miteinander zu Nahrungsnetzen verbunden.",
     "difficulty": "medium",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Produzenten und Konsumenten verschiedener Ordnung in einer einfachen Nahrungskette unterscheiden",
     "hints": [
@@ -942,6 +1113,17 @@
         "eidechse",
         "vogel"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -957,8 +1139,7 @@
     "explanation": "Biodiversität umfasst mehrere Ebenen biologischer Vielfalt. Humus ist umgewandelte organische Bodensubstanz. Infiltration bezeichnet das Eindringen von Wasser in den Boden. Eine Kohlenstoffsenke nimmt netto Kohlenstoff auf und speichert ihn.",
     "difficulty": "hard",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Zentrale ökologische Fachbegriffe korrekt zuordnen",
     "hints": [],
@@ -1038,6 +1219,17 @@
           "rightId": "speicher"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1053,8 +1245,7 @@
     "explanation": "Wälder und Böden können Kohlenstoff speichern und sind für den Klimaschutz wichtig. Ihre Speicherleistung ist jedoch begrenzt und kann durch Brände, Dürre, Schädlinge oder Landnutzungsänderungen beeinträchtigt werden. Sie ersetzt nicht die notwendige Verringerung fossiler Treibhausgasemissionen.",
     "difficulty": "hard",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Rolle und Grenzen natürlicher Kohlenstoffsenken bewerten",
     "hints": [],
@@ -1091,6 +1282,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1106,8 +1308,7 @@
     "explanation": "Altglascontainer sind für Behälterglas vorgesehen. Fenster- und Spiegelglas sowie Trinkgläser und Keramik haben andere Materialeigenschaften und stören das Recycling von Behälterglas.",
     "difficulty": "medium",
     "ageRange": {
-      "min": 15,
-      "max": 120
+      "min": 15
     },
     "learningObjective": "Grenzen der Altglassammlung erkennen",
     "hints": [],
@@ -1144,6 +1345,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-03",
+      "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   }
 ]

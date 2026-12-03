@@ -134,3 +134,7 @@ npm run build
 ```
 
 `npm run build` muss vor dem Deployment in einer Umgebung mit vollständig installierten NPM-Abhängigkeiten erfolgreich durchlaufen. In der Erstellungsumgebung konnte `npm ci` nicht vollständig abgeschlossen werden; ein vollständiger Vite-Build ist daher hier nicht bestätigt.
+
+## Version 0.2.6 – adaptive difficulty foundation
+
+V0.2.6 adds the profile preference for difficulty selection (default: automatic), a loss-preserving migration from profile schema v1 to v2, and a local IndexedDB foundation for future learning history. The adaptive engine is **not active yet**; this release does not change task selection or automatically adjust difficulty. See `docs/RELEASE-NOTES-V0.2.6.md`.

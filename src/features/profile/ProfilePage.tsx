@@ -1,4 +1,4 @@
-import { AVATAR_OPTIONS, type UserProfile, type ThemePreference, type TextScale } from '../../types';
+import { AVATAR_OPTIONS, type UserProfile, type ThemePreference, type TextScale, type DifficultyPreference } from '../../types';
 import { Icon } from '../../components/Icon';
 
 interface ProfilePageProps {
@@ -11,6 +11,13 @@ const themeOptions: Array<{ value: ThemePreference; label: string; icon: 'moon' 
   { value: 'dark', label: 'Dunkel', icon: 'moon', detail: 'Dunkles Erscheinungsbild' },
   { value: 'light', label: 'Hell', icon: 'sun', detail: 'Helles Erscheinungsbild' },
   { value: 'system', label: 'System', icon: 'monitor', detail: 'Geräteeinstellung übernehmen' },
+];
+
+const difficultyOptions: Array<{ value: DifficultyPreference; label: string; detail: string }> = [
+  { value: 'adaptive', label: 'Automatisch anpassen', detail: 'Nexoria passt die Schwierigkeit schrittweise an deine Ergebnisse an.' },
+  { value: 'easy', label: 'Leicht', detail: 'Bevorzugt leichtere Aufgaben.' },
+  { value: 'balanced', label: 'Ausgewogen', detail: 'Bevorzugt leichte und mittlere Aufgaben.' },
+  { value: 'challenging', label: 'Anspruchsvoll', detail: 'Bevorzugt mittlere und schwierige Aufgaben.' },
 ];
 
 const textOptions: Array<{ value: TextScale; label: string }> = [
@@ -108,6 +115,27 @@ export function ProfilePage({ profile, onChange, storageAvailable }: ProfilePage
             </button>
           ))}
         </div>
+      </section>
+
+      <section className="settings-panel panel" aria-labelledby="difficulty-heading">
+        <div className="panel-heading">
+          <div className="settings-symbol"><Icon name="settings" size={20} /></div>
+          <div><h2 id="difficulty-heading">Schwierigkeitssteuerung</h2><p>Wie Nexoria passende Aufgaben auswählt</p></div>
+        </div>
+        <div className="difficulty-preference-options" role="group" aria-label="Schwierigkeitspräferenz auswählen">
+          {difficultyOptions.map((option) => (
+            <button
+              key={option.value}
+              className={`difficulty-preference-option${profile.difficultyPreference === option.value ? ' selected' : ''}`}
+              onClick={() => onChange({ difficultyPreference: option.value })}
+              aria-pressed={profile.difficultyPreference === option.value}
+            >
+              <span className="difficulty-preference-radio" aria-hidden="true" />
+              <span><strong>{option.label}</strong><small>{option.detail}</small></span>
+            </button>
+          ))}
+        </div>
+        <p className="field-hint difficulty-note">Automatisch anpassen ist die Standardeinstellung. Die tatsächliche adaptive Steuerung wird schrittweise ergänzt. Altersfreigaben bleiben immer verbindlich.</p>
       </section>
 
       <section className="local-data-note" aria-live="polite">
