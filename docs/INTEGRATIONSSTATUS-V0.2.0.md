@@ -44,3 +44,8 @@ In Aufgabe 02 wurde ein falscher Antwortschlüssel entdeckt und korrigiert. Die 
 - Es wird kein Lernfortschritt dauerhaft gespeichert.
 - Weitere Wissenswelten, Denken und Lernen bleiben Platzhalter.
 - Keine Änderung an der Hauptnavigation oder an Profil-/Speicherfunktionen.
+
+
+## Nachtrag V0.2.1 – Single-Choice-Kennzeichnung
+
+Die sichtbaren Antwortbuchstaben werden positionsbasiert als A, B, C, D erzeugt. Die stabilen Options-IDs bleiben alleinige Schlüssel für Auswahl und Auswertung. Content-Validierung: 20/20; Validator-Tests: 8/8. Ein vollständiger Vite-Build wurde in dieser Umgebung nicht ausgeführt, da `node_modules` nicht vorhanden sind.

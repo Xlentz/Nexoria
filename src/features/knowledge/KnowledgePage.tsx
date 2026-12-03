@@ -174,9 +174,9 @@ export function KnowledgePage() {
 
             {task.contentType === 'single-choice' && (
               <div className="answer-options" aria-label="Antwortmöglichkeiten">
-                {[...(task.payload as SingleChoicePayload).options].slice(taskIndex % (task.payload as SingleChoicePayload).options.length).concat([...(task.payload as SingleChoicePayload).options].slice(0, taskIndex % (task.payload as SingleChoicePayload).options.length)).map((option) => (
+                {[...(task.payload as SingleChoicePayload).options].slice(taskIndex % (task.payload as SingleChoicePayload).options.length).concat([...(task.payload as SingleChoicePayload).options].slice(0, taskIndex % (task.payload as SingleChoicePayload).options.length)).map((option, position) => (
                   <button key={option.id} className={`answer-option${selectedOption === option.id ? ' selected' : ''}${result !== null && (task.payload as SingleChoicePayload).correctOptionIds.includes(option.id) ? ' correct-answer' : ''}`} onClick={() => result === null && setSelectedOption(option.id)} disabled={result !== null} aria-pressed={selectedOption === option.id}>
-                    <span className="answer-letter">{option.id.toUpperCase()}</span><span>{option.text}</span>
+                    <span className="answer-letter">{String.fromCharCode(65 + position)}</span><span>{option.text}</span>
                   </button>
                 ))}
               </div>

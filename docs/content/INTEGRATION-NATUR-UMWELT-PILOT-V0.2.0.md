@@ -51,3 +51,8 @@ Der Produktionsbuild ist mit `npm run build` zu prüfen. In der Erstellungsumgeb
 ## Redaktioneller Hinweis aus der Integrationsprüfung
 
 Während der Integration wurde in Aufgabe 2 (Wildbiene/Bestäubung) ein falscher `correctOptionIds`-Eintrag entdeckt: Der Datensatz markierte die Aussage zur Nektarherstellung als richtig, während Erklärung und fachlich zutreffende Option die Pollenübertragung beschreiben. Der Antwortschlüssel wurde in der Pilot-Gesamtdatei auf die Bestäubungsoption korrigiert und danach erneut durch Schema- und Pilot-QA geprüft. Das ist ein Beispiel dafür, warum eine bestandene Schema-Validierung keine fachliche Antwortprüfung ersetzt.
+
+
+## UI-Korrektur V0.2.1 – Antwortkennzeichnung
+
+Bei Single-Choice-Aufgaben werden die sichtbaren Buchstaben A, B, C, D anhand der aktuellen Darstellungsposition vergeben. Die Antwortoptionen dürfen weiterhin in wechselnder Reihenfolge erscheinen. Für Auswahl, Auswertung und Korrekt-Markierung werden unverändert die stabilen Options-IDs verwendet. Damit bleibt die Anzeige alphabetisch, ohne die Antwortlogik zu verändern.
