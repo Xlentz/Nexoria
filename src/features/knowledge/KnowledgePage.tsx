@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 
 const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
@@ -80,6 +80,7 @@ export function KnowledgePage() {
   const [shortAnswer, setShortAnswer] = useState('');
   const [ordering, setOrdering] = useState<Option[]>([]);
   const [draggingIndex, setDraggingIndex] = useState<number | null>(null);
+  const draggingIndexRef = useRef<number | null>(null);
   const [singleChoiceOptions, setSingleChoiceOptions] = useState<Option[]>([]);
   const [matchingOptions, setMatchingOptions] = useState<Option[]>([]);
   const [matching, setMatching] = useState<Record<string, string>>({});
@@ -116,13 +117,17 @@ export function KnowledgePage() {
     return () => { cancelled = true; };
   }, [pilotMode]);
 
+  function finishOrderingDrag() {
+    draggingIndexRef.current = null;
+    setDraggingIndex(null);
+  }
+
   useEffect(() => {
-    const clearDrag = () => setDraggingIndex(null);
-    window.addEventListener('pointerup', clearDrag);
-    window.addEventListener('pointercancel', clearDrag);
+    window.addEventListener('pointerup', finishOrderingDrag);
+    window.addEventListener('pointercancel', finishOrderingDrag);
     return () => {
-      window.removeEventListener('pointerup', clearDrag);
-      window.removeEventListener('pointercancel', clearDrag);
+      window.removeEventListener('pointerup', finishOrderingDrag);
+      window.removeEventListener('pointercancel', finishOrderingDrag);
     };
   }, []);
 
@@ -136,6 +141,7 @@ export function KnowledgePage() {
   useEffect(() => {
     if (task?.contentType === 'ordering') setOrdering(shuffleArray(orderedItems));
     else setOrdering([]);
+    draggingIndexRef.current = null;
     setDraggingIndex(null);
     if (task?.contentType === 'single-choice') setSingleChoiceOptions(shuffleArray((task.payload as SingleChoicePayload).options));
     else setSingleChoiceOptions([]);
@@ -226,10 +232,35 @@ export function KnowledgePage() {
               <div className="ordering-list"><p className="field-hint">Halte ein Element gedrückt und ziehe es an die gewünschte Position. Alternativ kannst du die Pfeiltasten verwenden.</p>
                 {ordering.map((item, index) => (
                   <div className={`ordering-item${draggingIndex === index ? ' is-dragging' : ''}`} key={item.id}
-                    onPointerEnter={() => { if (result === null && draggingIndex !== null && draggingIndex !== index) { setOrdering((items) => shuffleMove(items, draggingIndex, index)); setDraggingIndex(index); } }}
+                    data-order-index={index}
                     role="group" aria-label={`Position ${index + 1}: ${item.text}`}>
                     <span className="ordering-number">{index + 1}</span><span className="ordering-text">{item.text}</span>
-                    <span className="ordering-grip" aria-hidden="true" onPointerDown={(event) => { if (result === null) { event.preventDefault(); setDraggingIndex(index); } }}>⠿</span>
+                    <span className="ordering-grip" aria-label="Zum Verschieben festhalten" role="button" tabIndex={result === null ? 0 : -1}
+                      onPointerDown={(event) => {
+                        if (result !== null) return;
+                        event.preventDefault();
+                        draggingIndexRef.current = index;
+                        setDraggingIndex(index);
+                        event.currentTarget.setPointerCapture(event.pointerId);
+                      }}
+                      onPointerMove={(event) => {
+                        const from = draggingIndexRef.current;
+                        if (result !== null || from === null) return;
+                        const target = document.elementFromPoint(event.clientX, event.clientY)?.closest<HTMLElement>('[data-order-index]');
+                        if (!target) return;
+                        const to = Number(target.dataset.orderIndex);
+                        if (!Number.isInteger(to) || to < 0 || to >= ordering.length || to === from) return;
+                        setOrdering((items) => shuffleMove(items, from, to));
+                        draggingIndexRef.current = to;
+                        setDraggingIndex(to);
+                      }}
+                      onPointerUp={finishOrderingDrag}
+                      onPointerCancel={finishOrderingDrag}
+                      onKeyDown={(event) => {
+                        if (result !== null) return;
+                        if (event.key === 'ArrowUp' && index > 0) { event.preventDefault(); setOrdering((items) => shuffleMove(items, index, index - 1)); }
+                        if (event.key === 'ArrowDown' && index < ordering.length - 1) { event.preventDefault(); setOrdering((items) => shuffleMove(items, index, index + 1)); }
+                      }}>⠿</span>
                     <div className="ordering-controls"><button aria-label={`${item.text} nach oben`} disabled={result !== null || index === 0} onClick={() => setOrdering((items) => shuffleMove(items, index, index - 1))}>↑</button><button aria-label={`${item.text} nach unten`} disabled={result !== null || index === ordering.length - 1} onClick={() => setOrdering((items) => shuffleMove(items, index, index + 1))}>↓</button></div>
                   </div>
                 ))}
