@@ -1,7 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 
-const PILOT_URL = './content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
+const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
+
+function getPilotUrl() {
+  // Resolve against the deployed app base (e.g. /Nexoria/), not the current query/hash URL.
+  const appBase = new URL(import.meta.env.BASE_URL, document.baseURI);
+  return new URL(PILOT_PATH, appBase).toString();
+}
 const CATEGORY_ID = 'knowledge.nature-environment';
 
 type Difficulty = 'easy' | 'medium' | 'hard';
@@ -75,7 +81,7 @@ export function KnowledgePage() {
     let cancelled = false;
     setLoading(true);
     setLoadError('');
-    fetch(PILOT_URL)
+    fetch(getPilotUrl(), { cache: 'no-store' })
       .then(async (response) => {
         if (!response.ok) throw new Error(`Inhaltsdatei konnte nicht geladen werden (${response.status}).`);
         const data: unknown = await response.json();
@@ -242,7 +248,10 @@ export function KnowledgePage() {
       <section className="knowledge-world-card">
         <div className="knowledge-world-symbol" aria-hidden="true">🌿</div>
         <div className="knowledge-world-copy"><span className="card-overline">WISSENSWELT · PILOT</span><h2>Natur & Umwelt</h2><p>Entdecke Zusammenhänge in Natur, Klima und Umwelt. Die erste Aufgabenreihe steht als gekennzeichnete Pilotvorschau bereit.</p><div className="knowledge-world-meta"><span>20 Aufgaben</span><span>4 Aufgabentypen</span><span>3 Schwierigkeitsstufen</span></div></div>
-        <a className="primary-action knowledge-open" href={`${window.location.pathname}?pilot=1#wissen`}>Pilotaufgaben öffnen</a>
+        <button className="primary-action knowledge-open" type="button" onClick={() => {
+        window.history.pushState(null, '', `${window.location.pathname}?pilot=1#wissen`);
+        setPilotMode(true);
+      }}>Pilotaufgaben öffnen</button>
       </section>
       <div className="knowledge-note"><strong>Hinweis zur Vorschau</strong><p>Die Aufgaben befinden sich noch im Entwurfsstatus. Antworten und Ergebnisse werden nicht dauerhaft gespeichert und zählen noch nicht zum persönlichen Lernfortschritt.</p></div>
       <EmptyPanel icon="layers" title="Weitere Wissenswelten folgen" text="Die übrigen sechs Wissenswelten werden schrittweise ergänzt. Die Inhalte bleiben modular und unabhängig von der App-Oberfläche erweiterbar." />
