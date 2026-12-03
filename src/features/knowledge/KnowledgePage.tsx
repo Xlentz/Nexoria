@@ -50,6 +50,15 @@ function normalizeAnswer(value: string, rules: string[]) {
   return normalized;
 }
 
+function shuffleArray<T>(items: T[]): T[] {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const target = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[target]] = [shuffled[target], shuffled[index]];
+  }
+  return shuffled;
+}
+
 function shuffleMove<T>(items: T[], from: number, to: number) {
   const next = [...items];
   const [moved] = next.splice(from, 1);
@@ -70,6 +79,9 @@ export function KnowledgePage() {
   const [selectedOption, setSelectedOption] = useState('');
   const [shortAnswer, setShortAnswer] = useState('');
   const [ordering, setOrdering] = useState<Option[]>([]);
+  const [draggingIndex, setDraggingIndex] = useState<number | null>(null);
+  const [singleChoiceOptions, setSingleChoiceOptions] = useState<Option[]>([]);
+  const [matchingOptions, setMatchingOptions] = useState<Option[]>([]);
   const [matching, setMatching] = useState<Record<string, string>>({});
   const [result, setResult] = useState<boolean | null>(null);
   const [showHint, setShowHint] = useState(false);
@@ -92,7 +104,8 @@ export function KnowledgePage() {
           isRecord(item.payload) && typeof item.prompt === 'string' && typeof item.explanation === 'string'
         );
         if (valid.length !== data.length || valid.length === 0) throw new Error('Die Pilotdatei enthält ungültige oder nicht unterstützte Aufgaben.');
-        if (!cancelled) setTasks(valid);
+        // Jede Sitzung erhält eine eigene Aufgabenreihenfolge.
+        if (!cancelled) setTasks(shuffleArray(valid));
       })
       .catch((error: unknown) => {
         if (!cancelled) setLoadError(error instanceof Error ? error.message : 'Unbekannter Ladefehler.');
@@ -103,6 +116,16 @@ export function KnowledgePage() {
     return () => { cancelled = true; };
   }, [pilotMode]);
 
+  useEffect(() => {
+    const clearDrag = () => setDraggingIndex(null);
+    window.addEventListener('pointerup', clearDrag);
+    window.addEventListener('pointercancel', clearDrag);
+    return () => {
+      window.removeEventListener('pointerup', clearDrag);
+      window.removeEventListener('pointercancel', clearDrag);
+    };
+  }, []);
+
   const task = tasks[taskIndex];
   const currentPayload = task?.payload;
   const orderedItems = useMemo(() => {
@@ -111,8 +134,13 @@ export function KnowledgePage() {
   }, [task]);
 
   useEffect(() => {
-    if (task?.contentType === 'ordering') setOrdering([...orderedItems].reverse());
+    if (task?.contentType === 'ordering') setOrdering(shuffleArray(orderedItems));
     else setOrdering([]);
+    setDraggingIndex(null);
+    if (task?.contentType === 'single-choice') setSingleChoiceOptions(shuffleArray((task.payload as SingleChoicePayload).options));
+    else setSingleChoiceOptions([]);
+    if (task?.contentType === 'matching') setMatchingOptions(shuffleArray((task.payload as MatchingPayload).rightItems));
+    else setMatchingOptions([]);
     setSelectedOption('');
     setShortAnswer('');
     setMatching({});
@@ -180,7 +208,7 @@ export function KnowledgePage() {
 
             {task.contentType === 'single-choice' && (
               <div className="answer-options" aria-label="Antwortmöglichkeiten">
-                {[...(task.payload as SingleChoicePayload).options].slice(taskIndex % (task.payload as SingleChoicePayload).options.length).concat([...(task.payload as SingleChoicePayload).options].slice(0, taskIndex % (task.payload as SingleChoicePayload).options.length)).map((option, position) => (
+                {singleChoiceOptions.map((option, position) => (
                   <button key={option.id} className={`answer-option${selectedOption === option.id ? ' selected' : ''}${result !== null && (task.payload as SingleChoicePayload).correctOptionIds.includes(option.id) ? ' correct-answer' : ''}`} onClick={() => result === null && setSelectedOption(option.id)} disabled={result !== null} aria-pressed={selectedOption === option.id}>
                     <span className="answer-letter">{String.fromCharCode(65 + position)}</span><span>{option.text}</span>
                   </button>
@@ -195,9 +223,13 @@ export function KnowledgePage() {
             )}
 
             {task.contentType === 'ordering' && (
-              <div className="ordering-list"><p className="field-hint">Bringe die Schritte mit den Pfeiltasten in die richtige Reihenfolge.</p>
+              <div className="ordering-list"><p className="field-hint">Halte ein Element gedrückt und ziehe es an die gewünschte Position. Alternativ kannst du die Pfeiltasten verwenden.</p>
                 {ordering.map((item, index) => (
-                  <div className="ordering-item" key={item.id}><span className="ordering-number">{index + 1}</span><span className="ordering-text">{item.text}</span>
+                  <div className={`ordering-item${draggingIndex === index ? ' is-dragging' : ''}`} key={item.id}
+                    onPointerEnter={() => { if (result === null && draggingIndex !== null && draggingIndex !== index) { setOrdering((items) => shuffleMove(items, draggingIndex, index)); setDraggingIndex(index); } }}
+                    role="group" aria-label={`Position ${index + 1}: ${item.text}`}>
+                    <span className="ordering-number">{index + 1}</span><span className="ordering-text">{item.text}</span>
+                    <span className="ordering-grip" aria-hidden="true" onPointerDown={(event) => { if (result === null) { event.preventDefault(); setDraggingIndex(index); } }}>⠿</span>
                     <div className="ordering-controls"><button aria-label={`${item.text} nach oben`} disabled={result !== null || index === 0} onClick={() => setOrdering((items) => shuffleMove(items, index, index - 1))}>↑</button><button aria-label={`${item.text} nach unten`} disabled={result !== null || index === ordering.length - 1} onClick={() => setOrdering((items) => shuffleMove(items, index, index + 1))}>↓</button></div>
                   </div>
                 ))}
@@ -210,7 +242,7 @@ export function KnowledgePage() {
                   <label className="matching-row" key={left.id}><span>{left.text}</span>
                     <select className="matching-select" value={matching[left.id] ?? ''} disabled={result !== null} onChange={(event) => setMatching((value) => ({ ...value, [left.id]: event.target.value }))}>
                       <option value="">Bitte auswählen …</option>
-                      {[...(task.payload as MatchingPayload).rightItems].reverse().map((right) => <option key={right.id} value={right.id}>{right.text}</option>)}
+                      {matchingOptions.map((right) => <option key={right.id} value={right.id}>{right.text}</option>)}
                     </select>
                   </label>
                 ))}
@@ -236,7 +268,7 @@ export function KnowledgePage() {
           </section>
         )}
         {!loading && !loadError && finished && (
-          <section className="panel pilot-result"><div className="card-overline">PILOT DURCHGESPIELT</div><h2>Dein Ergebnis</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Vorschau. Der Lernfortschritt wird in dieser Pilotversion noch nicht dauerhaft gespeichert.</p><button className="primary-action" onClick={() => { setTaskIndex(0); setScore(0); setFinished(false); }}>Noch einmal starten</button></section>
+          <section className="panel pilot-result"><div className="card-overline">PILOT DURCHGESPIELT</div><h2>Dein Ergebnis</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Vorschau. Der Lernfortschritt wird in dieser Pilotversion noch nicht dauerhaft gespeichert.</p><button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>Noch einmal starten</button></section>
         )}
       </>
     );

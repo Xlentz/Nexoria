@@ -405,7 +405,11 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .task-answer-input { max-width: none; }
 .ordering-list, .matching-list { display: grid; gap: 10px; }
 .ordering-list > .field-hint, .matching-list > .field-hint { margin: 0 0 4px; }
-.ordering-item { display: flex; align-items: center; gap: 11px; padding: 11px; border: 1px solid var(--line); border-radius: 13px; background: var(--bg-soft); }
+.ordering-item { display: flex; align-items: center; gap: 11px; padding: 11px; border: 1px solid var(--line); border-radius: 13px; background: var(--bg-soft); touch-action: pan-y; transition: border-color .15s, background .15s, transform .15s; }
+.ordering-item.is-dragging { border-color: var(--teal); background: rgba(36, 203, 208, .12); transform: scale(1.01); }
+.ordering-grip { display: grid; place-items: center; min-width: 28px; min-height: 36px; color: var(--muted); font-size: 21px; line-height: 1; cursor: grab; user-select: none; touch-action: none; }
+.ordering-grip:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 6px; }
+.ordering-item.is-dragging .ordering-grip { cursor: grabbing; color: var(--teal); }
 .ordering-number { color: var(--muted); }
 .ordering-text { flex: 1; min-width: 0; font-size: 12px; line-height: 1.45; }
 .ordering-controls { display: flex; gap: 5px; }
