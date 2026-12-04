@@ -12,6 +12,7 @@ export interface StoredTaskResult {
   hintCount: number;
   completedAt: string;
   modelVersion: 1;
+  retryOfResultId?: string;
 }
 
 export interface StoredCompetencePerformance {
@@ -105,6 +106,16 @@ export async function getAllTaskResults(competenceId?: string): Promise<StoredTa
       resolve(results);
     };
     request.onerror = () => reject(request.error ?? new Error('Lernhistorie konnte nicht gelesen werden.'));
+  });
+}
+
+
+export async function getOpenIncorrectResults(competenceId: string): Promise<StoredTaskResult[]> {
+  const results = await getAllTaskResults(competenceId);
+  const originalFailures = results.filter((item) => item.outcome === 'incorrect' && !item.retryOfResultId);
+  return originalFailures.filter((original) => {
+    const linkedRetries = results.filter((item) => item.retryOfResultId === original.id);
+    return !linkedRetries.some((item) => item.outcome !== 'incorrect');
   });
 }
 

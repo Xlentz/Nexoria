@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 import type { UserProfile } from '../../types';
-import { getRecentTaskResults, saveTaskResult, getCompetencePerformance, saveCompetencePerformance, type DifficultyLevel } from '../../storage/learning';
+import { getRecentTaskResults, getOpenIncorrectResults, saveTaskResult, getCompetencePerformance, saveCompetencePerformance, type DifficultyLevel } from '../../storage/learning';
 import { decideAdaptiveDifficulty, orderTasksByDifficulty, preferredDifficulty, PILOT_COMPETENCE_ID } from '../../engine/adaptiveDifficulty';
 
 const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
@@ -75,6 +75,8 @@ function difficultyLabel(value: Difficulty) {
 
 export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [pilotMode, setPilotMode] = useState(() => new URLSearchParams(window.location.search).get('pilot') === '1');
+  const [retryMode, setRetryMode] = useState(() => new URLSearchParams(window.location.search).get('repeat') === 'wrong');
+  const [retryOrigins, setRetryOrigins] = useState<Record<string, string>>({});
   const [tasks, setTasks] = useState<ContentTask[]>([]);
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState('');
@@ -126,7 +128,23 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
           setFinished(false);
           setAdaptiveLevel(level);
           const target = preferredDifficulty(profile.difficultyPreference, level);
-          setTasks(orderTasksByDifficulty(valid, target));
+          if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
+            const openFailures = await getOpenIncorrectResults(PILOT_COMPETENCE_ID);
+            const taskById = new Map(valid.map((item) => [item.id, item]));
+            const retryTasks = openFailures.map((failure) => taskById.get(failure.taskId)).filter((item): item is ContentTask => Boolean(item));
+            const originMap: Record<string, string> = {};
+            for (const failure of openFailures) originMap[failure.taskId] = failure.id;
+            if (!cancelled) {
+              setRetryMode(true);
+              setRetryOrigins(originMap);
+              setTasks(shuffleArray(retryTasks));
+              if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten Aufgaben. Alle bisherigen Fehler wurden bereits richtig wiederholt oder es fehlen passende Aufgaben im Pilotbestand.');
+            }
+          } else if (!cancelled) {
+            setRetryMode(false);
+            setRetryOrigins({});
+            setTasks(orderTasksByDifficulty(valid, target));
+          }
         }
       })
       .catch((error: unknown) => {
@@ -202,8 +220,9 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
         id: `${task.id}:${completedAt}`, taskId: task.id, competenceId: PILOT_COMPETENCE_ID,
         difficulty: task.difficulty, outcome: correct ? (hintUsed ? 'correct_supported' : 'correct_independent') : 'incorrect',
         attemptCount: 1, hintCount: hintUsed ? 1 : 0, completedAt, modelVersion: 1,
+        ...(retryMode && retryOrigins[task.id] ? { retryOfResultId: retryOrigins[task.id] } : {}),
       });
-      const recent = await getRecentTaskResults(PILOT_COMPETENCE_ID, 8);
+      const recent = (await getRecentTaskResults(PILOT_COMPETENCE_ID, 24)).filter((item) => !item.retryOfResultId).slice(0, 8);
       const decision = decideAdaptiveDifficulty(adaptiveLevel, recent);
       if (profile.difficultyPreference === 'adaptive') {
         setAdaptiveLevel(decision.difficulty);
@@ -231,7 +250,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     let target = preferredDifficulty(profile.difficultyPreference, adaptiveLevel);
     if (profile.difficultyPreference === 'adaptive') {
       try {
-        const recent = await getRecentTaskResults(PILOT_COMPETENCE_ID, 8);
+        const recent = (await getRecentTaskResults(PILOT_COMPETENCE_ID, 24)).filter((item) => !item.retryOfResultId).slice(0, 8);
         target = decideAdaptiveDifficulty(adaptiveLevel, recent).difficulty;
       } catch { /* use last known level */ }
     }
@@ -246,6 +265,8 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     setScore(0);
     setFinished(false);
     setTasks([]);
+    setRetryMode(false);
+    setRetryOrigins({});
   }
 
   if (pilotMode) {
@@ -253,7 +274,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
       <>
         <PageHeading page="wissen" />
         <div className="pilot-topline">
-          <span className="pilot-status">PILOTVORSCHAU · ENTWURF</span>
+          <span className="pilot-status">{retryMode ? "GEZIELTE WIEDERHOLUNG" : "PILOTVORSCHAU · ENTWURF"}</span>
           <button className="text-action" onClick={exitPilot}>Zurück zu den Wissenswelten</button>
         </div>
         {loading && <section className="panel pilot-panel"><p>Die Aufgaben werden geladen …</p></section>}
@@ -356,7 +377,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
           </section>
         )}
         {!loading && !loadError && finished && (
-          <section className="panel pilot-result"><div className="card-overline">PILOT DURCHGESPIELT</div><h2>Dein Ergebnis</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Sitzung. Deine Aufgabenergebnisse werden lokal gespeichert und fließen – bei automatischer Einstellung – in die schrittweise Schwierigkeitsauswahl ein.</p><button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>Noch einmal starten</button></section>
+          <section className="panel pilot-result"><div className="card-overline">{retryMode ? "WIEDERHOLUNG ABGESCHLOSSEN" : "PILOT DURCHGESPIELT"}</div><h2>{retryMode ? "Dein Wiederholungsergebnis" : "Dein Ergebnis"}</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Sitzung. Ursprüngliche Ergebnisse bleiben erhalten; Wiederholungen werden separat gespeichert.</p><button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>{retryMode ? 'Wiederholung erneut starten' : 'Noch einmal starten'}</button></section>
         )}
       </>
     );
@@ -373,7 +394,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
         setPilotMode(true);
       }}>Pilotaufgaben öffnen</button>
       </section>
-      <div className="knowledge-note"><strong>Hinweis zur Vorschau</strong><p>Die Aufgaben befinden sich noch im Entwurfsstatus. Die Pilot-Lernhistorie wird lokal gespeichert und ist noch nicht Teil einer vollständigen Lernstands- oder Wiederholungsübersicht.</p></div>
+      <div className="knowledge-note"><strong>Hinweis zur Vorschau</strong><p>Die Aufgaben befinden sich noch im Entwurfsstatus. Lernhistorie und gezielte Wiederholung falsch beantworteter Aufgaben werden lokal gespeichert.</p></div>
       <EmptyPanel icon="layers" title="Weitere Wissenswelten folgen" text="Die übrigen sechs Wissenswelten werden schrittweise ergänzt. Die Inhalte bleiben modular und unabhängig von der App-Oberfläche erweiterbar." />
     </>
   );

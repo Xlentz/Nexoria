@@ -72,6 +72,12 @@ export default function App() {
     });
   }, []);
 
+  const startWrongAnswerReview = useCallback(() => {
+    setActivePage('wissen');
+    window.history.pushState(null, '', `${window.location.pathname}?pilot=1&repeat=wrong#wissen`);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
+
   const navigate = useCallback((page: PageId) => {
     setActivePage(page);
     if (window.location.hash !== `#${page}`) window.location.hash = page;
@@ -107,7 +113,7 @@ export default function App() {
 
         <main className="main-content" id="main-content" tabIndex={-1} key={activePage}>
           <div className="mobile-page-label"><span className="mobile-page-symbol" />{pageTitle}</div>
-          {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} />}
+          {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} onRepeatWrong={startWrongAnswerReview} />}
           {activePage === 'wissen' && <KnowledgePage profile={profile} />}
           {activePage === 'denken' && <ThinkingPage />}
           {activePage === 'lernen' && <LearningPage />}

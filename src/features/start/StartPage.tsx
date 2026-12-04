@@ -1,22 +1,27 @@
 import { useEffect, useState } from 'react';
 import type { PageId, UserProfile } from '../../types';
-import { getAllTaskResults, type StoredTaskResult } from '../../storage/learning';
+import { getAllTaskResults, getOpenIncorrectResults, type StoredTaskResult } from '../../storage/learning';
 import { Icon } from '../../components/Icon';
 
 interface StartPageProps {
   profile: UserProfile;
   onNavigate: (page: PageId) => void;
+  onRepeatWrong: () => void;
 }
 
-export function StartPage({ profile, onNavigate }: StartPageProps) {
+export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps) {
   const [history, setHistory] = useState<StoredTaskResult[]>([]);
   const [historyLoaded, setHistoryLoaded] = useState(false);
   const [historyError, setHistoryError] = useState('');
+  const [openIncorrectCount, setOpenIncorrectCount] = useState(0);
 
   useEffect(() => {
     let cancelled = false;
-    getAllTaskResults('knowledge.nature-environment')
-      .then((items) => { if (!cancelled) setHistory(items); })
+    Promise.all([
+      getAllTaskResults('knowledge.nature-environment'),
+      getOpenIncorrectResults('knowledge.nature-environment'),
+    ])
+      .then(([items, openIncorrect]) => { if (!cancelled) { setHistory(items); setOpenIncorrectCount(openIncorrect.length); } })
       .catch(() => { if (!cancelled) setHistoryError('Die lokale Lernhistorie konnte gerade nicht geladen werden.'); })
       .finally(() => { if (!cancelled) setHistoryLoaded(true); });
     return () => { cancelled = true; };
@@ -24,7 +29,6 @@ export function StartPage({ profile, onNavigate }: StartPageProps) {
 
   const correctCount = history.filter((item) => item.outcome !== 'incorrect').length;
   const incorrectCount = history.filter((item) => item.outcome === 'incorrect').length;
-  const supportedCount = history.filter((item) => item.outcome === 'correct_supported').length;
   const firstName = profile.name.trim();
   return (
     <div className="start-page">
@@ -76,8 +80,9 @@ export function StartPage({ profile, onNavigate }: StartPageProps) {
                 <div><strong>{history.length}</strong><small>Bearbeitet</small></div>
                 <div><strong>{correctCount}</strong><small>Richtig</small></div>
                 <div><strong>{incorrectCount}</strong><small>Falsch</small></div>
-              </div><p>{supportedCount} richtige Antworten mit Hinweis oder Unterstützung.</p></>}
+              </div></>}
             <button className="text-action" onClick={() => onNavigate('wissen')}>Zur Wissenswelt <Icon name="chevron" size={16} /></button>
+            {historyLoaded && openIncorrectCount > 0 && <button className="primary-action repeat-wrong-action" onClick={onRepeatWrong}>Gezielt wiederholen · {openIncorrectCount} {openIncorrectCount === 1 ? 'Aufgabe' : 'Aufgaben'}</button>}
           </div>
         </section>
       </div>

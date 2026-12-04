@@ -474,3 +474,5 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .history-entry-copy strong { font-size:.96rem; }
 .history-entry-copy small { font-size:.82rem; }
 @media (max-width:520px) { .learning-history-panel { padding:17px; } .history-stats { gap:7px; } .history-stats > div { padding:9px; } }
+
+.repeat-wrong-action { margin-top: 12px; }
