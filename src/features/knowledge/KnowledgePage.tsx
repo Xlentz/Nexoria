@@ -394,9 +394,9 @@ function exitPilot() {
             ) : (
               <div className={`answer-feedback ${result ? 'is-correct' : 'is-incorrect'}`} role="status">
                 <strong>{result ? 'Richtig beantwortet.' : 'Noch nicht richtig.'}</strong>
+                <button className="primary-action feedback-next-action" onClick={nextTask} disabled={savingResult}>{savingResult ? 'Ergebnis wird gespeichert …' : taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
                 <p>{task.explanation}</p>
                 <div className="source-list">{task.sources.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noreferrer">Quelle: {source.label}{source.publisher ? ` · ${source.publisher}` : ''}</a>)}</div>
-                <button className="primary-action" onClick={nextTask} disabled={savingResult}>{savingResult ? 'Ergebnis wird gespeichert …' : taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
               </div>
             )}
           </section>

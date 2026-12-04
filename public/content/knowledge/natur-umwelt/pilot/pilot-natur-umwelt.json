@@ -2431,7 +2431,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:537e361c-33af-4f95-b7ec-2706139da6aa",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2439,14 +2439,14 @@
     "competenceId": "nature.weather.elements",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Wie heißt die kurzfristige Beschreibung des atmosphärischen Zustands an einem bestimmten Ort?",
-    "explanation": "Das UBA definiert Wetter als physikalischen Zustand der Atmosphäre an einem bestimmten Ort und Zeitpunkt beziehungsweise in einem kürzeren Zeitraum.",
+    "prompt": "Wie nennt man den Zustand der Atmosphäre an einem bestimmten Ort zu einer bestimmten Zeit?",
+    "explanation": "Die richtige Antwort lautet: Wetter. Wetter beschreibt, wie die Atmosphäre an einem Ort zu einer bestimmten Zeit ist – zum Beispiel sonnig, windig, regnerisch oder bewölkt.",
     "difficulty": "easy",
     "ageRange": {
       "min": 8,
       "max": 10
     },
-    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "learningObjective": "Wetter als kurzfristigen Zustand der Atmosphäre erkennen und benennen",
     "hints": [],
     "sources": [
       {

@@ -563,3 +563,10 @@ button:disabled { cursor: not-allowed; opacity: .5; }
   overscroll-behavior: contain;
   -webkit-overflow-scrolling: touch;
 }
+
+
+/* V0.5.2: Schnell weitergehen, ohne die Erklärung scrollen zu müssen. */
+.answer-feedback .feedback-next-action {
+  display: block;
+  margin: 0 0 1rem;
+}
