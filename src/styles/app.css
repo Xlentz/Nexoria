@@ -499,3 +499,6 @@ button:disabled { cursor: not-allowed; opacity: .5; }
   .learning-history-launch { padding:17px; }
   .history-dialog { max-height:84dvh; padding:18px; }
 }
+
+.history-dialog-backdrop { overflow: hidden; overscroll-behavior: none; touch-action: none; }
+.history-dialog { overscroll-behavior: contain; touch-action: pan-y; -webkit-overflow-scrolling: touch; }

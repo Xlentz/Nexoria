@@ -302,7 +302,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
 
             {task.contentType === 'short-answer' && (
               <label className="field-label task-input-label">Deine Antwort
-                <input className="text-input task-answer-input" value={shortAnswer} onChange={(event) => setShortAnswer(event.target.value)} disabled={result !== null} placeholder="Antwort eingeben …" />
+                <input className="text-input task-answer-input" value={shortAnswer} onChange={(event) => setShortAnswer(event.target.value)} disabled={result !== null} placeholder="Ein Begriff (1–2 Wörter) …" />
               </label>
             )}
 

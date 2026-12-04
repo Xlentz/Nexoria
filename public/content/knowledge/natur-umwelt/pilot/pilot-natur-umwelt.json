@@ -543,8 +543,8 @@
     "categoryId": "knowledge.nature-environment",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Wie heißt die Vielfalt der Gene innerhalb einer Art als eine Ebene der Biodiversität?",
-    "explanation": "Biodiversität umfasst neben Arten- und Ökosystemvielfalt auch genetische Unterschiede innerhalb einer Art. Diese Unterschiede können wichtig sein, damit Populationen auf Umweltveränderungen reagieren können.",
+    "prompt": "Wie nennt man genetische Unterschiede innerhalb einer Art?",
+    "explanation": "Gesucht war: genetische Vielfalt. Sie beschreibt Unterschiede im Erbgut zwischen Individuen derselben Art. Diese Unterschiede können dazu beitragen, dass sich Populationen an veränderte Umweltbedingungen anpassen.",
     "difficulty": "medium",
     "ageRange": {
       "min": 11,
@@ -552,7 +552,7 @@
     },
     "learningObjective": "Genetische Vielfalt als Biodiversitätsebene benennen",
     "hints": [
-      "Es geht um Unterschiede innerhalb derselben Art."
+      "Der Begriff beginnt mit „genetische …“."
     ],
     "sources": [
       {
@@ -567,8 +567,7 @@
       "expectedAnswer": "Genetische Vielfalt",
       "acceptedAnswers": [
         "Genetische Vielfalt",
-        "genetische diversität",
-        "genetische vielfalt"
+        "genetische Diversität"
       ],
       "normalization": [
         "trim",
@@ -577,7 +576,7 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-03",
+      "reviewedAt": "2026-12-04",
       "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
       "checks": {
         "factual": true,
@@ -1040,7 +1039,7 @@
       "expectedAnswer": "Wassererosion",
       "acceptedAnswers": [
         "Wassererosion",
-        "Bodenerosion durch Wasser"
+        "Bodenerosion"
       ],
       "normalization": [
         "trim",
@@ -1049,7 +1048,7 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-03",
+      "reviewedAt": "2026-12-04",
       "reviewer": "Nexoria-Redaktion (ChatGPT-Prüfung)",
       "checks": {
         "factual": true,
