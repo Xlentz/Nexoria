@@ -20,7 +20,8 @@ export interface StoredCompetencePerformance {
   currentDifficulty: DifficultyLevel;
   consecutiveIncorrect: number;
   lastAdjustmentAt: string | null;
-  performanceModelVersion: 1;
+  lastAdjustmentResultId?: string | null;
+  performanceModelVersion: 1 | 2;
   updatedAt: string;
 }
 

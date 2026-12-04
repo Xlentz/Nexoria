@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 import type { UserProfile } from '../../types';
-import { getRecentTaskResults, getOpenIncorrectResults, saveTaskResult, getCompetencePerformance, saveCompetencePerformance, type DifficultyLevel } from '../../storage/learning';
-import { decideAdaptiveDifficulty, orderTasksByDifficulty, preferredDifficulty, PILOT_COMPETENCE_ID } from '../../engine/adaptiveDifficulty';
+import { getAllTaskResults, getOpenIncorrectResults, saveTaskResult, getCompetencePerformance, saveCompetencePerformance, type DifficultyLevel } from '../../storage/learning';
+import { decideAdaptiveDifficulty, orderTasksForPreference, PERFORMANCE_MODEL_VERSION, PILOT_COMPETENCE_ID } from '../../engine/adaptiveDifficulty';
 
 const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
 
@@ -97,6 +97,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [adaptiveLevel, setAdaptiveLevel] = useState<DifficultyLevel>('easy');
   const [learningStorageWarning, setLearningStorageWarning] = useState('');
   const [savingResult, setSavingResult] = useState(false);
+  const [selectionNotice, setSelectionNotice] = useState('');
 
   useEffect(() => {
     if (!pilotMode) return;
@@ -127,8 +128,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
           setScore(0);
           setFinished(false);
           setAdaptiveLevel(level);
-          const target = preferredDifficulty(profile.difficultyPreference, level);
-          if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
+              if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
             const openFailures = await getOpenIncorrectResults(PILOT_COMPETENCE_ID);
             const taskById = new Map(valid.map((item) => [item.id, item]));
             const retryTasks = openFailures.map((failure) => taskById.get(failure.taskId)).filter((item): item is ContentTask => Boolean(item));
@@ -143,7 +143,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
           } else if (!cancelled) {
             setRetryMode(false);
             setRetryOrigins({});
-            setTasks(orderTasksByDifficulty(valid, target));
+            setTasks(orderTasksForPreference(valid, profile.difficultyPreference, level, 0));
           }
         }
       })
@@ -222,15 +222,34 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
         attemptCount: 1, hintCount: hintUsed ? 1 : 0, completedAt, modelVersion: 1,
         ...(retryMode && retryOrigins[task.id] ? { retryOfResultId: retryOrigins[task.id] } : {}),
       });
-      const recent = (await getRecentTaskResults(PILOT_COMPETENCE_ID, 24)).filter((item) => !item.retryOfResultId).slice(0, 8);
-      const decision = decideAdaptiveDifficulty(adaptiveLevel, recent);
-      if (profile.difficultyPreference === 'adaptive') {
+      if (profile.difficultyPreference === 'adaptive' && !retryMode) {
+        const [allResults, previous] = await Promise.all([
+          getAllTaskResults(PILOT_COMPETENCE_ID),
+          getCompetencePerformance(PILOT_COMPETENCE_ID),
+        ]);
+        const regularResults = allResults.filter((item) => !item.retryOfResultId);
+        // V1 performance records had no event-ID anchor. Migrate their last
+        // adjustment timestamp to an event to prevent reusing old evidence.
+        const migratedAnchor = previous?.lastAdjustmentResultId ?? (
+          previous?.performanceModelVersion === 1 && previous.lastAdjustmentAt
+            ? regularResults.find((item) => item.completedAt <= previous.lastAdjustmentAt!)?.id ?? null
+            : null
+        );
+        const decision = decideAdaptiveDifficulty(
+          previous?.currentDifficulty ?? adaptiveLevel,
+          allResults,
+          migratedAnchor,
+        );
         setAdaptiveLevel(decision.difficulty);
         await saveCompetencePerformance({
-          competenceId: PILOT_COMPETENCE_ID, currentDifficulty: decision.difficulty,
-          consecutiveIncorrect: recent.slice(0, 3).every((item) => item.outcome === 'incorrect') ? 3 : (recent[0]?.outcome === 'incorrect' ? 1 : 0),
-          lastAdjustmentAt: decision.difficulty !== adaptiveLevel ? completedAt : (await getCompetencePerformance(PILOT_COMPETENCE_ID))?.lastAdjustmentAt ?? null,
-          performanceModelVersion: 1, updatedAt: completedAt,
+          competenceId: PILOT_COMPETENCE_ID,
+          currentDifficulty: decision.difficulty,
+          consecutiveIncorrect: regularResults.slice(0, 3).length === 3 &&
+            regularResults.slice(0, 3).every((item) => item.outcome === 'incorrect') ? 3 : 0,
+          lastAdjustmentAt: decision.adjustmentResultId ? completedAt : previous?.lastAdjustmentAt ?? null,
+          lastAdjustmentResultId: decision.adjustmentResultId ?? migratedAnchor,
+          performanceModelVersion: PERFORMANCE_MODEL_VERSION,
+          updatedAt: completedAt,
         });
       }
     } catch {
@@ -240,25 +259,16 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     }
   }
 
-  async function nextTask() {
-    if (taskIndex >= tasks.length - 1) {
-      setFinished(true);
-      return;
-    }
+  function nextTask() {
+    if (taskIndex >= tasks.length - 1) { setFinished(true); return; }
     const nextIndex = taskIndex + 1;
     const remaining = tasks.slice(nextIndex);
-    let target = preferredDifficulty(profile.difficultyPreference, adaptiveLevel);
-    if (profile.difficultyPreference === 'adaptive') {
-      try {
-        const recent = (await getRecentTaskResults(PILOT_COMPETENCE_ID, 24)).filter((item) => !item.retryOfResultId).slice(0, 8);
-        target = decideAdaptiveDifficulty(adaptiveLevel, recent).difficulty;
-      } catch { /* use last known level */ }
-    }
-    setTasks([...tasks.slice(0, nextIndex), ...orderTasksByDifficulty(remaining, target)]);
+    const reordered = orderTasksForPreference(remaining, profile.difficultyPreference, adaptiveLevel, nextIndex);
+    setTasks([...tasks.slice(0,nextIndex),...reordered]);
     setTaskIndex(nextIndex);
   }
 
-  function exitPilot() {
+function exitPilot() {
     window.history.pushState(null, '', `${window.location.pathname}#wissen`);
     setPilotMode(false);
     setTaskIndex(0);
@@ -377,7 +387,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
           </section>
         )}
         {!loading && !loadError && finished && (
-          <section className="panel pilot-result"><div className="card-overline">{retryMode ? "WIEDERHOLUNG ABGESCHLOSSEN" : "PILOT DURCHGESPIELT"}</div><h2>{retryMode ? "Dein Wiederholungsergebnis" : "Dein Ergebnis"}</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Sitzung. Ursprüngliche Ergebnisse bleiben erhalten; Wiederholungen werden separat gespeichert.</p><button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>{retryMode ? 'Wiederholung erneut starten' : 'Noch einmal starten'}</button></section>
+          <section className="panel pilot-result"><div className="card-overline">{retryMode ? "WIEDERHOLUNG ABGESCHLOSSEN" : "PILOT DURCHGESPIELT"}</div><h2>{retryMode ? "Dein Wiederholungsergebnis" : "Dein Ergebnis"}</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Sitzung. Ursprüngliche Ergebnisse bleiben erhalten; Wiederholungen werden separat gespeichert.</p>{selectionNotice && <p className="field-hint" role="status">{selectionNotice}</p>}<button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>{retryMode ? 'Wiederholung erneut starten' : 'Noch einmal starten'}</button></section>
         )}
       </>
     );
