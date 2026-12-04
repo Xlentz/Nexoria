@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 import type { UserProfile } from '../../types';
-import { getAllTaskResultsByTopic, getLatestResultPerTask, getOpenIncorrectResultsByTopic, saveTaskResult, getTopicPerformance, saveTopicPerformance, type DifficultyLevel } from '../../storage/learning';
+import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, saveTaskResult, getTopicPerformance, saveTopicPerformance, type DifficultyLevel } from '../../storage/learning';
 import { decideAdaptiveDifficulty, orderTasksByTopicPreference, PERFORMANCE_MODEL_VERSION } from '../../engine/adaptiveDifficulty';
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
 
@@ -135,17 +135,26 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     let cancelled = false;
     setLoading(true);
     setLoadError('');
-    fetch(getPilotUrl(selectedWorld.path), { cache: 'no-store' })
-      .then(async (response) => {
-        if (!response.ok) throw new Error(`Inhaltsdatei konnte nicht geladen werden (${response.status}).`);
-        const data: unknown = await response.json();
-        if (!Array.isArray(data)) throw new Error('Die Pilotdatei hat kein gültiges Listenformat.');
-        const valid = data.filter((item): item is ContentTask =>
-          isRecord(item) && item.domain === 'knowledge' && item.categoryId === selectedWorld.categoryId && typeof item.topicId === 'string' && typeof item.competenceId === 'string' && item.status === 'draft' &&
-          ['single-choice', 'short-answer', 'ordering', 'matching'].includes(String(item.contentType)) &&
-          isRecord(item.payload) && typeof item.prompt === 'string' && typeof item.explanation === 'string'
-        );
-        if (valid.length !== data.length || valid.length === 0) throw new Error('Die Pilotdatei enthält ungültige oder nicht unterstützte Aufgaben.');
+    const worldsToLoad = new URLSearchParams(window.location.search).get('repeat') === 'wrong'
+      ? KNOWLEDGE_WORLDS
+      : [selectedWorld];
+    Promise.all(worldsToLoad.map(async (world) => {
+      const response = await fetch(getPilotUrl(world.path), { cache: 'no-store' });
+      if (!response.ok) throw new Error(`Inhaltsdatei für ${world.label} konnte nicht geladen werden (${response.status}).`);
+      const data: unknown = await response.json();
+      if (!Array.isArray(data)) throw new Error(`Die Pilotdatei für ${world.label} hat kein gültiges Listenformat.`);
+      const validForWorld = data.filter((item): item is ContentTask =>
+        isRecord(item) && item.domain === 'knowledge' && item.categoryId === world.categoryId &&
+        typeof item.topicId === 'string' && typeof item.competenceId === 'string' && item.status === 'draft' &&
+        ['single-choice', 'short-answer', 'ordering', 'matching'].includes(String(item.contentType)) &&
+        isRecord(item.payload) && typeof item.prompt === 'string' && typeof item.explanation === 'string'
+      );
+      if (validForWorld.length !== data.length || validForWorld.length === 0) {
+        throw new Error(`Die Pilotdatei für ${world.label} enthält ungültige oder nicht unterstützte Aufgaben.`);
+      }
+      return validForWorld;
+    })).then(async (worldData) => {
+        const valid = worldData.flat();
         const topics = [...new Set(valid.map((item) => item.topicId))];
         const levels: Record<string, DifficultyLevel> = {};
         try {
@@ -162,13 +171,21 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
         if (!cancelled) {
           setTaskIndex(0); setScore(0); setFinished(false); setAdaptiveLevels(levels);
           if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
-            const failureGroups = await Promise.all(topics.map(async (topicId) => getOpenIncorrectResultsByTopic(topicId)));
-            const openFailures = failureGroups.flat();
+            // Wiederholung ist global: Fehler aus jeder Wissenswelt berücksichtigen.
+            const allResults = await getAllTaskResults();
+            const openFailures = getLatestResultPerTask(allResults).filter((item) => item.outcome === 'incorrect');
             const taskById = new Map(valid.map((item) => [item.id, item]));
             const retryTasks = openFailures.map((failure) => taskById.get(failure.taskId)).filter((item): item is ContentTask => Boolean(item));
             const originMap: Record<string, string> = {};
-            for (const failure of openFailures) originMap[failure.taskId] = failure.id;
-            if (!cancelled) { setRetryMode(true); setRetryOrigins(originMap); setTasks(shuffleArray(retryTasks)); if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten Aufgaben.'); }
+            for (const failure of openFailures) {
+              if (taskById.has(failure.taskId)) originMap[failure.taskId] = failure.id;
+            }
+            if (!cancelled) {
+              setRetryMode(true);
+              setRetryOrigins(originMap);
+              setTasks(shuffleArray(retryTasks));
+              if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten Aufgaben in den verfügbaren Wissenswelten.');
+            }
           } else if (!cancelled) {
             setRetryMode(false); setRetryOrigins({});
             setTasks(orderTasksByTopicPreference(prioritizeLearningTasks(valid, allResults, getLatestResultPerTask), profile.difficultyPreference, levels, 0));
@@ -313,7 +330,7 @@ function exitPilot() {
         {!loading && !loadError && tasks.length > 0 && !finished && task && (
           <section className="pilot-panel" aria-labelledby="pilot-task-title">
             <div className="pilot-progress-row">
-              <div><span className="card-overline">{selectedWorld.label.toLocaleUpperCase('de-DE')}</span><h2 id="pilot-task-title">Aufgabe {taskIndex + 1} von {tasks.length}</h2></div>
+              <div><span className="card-overline">{(KNOWLEDGE_WORLDS.find((world) => world.categoryId === task.categoryId)?.label ?? selectedWorld.label).toLocaleUpperCase('de-DE')}</span><h2 id="pilot-task-title">Aufgabe {taskIndex + 1} von {tasks.length}</h2></div>
               <span className="difficulty-pill">{difficultyLabel(task.difficulty)}</span>
             </div>
             <div className="progress-track" aria-label={`${taskIndex + 1} von ${tasks.length} Aufgaben`}><span style={{ width: `${((taskIndex + 1) / tasks.length) * 100}%` }} /></div>
