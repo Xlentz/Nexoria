@@ -327,7 +327,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:439bec0c-ca4a-4d54-b27c-a18b42180aaf",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -336,7 +336,7 @@
     "contentType": "short-answer",
     "title": null,
     "prompt": "Was frisst ein Pflanzenfresser hauptsächlich?",
-    "explanation": "Pflanzenfresser ernähren sich überwiegend von Pflanzen oder Pflanzenteilen.",
+    "explanation": "Pflanzenfresser ernähren sich überwiegend von Pflanzen oder Pflanzenteilen, zum Beispiel Gräsern, Blättern, Samen oder Früchten.",
     "difficulty": "easy",
     "ageRange": {
       "min": 8,
@@ -354,9 +354,15 @@
     ],
     "status": "draft",
     "payload": {
-      "expectedAnswer": "Pflanzliche Nahrung",
+      "expectedAnswer": "Pflanzen",
       "acceptedAnswers": [
-        "Pflanzliche Nahrung"
+        "Pflanzen",
+        "pflanzliche Nahrung",
+        "Pflanzenteile",
+        "Gras",
+        "Blätter",
+        "Samen",
+        "Früchte"
       ],
       "normalization": [
         "trim",

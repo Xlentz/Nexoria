@@ -80,6 +80,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [retryMode, setRetryMode] = useState(() => new URLSearchParams(window.location.search).get('repeat') === 'wrong');
   const [retryOrigins, setRetryOrigins] = useState<Record<string, string>>({});
   const [tasks, setTasks] = useState<ContentTask[]>([]);
+  const [catalogStats, setCatalogStats] = useState<{ count: number; types: number; difficulties: number } | null>(null);
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState('');
   const [taskIndex, setTaskIndex] = useState(0);
@@ -100,6 +101,31 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [learningStorageWarning, setLearningStorageWarning] = useState('');
   const [savingResult, setSavingResult] = useState(false);
   const [selectionNotice, setSelectionNotice] = useState('');
+
+  // Die Karten-Metadaten werden aus derselben Content-Datei gelesen wie die Aufgaben.
+  // Dadurch bleiben Mengenangaben bei jeder Erweiterung automatisch aktuell.
+  useEffect(() => {
+    let cancelled = false;
+    fetch(getPilotUrl(), { cache: 'no-store' })
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`Inhaltsdatei konnte nicht geladen werden (${response.status}).`);
+        const data: unknown = await response.json();
+        if (!Array.isArray(data)) throw new Error('Ungültiges Aufgabenformat.');
+        const valid = data.filter((item): item is ContentTask =>
+          isRecord(item) && item.domain === 'knowledge' && item.categoryId === CATEGORY_ID &&
+          typeof item.topicId === 'string' && typeof item.competenceId === 'string' &&
+          ['single-choice', 'short-answer', 'ordering', 'matching'].includes(String(item.contentType)) &&
+          isRecord(item.payload) && typeof item.prompt === 'string'
+        );
+        if (!cancelled) setCatalogStats({
+          count: valid.length,
+          types: new Set(valid.map((item) => item.contentType)).size,
+          difficulties: new Set(valid.map((item) => item.difficulty)).size,
+        });
+      })
+      .catch(() => { if (!cancelled) setCatalogStats(null); });
+    return () => { cancelled = true; };
+  }, []);
 
   useEffect(() => {
     if (!pilotMode) return;
@@ -387,13 +413,13 @@ function exitPilot() {
       <PageHeading page="wissen" />
       <section className="knowledge-world-card">
         <div className="knowledge-world-symbol" aria-hidden="true">🌿</div>
-        <div className="knowledge-world-copy"><span className="card-overline">WISSENSWELT · PILOT</span><h2>Natur & Umwelt</h2><p>Entdecke Zusammenhänge in Natur, Klima und Umwelt. Die erste Aufgabenreihe steht als gekennzeichnete Pilotvorschau bereit.</p><div className="knowledge-world-meta"><span>20 Aufgaben</span><span>4 Aufgabentypen</span><span>3 Schwierigkeitsstufen</span></div></div>
+        <div className="knowledge-world-copy"><span className="card-overline">WISSENSWELT · TESTBETRIEB</span><h2>Natur & Umwelt</h2><p>Entdecke Zusammenhänge in Natur, Klima und Umwelt. Der integrierte Aufgabenbestand wird derzeit im Testbetrieb erprobt.</p><div className="knowledge-world-meta"><span>{catalogStats ? `${catalogStats.count} Aufgaben` : "Aufgabenzahl wird geladen …"}</span><span>{catalogStats ? `${catalogStats.types} Aufgabentypen` : "Aufgabentypen …"}</span><span>{catalogStats ? `${catalogStats.difficulties} Schwierigkeitsstufen` : "Schwierigkeitsstufen …"}</span></div></div>
         <button className="primary-action knowledge-open" type="button" onClick={() => {
         window.history.pushState(null, '', `${window.location.pathname}?pilot=1#wissen`);
         setPilotMode(true);
-      }}>Pilotaufgaben öffnen</button>
+      }}>Testaufgaben öffnen</button>
       </section>
-      <div className="knowledge-note"><strong>Hinweis zur Vorschau</strong><p>Die Aufgaben befinden sich noch im Entwurfsstatus. Lernhistorie und gezielte Wiederholung falsch beantworteter Aufgaben werden lokal gespeichert.</p></div>
+      <div className="knowledge-note"><strong>Hinweis zum Testbetrieb</strong><p>Der Aufgabenbestand ist integriert und im Testbetrieb nutzbar. Die redaktionelle Produktionsfreigabe ist davon getrennt und bleibt bis zum Abschluss der Qualitätsprüfung offen. Lernhistorie und gezielte Wiederholung werden lokal gespeichert.</p></div>
       <EmptyPanel icon="layers" title="Weitere Wissenswelten folgen" text="Die übrigen sechs Wissenswelten werden schrittweise ergänzt. Die Inhalte bleiben modular und unabhängig von der App-Oberfläche erweiterbar." />
     </>
   );
