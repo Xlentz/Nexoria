@@ -2,7 +2,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:101c9b4a-95fc-4006-a315-f66e0f28f8e2",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -10,8 +10,8 @@
     "competenceId": "nature.animals.classification",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche dieser Tiergruppen wird in den Artenportraits des Bundesamts für Naturschutz ausdrücklich aufgeführt?",
-    "explanation": "Das BfN führt Amphibien als eigene Artengruppe seiner Artenportraits auf.",
+    "prompt": "Welche Tiergruppe führt das Bundesamt für Naturschutz in seinen Artenportraits als eigene Gruppe auf?",
+    "explanation": "Das Bundesamt für Naturschutz führt Amphibien als eigene Artengruppe in seinen Artenportraits auf.",
     "difficulty": "easy",
     "ageRange": {
       "min": 8,
@@ -21,7 +21,7 @@
     "hints": [],
     "sources": [
       {
-        "label": "Artenportraits – Artengruppen und Beispiele",
+        "label": "Artenportraits – Artengruppen",
         "url": "https://www.bfn.de/artenportraits",
         "publisher": "Bundesamt für Naturschutz",
         "checkedAt": "2026-12-04"
@@ -36,11 +36,11 @@
         },
         {
           "id": "b",
-          "text": "Säugetiere mit Federn"
+          "text": "Reptilien"
         },
         {
           "id": "c",
-          "text": "Blütenpflanzen als Tiergruppe"
+          "text": "Fische und Rundmäuler"
         }
       ],
       "correctOptionIds": [
@@ -101,7 +101,7 @@
     "contentType": "short-answer",
     "title": null,
     "prompt": "Welcher Pflanzenteil nimmt Wasser und Nährsalze aus dem Boden auf?",
-    "explanation": "Die richtige Antwort lautet: Wurzel. Die Pflanze nimmt Wasser und darin gelöste Nährsalze mit ihren Wurzeln aus dem Boden auf.",
+    "explanation": "Pflanzen nehmen Wasser und darin gelöste Nährsalze mit ihren Wurzeln aus dem Boden auf.",
     "difficulty": "easy",
     "ageRange": {
       "min": 8,
@@ -134,7 +134,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:6d65f702-3ccc-4d66-bf5d-f003661b70dd",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -142,8 +142,8 @@
     "competenceId": "nature.animals.classification",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Warum bilden Fledermäuse trotz ihrer Flugfähigkeit keine Vogelgruppe?",
-    "explanation": "Fledermäuse sind Säugetiere. Ihre Flughaut spannt sich zwischen verlängerten Fingern und Körper; sie besitzen keine Federn.",
+    "prompt": "Wie orientieren sich Fledermäuse bei der Jagd in der Dunkelheit?",
+    "explanation": "Fledermäuse senden Ultraschallrufe aus. Die Echos helfen ihnen, sich zu orientieren und Beuteinsekten zu finden.",
     "difficulty": "medium",
     "ageRange": {
       "min": 15
@@ -152,10 +152,10 @@
     "hints": [],
     "sources": [
       {
-        "label": "Fledermaustelefon und FAQs – Fledermäuse sind Säugetiere",
-        "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/fledermaeuse/nabu-fledermaustelefon-und-faqs",
-        "checkedAt": "2026-12-04",
-        "publisher": "NABU"
+        "label": "Heimische Fledermäuse – Echoortung",
+        "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/fledermaeuse",
+        "publisher": "Naturschutzbund Deutschland (NABU)",
+        "checkedAt": "2026-12-04"
       }
     ],
     "status": "draft",
@@ -163,15 +163,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Sie sind Säugetiere und besitzen typische Säugetiermerkmale."
+          "text": "Mit Ultraschallrufen und den zurückkehrenden Echos"
         },
         {
           "id": "b",
-          "text": "Sie haben Federn unter den Flügeln."
+          "text": "Mit Lichtsignalen, die sie selbst erzeugen"
         },
         {
           "id": "c",
-          "text": "Sie atmen während des Flugs nicht."
+          "text": "Ausschließlich mit ihrem Geruchssinn"
         }
       ],
       "correctOptionIds": [
@@ -280,7 +280,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:d8266e43-7c58-4835-b211-f1a1b60ad541",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -288,8 +288,8 @@
     "competenceId": "nature.biodiversity.levels",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Was ist ein Beispiel für genetische Vielfalt innerhalb einer Art?",
-    "explanation": "Genetische Vielfalt beschreibt Unterschiede im Erbgut von Individuen derselben Art. Sie kann sich beispielsweise in unterschiedlichen Merkmalen zeigen.",
+    "prompt": "Welche Ebene der biologischen Vielfalt beschreibt Unterschiede im Erbgut von Lebewesen derselben Art?",
+    "explanation": "Genetische Vielfalt meint Unterschiede im Erbgut innerhalb einer Art. Artenvielfalt beschreibt dagegen die Vielfalt verschiedener Arten.",
     "difficulty": "medium",
     "ageRange": {
       "min": 15
@@ -298,10 +298,10 @@
     "hints": [],
     "sources": [
       {
-        "label": "Begriffserläuterungen: Biologische Vielfalt",
+        "label": "Begriffserläuterungen – genetische Vielfalt",
         "url": "https://www.bfn.de/begriffserlaeuterungen",
-        "checkedAt": "2026-12-04",
-        "publisher": "Bundesamt für Naturschutz"
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-04"
       }
     ],
     "status": "draft",
@@ -309,15 +309,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Unterschiedliche Fellfarben innerhalb einer Kaninchenart"
+          "text": "Genetische Vielfalt"
         },
         {
           "id": "b",
-          "text": "Ein Wald und ein See als verschiedene Lebensräume"
+          "text": "Artenvielfalt"
         },
         {
           "id": "c",
-          "text": "Ein Fuchs und ein Dachs als zwei Arten"
+          "text": "Vielfalt der Lebensräume"
         }
       ],
       "correctOptionIds": [
@@ -375,7 +375,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:ea3a8e21-b0c4-4544-82d3-4f5c5a2ba049",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -383,8 +383,8 @@
     "competenceId": "nature.animals.classification",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Tiergruppe umfasst laut BfN-Artenportraits unter anderem Fledermäuse?",
-    "explanation": "Das BfN führt Fledermäuse als eigene Artengruppe auf und listet sie getrennt von anderen Säugetieren.",
+    "prompt": "Wovon ernähren sich die meisten heimischen Fledermausarten?",
+    "explanation": "Die meisten heimischen Fledermäuse fressen vor allem Insekten. Sie jagen häufig nachts und nutzen Echoortung, um ihre Beute zu finden.",
     "difficulty": "medium",
     "ageRange": {
       "min": 11,
@@ -394,9 +394,9 @@
     "hints": [],
     "sources": [
       {
-        "label": "Artenportraits – Artengruppen und Beispiele",
-        "url": "https://www.bfn.de/artenportraits",
-        "publisher": "Bundesamt für Naturschutz",
+        "label": "Heimische Fledermäuse – Nahrung",
+        "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/fledermaeuse",
+        "publisher": "Naturschutzbund Deutschland (NABU)",
         "checkedAt": "2026-12-04"
       }
     ],
@@ -405,15 +405,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Fledermäuse als eigene Gruppe"
+          "text": "Vor allem von Insekten"
         },
         {
           "id": "b",
-          "text": "Kriechtiere"
+          "text": "Vor allem von Beeren und Nüssen"
         },
         {
           "id": "c",
-          "text": "Fische und Rundmäuler"
+          "text": "Vor allem von Fischen"
         }
       ],
       "correctOptionIds": [
@@ -443,9 +443,9 @@
     "hints": [],
     "sources": [
       {
-        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
-        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
-        "publisher": "Planet Schule (SWR/WDR)",
+        "label": "Die Nahrungskette im Wald – Pflanzen am Anfang",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/nahrungskette-im-wald-animation-100.html",
+        "publisher": "planet schule (SWR)",
         "checkedAt": "2026-12-04"
       }
     ],
@@ -533,10 +533,10 @@
     "hints": [],
     "sources": [
       {
-        "label": "Von der Raupe zum Falter – Arbeitsblatt zur Metamorphose",
-        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-auf-feldern-und-wiesen/von-der-raupe-zum-schmetterling-unterricht-2-132.pdf",
-        "checkedAt": "2026-12-04",
-        "publisher": "SWR – planet schule"
+        "label": "Von der Raupe zum Schmetterling – Metamorphose",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-auf-feldern-und-wiesen/von-der-raupe-zum-schmetterling-film-100.html",
+        "publisher": "planet schule (SWR)",
+        "checkedAt": "2026-12-04"
       }
     ],
     "status": "draft",
@@ -623,10 +623,10 @@
     "hints": [],
     "sources": [
       {
-        "label": "Schutz- und Brutplätze für Vögel im Garten",
-        "url": "https://www.nabu.de/aktiv-werden/naturnah-gaertnern/tiere-im-garten/vogelfreundlicher-garten/schutz-und-brutplaetze-fuer-voegel-im-garten",
-        "checkedAt": "2026-12-04",
-        "publisher": "NABU"
+        "label": "Hecken und Gebüsche in Agrarlandschaften",
+        "url": "https://www.landwirtschaft-artenvielfalt.de/die-massnahmen/das-naturschutzmodul/landschaftselemente/l-2-baumgepraegte-gehoelze/",
+        "publisher": "Landwirtschaft für Artenvielfalt",
+        "checkedAt": "2026-12-04"
       }
     ],
     "status": "draft",
@@ -702,7 +702,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:1593b6cf-d661-4c73-b0da-5e8f11e2dc8b",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -710,8 +710,8 @@
     "competenceId": "nature.animals.human-relations-welfare",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Was bedeutet artgerechte Tierhaltung im Kern?",
-    "explanation": "Artgerechte Haltung orientiert sich an Verhalten, Platzbedarf, Sozialverhalten und weiteren Bedürfnissen der jeweiligen Art.",
+    "prompt": "Was verlangt § 2 des Tierschutzgesetzes bei der Haltung eines Tieres?",
+    "explanation": "§ 2 des Tierschutzgesetzes verlangt eine angemessene Ernährung und Pflege sowie eine verhaltensgerechte Unterbringung, die den Bedürfnissen der Tierart entspricht.",
     "difficulty": "easy",
     "ageRange": {
       "min": 11,
@@ -721,10 +721,10 @@
     "hints": [],
     "sources": [
       {
-        "label": "Tierschutzgesetz § 2 – Bedürfnisse und verhaltensgerechte Unterbringung",
+        "label": "Tierschutzgesetz § 2 – Tierhaltung",
         "url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
-        "checkedAt": "2026-12-04",
-        "publisher": "Bundesministerium der Justiz"
+        "publisher": "Bundesministerium der Justiz",
+        "checkedAt": "2026-12-04"
       }
     ],
     "status": "draft",
@@ -732,15 +732,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Sie berücksichtigt die artspezifischen Bedürfnisse des Tieres."
+          "text": "Es muss angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden."
         },
         {
           "id": "b",
-          "text": "Sie richtet sich nur nach der Größe des Käfigs."
+          "text": "Es muss unabhängig von seiner Art immer allein gehalten werden."
         },
         {
           "id": "c",
-          "text": "Sie bedeutet, dass alle Tierarten gleich gehalten werden."
+          "text": "Seine Bewegungsmöglichkeiten dürfen grundsätzlich vollständig eingeschränkt werden."
         }
       ],
       "correctOptionIds": [
@@ -819,9 +819,9 @@
     "hints": [],
     "sources": [
       {
-        "label": "Energiekreislauf im Wald – Pflanzenaufnahme und Fotosynthese",
-        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-grosse-waldbewohner/hintergrund-energiekreislauf-106.html",
-        "publisher": "Planet Schule (SWR/WDR)",
+        "label": "Fotosynthese – Spaltöffnungen und Gasaustausch",
+        "url": "https://www.ardalpha.de/lernen/schulfernsehen/fotosynthese-energie-sonnenlicht100.html",
+        "publisher": "ARD alpha",
         "checkedAt": "2026-12-04"
       }
     ],
@@ -1079,7 +1079,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:ed99e227-23ef-4b27-9df4-53e7239eadfd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1087,8 +1087,8 @@
     "competenceId": "nature.plants.identification",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welcher dieser Organismen ist in der BfN-Artenliste als Farn- und Blütenpflanze eingeordnet?",
-    "explanation": "Die Becherglocke ist in den BfN-Artenportraits unter Farn- und Blütenpflanzen gelistet.",
+    "prompt": "Zu welcher Pflanzengruppe zählt das Bundesamt für Naturschutz die Becherglocke?",
+    "explanation": "Das Bundesamt für Naturschutz führt die Becherglocke in der Gruppe der Farn- und Blütenpflanzen.",
     "difficulty": "medium",
     "ageRange": {
       "min": 11,
@@ -1098,7 +1098,7 @@
     "hints": [],
     "sources": [
       {
-        "label": "Artenportraits – Artengruppen und Beispiele",
+        "label": "Artenportraits – Becherglocke",
         "url": "https://www.bfn.de/artenportraits",
         "publisher": "Bundesamt für Naturschutz",
         "checkedAt": "2026-12-04"
@@ -1109,15 +1109,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Becherglocke"
+          "text": "Zu den Farn- und Blütenpflanzen"
         },
         {
           "id": "b",
-          "text": "Fischotter"
+          "text": "Zu den Nadelbäumen"
         },
         {
           "id": "c",
-          "text": "Steinadler"
+          "text": "Zu den Moosen"
         }
       ],
       "correctOptionIds": [
@@ -1147,15 +1147,9 @@
     "hints": [],
     "sources": [
       {
-        "label": "Wald: Lebensraum für Tiere und Pflanzen",
-        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/index.html",
-        "checkedAt": "2026-12-04",
-        "publisher": "SWR – planet schule"
-      },
-      {
-        "label": "Stockwerkbau im Wald – Schichten und Lichtverhältnisse",
+        "label": "Stockwerkbau im Wald – Moosschicht",
         "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-gefiederte-waldbewohner/hintergrund-stockwerkbau-100.html",
-        "publisher": "SWR – planet schule",
+        "publisher": "planet schule (SWR)",
         "checkedAt": "2026-12-04"
       }
     ],
@@ -2656,7 +2650,7 @@
   },
   {
     "schemaVersion": "1.1",
-    "id": "nexoria:knowledge:797591bc-fe5e-4d3f-b3b4-ca4f47cd03bf",
+    "id": "nexoria:knowledge:d2ef8889-add2-4853-8467-1ea8b8c5f247",
     "contentVersion": 1,
     "locale": "de-DE",
     "domain": "knowledge",
@@ -2665,20 +2659,19 @@
     "competenceId": "nature.cycles.carbon-nitrogen",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Stoffe entstehen laut Planet Schule bei der vollständigen Zersetzung organischer Substanz?",
-    "explanation": "Die Quelle beschreibt, dass organische Substanz letztlich in Kohlenstoffdioxid, Wasser und Mineralstoffe zerlegt wird.",
-    "difficulty": "medium",
+    "prompt": "Warum können die meisten Pflanzen den Stickstoff aus der Luft nicht direkt nutzen?",
+    "explanation": "Der Luftstickstoff (N₂) ist sehr reaktionsträge. Spezialisierte Bakterien können ihn in pflanzenverfügbare Stickstoffverbindungen wie Ammonium umwandeln. Pflanzen nehmen Stickstoff anschließend zum Beispiel als Ammonium oder Nitrat über die Wurzeln auf.",
+    "difficulty": "hard",
     "ageRange": {
-      "min": 11,
-      "max": 14
+      "min": 15
     },
-    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "learningObjective": "Die biologische Stickstofffixierung im Stickstoffkreislauf erklären",
     "hints": [],
     "sources": [
       {
-        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
-        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
-        "publisher": "Planet Schule (SWR/WDR)",
+        "label": "Wie verändert der Mensch den natürlichen Stickstoffkreislauf?",
+        "url": "https://www.umweltbundesamt.de/umweltatlas/reaktiver-stickstoff/einfuehrung/gestatten-reaktiver-stickstoff/wie-veraendert-der-mensch-den-natuerlichen",
+        "publisher": "Umweltbundesamt",
         "checkedAt": "2026-12-04"
       }
     ],
@@ -2687,15 +2680,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Kohlenstoffdioxid, Wasser und Mineralstoffe"
+          "text": "Weil Luftstickstoff sehr reaktionsträge ist und erst von spezialisierten Organismen umgewandelt werden muss."
         },
         {
           "id": "b",
-          "text": "Sauerstoff, Zucker und Sonnenlicht"
+          "text": "Weil Pflanzen Stickstoff ausschließlich über ihre Blätter aufnehmen können."
         },
         {
           "id": "c",
-          "text": "Salz, Sand und Metall"
+          "text": "Weil Stickstoff nur in Gesteinen vorkommt und nicht in der Luft."
         }
       ],
       "correctOptionIds": [
@@ -4550,7 +4543,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:fb4ab292-c76c-47eb-906d-1a792659bc1a",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4558,8 +4551,8 @@
     "competenceId": "nature.plants.structure",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Aussage zur Aufnahme von Wasser durch eine Buche wird in der Quelle genannt?",
-    "explanation": "Die Buche nimmt Wasser und Nährsalze über ihre Wurzeln aus dem Waldboden auf.",
+    "prompt": "Über welchen Pflanzenteil nimmt eine Buche Wasser aus dem Boden auf?",
+    "explanation": "Eine Buche nimmt Wasser und darin gelöste Nährsalze mit ihren Wurzeln aus dem Boden auf.",
     "difficulty": "easy",
     "ageRange": {
       "min": 8,

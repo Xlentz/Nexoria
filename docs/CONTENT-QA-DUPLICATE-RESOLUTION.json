@@ -1,0 +1,20 @@
+{
+  "category": "Natur & Umwelt",
+  "contentVersion": "V1.18",
+  "taskCount": 100,
+  "uniqueIds": 100,
+  "duplicateResolution": {
+    "retiredTaskId": "nexoria:knowledge:797591bc-fe5e-4d3f-b3b4-ca4f47cd03bf",
+    "reason": "Semantische Dublette zur allgemeinen Destruenten-Aufgabe; gleicher Kern-Lerninhalt und nahezu identische Antwort.",
+    "replacementTaskId": "nexoria:knowledge:d2ef8889-add2-4853-8467-1ea8b8c5f247",
+    "replacementObjective": "Die biologische Stickstofffixierung im Stickstoffkreislauf erklären",
+    "source": "Umweltbundesamt Umweltatlas, Stickstoffkreislauf",
+    "sourceEvidenceLines": "28, 34, 43",
+    "status": "draft"
+  },
+  "releaseDecision": "NOT_RELEASED",
+  "openItems": [
+    "Quellenprüfung der übrigen 99 Aufgaben im Einzelbeleg noch nicht abgeschlossen.",
+    "Produktionsbuild und iPhone-Laufzeittest noch ausstehend."
+  ]
+}

@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 import type { UserProfile } from '../../types';
-import { getAllTaskResultsByTopic, getOpenIncorrectResultsByTopic, saveTaskResult, getTopicPerformance, saveTopicPerformance, type DifficultyLevel } from '../../storage/learning';
+import { getAllTaskResultsByTopic, getLatestResultPerTask, getOpenIncorrectResultsByTopic, saveTaskResult, getTopicPerformance, saveTopicPerformance, type DifficultyLevel } from '../../storage/learning';
 import { decideAdaptiveDifficulty, orderTasksByTopicPreference, PERFORMANCE_MODEL_VERSION } from '../../engine/adaptiveDifficulty';
+import { prioritizeLearningTasks } from '../../engine/taskSelection';
 
 const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
 
@@ -74,6 +75,7 @@ function shuffleMove<T>(items: T[], from: number, to: number) {
 function difficultyLabel(value: Difficulty) {
   return value === 'easy' ? 'Einfach' : value === 'medium' ? 'Mittel' : 'Anspruchsvoll';
 }
+
 
 export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [pilotMode, setPilotMode] = useState(() => new URLSearchParams(window.location.search).get('pilot') === '1');
@@ -154,6 +156,8 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
           topics.forEach((topicId) => { levels[topicId] = 'easy'; });
           if (!cancelled) setLearningStorageWarning('Lernhistorie ist in diesem Browser nicht verfügbar. Die Aufgaben werden ohne dauerhafte Anpassung ausgewählt.');
         }
+        const topicResults = await Promise.all(topics.map(async (topicId) => getAllTaskResultsByTopic(topicId)));
+        const allResults = topicResults.flat();
         if (!cancelled) {
           setTaskIndex(0); setScore(0); setFinished(false); setAdaptiveLevels(levels);
           if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
@@ -166,7 +170,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
             if (!cancelled) { setRetryMode(true); setRetryOrigins(originMap); setTasks(shuffleArray(retryTasks)); if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten Aufgaben.'); }
           } else if (!cancelled) {
             setRetryMode(false); setRetryOrigins({});
-            setTasks(orderTasksByTopicPreference(valid, profile.difficultyPreference, levels, 0));
+            setTasks(orderTasksByTopicPreference(prioritizeLearningTasks(valid, allResults, getLatestResultPerTask), profile.difficultyPreference, levels, 0));
           }
         }
       })

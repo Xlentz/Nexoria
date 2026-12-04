@@ -1,7 +1,7 @@
 {
   "name": "nexoria",
   "private": true,
-  "version": "0.5.4",
+  "version": "0.6.3-alpha",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -10,8 +10,8 @@
     "preview": "vite preview",
     "validate:content": "python scripts/validate_content.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json",
     "test:content": "python -m unittest discover -s tests -v",
-    "test:adaptive": "node --test tests/adaptiveDifficulty.test.mjs",
-    "test": "npm run test:content && npm run test:adaptive"
+    "test:adaptive": "node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs",
+    "test": "npm run test:content && python -m unittest discover -s tests -p \"test_*.py\" -v && npm run test:adaptive"
   },
   "dependencies": {
     "react": "^18.3.1",
