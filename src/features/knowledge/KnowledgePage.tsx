@@ -197,9 +197,10 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
             }
           } else if (!cancelled) {
             setRetryMode(false); setRetryOrigins({});
+            // Difficulty ranking is applied first; learning-history tiers then preserve that
+            // ranking while keeping every age- and preference-eligible task available.
             const preferredPool = orderTasksByTopicPreference(valid, profile.difficultyPreference, levels, 0);
-            const prioritized = prioritizeLearningTasks(preferredPool, allResults, getLatestResultPerTask);
-            const selectedTasks = orderTasksByTopicPreference(prioritized, profile.difficultyPreference, levels, 0);
+            const selectedTasks = prioritizeLearningTasks(preferredPool, allResults, getLatestResultPerTask);
             setTasks(selectedTasks);
             if (selectedTasks.length === 0) {
               setLoadError('Für dein Alter und die gewählte Schwierigkeitsstufe sind aktuell keine passenden Aufgaben verfügbar. Ändere die Einstellungen im Profil.');

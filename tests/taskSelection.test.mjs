@@ -14,7 +14,14 @@ function latestPerTask(results) {
 const tasks=[{id:'a'},{id:'b'},{id:'c'}];
 const r=(taskId,outcome,completedAt)=>({id:`${taskId}-${completedAt}`,taskId,outcome,completedAt});
 const choose=(results)=>prioritizeLearningTasks(tasks,results,latestPerTask);
-test('new tasks precede any repeats',()=>assert.deepEqual(choose([r('a','correct_independent','1'),r('b','incorrect','1')]).map(x=>x.id),['c']));
-test('after all have been attempted, only not-yet-correct tasks repeat',()=>assert.deepEqual(choose([r('a','correct_independent','1'),r('b','incorrect','1'),r('c','correct_supported','1')]).map(x=>x.id),['b']));
-test('after every task is correct, a new full cycle starts',()=>assert.deepEqual(choose([r('a','correct_independent','1'),r('b','correct_supported','1'),r('c','correct_independent','1')]).map(x=>x.id),['a','b','c']));
-test('latest attempt determines whether task is still open',()=>assert.deepEqual(choose([r('a','incorrect','1'),r('a','correct_independent','2'),r('b','correct_independent','1'),r('c','correct_supported','1')]).map(x=>x.id),['a','b','c']));
+test('unseen tasks are prioritized, but answered tasks remain in the pool',()=>assert.deepEqual(choose([r('a','correct_independent','1'),r('b','incorrect','1')]).map(x=>x.id),['c','b','a']));
+test('open failures precede previously answered tasks after all have been attempted',()=>assert.deepEqual(choose([r('a','correct_independent','1'),r('b','incorrect','1'),r('c','correct_supported','1')]).map(x=>x.id),['b','a','c']));
+test('a completed cycle keeps the full task pool available',()=>assert.deepEqual(choose([r('a','correct_independent','1'),r('b','correct_supported','1'),r('c','correct_independent','1')]).map(x=>x.id),['a','b','c']));
+test('latest attempt determines whether a task is an open failure',()=>assert.deepEqual(choose([r('a','incorrect','1'),r('a','correct_independent','2'),r('b','correct_independent','1'),r('c','correct_supported','1')]).map(x=>x.id),['a','b','c']));
+test('22 correct and 3 incorrect tasks do not collapse selection to 3 tasks',()=>{
+ const many=Array.from({length:25},(_,i)=>({id:`t${i+1}`}));
+ const results=many.map((task,i)=>r(task.id,i<3?'incorrect':'correct_independent','1'));
+ const selected=prioritizeLearningTasks(many,results,latestPerTask);
+ assert.equal(selected.length,25);
+ assert.deepEqual(selected.slice(0,3).map(x=>x.id),['t1','t2','t3']);
+});
