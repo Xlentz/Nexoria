@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://nexoria.invalid/schemas/content-1.1.schema.json",
-  "title": "Nexoria Content Record 1.1",
-  "description": "Contentformat mit stabiler Themen- und Kompetenzzuordnung.",
+  "$id": "https://nexoria.invalid/schemas/content-1.2.schema.json",
+  "title": "Nexoria Content Record 1.2",
+  "description": "Contentformat mit kategorienübergreifend erweiterbarer Themen- und Kompetenzzuordnung.",
   "type": "object",
   "required": [
     "schemaVersion",
@@ -26,7 +26,11 @@
   ],
   "properties": {
     "schemaVersion": {
-      "const": "1.1"
+      "enum": [
+        "1.1",
+        "1.2"
+      ],
+      "description": "1.1 remains supported for existing published content; 1.2 enables expanded category namespaces."
     },
     "id": {
       "type": "string",
@@ -217,11 +221,11 @@
     },
     "topicId": {
       "type": "string",
-      "pattern": "^(?:nature|math)(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
+      "pattern": "^[a-z][a-z0-9-]*(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
     },
     "competenceId": {
       "type": "string",
-      "pattern": "^(?:nature|math)(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
+      "pattern": "^[a-z][a-z0-9-]*(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
     }
   },
   "allOf": [

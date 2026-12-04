@@ -6,10 +6,11 @@ import { decideAdaptiveDifficulty, orderTasksByTopicPreference, PERFORMANCE_MODE
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
 import { filterTasksByAge } from '../../engine/ageFilter';
 
-type KnowledgeWorld = { key: 'nature' | 'math'; categoryId: string; label: string; path: string; icon: string; description: string };
+type KnowledgeWorld = { key: 'nature' | 'math' | 'history-world'; categoryId: string; label: string; path: string; icon: string; description: string };
 const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [
   { key: 'nature', categoryId: 'knowledge.nature-environment', label: 'Natur & Umwelt', path: 'content/knowledge/natur-umwelt/tasks.json', icon: '🌿', description: 'Entdecke Zusammenhänge in Natur, Klima und Umwelt.' },
   { key: 'math', categoryId: 'knowledge.numbers-mathematics', label: 'Zahlen & Mathematik', path: 'content/knowledge/zahlen-mathematik/tasks.json', icon: '🔢', description: 'Trainiere Rechnen, Größen, Geometrie, Algebra sowie Daten und Zufall.' },
+  { key: 'history-world', categoryId: 'knowledge.history-world', label: 'Geschichte & Welt', path: 'content/knowledge/geschichte-welt/tasks.json', icon: '🏛️', description: 'Entdecke historische Epochen, Kulturen und wichtige Entwicklungen der Weltgeschichte.' },
 ];
 function getContentUrl(path: string) {
   // Resolve against the deployed app base (e.g. /Nexoria/), not the current query/hash URL.
@@ -82,7 +83,7 @@ function difficultyLabel(value: Difficulty) {
 
 export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [learningMode, setLearningMode] = useState(() => { const params = new URLSearchParams(window.location.search); return params.has('world') || params.get('repeat') === 'wrong'; });
-  const [selectedWorld, setSelectedWorld] = useState<KnowledgeWorld>(() => new URLSearchParams(window.location.search).get('world') === 'math' ? KNOWLEDGE_WORLDS[1] : KNOWLEDGE_WORLDS[0]);
+  const [selectedWorld, setSelectedWorld] = useState<KnowledgeWorld>(() => KNOWLEDGE_WORLDS.find((world) => world.key === new URLSearchParams(window.location.search).get('world')) ?? KNOWLEDGE_WORLDS[0]);
   const [retryMode, setRetryMode] = useState(() => new URLSearchParams(window.location.search).get('repeat') === 'wrong');
   const [retryOrigins, setRetryOrigins] = useState<Record<string, string>>({});
   const [tasks, setTasks] = useState<ContentTask[]>([]);

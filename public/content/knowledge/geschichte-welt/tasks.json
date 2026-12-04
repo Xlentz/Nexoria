@@ -1,0 +1,1374 @@
+[
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:4af80c9a-fea3-5c34-b7b1-70c5a81d1f77",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welcher Fluss war für das Leben im alten Ägypten besonders wichtig?",
+    "explanation": "Der Nil lieferte Wasser zur Bewässerung. Seine jährliche Überschwemmung hinterließ fruchtbaren Boden, auf dem die Menschen Landwirtschaft betreiben konnten.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Den Nil als zentrale Lebensgrundlage des alten Ägypten benennen.",
+    "hints": [
+      "Der Fluss fließt durch Nordostafrika."
+    ],
+    "sources": [
+      {
+        "label": "Life in ancient Egypt – Visit Resource",
+        "url": "https://www.britishmuseum.org/sites/default/files/2025-08/Life_in_ancient_Egypt_Visit_Resource.pdf",
+        "publisher": "The British Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Nil"
+        },
+        {
+          "id": "b",
+          "text": "Amazonas"
+        },
+        {
+          "id": "c",
+          "text": "Donau"
+        },
+        {
+          "id": "d",
+          "text": "Rhein"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-civilizations",
+    "competenceId": "history-world.early-civilizations.ancient-egypt"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:02b767c7-790e-516d-9a4e-773207c11e5e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welcher Epoche des alten Ägypten entstanden die Pyramiden von Gizeh?",
+    "explanation": "Die Pyramiden von Gizeh entstanden im Alten Reich. Das Metropolitan Museum ordnet sie in die Zeit um 2649 bis 2150 v. Chr. ein.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Die Pyramiden von Gizeh zeitlich dem Alten Reich zuordnen.",
+    "hints": [
+      "Es war eine frühe Epoche der ägyptischen Pharaonenzeit."
+    ],
+    "sources": [
+      {
+        "label": "Egypt, 8000–2000 B.C. – Heilbrunn Timeline of Art History",
+        "url": "https://www.metmuseum.org/de/toah/ht/02/afe",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Altes Reich"
+        },
+        {
+          "id": "b",
+          "text": "Neues Reich"
+        },
+        {
+          "id": "c",
+          "text": "Römische Kaiserzeit"
+        },
+        {
+          "id": "d",
+          "text": "Hellenistische Zeit"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-civilizations",
+    "competenceId": "history-world.early-civilizations.ancient-egypt"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:904795e2-1d01-5910-9a26-97c45b6e68ca",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür wurde frühe Schrift in Mesopotamien zunächst besonders genutzt?",
+    "explanation": "Frühe Schrift diente zunächst vor allem praktischen Zwecken wie Aufzeichnungen und Verwaltung. Dazu gehörten auch wirtschaftliche Vorgänge und die Erfassung von Gütern.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Einen frühen praktischen Zweck der Schrift in Mesopotamien erklären.",
+    "hints": [
+      "Denke an Handel, Vorräte und das Festhalten von Informationen."
+    ],
+    "sources": [
+      {
+        "label": "Mesopotamian Literature: The Earliest Works of the Imagination",
+        "url": "https://www.worldhistory.org/Mesopotamian_Literature/",
+        "publisher": "World History Encyclopedia",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Verwaltung und Aufzeichnungen"
+        },
+        {
+          "id": "b",
+          "text": "Das Schreiben von Romanen"
+        },
+        {
+          "id": "c",
+          "text": "Das Drucken von Zeitungen"
+        },
+        {
+          "id": "d",
+          "text": "Das Erstellen von Landkarten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-civilizations",
+    "competenceId": "history-world.early-civilizations.writing-origins"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:672ebedd-12d5-582c-9c1f-5385d454a379",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welcher Stadt entwickelte sich in der Antike eine frühe Form der Demokratie?",
+    "explanation": "In Athen wurde gegen Ende des 6. Jahrhunderts v. Chr. eine frühe Form der Demokratie eingeführt. Die politische Beteiligung war allerdings auf einen Teil der Bevölkerung beschränkt.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Athen als antiken Ausgangsort einer frühen Demokratie erkennen.",
+    "hints": [
+      "Die Stadt liegt im heutigen Griechenland."
+    ],
+    "sources": [
+      {
+        "label": "Ancient Greece, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
+        "url": "https://www.metmuseum.org/de/toah/ht/04/eusb",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Athen"
+        },
+        {
+          "id": "b",
+          "text": "Sparta"
+        },
+        {
+          "id": "c",
+          "text": "Rom"
+        },
+        {
+          "id": "d",
+          "text": "Alexandria"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.ancient-mediterranean",
+    "competenceId": "history-world.ancient-mediterranean.athens-democracy"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:67a496d7-6f8d-542f-ada4-6235a176e17a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie waren viele politische Gemeinschaften der antiken Griechen organisiert?",
+    "explanation": "Viele griechische Gemeinschaften entwickelten sich zu eigenständigen Stadtstaaten. Diese Poleis hatten eigene politische Strukturen und prägten die griechische Welt.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Die Polis als typische politische Organisationsform des antiken Griechenlands beschreiben.",
+    "hints": [
+      "Eine Polis war eine Stadt mit ihrem Umland und eigener Ordnung."
+    ],
+    "sources": [
+      {
+        "label": "Ancient Greece, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
+        "url": "https://www.metmuseum.org/de/toah/ht/04/eusb",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Stadtstaaten"
+        },
+        {
+          "id": "b",
+          "text": "Ein einziges Weltreich"
+        },
+        {
+          "id": "c",
+          "text": "Moderne Nationalstaaten"
+        },
+        {
+          "id": "d",
+          "text": "Nomadische Großverbände"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.ancient-mediterranean",
+    "competenceId": "history-world.ancient-mediterranean.greek-polis"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:31544448-760f-5f71-9db5-36f02858b5ac",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr wurde nach der Chronologie des Metropolitan Museum die Römische Republik gegründet?",
+    "explanation": "Das Metropolitan Museum datiert die Gründung der Römischen Republik auf 509 v. Chr. Die Republik bestand bis zum Übergang zur Kaiserherrschaft unter Augustus.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Die Gründung der Römischen Republik zeitlich einordnen.",
+    "hints": [
+      "Das Datum liegt vor Caesars Ermordung und vor Augustus."
+    ],
+    "sources": [
+      {
+        "label": "Italian Peninsula, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
+        "url": "https://artistproject.metmuseum.org/toah/ht/04/eust.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "509 v. Chr."
+        },
+        {
+          "id": "b",
+          "text": "27 v. Chr."
+        },
+        {
+          "id": "c",
+          "text": "44 v. Chr."
+        },
+        {
+          "id": "d",
+          "text": "476 n. Chr."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.ancient-mediterranean",
+    "competenceId": "history-world.ancient-mediterranean.roman-republic"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:31000408-d352-5a0d-bbfb-bfdfefb893f1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Jahreszahl markiert in der Chronologie des Metropolitan Museum den Beginn der Herrschaft des Augustus und damit der römischen Kaiserzeit?",
+    "explanation": "Das Metropolitan Museum datiert den Beginn des Prinzipats des Augustus auf 27 v. Chr. Damit begann die römische Kaiserzeit im üblichen historischen Verständnis.",
+    "difficulty": "hard",
+    "ageRange": {
+      "min": 15
+    },
+    "learningObjective": "Den Übergang von der Römischen Republik zur Kaiserherrschaft zeitlich einordnen.",
+    "hints": [
+      "Die Jahreszahl liegt nach der Ermordung Caesars."
+    ],
+    "sources": [
+      {
+        "label": "Italian Peninsula, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
+        "url": "https://artistproject.metmuseum.org/toah/ht/04/eust.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "27 v. Chr."
+        },
+        {
+          "id": "b",
+          "text": "44 v. Chr."
+        },
+        {
+          "id": "c",
+          "text": "509 v. Chr."
+        },
+        {
+          "id": "d",
+          "text": "117 n. Chr."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.ancient-mediterranean",
+    "competenceId": "history-world.ancient-mediterranean.roman-transition"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:b4c20a3f-a3b4-5fc9-8796-299d35998928",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zu welcher südamerikanischen Kultur gehört die berühmte Bergstadt Machu Picchu?",
+    "explanation": "Machu Picchu ist ein bedeutendes Zeugnis der Inka-Zivilisation. Die Anlage wurde im 15. Jahrhundert in den peruanischen Anden errichtet.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Machu Picchu der Inka-Zivilisation zuordnen.",
+    "hints": [
+      "Die gesuchte Kultur herrschte in den Anden."
+    ],
+    "sources": [
+      {
+        "label": "Historic Sanctuary of Machu Picchu",
+        "url": "https://whc.unesco.org/en/list/274/",
+        "publisher": "UNESCO World Heritage Centre",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Inka"
+        },
+        {
+          "id": "b",
+          "text": "Maya"
+        },
+        {
+          "id": "c",
+          "text": "Römer"
+        },
+        {
+          "id": "d",
+          "text": "Wikinger"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.cultures",
+    "competenceId": "history-world.cultures.inka-machu-picchu"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:7f21bc21-80e9-5681-a64a-91231d816cf1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Gebirge liegt Machu Picchu?",
+    "explanation": "Machu Picchu liegt in den peruanischen Anden in Südamerika. Die UNESCO beschreibt die Anlage als Teil einer hochgelegenen Berglandschaft.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Die geografische Lage von Machu Picchu in den Anden bestimmen.",
+    "hints": [
+      "Das Gebirge verläuft entlang der Westseite Südamerikas."
+    ],
+    "sources": [
+      {
+        "label": "Historic Sanctuary of Machu Picchu",
+        "url": "https://whc.unesco.org/en/list/274/",
+        "publisher": "UNESCO World Heritage Centre",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Anden"
+        },
+        {
+          "id": "b",
+          "text": "Alpen"
+        },
+        {
+          "id": "c",
+          "text": "Himalaya"
+        },
+        {
+          "id": "d",
+          "text": "Rocky Mountains"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.geography",
+    "competenceId": "history-world.geography.peru-andes"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:212410ab-c2da-564c-8760-4c9f09c584d1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchen heutigen Ländern lag das Ursprungsgebiet der Maya laut UNESCO?",
+    "explanation": "Die UNESCO nennt das Gebiet der heutigen Staaten Guatemala, Honduras, Belize und Mexiko als Ursprungsregion der Maya. Die Maya-Geschichte lässt sich nicht auf ein einziges heutiges Land reduzieren.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Die geografische Verbreitung der Maya in Mittelamerika einordnen.",
+    "hints": [
+      "Die Region liegt in Mittelamerika und auf der Halbinsel Yucatán."
+    ],
+    "sources": [
+      {
+        "label": "The Mayan Universe: Pre-Hispanic City of Chichen Itza",
+        "url": "https://www.unesco.org/archives/multimedia/document-219",
+        "publisher": "UNESCO Archives",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Guatemala, Honduras, Belize und Mexiko"
+        },
+        {
+          "id": "b",
+          "text": "Peru, Chile, Bolivien und Argentinien"
+        },
+        {
+          "id": "c",
+          "text": "Ägypten, Sudan und Libyen"
+        },
+        {
+          "id": "d",
+          "text": "Griechenland, Italien und Türkei"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.cultures",
+    "competenceId": "history-world.cultures.maya-homeland"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:47b10df3-b762-5ccd-aa20-913274308f75",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche kulturelle Leistung wird den Maya in der UNESCO-Darstellung ausdrücklich zugeschrieben?",
+    "explanation": "Die UNESCO hebt hervor, dass die Maya eine anspruchsvolle Schriftsprache entwickelten. Ihre Schrift ist ein wichtiger Bestandteil ihrer kulturellen Geschichte.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Eine wichtige kulturelle Leistung der Maya benennen.",
+    "hints": [
+      "Es geht um das Festhalten und Übermitteln von Sprache in Zeichen."
+    ],
+    "sources": [
+      {
+        "label": "The Mayan Universe: Pre-Hispanic City of Chichen Itza",
+        "url": "https://www.unesco.org/archives/multimedia/document-219",
+        "publisher": "UNESCO Archives",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine entwickelte Schriftsprache"
+        },
+        {
+          "id": "b",
+          "text": "Die Erfindung des Buchdrucks mit Metalllettern"
+        },
+        {
+          "id": "c",
+          "text": "Die Entwicklung der römischen Republik"
+        },
+        {
+          "id": "d",
+          "text": "Der Bau der Pyramiden von Gizeh"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.cultures",
+    "competenceId": "history-world.cultures.maya-writing"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:01c6b1dc-5f93-5d44-b912-3265e3b12603",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welchen Zeitraum verwendet das Deutsche Historische Museum als grobe Einordnung für das Mittelalter?",
+    "explanation": "Das Deutsche Historische Museum verwendet für seine Mittelalterdarstellung die grobe Zeitspanne von 500 bis 1500. Epochengrenzen sind Orientierungshilfen und können je nach Region und Forschungsfrage variieren.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Eine gebräuchliche grobe zeitliche Einordnung des Mittelalters kennen.",
+    "hints": [
+      "Die Epoche liegt zwischen Spätantike und Früher Neuzeit."
+    ],
+    "sources": [
+      {
+        "label": "Die Ständegesellschaft des Mittelalters",
+        "url": "https://www.dhm.de/bildung/ida/mittelalter/stand/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "500 bis 1500"
+        },
+        {
+          "id": "b",
+          "text": "0 bis 500"
+        },
+        {
+          "id": "c",
+          "text": "1500 bis 1800"
+        },
+        {
+          "id": "d",
+          "text": "1800 bis 2000"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.middle-ages-period"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:590c596e-8f0e-52d6-bbe1-3554f8a873d3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was versprach ein Gefolgsmann im mittelalterlichen Lehnswesen seinem Lehnsherrn im Gegenzug für Land?",
+    "explanation": "Im Lehnswesen erhielt ein Gefolgsmann Land oder Einkünfte und verpflichtete sich dafür zu Treue und Unterstützung, insbesondere im Kampf. Das Verhältnis beruhte auf gegenseitigen Pflichten.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Das Grundprinzip des Lehnswesens erklären.",
+    "hints": [
+      "Es ging um ein persönliches Treueverhältnis zwischen Herrscher und Gefolgsmann."
+    ],
+    "sources": [
+      {
+        "label": "Die Ständegesellschaft des Mittelalters",
+        "url": "https://www.dhm.de/bildung/ida/mittelalter/stand/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Treue und militärische Unterstützung"
+        },
+        {
+          "id": "b",
+          "text": "Regelmäßige Wahlen"
+        },
+        {
+          "id": "c",
+          "text": "Kostenlose Warenlieferungen aus Übersee"
+        },
+        {
+          "id": "d",
+          "text": "Die Leitung einer Zunft"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.feudalism"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:52d599e9-8392-5f9c-9f1a-dc2f0c3c6cce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wann wurden viele deutsche Städte gegründet?",
+    "explanation": "Das DHM erläutert, dass ein großer Teil der deutschen Städte im Hoch- und Spätmittelalter gegründet wurde. Häufig wurden Marktsiedlungen durch verliehene Stadtrechte zu Städten erhoben.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Die Entstehungszeit vieler deutscher Städte einordnen.",
+    "hints": [
+      "Die Zeit liegt innerhalb des Mittelalters, nicht in der Antike."
+    ],
+    "sources": [
+      {
+        "label": "Die Stadt im Mittelalter",
+        "url": "https://www.dhm.de/bildung/ida/mittelalter/stadt/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Im Hoch- und Spätmittelalter"
+        },
+        {
+          "id": "b",
+          "text": "In der Steinzeit"
+        },
+        {
+          "id": "c",
+          "text": "Erst nach dem Zweiten Weltkrieg"
+        },
+        {
+          "id": "d",
+          "text": "Ausschließlich in der Römerzeit"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.city-foundations"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:a75469cf-e17c-5d1a-b0e3-567f7452c576",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür waren Zünfte in mittelalterlichen Städten unter anderem zuständig?",
+    "explanation": "Zünfte legten Regeln für bestimmte Handwerksberufe fest. Sie sollten unter anderem die handwerkliche Qualität sichern und das wirtschaftliche Leben ihrer Mitglieder organisieren.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Die Funktion mittelalterlicher Zünfte beschreiben.",
+    "hints": [
+      "Eine Zunft vereinte Menschen mit demselben Handwerk."
+    ],
+    "sources": [
+      {
+        "label": "Die Stadt im Mittelalter",
+        "url": "https://www.dhm.de/bildung/ida/mittelalter/stadt/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Regeln für Handwerksberufe"
+        },
+        {
+          "id": "b",
+          "text": "Die Wahl des Kaisers"
+        },
+        {
+          "id": "c",
+          "text": "Die Verwaltung von Kolonien"
+        },
+        {
+          "id": "d",
+          "text": "Die Organisation von Ritterturnieren"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.guilds"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:bdf90538-fb2c-5d22-9127-bdf6ff950b76",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Stadt stand laut DHM an der Spitze des Zusammenschlusses norddeutscher Handelsstädte, aus dem die Hanse hervorging?",
+    "explanation": "Das DHM beschreibt Lübeck als führende Stadt des Zusammenschlusses norddeutscher Handelsstädte, der Ende des 13. Jahrhunderts entstand. Die Hanse prägte den Handel zwischen Ost- und Westeuropa.",
+    "difficulty": "hard",
+    "ageRange": {
+      "min": 15
+    },
+    "learningObjective": "Die Rolle Lübecks in der Hanse erklären.",
+    "hints": [
+      "Die Stadt liegt an der Ostsee und war ein bedeutender Handelsplatz."
+    ],
+    "sources": [
+      {
+        "label": "Die Stadt im Mittelalter",
+        "url": "https://www.dhm.de/bildung/ida/mittelalter/stadt/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Lübeck"
+        },
+        {
+          "id": "b",
+          "text": "Köln"
+        },
+        {
+          "id": "c",
+          "text": "Nürnberg"
+        },
+        {
+          "id": "d",
+          "text": "Augsburg"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.hanse"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:49fb668b-391f-54c2-bbc7-f70be3bafc49",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr begann die Französische Revolution?",
+    "explanation": "Das Deutsche Historische Museum ordnet den Beginn der Französischen Revolution in das Jahr 1789 ein. Die Revolution veränderte Frankreich und beeinflusste die politische Entwicklung Europas.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Den Beginn der Französischen Revolution datieren.",
+    "hints": [
+      "Das Ereignis liegt am Ende des 18. Jahrhunderts."
+    ],
+    "sources": [
+      {
+        "label": "IDA – Interaktives Lernportal zur deutschen Geschichte",
+        "url": "https://www.dhm.de/bildung/ida/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1789"
+        },
+        {
+          "id": "b",
+          "text": "1492"
+        },
+        {
+          "id": "c",
+          "text": "1618"
+        },
+        {
+          "id": "d",
+          "text": "1914"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-history",
+    "competenceId": "history-world.modern-history.french-revolution"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:1f6adb53-956f-5a30-a7b3-3680de15391e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche größere Folge hatten die Napoleonischen Kriege für die deutschen Gebiete?",
+    "explanation": "Die Napoleonischen Kriege veränderten die politische und geografische Ordnung der deutschen Gebiete grundlegend. Das DHM behandelt diese Neuordnung als wichtigen Teil der europäischen Geschichte.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Eine zentrale Folge der Napoleonischen Kriege für Mitteleuropa erkennen.",
+    "hints": [
+      "Es geht um Grenzen, Herrschaftsgebiete und politische Ordnung."
+    ],
+    "sources": [
+      {
+        "label": "IDA – Interaktives Lernportal zur deutschen Geschichte",
+        "url": "https://www.dhm.de/bildung/ida/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die politische und geografische Landkarte wurde neu geordnet"
+        },
+        {
+          "id": "b",
+          "text": "Alle deutschen Gebiete wurden zu einer Demokratie"
+        },
+        {
+          "id": "c",
+          "text": "Die römische Republik wurde wiederhergestellt"
+        },
+        {
+          "id": "d",
+          "text": "Die europäischen Staaten schafften ihre Grenzen dauerhaft ab"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-history",
+    "competenceId": "history-world.modern-history.napoleonic-europe"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:c8b550ac-2b05-519a-a54b-a9fe4273baae",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wo begann die Industrielle Revolution in den 1760er-Jahren?",
+    "explanation": "Die Industrielle Revolution setzte in den 1760er-Jahren zuerst in Großbritannien ein. Maschinen und dampfbetriebene Fabriken veränderten Produktion, Arbeit und Transport.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Den Ursprungsort der Industriellen Revolution benennen.",
+    "hints": [
+      "Das Land ist ein Inselstaat westlich des europäischen Festlands."
+    ],
+    "sources": [
+      {
+        "label": "Die Industrielle Revolution",
+        "url": "https://www.planet-wissen.de/gesellschaft/wirtschaft/industrialisierung_in_deutschland/industrialisierung-industrielle-revolution-100.html",
+        "publisher": "Planet Wissen / WDR",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Großbritannien"
+        },
+        {
+          "id": "b",
+          "text": "Deutschland"
+        },
+        {
+          "id": "c",
+          "text": "Russland"
+        },
+        {
+          "id": "d",
+          "text": "Spanien"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-history",
+    "competenceId": "history-world.modern-history.industrial-revolution"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:f777dfec-ca95-5ecf-bb75-9a3203082059",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Entwicklung war eine wesentliche Folge der frühen Industrialisierung in Großbritannien?",
+    "explanation": "In Großbritannien entstanden zahlreiche Fabriken, die mit Dampfmaschinen betrieben wurden. Der Einsatz von Maschinen veränderte die Produktion und beschleunigte den Transport durch dampfbetriebene Eisenbahnen.",
+    "difficulty": "hard",
+    "ageRange": {
+      "min": 15
+    },
+    "learningObjective": "Zusammenhänge zwischen Dampfmaschinen, Fabriken und Industrialisierung erklären.",
+    "hints": [
+      "Achte auf die neue Energiequelle, die Maschinen antrieb."
+    ],
+    "sources": [
+      {
+        "label": "Die Industrielle Revolution",
+        "url": "https://www.planet-wissen.de/gesellschaft/wirtschaft/industrialisierung_in_deutschland/industrialisierung-industrielle-revolution-100.html",
+        "publisher": "Planet Wissen / WDR",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ausbreitung dampfbetriebener Fabriken"
+        },
+        {
+          "id": "b",
+          "text": "Rückkehr zur fast ausschließlichen Handarbeit"
+        },
+        {
+          "id": "c",
+          "text": "Abschaffung des Eisenbahnverkehrs"
+        },
+        {
+          "id": "d",
+          "text": "Auflösung aller Städte"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-history",
+    "competenceId": "history-world.modern-history.industrialisation-effects"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:8a7de608-0807-5ad6-9b3c-108d0e57f4f1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr begann der Bau der Berliner Mauer?",
+    "explanation": "Der Bau der Berliner Mauer begann am 13. August 1961. Sie wurde zum sichtbaren Symbol der deutschen und europäischen Teilung im Kalten Krieg.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Den Beginn des Mauerbaus zeitlich einordnen.",
+    "hints": [
+      "Das Jahr liegt zwischen der Gründung der beiden deutschen Staaten und dem Mauerfall."
+    ],
+    "sources": [
+      {
+        "label": "Deutsche Teilung – Deutsche Einheit",
+        "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/",
+        "publisher": "Bundeszentrale für politische Bildung",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1961"
+        },
+        {
+          "id": "b",
+          "text": "1945"
+        },
+        {
+          "id": "c",
+          "text": "1949"
+        },
+        {
+          "id": "d",
+          "text": "1989"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.germany-europe",
+    "competenceId": "history-world.germany-europe.berlin-wall-construction"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:60eace52-fe80-59f4-a1cc-b8af7b009365",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "An welchem Datum wurde die Berliner Mauer geöffnet?",
+    "explanation": "Am Abend des 9. November 1989 wurde die Öffnung der Grenze bekanntgegeben. In der Nacht öffneten die Grenzübergänge in Berlin.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Das Datum des Mauerfalls kennen.",
+    "hints": [
+      "Das Ereignis fand vor der deutschen Wiedervereinigung statt."
+    ],
+    "sources": [
+      {
+        "label": "Der 9. November in der deutschen Geschichte",
+        "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/172172/der-9-november-in-der-deutschen-geschichte/",
+        "publisher": "Bundeszentrale für politische Bildung",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "9. November 1989"
+        },
+        {
+          "id": "b",
+          "text": "3. Oktober 1990"
+        },
+        {
+          "id": "c",
+          "text": "13. August 1961"
+        },
+        {
+          "id": "d",
+          "text": "8. Mai 1945"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.germany-europe",
+    "competenceId": "history-world.germany-europe.berlin-wall-fall"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:c2de7167-5148-5683-a1ec-8ca21d162671",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "An welchem Tag wurde die deutsche Wiedervereinigung vollzogen?",
+    "explanation": "Die staatliche Einheit Deutschlands wurde am 3. Oktober 1990 vollzogen. Der Mauerfall am 9. November 1989 war ein entscheidender Schritt auf dem Weg dorthin, aber nicht das Datum der Wiedervereinigung.",
+    "difficulty": "medium",
+    "ageRange": {
+      "min": 11,
+      "max": 14
+    },
+    "learningObjective": "Mauerfall und formelle Wiedervereinigung zeitlich unterscheiden.",
+    "hints": [
+      "Das Datum ist heute der deutsche Nationalfeiertag."
+    ],
+    "sources": [
+      {
+        "label": "Der Weg zur Einheit – Chronik",
+        "url": "https://www.bpb.de/shop/zeitschriften/izpb/der-weg-zur-einheit-352/514737/der-weg-zur-einheit-chronik/",
+        "publisher": "Bundeszentrale für politische Bildung",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "3. Oktober 1990"
+        },
+        {
+          "id": "b",
+          "text": "9. November 1989"
+        },
+        {
+          "id": "c",
+          "text": "7. Oktober 1949"
+        },
+        {
+          "id": "d",
+          "text": "13. August 1961"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.germany-europe",
+    "competenceId": "history-world.germany-europe.reunification"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:819023ca-d920-5d34-970d-3ca2324e0b10",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie heißt die Hauptstadt Deutschlands?",
+    "explanation": "Berlin ist die Hauptstadt Deutschlands. Die Europäische Union führt Berlin in ihrem Länderprofil ausdrücklich als Hauptstadt auf.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Die Hauptstadt Deutschlands benennen.",
+    "hints": [
+      "Die Stadt ist zugleich ein deutsches Bundesland."
+    ],
+    "sources": [
+      {
+        "label": "Germany – EU country",
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/germany_en",
+        "publisher": "Europäische Union",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Berlin"
+        },
+        {
+          "id": "b",
+          "text": "Bonn"
+        },
+        {
+          "id": "c",
+          "text": "Hamburg"
+        },
+        {
+          "id": "d",
+          "text": "München"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.geography",
+    "competenceId": "history-world.geography.germany-capital"
+  },
+  {
+    "schemaVersion": "1.2",
+    "id": "nexoria:knowledge:591c6e44-5144-5071-b6cd-3d7b98b13cfb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie heißt die Hauptstadt Spaniens?",
+    "explanation": "Madrid ist die Hauptstadt Spaniens. Barcelona und Sevilla sind ebenfalls bedeutende Städte, aber nicht die Hauptstadt.",
+    "difficulty": "easy",
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    },
+    "learningObjective": "Die Hauptstadt Spaniens benennen.",
+    "hints": [
+      "Die Stadt liegt im Landesinneren der Iberischen Halbinsel."
+    ],
+    "sources": [
+      {
+        "label": "Spain – EU country",
+        "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/spain_en",
+        "publisher": "Europäische Union",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Madrid"
+        },
+        {
+          "id": "b",
+          "text": "Barcelona"
+        },
+        {
+          "id": "c",
+          "text": "Lissabon"
+        },
+        {
+          "id": "d",
+          "text": "Sevilla"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.geography",
+    "competenceId": "history-world.geography.spain-capital"
+  }
+]
