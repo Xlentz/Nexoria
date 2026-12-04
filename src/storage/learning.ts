@@ -110,13 +110,24 @@ export async function getAllTaskResults(competenceId?: string): Promise<StoredTa
 }
 
 
+export function getLatestResultPerTask(results: StoredTaskResult[]): StoredTaskResult[] {
+  const latest = new Map<string, StoredTaskResult>();
+  for (const result of results) {
+    const current = latest.get(result.taskId);
+    if (!current || result.completedAt > current.completedAt ||
+      (result.completedAt === current.completedAt && result.id > current.id)) {
+      latest.set(result.taskId, result);
+    }
+  }
+  return [...latest.values()].sort((a, b) => b.completedAt.localeCompare(a.completedAt));
+}
+
+export async function getCurrentTaskResults(competenceId: string): Promise<StoredTaskResult[]> {
+  return getLatestResultPerTask(await getAllTaskResults(competenceId));
+}
+
 export async function getOpenIncorrectResults(competenceId: string): Promise<StoredTaskResult[]> {
-  const results = await getAllTaskResults(competenceId);
-  const originalFailures = results.filter((item) => item.outcome === 'incorrect' && !item.retryOfResultId);
-  return originalFailures.filter((original) => {
-    const linkedRetries = results.filter((item) => item.retryOfResultId === original.id);
-    return !linkedRetries.some((item) => item.outcome !== 'incorrect');
-  });
+  return (await getCurrentTaskResults(competenceId)).filter((item) => item.outcome === 'incorrect');
 }
 
 export async function saveCompetencePerformance(performance: StoredCompetencePerformance): Promise<void> {

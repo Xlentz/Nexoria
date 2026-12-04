@@ -476,3 +476,26 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 @media (max-width:520px) { .learning-history-panel { padding:17px; } .history-stats { gap:7px; } .history-stats > div { padding:9px; } }
 
 .repeat-wrong-action { margin-top: 12px; }
+
+/* V0.3.3 – separate, scrollable learning-history dialog */
+.learning-history-launch { margin-top: 22px; padding: 22px; }
+.learning-history-launch .panel-heading { margin-bottom: 16px; }
+.history-dialog-backdrop {
+  position: fixed; inset: 0; z-index: 1000; display: flex; align-items: center;
+  justify-content: center; padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+  background: rgba(2, 12, 25, .78); backdrop-filter: blur(8px);
+}
+.history-dialog {
+  width: min(720px, 100%); max-height: min(82dvh, 900px); overflow: auto;
+  padding: 22px; overscroll-behavior: contain;
+}
+.history-dialog-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; margin-bottom:18px; }
+.history-dialog-heading h2 { margin:4px 0; }
+.history-dialog-heading p { margin:0; color:var(--muted,#9aacc0); }
+.history-dialog .learning-history-list { margin-top:0; }
+.history-dialog .learning-history-list li:first-child { border-top:0; }
+.icon-button { width:42px; height:42px; flex:0 0 42px; border:1px solid var(--border,rgba(150,180,210,.2)); border-radius:12px; background:transparent; color:inherit; font-size:26px; }
+@media (max-width:520px) {
+  .learning-history-launch { padding:17px; }
+  .history-dialog { max-height:84dvh; padding:18px; }
+}
