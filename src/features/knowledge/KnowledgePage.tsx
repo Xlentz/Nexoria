@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 import type { UserProfile } from '../../types';
+import type { DifficultyLevel } from '../../storage/learning';
 import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, saveTaskResult } from '../../storage/learning';
 import { orderTasksByTopicPreference } from '../../engine/difficultyPreference';
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
