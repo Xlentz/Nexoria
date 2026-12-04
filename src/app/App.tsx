@@ -75,7 +75,7 @@ export default function App() {
 
   const startWrongAnswerReview = useCallback(() => {
     setActivePage('wissen');
-    window.history.pushState(null, '', `${window.location.pathname}?pilot=1&repeat=wrong#wissen`);
+    window.history.pushState(null, '', `${window.location.pathname}?repeat=wrong#wissen`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 

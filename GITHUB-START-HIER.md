@@ -2,7 +2,7 @@
 
 ## Ziel
 
-Die CI-Prüfung und beide Pilot-Wissenswelten (Natur & Umwelt sowie Zahlen & Mathematik) sind in diesem Nexoria-Projekt integriert. Du musst keinen separaten Workflow aus dem früheren Pilotpaket mehr hineinkopieren.
+Die CI-Prüfung und beide regulären Wissenswelten (Natur & Umwelt sowie Zahlen & Mathematik) sind in diesem Nexoria-Projekt integriert. Du musst keinen separaten Workflow aus dem früheren Pilotpaket mehr hineinkopieren.
 
 ## Schritte
 
@@ -28,6 +28,6 @@ Es gibt in diesem Paket keinen aktiven GitHub-Pages-Deployment-Workflow. Der CI-
 
 Die archivierte Datei `docs/archived-workflows/deploy-pages.yml.disabled` ist inaktiv. Eine bestehende GitHub-Pages-Veröffentlichung kann trotzdem weiter erreichbar sein; deren Status muss separat im Repository geprüft werden.
 
-Direktaufruf zum Testen der Mathematik-Pilotwelt nach dem Build: `?pilot=1&world=math#wissen`.
+Direktaufruf zum Testen der Wissenswelt Zahlen & Mathematik nach dem Build: `?world=math#wissen`.
 
 Ein grüner CI-Lauf ist nur ein technischer Nachweis. Die redaktionelle Freigabe der Inhalte und der iPhone-Regressionstest bleiben offen.

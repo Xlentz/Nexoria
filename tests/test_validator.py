@@ -14,6 +14,11 @@ class ContentTests(unittest.TestCase):
         cls.example = load_json(BASE/"examples/example-single-choice.json")
     def clone(self):
         return json.loads(json.dumps(self.example))
+    def test_knowledge_registry_is_active(self):
+        self.assertEqual(self.registry["status"], "active")
+        self.assertTrue(self.categories["knowledge.nature-environment"]["active"])
+        self.assertTrue(self.categories["knowledge.numbers-mathematics"]["active"])
+
     def test_valid_draft(self):
         self.assertEqual(validate_record(self.example,self.validator,self.categories),[])
     def test_unknown_category(self):
@@ -40,24 +45,24 @@ class ContentTests(unittest.TestCase):
         x=self.clone(); x["payload"]["options"][1]["id"]=x["payload"]["options"][0]["id"]
         self.assertTrue(validate_record(x,self.validator,self.categories))
 
-    def test_nature_environment_pilot_records(self):
-        pilot = load_json(BASE/"public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json")
-        self.assertEqual(len(pilot), 100)
-        ids = [record["id"] for record in pilot]
+    def test_nature_environment_category_records(self):
+        records = load_json(BASE/"public/content/knowledge/natur-umwelt/tasks.json")
+        self.assertEqual(len(records), 100)
+        ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual(len({record["topicId"] for record in pilot}), 7)
-        for record in pilot:
+        self.assertEqual(len({record["topicId"] for record in records}), 7)
+        for record in records:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
 
-    def test_numbers_mathematics_pilot_records(self):
-        pilot = load_json(BASE/"public/content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json")
-        self.assertEqual(len(pilot), 100)
-        ids = [record["id"] for record in pilot]
+    def test_numbers_mathematics_category_records(self):
+        records = load_json(BASE/"public/content/knowledge/zahlen-mathematik/tasks.json")
+        self.assertEqual(len(records), 100)
+        ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
-        self.assertEqual({record["categoryId"] for record in pilot}, {"knowledge.numbers-mathematics"})
-        self.assertEqual({record["status"] for record in pilot}, {"draft"})
-        self.assertEqual({record["contentType"] for record in pilot}, {"single-choice", "short-answer"})
-        for record in pilot:
+        self.assertEqual({record["categoryId"] for record in records}, {"knowledge.numbers-mathematics"})
+        self.assertEqual({record["status"] for record in records}, {"draft"})
+        self.assertEqual({record["contentType"] for record in records}, {"single-choice", "short-answer"})
+        for record in records:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
 
 if __name__ == "__main__":

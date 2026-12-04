@@ -1,5 +1,5 @@
 {
-  "file": "public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json",
+  "file": "public/content/knowledge/natur-umwelt/tasks.json",
   "taskCount": 100,
   "uniqueIds": 100,
   "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",

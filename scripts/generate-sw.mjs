@@ -19,8 +19,8 @@ const staticAssets = [
   './icons/icon-maskable-512.png',
   './images/nexoria-logo.svg',
   './content/registry/category-registry.json',
-  './content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json',
-  './content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json',
+  './content/knowledge/natur-umwelt/tasks.json',
+  './content/knowledge/zahlen-mathematik/tasks.json',
   ...refs,
 ];
 const uniqueAssets = [...new Set(staticAssets)];

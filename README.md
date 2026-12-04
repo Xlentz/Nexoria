@@ -5,20 +5,20 @@ Nexoria ist eine lokal im Browser laufende Lern- und Denkplattform. Diese Versio
 ## Produktbereiche
 
 - **Start** – Einstieg und Überblick
-- **Wissen** – Wissenswelten und Themen; aktuell ist Natur & Umwelt als Pilot integriert
+- **Wissen** – Wissenswelten und Themen; aktuell ist Natur & Umwelt als Wissenswelt integriert
 - **Denken** – vorbereitetes Modul für Logik- und Denkaufgaben
 - **Lernen** – vorbereiteter Lernbereich
 - **Profil** – lokales Profil, Darstellungs- und Schwierigkeitspräferenzen sowie Lernfortschritt/-verlauf
 
 Die App verwendet React 18, TypeScript (strict) und Vite. Profil- und Lerninformationen werden lokal im Browser gespeichert. In dieser Version gibt es keine Anmeldung, kein Backend und keine Cloud-Synchronisierung.
 
-## Pilot Natur & Umwelt
+## Wissenswelt Natur & Umwelt
 
-Der Pilot enthält 100 Aufgaben mit Single Choice, Kurzantwort, Zuordnung und Sortieren. Die adaptive Schwierigkeitssteuerung und die Aufgabenauswahl arbeiten themenbezogen. Aufgabenstatus und Lernereignisse sind lokal.
+Der Wissenswelt enthält 100 Aufgaben mit Single Choice, Kurzantwort, Zuordnung und Sortieren. Die adaptive Schwierigkeitssteuerung und die Aufgabenauswahl arbeiten themenbezogen. Aufgabenstatus und Lernereignisse sind lokal.
 
 **Redaktioneller Status:** Die 100 Aufgaben sind weiterhin `draft`. Der automatisierte Validator und das Quality Gate prüfen Struktur und definierte Regeln; sie ersetzen keine vollständige Einzelprüfung aller Fakten, Quellenbelege, Didaktik und Dubletten. Nicht freigegebene Aufgaben sind kein veröffentlichter Produktionsinhalt.
 
-Die Pilotdaten liegen im statischen Verzeichnis `public/` und sind bei einer GitHub-Pages-Veröffentlichung öffentlich abrufbar. `draft` ist kein Zugriffsschutz. Deshalb darf diese Alpha nur als ausdrücklich gekennzeichnete Testversion bereitgestellt werden.
+Die Wissensweltdaten liegen im statischen Verzeichnis `public/` und sind bei einer GitHub-Pages-Veröffentlichung öffentlich abrufbar. `draft` ist kein Zugriffsschutz. Deshalb darf diese Alpha nur als ausdrücklich gekennzeichnete Testversion bereitgestellt werden.
 
 ## Lokal starten
 
@@ -29,21 +29,21 @@ npm ci
 npm run dev
 ```
 
-Für die Pilotansicht:
+Für die Wissensweltansicht:
 
 ```text
-http://localhost:5173/?pilot=1#wissen
+http://localhost:5173/#wissen
 # Zahlen & Mathematik direkt testen:
-http://localhost:5173/?pilot=1&world=math#wissen
+http://localhost:5173/?world=math#wissen
 ```
 
 ## Qualitätsprüfungen und Build
 
 ```bash
 python -m pip install -r requirements-content.txt
-python scripts/validate_content.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json public/content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json
-python scripts/quality_gate.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json
-python scripts/quality_gate.py public/content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json
+python scripts/validate_content.py public/content/knowledge/natur-umwelt/tasks.json public/content/knowledge/zahlen-mathematik/tasks.json
+python scripts/quality_gate.py public/content/knowledge/natur-umwelt/tasks.json
+python scripts/quality_gate.py public/content/knowledge/zahlen-mathematik/tasks.json
 python -m unittest discover -s tests -p "test_*.py" -v
 npm ci
 npm test
@@ -84,13 +84,13 @@ Die Anwendung speichert Profil- und Lerninformationen lokal im jeweiligen Browse
 - Paket- und Lockfile-Version vereinheitlicht.
 - Python-Testimport für lokale Ausführung und CI stabilisiert.
 - GitHub-Actions-Workflow um Python-Setup, Quality Gate, vollständige Python-Tests sowie adaptive und Task-Selection-Tests ergänzt.
-- Dokumentation auf den tatsächlichen Alpha-/Pilotstatus aktualisiert.
+- Dokumentation auf den tatsächlichen Alpha-/Wissensweltstatus aktualisiert.
 - **Nicht enthalten:** redaktionelle Produktionsfreigabe der 100 Aufgaben, vollständiger iPhone-Regressionstest und formale Go-live-Freigabe.
 
 
 ## Integrierte Wissenswelten
 
-- Natur & Umwelt: 100 Aufgaben im Alpha-Pilot.
-- Zahlen & Mathematik: 100 Aufgaben im Alpha-Pilot (V0.6.4).
+- Natur & Umwelt: 100 Aufgaben im Alpha-Wissenswelt.
+- Zahlen & Mathematik: 100 Aufgaben im Alpha-Wissenswelt (V0.6.4).
 
 Beide Bestände bleiben im Status `draft`; die technische Integration ist keine redaktionelle Veröffentlichungsfreigabe.

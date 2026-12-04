@@ -1,5 +1,5 @@
 {
-  "file": "public/content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json",
+  "file": "public/content/knowledge/zahlen-mathematik/tasks.json",
   "taskCount": 100,
   "uniqueIds": 100,
   "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",
