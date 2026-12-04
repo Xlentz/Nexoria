@@ -52,6 +52,10 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
   const [resetPhrase, setResetPhrase] = useState('');
   const [resetError, setResetError] = useState('');
   const [resetting, setResetting] = useState(false);
+  const [ageDraft, setAgeDraft] = useState(profile.age === null ? '' : String(profile.age));
+  const [ageError, setAgeError] = useState('');
+
+  useEffect(() => { setAgeDraft(profile.age === null ? '' : String(profile.age)); }, [profile.age]);
 
   useEffect(() => {
     let active = true;
@@ -126,6 +130,41 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
           <div className="settings-symbol"><Icon name="user" size={20} /></div>
           <div><h2 id="personal-heading">Persönliche Angaben</h2><p>Name und Avatar</p></div>
         </div>
+        <label className="field-label" htmlFor="profile-age">Alter in Jahren</label>
+        <input
+          id="profile-age"
+          className="text-input"
+          type="number"
+          inputMode="numeric"
+          min={8}
+          max={99}
+          step={1}
+          value={ageDraft}
+          onChange={(event) => {
+            const raw = event.currentTarget.value;
+            setAgeDraft(raw);
+            setAgeError('');
+            if (raw === '') { onChange({ age: null }); return; }
+            const nextAge = Number(raw);
+            if (Number.isInteger(nextAge) && nextAge >= 8 && nextAge <= 99) onChange({ age: nextAge });
+          }}
+          onBlur={() => {
+            if (ageDraft === '') { onChange({ age: null }); setAgeError(''); return; }
+            const nextAge = Number(ageDraft);
+            if (!Number.isInteger(nextAge) || nextAge < 8 || nextAge > 99) {
+              setAgeDraft(profile.age === null ? '' : String(profile.age));
+              setAgeError('Bitte gib ein Alter zwischen 8 und 99 Jahren ein.');
+            } else {
+              onChange({ age: nextAge }); setAgeError('');
+            }
+          }}
+          placeholder="Alter eintragen (8–99)"
+          aria-describedby="profile-age-help"
+          aria-invalid={Boolean(ageError)}
+        />
+        {ageError && <p className="field-hint" role="alert">{ageError}</p>}
+        <p className="field-hint" id="profile-age-help">Das Alter wird nur lokal gespeichert. Es wird zur Auswahl altersgerechter Aufgaben verwendet. Ohne Angabe ist der Altersfilter ausgeschaltet.</p>
+        {profile.age !== null && <button className="text-action" type="button" onClick={() => onChange({ age: null })}>Alter entfernen</button>}
         <label className="field-label" htmlFor="profile-name">Anzeigename</label>
         <input
           id="profile-name"
@@ -212,7 +251,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
             </button>
           ))}
         </div>
-        <p className="field-hint difficulty-note">Automatisch anpassen ist die Standardeinstellung. Die tatsächliche adaptive Steuerung wird schrittweise ergänzt. Altersfreigaben bleiben immer verbindlich.</p>
+        <p className="field-hint difficulty-note">Die Auswahl wirkt sich direkt auf die Aufgabenreihenfolge aus. Leicht bevorzugt leichte Aufgaben, Ausgewogen leichte und mittlere, Anspruchsvoll mittlere und schwierige. Automatisch passt die Auswahl anhand deiner letzten acht regulären Antworten je Thema an. Die Altersfreigabe wird unabhängig davon angewendet.</p>
       </section>
 
       <section className="settings-panel panel" aria-labelledby="learning-status-heading">

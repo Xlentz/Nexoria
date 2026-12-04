@@ -14,7 +14,7 @@ function isDifficultyPreference(value: unknown): value is DifficultyPreference {
   return value === 'adaptive' || value === 'easy' || value === 'balanced' || value === 'challenging';
 }
 
-/** Reads v1 profiles and migrates them in memory to schema v2 without dropping existing settings. */
+/** Reads older local profiles and migrates them in memory to schema v3 without dropping existing settings. */
 export function loadProfile(): UserProfile {
   try {
     const raw = window.localStorage.getItem(PROFILE_KEY);
@@ -24,7 +24,8 @@ export function loadProfile(): UserProfile {
     const value = parsed as Record<string, unknown>;
 
     return {
-      schemaVersion: 2,
+      schemaVersion: 3,
+      age: typeof value.age === 'number' && Number.isInteger(value.age) && value.age >= 8 && value.age <= 99 ? value.age : null,
       name: typeof value.name === 'string' ? value.name.slice(0, 24) : '',
       avatar: typeof value.avatar === 'string' && (AVATAR_OPTIONS as readonly string[]).includes(value.avatar) ? value.avatar : DEFAULT_PROFILE.avatar,
       theme: isTheme(value.theme) ? value.theme : DEFAULT_PROFILE.theme,
@@ -38,7 +39,7 @@ export function loadProfile(): UserProfile {
 
 export function saveProfile(profile: UserProfile): boolean {
   try {
-    window.localStorage.setItem(PROFILE_KEY, JSON.stringify({ ...profile, schemaVersion: 2 }));
+    window.localStorage.setItem(PROFILE_KEY, JSON.stringify({ ...profile, schemaVersion: 3 }));
     return true;
   } catch {
     return false;

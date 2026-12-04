@@ -94,3 +94,8 @@ Die Anwendung speichert Profil- und Lerninformationen lokal im jeweiligen Browse
 - Zahlen & Mathematik: 100 Aufgaben im Alpha-Wissenswelt (V0.6.4).
 
 Beide Bestände bleiben im Status `draft`; die technische Integration ist keine redaktionelle Veröffentlichungsfreigabe.
+
+
+## V0.7.1 – Alters- und Schwierigkeitssteuerung
+
+Im Profil kann ein Alter von 8 bis 99 Jahren hinterlegt werden. Die Angabe bleibt lokal auf dem Gerät. Ist ein Alter gesetzt, werden Aufgaben außerhalb ihrer `ageRange` nicht angeboten. Ohne Altersangabe ist der Altersfilter deaktiviert. Die Schwierigkeitspräferenz wirkt direkt auf den Aufgabenpool; die automatische Anpassung erfolgt themenbezogen anhand der letzten acht regulären Antworten.

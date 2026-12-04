@@ -30,3 +30,16 @@ test('challenging preference prioritizes medium and hard',()=>{const a=orderTask
 
 test('topic isolation: results from another topic cannot promote this topic',()=>{const other=make(Array(8).fill('correct_independent'),'nature.climate-weather');const d=decideAdaptiveDifficulty('easy',other,TOPIC);assert.equal(d.reason,'insufficient-data');assert.equal(d.difficulty,'easy');});
 test('mixed task selection uses each task topic level',()=>{const tasks=[{topicId:'nature.animals',difficulty:'hard'},{topicId:'nature.animals',difficulty:'easy'},{topicId:'nature.climate-weather',difficulty:'hard'},{topicId:'nature.climate-weather',difficulty:'easy'}];const ordered=orderTasksByTopicPreference(tasks,'adaptive',{'nature.animals':'hard','nature.climate-weather':'easy'});assert.deepEqual(new Set(ordered.slice(0,2).map(x=>x.difficulty)),new Set(['hard','easy']));});
+
+test('topic-level easy preference serves only easy tasks when available',()=>{
+ const tasks=[{topicId:TOPIC,difficulty:'easy'},{topicId:TOPIC,difficulty:'medium'},{topicId:TOPIC,difficulty:'hard'}];
+ assert.deepEqual(new Set(orderTasksByTopicPreference(tasks,'easy',{}).map(x=>x.difficulty)),new Set(['easy']));
+});
+test('topic-level balanced preference serves easy and medium only',()=>{
+ const tasks=[{topicId:TOPIC,difficulty:'easy'},{topicId:TOPIC,difficulty:'medium'},{topicId:TOPIC,difficulty:'hard'}];
+ assert.deepEqual(new Set(orderTasksByTopicPreference(tasks,'balanced',{}).map(x=>x.difficulty)),new Set(['easy','medium']));
+});
+test('topic-level challenging preference serves medium and hard only',()=>{
+ const tasks=[{topicId:TOPIC,difficulty:'easy'},{topicId:TOPIC,difficulty:'medium'},{topicId:TOPIC,difficulty:'hard'}];
+ assert.deepEqual(new Set(orderTasksByTopicPreference(tasks,'challenging',{}).map(x=>x.difficulty)),new Set(['medium','hard']));
+});

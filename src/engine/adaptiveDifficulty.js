@@ -58,10 +58,20 @@ export function orderTasksForPreference(tasks,preference,adaptive,recentSelectio
   return orderTasksByDifficulty(valid,preferredDifficulty('adaptive',adaptive));
 }
 export function orderTasksByTopicPreference(tasks, preference, topicLevels, recentSelectionCount=0) {
-  let valid = tasks.filter(x => DIFFICULTY_LEVELS.includes(x.difficulty) && typeof x.topicId === 'string');
-  if (preference === 'easy') { const lower=valid.filter(x=>x.difficulty!=='hard'); if(lower.length) valid=lower; }
+  const valid = tasks.filter(x => DIFFICULTY_LEVELS.includes(x.difficulty) && typeof x.topicId === 'string');
+  let eligible = valid;
+  if (preference === 'easy') {
+    const preferred = valid.filter(x => x.difficulty === 'easy');
+    eligible = preferred.length ? preferred : valid.filter(x => x.difficulty === 'medium');
+  } else if (preference === 'balanced') {
+    const preferred = valid.filter(x => x.difficulty === 'easy' || x.difficulty === 'medium');
+    eligible = preferred.length ? preferred : valid.filter(x => x.difficulty === 'hard');
+  } else if (preference === 'challenging') {
+    const preferred = valid.filter(x => x.difficulty === 'medium' || x.difficulty === 'hard');
+    eligible = preferred.length ? preferred : valid.filter(x => x.difficulty === 'easy');
+  }
   const targetFor = task => preferredDifficulty(preference, topicLevels[task.topicId] || 'easy');
-  return [...valid].sort((a,b) => {
+  return [...eligible].sort((a,b) => {
     const ar=DIFFICULTY_LEVELS.indexOf(targetFor(a)); const br=DIFFICULTY_LEVELS.indexOf(targetFor(b));
     const ad=Math.abs(DIFFICULTY_LEVELS.indexOf(a.difficulty)-ar); const bd=Math.abs(DIFFICULTY_LEVELS.indexOf(b.difficulty)-br);
     return ad-bd || (Math.random()-.5);

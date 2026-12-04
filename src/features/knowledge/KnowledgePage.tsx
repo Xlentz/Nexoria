@@ -4,6 +4,7 @@ import type { UserProfile } from '../../types';
 import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, saveTaskResult, getTopicPerformance, saveTopicPerformance, type DifficultyLevel } from '../../storage/learning';
 import { decideAdaptiveDifficulty, orderTasksByTopicPreference, PERFORMANCE_MODEL_VERSION } from '../../engine/adaptiveDifficulty';
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
+import { filterTasksByAge } from '../../engine/ageFilter';
 
 type KnowledgeWorld = { key: 'nature' | 'math'; categoryId: string; label: string; path: string; icon: string; description: string };
 const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [
@@ -154,7 +155,14 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
       }
       return validForWorld;
     })).then(async (worldData) => {
-        const valid = worldData.flat();
+        const allValid = worldData.flat();
+        const valid = filterTasksByAge(allValid, profile.age);
+        if (valid.length === 0) {
+          if (!cancelled) setLoadError(profile.age === null
+            ? 'Für diese Auswahl sind aktuell keine Aufgaben verfügbar.'
+            : `Für das Alter ${profile.age} sind in dieser Wissenswelt aktuell keine passenden Aufgaben vorhanden.`);
+          return;
+        }
         const topics = [...new Set(valid.map((item) => item.topicId))];
         const levels: Record<string, DifficultyLevel> = {};
         try {
@@ -188,7 +196,13 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
             }
           } else if (!cancelled) {
             setRetryMode(false); setRetryOrigins({});
-            setTasks(orderTasksByTopicPreference(prioritizeLearningTasks(valid, allResults, getLatestResultPerTask), profile.difficultyPreference, levels, 0));
+            const preferredPool = orderTasksByTopicPreference(valid, profile.difficultyPreference, levels, 0);
+            const prioritized = prioritizeLearningTasks(preferredPool, allResults, getLatestResultPerTask);
+            const selectedTasks = orderTasksByTopicPreference(prioritized, profile.difficultyPreference, levels, 0);
+            setTasks(selectedTasks);
+            if (selectedTasks.length === 0) {
+              setLoadError('Für dein Alter und die gewählte Schwierigkeitsstufe sind aktuell keine passenden Aufgaben verfügbar. Ändere die Einstellungen im Profil.');
+            }
           }
         }
       })
@@ -298,7 +312,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     setTasks([...tasks.slice(0,nextIndex),...reordered]);
     setTaskIndex(nextIndex);
     if (reordered.length === 0) {
-      setSelectionNotice('Für deine aktuelle Schwierigkeitseinstellung sind keine weiteren passenden Aufgaben verfügbar.');
+      setSelectionNotice('Für deine Alters- und Schwierigkeitsauswahl sind keine weiteren passenden Aufgaben verfügbar. Ändere die Einstellungen im Profil, um weitere Aufgaben freizuschalten.');
       setFinished(true);
     } else {
       setSelectionNotice('');
@@ -334,6 +348,7 @@ function exitLearningMode() {
               <span className="difficulty-pill">{difficultyLabel(task.difficulty)}</span>
             </div>
             <div className="progress-track" aria-label={`${taskIndex + 1} von ${tasks.length} Aufgaben`}><span style={{ width: `${((taskIndex + 1) / tasks.length) * 100}%` }} /></div>
+            <p className="selection-context" role="status">{profile.age === null ? 'Altersfilter nicht eingerichtet' : `Altersfilter: ${profile.age} Jahre`} <span>·</span> {profile.difficultyPreference === 'adaptive' ? `Automatisch · ${difficultyLabel(task.difficulty)}${adaptiveLevels[task.topicId] ? ` (Themenlevel ${difficultyLabel(adaptiveLevels[task.topicId])})` : ''}` : profile.difficultyPreference === 'easy' ? 'Schwierigkeit: Leicht bevorzugt' : profile.difficultyPreference === 'balanced' ? 'Schwierigkeit: Ausgewogen' : 'Schwierigkeit: Anspruchsvoll'}</p>
             <div className="task-meta">{task.ageRange.max == null ? `ab ${task.ageRange.min} Jahren` : `${task.ageRange.min}–${task.ageRange.max} Jahre`} <span>·</span> {task.learningObjective}</div>
             <h3 className="task-prompt">{task.prompt}</h3>
 

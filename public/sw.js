@@ -1,5 +1,5 @@
 /* This file is replaced during `npm run build` with a build-specific precache list. */
-const CACHE_NAME = 'nexoria-shell-v0.1.0';
+const CACHE_NAME = 'nexoria-shell-v0.7.1';
 const PRECACHE_URLS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (event) => {

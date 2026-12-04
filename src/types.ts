@@ -6,7 +6,8 @@ export type DifficultyPreference = 'adaptive' | 'easy' | 'balanced' | 'challengi
 export const AVATAR_OPTIONS = ['🧭', '🚀', '🦊', '🐬', '🦉', '🐼', '🦁', '🐢', '🦋', '🐙', '🌟', '🎨'] as const;
 
 export interface UserProfile {
-  schemaVersion: 2;
+  schemaVersion: 3;
+  age: number | null;
   difficultyPreference: DifficultyPreference;
   name: string;
   avatar: string;
@@ -15,7 +16,8 @@ export interface UserProfile {
 }
 
 export const DEFAULT_PROFILE: UserProfile = {
-  schemaVersion: 2,
+  schemaVersion: 3,
+  age: null,
   difficultyPreference: 'adaptive',
   name: '',
   avatar: '🧭',
