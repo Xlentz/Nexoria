@@ -1,6 +1,7 @@
 import { AVATAR_OPTIONS, type UserProfile, type ThemePreference, type TextScale, type DifficultyPreference } from '../../types';
 import { Icon } from '../../components/Icon';
 import { useEffect, useMemo, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
 
 interface ProfilePageProps {
@@ -253,7 +254,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
         <button className="danger-outline-action" onClick={() => { setResetPhrase(''); setResetError(''); setResetOpen(true); }}>Alles zurücksetzen</button>
       </section>
 
-      {historyOpen && (
+      {historyOpen && createPortal(
         <div className="profile-modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setHistoryOpen(false); }}>
           <section className="profile-modal panel" role="dialog" aria-modal="true" aria-labelledby="profile-history-title">
             <div className="profile-modal-heading">
@@ -274,10 +275,11 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
               {allResults.length === 0 && <li>Noch keine gespeicherten Lernereignisse.</li>}
             </ol>
           </section>
-        </div>
+        </div>,
+        document.body
       )}
 
-      {resetOpen && (
+      {resetOpen && createPortal(
         <div className="profile-modal-backdrop reset-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget && !resetting) setResetOpen(false); }}>
           <section className="profile-modal reset-modal panel" role="alertdialog" aria-modal="true" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-description">
             <div className="profile-modal-heading">
@@ -300,7 +302,8 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
               <button className="danger-solid-action" onClick={() => void confirmReset()} disabled={resetPhrase !== 'ZURÜCKSETZEN' || resetting}>{resetting ? 'Wird zurückgesetzt …' : 'Unwiderruflich löschen'}</button>
             </div>
           </section>
-        </div>
+        </div>,
+        document.body
       )}
 
       <section className="local-data-note" aria-live="polite">

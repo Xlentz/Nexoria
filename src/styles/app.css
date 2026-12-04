@@ -539,3 +539,27 @@ button:disabled { cursor: not-allowed; opacity: .5; }
   .profile-area-result { text-align:left; }
   .reset-actions > button { flex:1 1 100%; }
 }
+
+/* V0.3.5.1 – iOS-safe modal presentation via document.body portal */
+.profile-modal-backdrop {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483000 !important;
+  display: flex;
+  align-items: flex-start !important;
+  justify-content: center;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: max(20px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom)) !important;
+}
+.profile-modal {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  margin: auto 0;
+  max-height: calc(100dvh - max(40px, env(safe-area-inset-top) + env(safe-area-inset-bottom) + 32px)) !important;
+  overflow-y: auto !important;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
