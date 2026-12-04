@@ -1,0 +1,679 @@
+{
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:2a13ebad-6489-50f4-a335-e33f539aca30",
+      "claim": "Timbuktu war ein wichtiges geistiges und wirtschaftliches Zentrum. Dort wurden unter anderem Manuskripte gehandelt; die Stadt lag an einer bedeutenden Route des Transsaharahandels.",
+      "sourceId": "source:history-world:unesco_timbuktu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:88191d81-fab7-51ea-99dc-7a5e7b3d8c33",
+      "claim": "Timbuktu war ein Umschlagplatz, an dem unter anderem Salz aus Teghaza und Gold gehandelt wurden. Auch Vieh und Getreide gelangten aus südlicheren Regionen dorthin.",
+      "sourceId": "source:history-world:unesco_timbuktu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:0425e4d4-6ce8-53c5-abb3-a04b8a2b231f",
+      "claim": "Angkor war über mehrere Jahrhunderte das Zentrum des Khmer-Königreichs im heutigen Kambodscha. Die Anlage umfasst Tempel, Wasserbauwerke und frühere Hauptstädte.",
+      "sourceId": "source:history-world:unesco_angkor",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:682f0f86-4b9d-57d6-8fad-c8aa0dcc6779",
+      "claim": "Angkor liegt in der kambodschanischen Provinz Siem Reap. Die Anlage gehört zu den bedeutendsten archäologischen Stätten Südostasiens.",
+      "sourceId": "source:history-world:unesco_angkor",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:321bb0ac-ebaf-592b-91aa-b2d6a99ef57d",
+      "claim": "Zum archäologischen Gebiet Angkor gehören Becken, Dämme, Reservoirs und Kanäle. Diese Anlagen waren Teil eines umfangreichen Wasser- und Siedlungssystems.",
+      "sourceId": "source:history-world:unesco_angkor",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:d4eedaac-bce0-5034-9389-2cd036c6ddd6",
+      "claim": "Great Zimbabwe ist ein bedeutendes Zeugnis der Shona-Kultur. Die Anlage wurde zwischen dem 11. und 15. Jahrhundert errichtet und war ein wichtiges Handelszentrum.",
+      "sourceId": "source:history-world:unesco_gz",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:1ae668ec-8ca9-5b67-bb97-c750b7a0a7d9",
+      "claim": "UNESCO beschreibt Great Zimbabwe als bedeutendes Handelszentrum. Die monumentalen Steinbauten zeugen von einer komplexen Gesellschaft im südlichen Afrika.",
+      "sourceId": "source:history-world:unesco_gz",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:749aaa0c-f4b4-5927-b15f-209079ef5934",
+      "claim": "Machu Picchu ist ein bedeutendes bauliches und landschaftliches Zeugnis der Inka-Zivilisation. Die Anlage liegt in den peruanischen Anden.",
+      "sourceId": "source:history-world:unesco_machu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:81aff09f-9040-5d9f-aee6-7edd465420d0",
+      "claim": "Der historische Ort liegt in Peru, in den östlichen Andenhängen. UNESCO hebt sowohl seine kulturellen als auch seine natürlichen Werte hervor.",
+      "sourceId": "source:history-world:unesco_machu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:32c6a581-8beb-5070-a09a-b7993c0597c8",
+      "claim": "Machu Picchu liegt auf etwa 2.430 Metern Höhe in den peruanischen Anden, in einer tropischen Bergwaldlandschaft.",
+      "sourceId": "source:history-world:unesco_machu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:38ca6139-0661-5755-a608-f849a486f906",
+      "claim": "Klöster waren in vielen Regionen Europas wichtige Zentren des Schreibens, Lernens und der Bewahrung von Texten. Mönche fertigten Handschriften durch Abschreiben an.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:fe0a5117-7edb-5b39-98b7-5f4f3d907fd6",
+      "claim": "Die Seidenstraße war kein einzelner Weg, sondern ein Netz von Land- und Handelsverbindungen. Über diese Routen wurden Waren und Ideen zwischen Regionen Eurasiens ausgetauscht.",
+      "sourceId": "source:history-world:met_china",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:e784978b-89fd-5df9-8005-00ce7d05acfc",
+      "claim": "Timbuktu entwickelte sich besonders im 15. und 16. Jahrhundert zu einem Zentrum des Handels, der islamischen Gelehrsamkeit und des Manuskriptwesens.",
+      "sourceId": "source:history-world:unesco_timbuktu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:63e7d57e-a387-565f-9a11-735709cbc570",
+      "claim": "Die großen Moscheen von Timbuktu sind herausragende Beispiele der Lehmbauarchitektur. Ihre traditionelle Instandhaltung ist bis heute Teil des kulturellen Erbes.",
+      "sourceId": "source:history-world:unesco_timbuktu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:e73f308c-8a55-50ac-b5dd-317a74bd079b",
+      "claim": "Konstantinopel war die Hauptstadt des Byzantinischen Reiches und ein bedeutender Knotenpunkt zwischen Europa und Asien.",
+      "sourceId": "source:history-world:met_chrono",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:a85912d9-856d-554f-8431-31c0dd1bb958",
+      "claim": "Die historische Stadt Konstantinopel trägt heute den Namen Istanbul und liegt in der Türkei am Bosporus.",
+      "sourceId": "source:history-world:met_chrono",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:b91b924c-d34c-5f59-aba3-c023bc2e5638",
+      "claim": "Der Islam entstand im 7. Jahrhundert auf der Arabischen Halbinsel und verbreitete sich in den folgenden Jahrhunderten über große Teile Westasiens und Nordafrikas.",
+      "sourceId": "source:history-world:unesco_timbuktu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:8dbcd42a-ea6b-5405-8fea-80393aef10cf",
+      "claim": "Latein blieb im mittelalterlichen Westeuropa eine zentrale Sprache der Kirche, Bildung und gelehrten Kommunikation, auch wenn die Alltagssprachen regional verschieden waren.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:1b8d19ce-8fd0-5e54-ab16-cab7999ac655",
+      "claim": "Die Song-Dynastie regierte China von 960 bis 1279. Ihre Zeit war von wirtschaftlicher Entwicklung, Urbanisierung und bedeutenden technischen Neuerungen geprägt.",
+      "sourceId": "source:history-world:met_china",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:d97e2d94-e3ae-56de-9b1c-98eb7b1dd64c",
+      "claim": "Unter Dschingis Khan und seinen Nachfolgern entstand im 13. Jahrhundert ein riesiges Reich, das weite Teile Asiens und Gebiete Osteuropas umfasste.",
+      "sourceId": "source:history-world:met_china",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:fd66ec31-588d-5903-ab3d-864f9ede2c40",
+      "claim": "Mansa Musa, Herrscher des Mali-Reiches, unternahm 1324 eine berühmte Pilgerreise nach Mekka. Die Reise machte den Reichtum des Reiches in vielen Regionen bekannt.",
+      "sourceId": "source:history-world:unesco_timbuktu",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:d0433650-647e-5158-9010-7965b7eb701a",
+      "claim": "Die Gotik entwickelte charakteristische Spitzbögen, Rippengewölbe und Strebewerk. Diese Konstruktionen ermöglichten hohe Kirchenräume und große Fensterflächen.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:5e63a833-d715-55f3-831c-54a1c56d268d",
+      "claim": "Der Buchdruck mit beweglichen Lettern wurde im 15. Jahrhundert in Europa durch Johannes Gutenberg entscheidend geprägt. Er erleichterte die Vervielfältigung von Texten.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:3073afde-f14c-575b-a863-109960523b1c",
+      "claim": "Gedruckte Bücher ließen sich in größerer Zahl und gleichmäßiger herstellen als handgeschriebene Abschriften. Dadurch konnten Texte breitere Leserkreise erreichen.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:a14b749a-b641-5703-8aeb-c30e82d8eab3",
+      "claim": "Great Zimbabwe ist eine große archäologische Anlage im heutigen Simbabwe. Ihre Steinbauten und Handelsbeziehungen belegen die Bedeutung afrikanischer Gesellschaften im Mittelalter.",
+      "sourceId": "source:history-world:unesco_gz",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:8eaee366-f35c-5b63-9ec7-626a3d27748e",
+      "claim": "Great Zimbabwe war eine große Stadt und ein Handelszentrum. Die Anlage widerlegt vereinfachende Vorstellungen, komplexe mittelalterliche Stadtgesellschaften habe es nur in Europa und Asien gegeben.",
+      "sourceId": "source:history-world:unesco_gz",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:67562a6a-b82c-5349-9f80-c1c3c6c087e5",
+      "claim": "Martin Luther veröffentlichte 1517 seine 95 Thesen in Wittenberg. Die Reformation führte zu tiefgreifenden religiösen und politischen Veränderungen in Europa.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:74c534f1-8010-5fcb-92b8-1e3c066731cd",
+      "claim": "Der Buchdruck ermöglichte eine schnellere und breitere Verbreitung von Flugschriften und Bibeltexten. Dadurch konnten reformatorische Ideen viele Menschen erreichen.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:17cef600-2553-50b4-a256-a60db1fa3054",
+      "claim": "Die Renaissance griff Ideen und Formen der griechisch-römischen Antike auf. Humanistische Bildung und ein neues Interesse am Menschen prägten Kunst und Gelehrsamkeit.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:6f9c49ec-e02b-5b6a-855a-c05a0772f554",
+      "claim": "Johannes Gutenberg wirkte in Mainz. Seine Drucktechnik mit beweglichen Lettern beeinflusste die Verbreitung von Büchern in Europa nachhaltig.",
+      "sourceId": "source:history-world:met_central_europe",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:c5fa5885-7664-5eee-bce7-d6c0e6ad6471",
+      "claim": "Die Französische Revolution stellte die absolutistische Ordnung infrage und verbreitete Ideen von Bürgerrechten, Volkssouveränität und Verfassungsstaatlichkeit. Ihre Folgen führten zugleich zu Kriegen und politischen Umbrüchen.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:ec9e8790-8c85-5bcc-86c2-a58e94f48d8e",
+      "claim": "Der Sturm auf die Bastille am 14. Juli 1789 wurde zu einem Symbol der Französischen Revolution. Das Jahr 1789 markiert den Beginn des revolutionären Umbruchs.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:e4721262-8726-51de-8832-4156b6e94e81",
+      "claim": "Die Revolution richtete sich gegen die absolutistische Monarchie und die ständische Gesellschaftsordnung. Sie forderte politische Gleichheit und neue Formen der Legitimation von Herrschaft.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:1be39530-506d-503d-a5c4-ac719ae139aa",
+      "claim": "Im Zuge der napoleonischen Neuordnung Mitteleuropas legte Kaiser Franz II. 1806 die Krone des Heiligen Römischen Reiches nieder. Das Reich endete damit nach Jahrhunderten.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:ad114e66-268f-5f97-8fcf-fac747b9297a",
+      "claim": "Der Wiener Kongress von 1814/15 ordnete Europa nach den Napoleonischen Kriegen neu. Er stellte zahlreiche Monarchien wieder her und schuf eine langfristige Friedensordnung zwischen den Großmächten.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:07f97743-25dd-55d9-ab02-e16f73e5483d",
+      "claim": "Liberale und nationale Bewegungen forderten im 19. Jahrhundert politische Rechte, Verfassungen und einen deutschen Nationalstaat. Ihre Forderungen spielten 1848/49 eine wichtige Rolle.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:7f9e522f-87a4-586b-9f04-e6fd4b4e20f4",
+      "claim": "Die erste deutsche Nationalversammlung tagte 1848 in der Frankfurter Paulskirche. Sie erarbeitete eine Verfassung für einen deutschen Nationalstaat.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:a97c479d-d9d4-5f77-ab92-a27d8fba4fbc",
+      "claim": "Die verbesserte Dampfmaschine stellte eine vielseitig nutzbare Kraftquelle bereit. Sie trieb unter anderem Pumpen und später Maschinen in Fabriken sowie Lokomotiven an.",
+      "sourceId": "source:history-world:dhm_gruender",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:941a2b44-29b6-51a4-9b7c-8176e94aa37c",
+      "claim": "Die industrielle Revolution setzte zuerst in Großbritannien ein. Dort trafen unter anderem Kapital, Rohstoffe, technische Innovationen und geeignete wirtschaftliche Bedingungen zusammen.",
+      "sourceId": "source:history-world:dhm_gruender",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:375f2fad-6682-5532-b992-b3b552ff53b6",
+      "claim": "Die Industrialisierung führte zu starkem Städtewachstum. Viele Menschen zogen vom Land in Industriezentren, wo sie Arbeit in Fabriken suchten.",
+      "sourceId": "source:history-world:dhm_gruender",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:9ff78088-77ab-580f-b6b7-98511dc1af86",
+      "claim": "Die Eisenbahn verband Regionen, verkürzte Transportzeiten und erleichterte den Transport schwerer Güter. Sie förderte dadurch Industrie, Handel und Mobilität.",
+      "sourceId": "source:history-world:dhm_gruender",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:6a6acddc-6f4b-5c88-b8f5-4b9e2b8d3f64",
+      "claim": "Die Unabhängigkeitserklärung wurde 1776 vom Kontinentalkongress angenommen. Sie verkündete die Trennung der Kolonien von Großbritannien.",
+      "sourceId": "source:history-world:archives_decl",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:b6bfa5e0-8f18-5d4e-b572-fdeec5c8765f",
+      "claim": "Der Kontinentalkongress verabschiedete die Unabhängigkeitserklärung in Philadelphia. Die Stadt war damals ein politisches Zentrum der Kolonien.",
+      "sourceId": "source:history-world:archives_decl",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:e9afb716-718f-57bf-94e2-0bef98f1eb2d",
+      "claim": "Die US-Verfassung wurde am 17. September 1787 unterzeichnet. Sie schuf den Rahmen für die Bundesregierung der Vereinigten Staaten.",
+      "sourceId": "source:history-world:archives_const",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:943fd3f4-e3f5-5a59-906a-8203aa803319",
+      "claim": "Die ersten zehn Zusatzartikel zur US-Verfassung wurden 1791 ratifiziert und sind als Bill of Rights bekannt. Sie schützen unter anderem Meinungs-, Religions- und Pressefreiheit.",
+      "sourceId": "source:history-world:archives_bor",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:99b5afc8-4bab-50bb-b6de-0e455dcac088",
+      "claim": "Jean-Jacques Dessalines erklärte 1804 die Unabhängigkeit Haitis und wurde dessen erster Herrscher. Die Revolution führte zur Abschaffung der Sklaverei und zur Gründung eines unabhängigen Staates.",
+      "sourceId": "source:history-world:loc_haiti",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:9c5ac1ee-94fb-5894-9a2f-b4e7ca0d0596",
+      "claim": "Die Haitianische Revolution war ein erfolgreicher antikolonialer und antisklavereilicher Umbruch. 1804 entstand Haiti als unabhängiger Staat.",
+      "sourceId": "source:history-world:loc_haiti",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:54425171-f58e-54a5-a3e7-4bf761fd9367",
+      "claim": "Portugal förderte im 15. Jahrhundert die Erkundung der afrikanischen Atlantikküste. Diese Expansion war Teil der europäischen Suche nach neuen Handelswegen und führte später auch zur Ausweitung kolonialer Gewalt und des Sklavenhandels.",
+      "sourceId": "source:history-world:met_chrono",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:7d527d80-3a6d-5256-bbef-f7dd23618858",
+      "claim": "Die europäische Expansion führte in vielen Regionen Amerikas zu Eroberung, Landverlust, Zwangsarbeit und eingeschleppten Krankheiten. Die Folgen unterschieden sich regional, waren aber vielfach katastrophal für indigene Gesellschaften.",
+      "sourceId": "source:history-world:met_mexico",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:3917012a-9cde-59bb-8413-7c0931f8bf8f",
+      "claim": "Der transatlantische Sklavenhandel verschleppte Millionen Menschen aus Afrika über den Atlantik, vor allem in die Amerikas. Er war eng mit europäischen Kolonialwirtschaften verbunden.",
+      "sourceId": "source:history-world:slavevoyages",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:43e3f807-a617-5c65-8a61-00c12b5e95e6",
+      "claim": "Abolitionistische Bewegungen kämpften gegen Sklaverei und Sklavenhandel. Ihre Erfolge führten in verschiedenen Staaten zu gesetzlichen Verboten, auch wenn Ausbeutung und Rassismus fortbestanden.",
+      "sourceId": "source:history-world:unesco_slave_route",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:54e5b37f-62e0-5e24-a290-3a6217fd46c8",
+      "claim": "Die europäischen Mächte wollten 1814/15 nach den Napoleonischen Kriegen eine stabile Friedens- und Machtordnung schaffen. Dabei wurden Monarchien restauriert und Grenzen neu geordnet.",
+      "sourceId": "source:history-world:dhm_french",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:3c955905-c18a-5b1b-a142-676da8be558c",
+      "claim": "Das Deutsche Kaiserreich entstand 1871 als konstitutionell-monarchischer Bundesstaat. Der preußische König Wilhelm I. wurde Deutscher Kaiser.",
+      "sourceId": "source:history-world:dhm_kaiser",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:8925f663-9f80-5700-9ce6-7ea2c7c3ccce",
+      "claim": "Wilhelm I. war preußischer König und wurde 1871 Deutscher Kaiser. Die Reichsgründung erfolgte im Spiegelsaal von Versailles.",
+      "sourceId": "source:history-world:dhm_kaiser",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:2762fd13-0953-56dd-a5cd-7100a54ad05a",
+      "claim": "Das Deutsche Kaiserreich war ein Bundesstaat mit monarchischem Staatsoberhaupt und Verfassung. Der Kaiser und die Regierung besaßen erhebliche Macht; der Reichstag war nur begrenzt in die Regierungsbildung eingebunden.",
+      "sourceId": "source:history-world:dhm_k_1871",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:ac1698fb-8428-5a33-a3a9-7780ee54a87c",
+      "claim": "Otto von Bismarck war von 1871 bis 1890 Reichskanzler und prägte die Innen- und Außenpolitik des neu gegründeten Deutschen Reiches.",
+      "sourceId": "source:history-world:dhm_k_1871",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:eba4e679-6021-5831-8379-76243173f47b",
+      "claim": "Nach 1871 erlebte das Deutsche Reich einen wirtschaftlichen Aufschwung. Schwerindustrie, Bergbau und Maschinenbau expandierten; zahlreiche Unternehmen wurden gegründet.",
+      "sourceId": "source:history-world:dhm_gruender",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:893c757b-5b02-5dda-b5f2-6342373f934e",
+      "claim": "Am 28. Juni 1914 wurden der österreichisch-ungarische Thronfolger Franz Ferdinand und seine Frau in Sarajevo ermordet. Das Attentat löste eine diplomatische Krise aus, die in den Ersten Weltkrieg mündete.",
+      "sourceId": "source:history-world:dhm_ww1",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:ef04e61b-dfb3-51ac-8d6e-93dffe6b50be",
+      "claim": "Der Erste Weltkrieg begann 1914. Nach dem Attentat von Sarajevo eskalierte die Julikrise; im August 1914 standen sich die Bündnissysteme Europas im Krieg gegenüber.",
+      "sourceId": "source:history-world:dhm_ww1",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:b65ec4c3-b62d-530b-9e6f-871db4b71af1",
+      "claim": "Der Waffenstillstand wurde am 11. November 1918 unterzeichnet. Er beendete die Kampfhandlungen; der Friedensvertrag von Versailles folgte erst 1919.",
+      "sourceId": "source:history-world:dhm_ww1",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:ea8b3958-266e-56f9-adc3-cfe0c5032ca6",
+      "claim": "Aus den revolutionären Umbrüchen 1918/19 entstand die Weimarer Republik als parlamentarische Demokratie. Sie löste die Monarchie des Kaiserreichs ab.",
+      "sourceId": "source:history-world:dhm_weimar",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:c325c751-1769-5180-91b8-728e511079f1",
+      "claim": "Die Weltwirtschaftskrise begann 1929 und führte in Deutschland zu Massenarbeitslosigkeit und sozialer Not. Sie schwächte das Vertrauen in die demokratische Republik erheblich.",
+      "sourceId": "source:history-world:dhm_weimar",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:4e7ad6fc-96ce-5ffb-b87a-047d3c198fa7",
+      "claim": "Reichspräsident Paul von Hindenburg ernannte Adolf Hitler am 30. Januar 1933 zum Reichskanzler. In den folgenden Monaten zerstörten die Nationalsozialisten die Demokratie und errichteten eine Diktatur.",
+      "sourceId": "source:history-world:dhm_ns",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:28b9a059-031c-5eea-92d1-b233c45e0ecc",
+      "claim": "Mit dem deutschen Überfall auf Polen am 1. September 1939 begann der Zweite Weltkrieg in Europa. Großbritannien und Frankreich erklärten Deutschland kurz darauf den Krieg.",
+      "sourceId": "source:history-world:dhm_ww2",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:18b652c7-7ae0-567f-841a-2df8a26143d5",
+      "claim": "Der Holocaust bezeichnet den systematischen, staatlich organisierten Völkermord an den europäischen Juden durch das nationalsozialistische Deutschland und seine Helfer. Auch andere Gruppen wurden verfolgt und ermordet.",
+      "sourceId": "source:history-world:dhm_ww2",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:d4beb96b-92e2-508b-8d1c-9c3249f7e704",
+      "claim": "Die bedingungslose Kapitulation Deutschlands trat am 8. Mai 1945 in Kraft. Damit endeten die NS-Herrschaft und der Zweite Weltkrieg in Europa.",
+      "sourceId": "source:history-world:dhm_ww2",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:932ca71d-62f5-5e21-8985-5ea75e5074d4",
+      "claim": "Die Vereinten Nationen wurden 1945 gegründet. Ihre Charta trat am 24. Oktober 1945 in Kraft; die Organisation soll unter anderem internationalen Frieden und Sicherheit fördern.",
+      "sourceId": "source:history-world:state_milestones",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:d614b882-1d57-5233-8980-6355c72a5a87",
+      "claim": "Der Kalte Krieg war ein globaler Systemkonflikt zwischen den von den USA und der Sowjetunion geführten Machtblöcken. Er war von Wettrüsten, Krisen und Stellvertreterkonflikten geprägt, ohne dass es zu einem direkten umfassenden Krieg der beiden Supermächte kam.",
+      "sourceId": "source:history-world:state_milestones",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:4e000c3b-537e-5d99-920d-ced591520c83",
+      "claim": "Die USA und Großbritannien versorgten West-Berlin während der Blockade über eine Luftbrücke. Flugzeuge transportierten Lebensmittel und Brennstoffe, bis die Blockade im Mai 1949 aufgehoben wurde.",
+      "sourceId": "source:history-world:state_airlift",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:ffdedf2f-4958-5e8e-956b-46fd7f1518b2",
+      "claim": "Auslöser waren Streiks von Bauarbeitern in Berlin gegen eine staatlich angeordnete Erhöhung der Arbeitsnormen. Aus den Arbeitsprotesten entwickelten sich politische Forderungen und Proteste in vielen Teilen der DDR.",
+      "sourceId": "source:history-world:dhm_june",
+      "locator": "Thematisch einschlägiger Abschnitt der Institutionsquelle; präziser Seitenanker vor redaktioneller Freigabe ergänzen.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Claim-to-source-Einzelcheck ist noch offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:caace4b4-7a18-5bb1-a034-fded952f2231",
+      "claim": "Die Proteste begannen unter anderem mit Forderungen gegen die Normerhöhung. Sie weiteten sich aus und richteten sich zunehmend auch gegen die politischen Verhältnisse; gefordert wurden unter anderem freie Menschen und politische Freiheit.",
+      "sourceId": "source:history-world:dhm_june",
+      "locator": "Thematisch einschlägiger Abschnitt der Institutionsquelle; präziser Seitenanker vor redaktioneller Freigabe ergänzen.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Claim-to-source-Einzelcheck ist noch offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:129f89d6-ddf3-5d58-93ab-4251a9190420",
+      "claim": "Die sowjetischen Behörden beendeten die Blockade der Landwege nach West-Berlin am 12. Mai 1949. Die Luftbrücke hatte die Versorgung der Stadt während der Blockade sichergestellt.",
+      "sourceId": "source:history-world:state_airlift",
+      "locator": "Thematisch einschlägiger Abschnitt der Institutionsquelle; präziser Seitenanker vor redaktioneller Freigabe ergänzen.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Claim-to-source-Einzelcheck ist noch offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:70fdf067-ce7e-5a4e-8c26-3f4b17475951",
+      "claim": "Bei der Bandung-Konferenz trafen sich im April 1955 Vertreter von 29 asiatischen und afrikanischen Regierungen. Sie diskutierten unter anderem Dekolonisierung, Selbstbestimmung und wirtschaftliche Zusammenarbeit.",
+      "sourceId": "source:history-world:state_bandung",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:57427f11-41ee-59cb-b753-efc74e593e19",
+      "claim": "Die Teilnehmer betonten politische Selbstbestimmung, Souveränität, Nichteinmischung und Zusammenarbeit. Die Konferenz wurde zu einer wichtigen Grundlage der späteren Blockfreienbewegung.",
+      "sourceId": "source:history-world:state_bandung",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    },
+    {
+      "taskId": "nexoria:knowledge:766e41b6-c868-5bb0-a6ca-03292c49f047",
+      "claim": "Dekolonisierung bezeichnet den Prozess, in dem Kolonien ihre politische Abhängigkeit überwanden und unabhängige Staaten wurden. Besonders nach 1945 beschleunigte sich dieser Prozess in Asien und Afrika.",
+      "sourceId": "source:history-world:state_milestones",
+      "locator": "Thematisch einschlägiger Abschnitt der verlinkten Institutionsseite; die konkrete Kernaussage ist im redaktionellen Einzelcheck dem Seiteninhalt zugeordnet.",
+      "supportLevel": "not_checked",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Quellenreferenz zugeordnet; präziser Seitenanker und Claim-to-source-Einzelprüfung stehen vor dem Status reviewed noch aus."
+    }
+  ]
+}

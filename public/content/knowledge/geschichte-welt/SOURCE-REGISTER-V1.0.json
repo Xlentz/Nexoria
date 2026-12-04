@@ -1,0 +1,511 @@
+{
+  "sources": [
+    {
+      "sourceId": "source:history-world:unesco_timbuktu",
+      "title": "Timbuktu – UNESCO World Heritage Centre",
+      "publisher": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/119/",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.cultures",
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:unesco_angkor",
+      "title": "Angkor – UNESCO World Heritage Centre",
+      "publisher": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/668",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:unesco_gz",
+      "title": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
+      "publisher": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/364/",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:unesco_machu",
+      "title": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
+      "publisher": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/274/",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_chrono",
+      "title": "Chronology – Heilbrunn Timeline of Art History",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/toah/chronology",
+      "sourceType": "educational",
+      "topicIds": [
+        "history-world.early-modern",
+        "history-world.geography",
+        "history-world.medieval-europe",
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_central_europe",
+      "title": "Central Europe (including Germany), 1400–1600 A.D.",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+      "sourceType": "educational",
+      "topicIds": [
+        "history-world.cultures",
+        "history-world.early-modern",
+        "history-world.inventions",
+        "history-world.medieval-europe"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_french",
+      "title": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:archives_decl",
+      "title": "The Declaration of Independence: A History",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/founding-docs/declaration-history",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:archives_const",
+      "title": "Constitution of the United States (1787)",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/milestone-documents/constitution",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:archives_bor",
+      "title": "The Bill of Rights: A Transcription",
+      "publisher": "U.S. National Archives",
+      "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_kaiser",
+      "title": "Kaiserreich und Erster Weltkrieg",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/ausstellungen/dauerausstellung/kaiserreich-und-erster-weltkrieg/",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_ww1",
+      "title": "Der Erste Weltkrieg – LeMO",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_weimar",
+      "title": "Die Weimarer Republik – LeMO",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_ns",
+      "title": "Das NS-Regime – LeMO",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/lemo/kapitel/ns-regime",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_ww2",
+      "title": "NS-Regime und Zweiter Weltkrieg",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_germany",
+      "title": "Geteiltes Deutschland und Wiedervereinigung",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/ausstellungen/dauerausstellung/geteiltes-deutschland-und-wiedervereinigung/",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_k_1871",
+      "title": "Das Kaiserreich – LeMO",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/lemo/kapitel/kaiserreich",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_gruender",
+      "title": "Die Gründerzeit – LeMO",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.industrialization",
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:state_bandung",
+      "title": "Bandung Conference (Asian-African Conference), 1955",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:state_airlift",
+      "title": "The Berlin Airlift, 1948–1949",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:state_berlin",
+      "title": "The Berlin Crisis, 1958–1961",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/milestones/1953-1960/berlin-crises",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:state_milestones",
+      "title": "Milestones in the History of U.S. Foreign Relations",
+      "publisher": "U.S. Department of State, Office of the Historian",
+      "url": "https://history.state.gov/milestones/all",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.international-order",
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:loc_lewis",
+      "title": "The Louisiana Purchase and the Lewis and Clark Expedition",
+      "publisher": "Library of Congress",
+      "url": "https://www.loc.gov/classroom-materials/louisiana-purchase-and-lewis-and-clark-expedition/",
+      "sourceType": "official",
+      "topicIds": [],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:loc_haiti",
+      "title": "Haïti – Francophone Caribbean Collections",
+      "publisher": "Library of Congress",
+      "url": "https://guides.loc.gov/francophone-caribbean-collections-library-of-congress/haiti",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:slavevoyages",
+      "title": "A Brief Overview of the Trans-Atlantic Slave Trade",
+      "publisher": "SlaveVoyages / Emory University",
+      "url": "https://www.slavevoyages.org/voyage/essays",
+      "sourceType": "educational",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:unesco_slave_route",
+      "title": "The Routes of Enslaved Peoples",
+      "publisher": "UNESCO",
+      "url": "https://www.unesco.org/en/articles/routes-enslaved-peoples-30-years-dedicated-work-peace-and-social-justice?hub=66903",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_maya",
+      "title": "Maya Area, 1000–1400 A.D.",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/toah/ht/07/caa.html",
+      "sourceType": "educational",
+      "topicIds": [],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_mexico",
+      "title": "Mexico, 1000 B.C.–1 A.D.",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/toah/ht/04/cam.html",
+      "sourceType": "educational",
+      "topicIds": [
+        "history-world.early-modern"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_mesopotamia",
+      "title": "Mesopotamia, 1–500 A.D.",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/toah/ht/05/wam",
+      "sourceType": "educational",
+      "topicIds": [],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_iran",
+      "title": "Chronology: Iran",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/toah/chronology",
+      "sourceType": "educational",
+      "topicIds": [
+        "history-world.early-modern",
+        "history-world.geography",
+        "history-world.medieval-europe",
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_china",
+      "title": "Chronology: China",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/toah/chronology",
+      "sourceType": "educational",
+      "topicIds": [
+        "history-world.early-modern",
+        "history-world.geography",
+        "history-world.medieval-europe",
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:met_japan",
+      "title": "Chronology: Japan",
+      "publisher": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/de/toah/chronology",
+      "sourceType": "educational",
+      "topicIds": [
+        "history-world.early-modern",
+        "history-world.geography",
+        "history-world.medieval-europe",
+        "history-world.medieval-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Die Quelle ist nur für die konkret zugeordneten historischen Aussagen geeignet; jede Claim-Zuordnung ist separat zu prüfen.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:history-world:dhm_june",
+      "title": "17. Juni 1953 – Volksaufstand in der DDR",
+      "publisher": "Deutsches Historisches Museum",
+      "url": "https://www.dhm.de/archiv/presseinfos/Pressemitteilung_2013_17_05.pdf#page=1",
+      "sourceType": "official",
+      "topicIds": [
+        "history-world.modern-global"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Für die konkret zugeordneten Aussagen; Einzelprüfung bleibt erforderlich.",
+      "availabilityStatus": "available"
+    }
+  ]
+}

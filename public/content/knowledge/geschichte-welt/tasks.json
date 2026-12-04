@@ -1273,5 +1273,3830 @@
     },
     "topicId": "history-world.geography",
     "competenceId": "history-world.geography.spain-capital"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2a13ebad-6489-50f4-a335-e33f539aca30",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Stadt war im 15. und 16. Jahrhundert ein bedeutendes Zentrum islamischer Gelehrsamkeit und des Handels südlich der Sahara?",
+    "explanation": "Timbuktu war ein wichtiges geistiges und wirtschaftliches Zentrum. Dort wurden unter anderem Manuskripte gehandelt; die Stadt lag an einer bedeutenden Route des Transsaharahandels.",
+    "difficulty": "easy",
+    "learningObjective": "Timbuktu als bedeutendes Handels- und Wissenszentrum Westafrikas einordnen.",
+    "hints": [
+      "Die Stadt liegt im heutigen Mali."
+    ],
+    "sources": [
+      {
+        "label": "Timbuktu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Timbuktu"
+        },
+        {
+          "id": "b",
+          "text": "Lissabon"
+        },
+        {
+          "id": "c",
+          "text": "Kyoto"
+        },
+        {
+          "id": "d",
+          "text": "Venedig"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.timbuktu-learning"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:88191d81-fab7-51ea-99dc-7a5e7b3d8c33",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Rohstoffe wurden laut UNESCO im historischen Handel von Timbuktu besonders genannt?",
+    "explanation": "Timbuktu war ein Umschlagplatz, an dem unter anderem Salz aus Teghaza und Gold gehandelt wurden. Auch Vieh und Getreide gelangten aus südlicheren Regionen dorthin.",
+    "difficulty": "medium",
+    "learningObjective": "Wichtige Handelsgüter des Transsaharahandels benennen.",
+    "hints": [
+      "Ein Gut kam aus der Sahara, das andere aus Goldregionen weiter südlich."
+    ],
+    "sources": [
+      {
+        "label": "Timbuktu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gold und Salz"
+        },
+        {
+          "id": "b",
+          "text": "Seide und Porzellan"
+        },
+        {
+          "id": "c",
+          "text": "Zinn und Bernstein"
+        },
+        {
+          "id": "d",
+          "text": "Kakao und Zucker"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.trans-saharan-trade"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0425e4d4-6ce8-53c5-abb3-a04b8a2b231f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zu welchem Reich gehörte die historische Stadt Angkor als bedeutendes Machtzentrum?",
+    "explanation": "Angkor war über mehrere Jahrhunderte das Zentrum des Khmer-Königreichs im heutigen Kambodscha. Die Anlage umfasst Tempel, Wasserbauwerke und frühere Hauptstädte.",
+    "difficulty": "easy",
+    "learningObjective": "Angkor dem Khmer-Reich zuordnen.",
+    "hints": [
+      "Das Reich lag in Südostasien."
+    ],
+    "sources": [
+      {
+        "label": "Angkor – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/668",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Khmer-Reich"
+        },
+        {
+          "id": "b",
+          "text": "Mongolisches Reich"
+        },
+        {
+          "id": "c",
+          "text": "Römisches Reich"
+        },
+        {
+          "id": "d",
+          "text": "Mali-Reich"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.khmer-empire"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:682f0f86-4b9d-57d6-8fad-c8aa0dcc6779",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem heutigen Land liegt die Tempelanlage Angkor?",
+    "explanation": "Angkor liegt in der kambodschanischen Provinz Siem Reap. Die Anlage gehört zu den bedeutendsten archäologischen Stätten Südostasiens.",
+    "difficulty": "easy",
+    "learningObjective": "Die geografische Lage von Angkor bestimmen.",
+    "hints": [
+      "Die Stadt Siem Reap ist ein bekannter Ausgangspunkt für den Besuch."
+    ],
+    "sources": [
+      {
+        "label": "Angkor – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/668",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Kambodscha"
+        },
+        {
+          "id": "b",
+          "text": "Thailand"
+        },
+        {
+          "id": "c",
+          "text": "Indien"
+        },
+        {
+          "id": "d",
+          "text": "Myanmar"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.angkor-location"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:321bb0ac-ebaf-592b-91aa-b2d6a99ef57d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Funktion hatten die großen Wasserbauwerke von Angkor unter anderem?",
+    "explanation": "Zum archäologischen Gebiet Angkor gehören Becken, Dämme, Reservoirs und Kanäle. Diese Anlagen waren Teil eines umfangreichen Wasser- und Siedlungssystems.",
+    "difficulty": "hard",
+    "learningObjective": "Die Bedeutung der Wasserbauwerke von Angkor erklären.",
+    "hints": [
+      "UNESCO nennt Reservoirs, Dämme und Kanäle als Bestandteile der Anlage."
+    ],
+    "sources": [
+      {
+        "label": "Angkor – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/668",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie unterstützten Wassermanagement und Landwirtschaft."
+        },
+        {
+          "id": "b",
+          "text": "Sie dienten ausschließlich als Grabkammern."
+        },
+        {
+          "id": "c",
+          "text": "Sie waren Verteidigungsgräben gegen Seeschiffe."
+        },
+        {
+          "id": "d",
+          "text": "Sie bildeten ein unterirdisches Eisenbahnnetz."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.angkor-water-management"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d4eedaac-bce0-5034-9389-2cd036c6ddd6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Bevölkerungsgruppe ist besonders mit der historischen Stadt Great Zimbabwe verbunden?",
+    "explanation": "Great Zimbabwe ist ein bedeutendes Zeugnis der Shona-Kultur. Die Anlage wurde zwischen dem 11. und 15. Jahrhundert errichtet und war ein wichtiges Handelszentrum.",
+    "difficulty": "medium",
+    "learningObjective": "Great Zimbabwe der Shona-Kultur zuordnen.",
+    "hints": [
+      "Die Stadt liegt im heutigen Simbabwe."
+    ],
+    "sources": [
+      {
+        "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/364/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Shona"
+        },
+        {
+          "id": "b",
+          "text": "Inka"
+        },
+        {
+          "id": "c",
+          "text": "Wikinger"
+        },
+        {
+          "id": "d",
+          "text": "Etrusker"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.great-zimbabwe-shona"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1ae668ec-8ca9-5b67-bb97-c750b7a0a7d9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Funktion hatte Great Zimbabwe im südlichen Afrika des Mittelalters?",
+    "explanation": "UNESCO beschreibt Great Zimbabwe als bedeutendes Handelszentrum. Die monumentalen Steinbauten zeugen von einer komplexen Gesellschaft im südlichen Afrika.",
+    "difficulty": "easy",
+    "learningObjective": "Die wirtschaftliche Bedeutung von Great Zimbabwe erkennen.",
+    "hints": [
+      "Die Anlage lag nicht an einer europäischen Handelsroute."
+    ],
+    "sources": [
+      {
+        "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/364/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es war ein bedeutendes Handelszentrum."
+        },
+        {
+          "id": "b",
+          "text": "Es war eine römische Provinzhauptstadt."
+        },
+        {
+          "id": "c",
+          "text": "Es war ein Hafen der Wikinger."
+        },
+        {
+          "id": "d",
+          "text": "Es war eine spanische Kolonialfestung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.great-zimbabwe-trade"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:749aaa0c-f4b4-5927-b15f-209079ef5934",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Reich errichtete die berühmte Bergstadt Machu Picchu?",
+    "explanation": "Machu Picchu ist ein bedeutendes bauliches und landschaftliches Zeugnis der Inka-Zivilisation. Die Anlage liegt in den peruanischen Anden.",
+    "difficulty": "easy",
+    "learningObjective": "Machu Picchu der Inka-Zivilisation zuordnen.",
+    "hints": [
+      "Das Reich lag in den Anden Südamerikas."
+    ],
+    "sources": [
+      {
+        "label": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/274/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Inka-Reich"
+        },
+        {
+          "id": "b",
+          "text": "Aztekenreich"
+        },
+        {
+          "id": "c",
+          "text": "Mali-Reich"
+        },
+        {
+          "id": "d",
+          "text": "Khmer-Reich"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.inca-civilization"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:81aff09f-9040-5d9f-aee6-7edd465420d0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem heutigen Land befindet sich Machu Picchu?",
+    "explanation": "Der historische Ort liegt in Peru, in den östlichen Andenhängen. UNESCO hebt sowohl seine kulturellen als auch seine natürlichen Werte hervor.",
+    "difficulty": "easy",
+    "learningObjective": "Machu Picchu geografisch verorten.",
+    "hints": [
+      "Das Land liegt an der Pazifikküste Südamerikas."
+    ],
+    "sources": [
+      {
+        "label": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/274/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Peru"
+        },
+        {
+          "id": "b",
+          "text": "Mexiko"
+        },
+        {
+          "id": "c",
+          "text": "Bolivien"
+        },
+        {
+          "id": "d",
+          "text": "Chile"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.machu-picchu-location"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:32c6a581-8beb-5070-a09a-b7993c0597c8",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Landschaft prägt die Lage von Machu Picchu besonders?",
+    "explanation": "Machu Picchu liegt auf etwa 2.430 Metern Höhe in den peruanischen Anden, in einer tropischen Bergwaldlandschaft.",
+    "difficulty": "medium",
+    "learningObjective": "Die Gebirgslandschaft von Machu Picchu benennen.",
+    "hints": [
+      "Es handelt sich um das große Gebirge Südamerikas."
+    ],
+    "sources": [
+      {
+        "label": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/274/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Anden"
+        },
+        {
+          "id": "b",
+          "text": "Die Alpen"
+        },
+        {
+          "id": "c",
+          "text": "Das Atlasgebirge"
+        },
+        {
+          "id": "d",
+          "text": "Der Himalaya"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.andean-geography"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:38ca6139-0661-5755-a608-f849a486f906",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe erfüllten mittelalterliche Klöster in Europa neben dem religiösen Leben häufig?",
+    "explanation": "Klöster waren in vielen Regionen Europas wichtige Zentren des Schreibens, Lernens und der Bewahrung von Texten. Mönche fertigten Handschriften durch Abschreiben an.",
+    "difficulty": "medium",
+    "learningObjective": "Die Rolle von Klöstern bei der Wissensüberlieferung erklären.",
+    "hints": [
+      "Denke an handgeschriebene Bücher vor dem Buchdruck."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie bewahrten und vervielfältigten Wissen durch Abschriften."
+        },
+        {
+          "id": "b",
+          "text": "Sie waren ausschließlich Handelsflotten."
+        },
+        {
+          "id": "c",
+          "text": "Sie betrieben moderne Fabriken."
+        },
+        {
+          "id": "d",
+          "text": "Sie dienten als Parlamente aller Einwohner."
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.monastic-learning"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fe0a5117-7edb-5b39-98b7-5f4f3d907fd6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bezeichnet der Begriff „Seidenstraße“?",
+    "explanation": "Die Seidenstraße war kein einzelner Weg, sondern ein Netz von Land- und Handelsverbindungen. Über diese Routen wurden Waren und Ideen zwischen Regionen Eurasiens ausgetauscht.",
+    "difficulty": "medium",
+    "learningObjective": "Die Seidenstraße als Handelsnetz verstehen.",
+    "hints": [
+      "Der Name steht für ein Netz von Verbindungen zwischen Ost und West."
+    ],
+    "sources": [
+      {
+        "label": "Chronology: China",
+        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Netz historischer Handelswege zwischen Ostasien und anderen Regionen."
+        },
+        {
+          "id": "b",
+          "text": "Eine einzelne Straße nur innerhalb Chinas."
+        },
+        {
+          "id": "c",
+          "text": "Eine römische Militärstraße in Britannien."
+        },
+        {
+          "id": "d",
+          "text": "Eine Schiffsroute zwischen Südamerika und Afrika."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.silk-road-network"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e784978b-89fd-5df9-8005-00ce7d05acfc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Stadt wurde im Mittelalter zu einem bedeutenden Zentrum des Handels und der Gelehrsamkeit im westafrikanischen Mali-Reich?",
+    "explanation": "Timbuktu entwickelte sich besonders im 15. und 16. Jahrhundert zu einem Zentrum des Handels, der islamischen Gelehrsamkeit und des Manuskriptwesens.",
+    "difficulty": "easy",
+    "learningObjective": "Timbuktu im historischen Westafrika verorten.",
+    "hints": [
+      "Die Stadt lag am Rand der Sahara."
+    ],
+    "sources": [
+      {
+        "label": "Timbuktu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Timbuktu"
+        },
+        {
+          "id": "b",
+          "text": "Athen"
+        },
+        {
+          "id": "c",
+          "text": "Rom"
+        },
+        {
+          "id": "d",
+          "text": "Oslo"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.mali-timbuktu"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:63e7d57e-a387-565f-9a11-735709cbc570",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was macht die Bauweise der historischen Moscheen von Timbuktu besonders?",
+    "explanation": "Die großen Moscheen von Timbuktu sind herausragende Beispiele der Lehmbauarchitektur. Ihre traditionelle Instandhaltung ist bis heute Teil des kulturellen Erbes.",
+    "difficulty": "medium",
+    "learningObjective": "Ein Merkmal der traditionellen Architektur Timbuktus erkennen.",
+    "hints": [
+      "Das Baumaterial stammt aus dem Boden und wird mit Wasser geformt."
+    ],
+    "sources": [
+      {
+        "label": "Timbuktu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie nutzen traditionelle Lehmbauweise."
+        },
+        {
+          "id": "b",
+          "text": "Sie bestehen vollständig aus Marmorblöcken."
+        },
+        {
+          "id": "c",
+          "text": "Sie wurden aus Stahlbeton errichtet."
+        },
+        {
+          "id": "d",
+          "text": "Sie sind in eine Eishöhle gebaut."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.sahel-architecture"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e73f308c-8a55-50ac-b5dd-317a74bd079b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Stadt war das politische und kulturelle Zentrum des Byzantinischen Reiches?",
+    "explanation": "Konstantinopel war die Hauptstadt des Byzantinischen Reiches und ein bedeutender Knotenpunkt zwischen Europa und Asien.",
+    "difficulty": "medium",
+    "learningObjective": "Konstantinopel als Hauptstadt des Byzantinischen Reiches benennen.",
+    "hints": [
+      "Die Stadt heißt heute Istanbul."
+    ],
+    "sources": [
+      {
+        "label": "Chronology – Heilbrunn Timeline of Art History",
+        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Konstantinopel"
+        },
+        {
+          "id": "b",
+          "text": "Karthago"
+        },
+        {
+          "id": "c",
+          "text": "Alexandria"
+        },
+        {
+          "id": "d",
+          "text": "Aachen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.byzantine-capital"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a85912d9-856d-554f-8431-31c0dd1bb958",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie heißt Konstantinopel heute?",
+    "explanation": "Die historische Stadt Konstantinopel trägt heute den Namen Istanbul und liegt in der Türkei am Bosporus.",
+    "difficulty": "easy",
+    "learningObjective": "Den historischen und heutigen Namen der Stadt verbinden.",
+    "hints": [
+      "Die Stadt liegt auf beiden Seiten des Bosporus."
+    ],
+    "sources": [
+      {
+        "label": "Chronology – Heilbrunn Timeline of Art History",
+        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Istanbul"
+        },
+        {
+          "id": "b",
+          "text": "Ankara"
+        },
+        {
+          "id": "c",
+          "text": "Athen"
+        },
+        {
+          "id": "d",
+          "text": "Sofia"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.geography",
+    "competenceId": "history-world.geography.constantinople-istanbul"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b91b924c-d34c-5f59-aba3-c023bc2e5638",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Religion verbreitete sich ab dem 7. Jahrhundert von der Arabischen Halbinsel aus rasch in Westasien und Nordafrika?",
+    "explanation": "Der Islam entstand im 7. Jahrhundert auf der Arabischen Halbinsel und verbreitete sich in den folgenden Jahrhunderten über große Teile Westasiens und Nordafrikas.",
+    "difficulty": "medium",
+    "learningObjective": "Die Entstehungsregion des Islam historisch einordnen.",
+    "hints": [
+      "Die Religion entstand in Mekka und Medina."
+    ],
+    "sources": [
+      {
+        "label": "Timbuktu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Islam"
+        },
+        {
+          "id": "b",
+          "text": "Buddhismus"
+        },
+        {
+          "id": "c",
+          "text": "Shinto"
+        },
+        {
+          "id": "d",
+          "text": "Zoroastrismus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.cultures",
+    "competenceId": "history-world.cultures.spread-of-islam"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8dbcd42a-ea6b-5405-8fea-80393aef10cf",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Sprache wurde im Mittelalter in vielen Teilen Westeuropas als Sprache der Gelehrsamkeit und Kirche verwendet?",
+    "explanation": "Latein blieb im mittelalterlichen Westeuropa eine zentrale Sprache der Kirche, Bildung und gelehrten Kommunikation, auch wenn die Alltagssprachen regional verschieden waren.",
+    "difficulty": "medium",
+    "learningObjective": "Die Rolle des Lateinischen im mittelalterlichen Europa beschreiben.",
+    "hints": [
+      "Es war die Sprache der westlichen Kirche und vieler Universitäten."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Latein"
+        },
+        {
+          "id": "b",
+          "text": "Japanisch"
+        },
+        {
+          "id": "c",
+          "text": "Swahili"
+        },
+        {
+          "id": "d",
+          "text": "Altnordisch"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.cultures",
+    "competenceId": "history-world.cultures.medieval-latin"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1b8d19ce-8fd0-5e54-ab16-cab7999ac655",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Dynastie herrschte über weite Teile Chinas und förderte im Mittelalter unter anderem Handel und städtisches Leben?",
+    "explanation": "Die Song-Dynastie regierte China von 960 bis 1279. Ihre Zeit war von wirtschaftlicher Entwicklung, Urbanisierung und bedeutenden technischen Neuerungen geprägt.",
+    "difficulty": "hard",
+    "learningObjective": "Die Song-Dynastie zeitlich und regional einordnen.",
+    "hints": [
+      "Sie war eine chinesische Dynastie zwischen Tang und Yuan."
+    ],
+    "sources": [
+      {
+        "label": "Chronology: China",
+        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Song-Dynastie"
+        },
+        {
+          "id": "b",
+          "text": "Tudor-Dynastie"
+        },
+        {
+          "id": "c",
+          "text": "Habsburger"
+        },
+        {
+          "id": "d",
+          "text": "Karolinger"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.song-dynasty"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d97e2d94-e3ae-56de-9b1c-98eb7b1dd64c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Macht eroberte im 13. Jahrhundert große Gebiete in Asien und Osteuropa und bildete das Mongolische Reich?",
+    "explanation": "Unter Dschingis Khan und seinen Nachfolgern entstand im 13. Jahrhundert ein riesiges Reich, das weite Teile Asiens und Gebiete Osteuropas umfasste.",
+    "difficulty": "medium",
+    "learningObjective": "Die Entstehung des Mongolischen Reiches erkennen.",
+    "hints": [
+      "Sein Ausgangsgebiet lag in der Steppe der heutigen Mongolei."
+    ],
+    "sources": [
+      {
+        "label": "Chronology: China",
+        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mongolen"
+        },
+        {
+          "id": "b",
+          "text": "Phönizier"
+        },
+        {
+          "id": "c",
+          "text": "Normannen"
+        },
+        {
+          "id": "d",
+          "text": "Etrusker"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.mongol-empire"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fd66ec31-588d-5903-ab3d-864f9ede2c40",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welcher Herrscher des Mali-Reiches ist für seine berühmte Pilgerreise nach Mekka im Jahr 1324 bekannt?",
+    "explanation": "Mansa Musa, Herrscher des Mali-Reiches, unternahm 1324 eine berühmte Pilgerreise nach Mekka. Die Reise machte den Reichtum des Reiches in vielen Regionen bekannt.",
+    "difficulty": "hard",
+    "learningObjective": "Mansa Musa als Herrscher des Mali-Reiches identifizieren.",
+    "hints": [
+      "Sein Name wird oft mit Goldreichtum verbunden."
+    ],
+    "sources": [
+      {
+        "label": "Timbuktu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mansa Musa"
+        },
+        {
+          "id": "b",
+          "text": "Sundiata Keita"
+        },
+        {
+          "id": "c",
+          "text": "Askia Muhammad"
+        },
+        {
+          "id": "d",
+          "text": "Kankan Ture"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.mansa-musa"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d0433650-647e-5158-9010-7965b7eb701a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welcher Baustil ist besonders mit den großen mittelalterlichen Kathedralen Europas verbunden, die hohe Spitzbögen und große Fenster besitzen?",
+    "explanation": "Die Gotik entwickelte charakteristische Spitzbögen, Rippengewölbe und Strebewerk. Diese Konstruktionen ermöglichten hohe Kirchenräume und große Fensterflächen.",
+    "difficulty": "medium",
+    "learningObjective": "Typische Merkmale gotischer Architektur erkennen.",
+    "hints": [
+      "Achte auf Spitzbögen und große Maßwerkfenster."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gotik"
+        },
+        {
+          "id": "b",
+          "text": "Romanik"
+        },
+        {
+          "id": "c",
+          "text": "Barock"
+        },
+        {
+          "id": "d",
+          "text": "Klassizismus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-europe",
+    "competenceId": "history-world.medieval-europe.gothic-architecture"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5e63a833-d715-55f3-831c-54a1c56d268d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Erfindung verbreitete sich im 15. Jahrhundert in Europa und erleichterte die Herstellung vieler gleichartiger Bücher?",
+    "explanation": "Der Buchdruck mit beweglichen Lettern wurde im 15. Jahrhundert in Europa durch Johannes Gutenberg entscheidend geprägt. Er erleichterte die Vervielfältigung von Texten.",
+    "difficulty": "easy",
+    "learningObjective": "Die Bedeutung des europäischen Buchdrucks erklären.",
+    "hints": [
+      "Johannes Gutenberg arbeitete in Mainz."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Buchdruck mit beweglichen Lettern"
+        },
+        {
+          "id": "b",
+          "text": "Dampfmaschine"
+        },
+        {
+          "id": "c",
+          "text": "Fotografie"
+        },
+        {
+          "id": "d",
+          "text": "Elektrischer Telegraph"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.inventions",
+    "competenceId": "history-world.inventions.printing-press"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3073afde-f14c-575b-a863-109960523b1c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum war der Buchdruck für die Verbreitung von Wissen so bedeutsam?",
+    "explanation": "Gedruckte Bücher ließen sich in größerer Zahl und gleichmäßiger herstellen als handgeschriebene Abschriften. Dadurch konnten Texte breitere Leserkreise erreichen.",
+    "difficulty": "medium",
+    "learningObjective": "Eine gesellschaftliche Folge des Buchdrucks erklären.",
+    "hints": [
+      "Vergleiche ein gedrucktes Buch mit einer einzeln abgeschriebenen Handschrift."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Texte konnten schneller und in größerer Zahl verbreitet werden."
+        },
+        {
+          "id": "b",
+          "text": "Er machte das Lesen überflüssig."
+        },
+        {
+          "id": "c",
+          "text": "Er ersetzte alle Universitäten."
+        },
+        {
+          "id": "d",
+          "text": "Er ermöglichte erstmals das Schreiben von Hand."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.inventions",
+    "competenceId": "history-world.inventions.printing-impact"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a14b749a-b641-5703-8aeb-c30e82d8eab3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche historische Stadt im heutigen Simbabwe gab einer bedeutenden mittelalterlichen Steinruinenanlage ihren Namen?",
+    "explanation": "Great Zimbabwe ist eine große archäologische Anlage im heutigen Simbabwe. Ihre Steinbauten und Handelsbeziehungen belegen die Bedeutung afrikanischer Gesellschaften im Mittelalter.",
+    "difficulty": "easy",
+    "learningObjective": "Great Zimbabwe geografisch einordnen.",
+    "hints": [
+      "Der heutige Staat trägt denselben Namen wie die Anlage."
+    ],
+    "sources": [
+      {
+        "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/364/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Great Zimbabwe"
+        },
+        {
+          "id": "b",
+          "text": "Timbuktu"
+        },
+        {
+          "id": "c",
+          "text": "Angkor"
+        },
+        {
+          "id": "d",
+          "text": "Machu Picchu"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.great-zimbabwe-place"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8eaee366-f35c-5b63-9ec7-626a3d27748e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was zeigt die Geschichte von Great Zimbabwe besonders deutlich?",
+    "explanation": "Great Zimbabwe war eine große Stadt und ein Handelszentrum. Die Anlage widerlegt vereinfachende Vorstellungen, komplexe mittelalterliche Stadtgesellschaften habe es nur in Europa und Asien gegeben.",
+    "difficulty": "hard",
+    "learningObjective": "Die historische Bedeutung mittelalterlicher afrikanischer Städte beurteilen.",
+    "hints": [
+      "UNESCO beschreibt die Anlage als Handelszentrum und Zeugnis der Shona-Zivilisation."
+    ],
+    "sources": [
+      {
+        "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/364/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Afrikanische Gesellschaften entwickelten bedeutende Städte und Fernhandelsnetze."
+        },
+        {
+          "id": "b",
+          "text": "Städtebau entstand ausschließlich in Europa."
+        },
+        {
+          "id": "c",
+          "text": "Im südlichen Afrika gab es im Mittelalter keinen Fernhandel."
+        },
+        {
+          "id": "d",
+          "text": "Steinarchitektur wurde erst im 19. Jahrhundert genutzt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.medieval-global",
+    "competenceId": "history-world.medieval-global.african-urban-history"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:67562a6a-b82c-5349-9f80-c1c3c6c087e5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Stadt gilt als Ausgangspunkt der europäischen Reformation, nachdem Martin Luther 1517 seine Kritik an kirchlichen Praktiken veröffentlichte?",
+    "explanation": "Martin Luther veröffentlichte 1517 seine 95 Thesen in Wittenberg. Die Reformation führte zu tiefgreifenden religiösen und politischen Veränderungen in Europa.",
+    "difficulty": "easy",
+    "learningObjective": "Wittenberg mit dem Beginn der Reformation verbinden.",
+    "hints": [
+      "Die Stadt liegt im heutigen Sachsen-Anhalt."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wittenberg"
+        },
+        {
+          "id": "b",
+          "text": "Paris"
+        },
+        {
+          "id": "c",
+          "text": "Madrid"
+        },
+        {
+          "id": "d",
+          "text": "London"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.reformation-wittenberg"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:74c534f1-8010-5fcb-92b8-1e3c066731cd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche technische Entwicklung half dabei, die Ideen der Reformation schnell zu verbreiten?",
+    "explanation": "Der Buchdruck ermöglichte eine schnellere und breitere Verbreitung von Flugschriften und Bibeltexten. Dadurch konnten reformatorische Ideen viele Menschen erreichen.",
+    "difficulty": "medium",
+    "learningObjective": "Den Zusammenhang zwischen Buchdruck und Reformation erklären.",
+    "hints": [
+      "Gedruckte Texte konnten in großer Zahl verbreitet werden."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Buchdruck"
+        },
+        {
+          "id": "b",
+          "text": "Der Rundfunk"
+        },
+        {
+          "id": "c",
+          "text": "Das Fernsehen"
+        },
+        {
+          "id": "d",
+          "text": "Das Internet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.reformation-print"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:17cef600-2553-50b4-a256-a60db1fa3054",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Epoche der europäischen Kunst und Kultur knüpfte bewusst an die Antike an und stellte den Menschen stärker in den Mittelpunkt?",
+    "explanation": "Die Renaissance griff Ideen und Formen der griechisch-römischen Antike auf. Humanistische Bildung und ein neues Interesse am Menschen prägten Kunst und Gelehrsamkeit.",
+    "difficulty": "medium",
+    "learningObjective": "Zentrale Merkmale der Renaissance benennen.",
+    "hints": [
+      "Der Begriff bedeutet sinngemäß Wiedergeburt."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Renaissance"
+        },
+        {
+          "id": "b",
+          "text": "Romantik"
+        },
+        {
+          "id": "c",
+          "text": "Gotik"
+        },
+        {
+          "id": "d",
+          "text": "Expressionismus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.renaissance-humanism"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6f9c49ec-e02b-5b6a-855a-c05a0772f554",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welcher Stadt arbeitete Johannes Gutenberg an seinem bedeutenden Buchdruckverfahren?",
+    "explanation": "Johannes Gutenberg wirkte in Mainz. Seine Drucktechnik mit beweglichen Lettern beeinflusste die Verbreitung von Büchern in Europa nachhaltig.",
+    "difficulty": "easy",
+    "learningObjective": "Gutenbergs Wirkungsort benennen.",
+    "hints": [
+      "Die Stadt liegt am Rhein."
+    ],
+    "sources": [
+      {
+        "label": "Central Europe (including Germany), 1400–1600 A.D.",
+        "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mainz"
+        },
+        {
+          "id": "b",
+          "text": "Hamburg"
+        },
+        {
+          "id": "c",
+          "text": "Wien"
+        },
+        {
+          "id": "d",
+          "text": "Prag"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.gutenberg-mainz"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c5fa5885-7664-5eee-bce7-d6c0e6ad6471",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Folge hatte die Französische Revolution ab 1789 für die politische Ordnung in Europa?",
+    "explanation": "Die Französische Revolution stellte die absolutistische Ordnung infrage und verbreitete Ideen von Bürgerrechten, Volkssouveränität und Verfassungsstaatlichkeit. Ihre Folgen führten zugleich zu Kriegen und politischen Umbrüchen.",
+    "difficulty": "medium",
+    "learningObjective": "Politische Leitideen der Französischen Revolution erkennen.",
+    "hints": [
+      "Denke an Freiheit, Gleichheit und Volkssouveränität."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie verbreitete Ideen von Bürgerrechten und politischer Mitbestimmung."
+        },
+        {
+          "id": "b",
+          "text": "Sie führte überall sofort zu stabilen Demokratien."
+        },
+        {
+          "id": "c",
+          "text": "Sie stellte das mittelalterliche Lehnswesen wieder her."
+        },
+        {
+          "id": "d",
+          "text": "Sie beendete alle europäischen Kriege dauerhaft."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.french-revolution-impact"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ec9e8790-8c85-5bcc-86c2-a58e94f48d8e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr begann die Französische Revolution mit dem Sturm auf die Bastille als bekanntem Symbolereignis?",
+    "explanation": "Der Sturm auf die Bastille am 14. Juli 1789 wurde zu einem Symbol der Französischen Revolution. Das Jahr 1789 markiert den Beginn des revolutionären Umbruchs.",
+    "difficulty": "easy",
+    "learningObjective": "Das Jahr 1789 als Beginn der Französischen Revolution einordnen.",
+    "hints": [
+      "Der französische Nationalfeiertag erinnert an den 14. Juli."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1789"
+        },
+        {
+          "id": "b",
+          "text": "1648"
+        },
+        {
+          "id": "c",
+          "text": "1815"
+        },
+        {
+          "id": "d",
+          "text": "1848"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.french-revolution-date"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e4721262-8726-51de-8832-4156b6e94e81",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche politische Ordnung wurde durch die Französische Revolution besonders herausgefordert?",
+    "explanation": "Die Revolution richtete sich gegen die absolutistische Monarchie und die ständische Gesellschaftsordnung. Sie forderte politische Gleichheit und neue Formen der Legitimation von Herrschaft.",
+    "difficulty": "hard",
+    "learningObjective": "Die vorrevolutionäre Ordnung Frankreichs beschreiben.",
+    "hints": [
+      "Die Gesellschaft war rechtlich in Stände gegliedert."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der absolutistische Ständestaat"
+        },
+        {
+          "id": "b",
+          "text": "Die moderne parlamentarische Demokratie"
+        },
+        {
+          "id": "c",
+          "text": "Die Europäische Union"
+        },
+        {
+          "id": "d",
+          "text": "Die Vereinten Nationen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.ancien-regime"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1be39530-506d-503d-a5c4-ac719ae139aa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Entwicklung beendete 1806 das Heilige Römische Reich Deutscher Nation?",
+    "explanation": "Im Zuge der napoleonischen Neuordnung Mitteleuropas legte Kaiser Franz II. 1806 die Krone des Heiligen Römischen Reiches nieder. Das Reich endete damit nach Jahrhunderten.",
+    "difficulty": "hard",
+    "learningObjective": "Das Ende des Heiligen Römischen Reiches zeitlich einordnen.",
+    "hints": [
+      "Es geschah während Napoleons Vorherrschaft in Mitteleuropa."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Niederlegung der Kaiserkrone durch Franz II."
+        },
+        {
+          "id": "b",
+          "text": "Die Gründung des Deutschen Kaiserreichs"
+        },
+        {
+          "id": "c",
+          "text": "Der Wiener Kongress"
+        },
+        {
+          "id": "d",
+          "text": "Die Revolution von 1848"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.holy-roman-empire-end"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ad114e66-268f-5f97-8fcf-fac747b9297a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Konferenz ordnete Europa nach den Napoleonischen Kriegen neu und tagte 1814/15?",
+    "explanation": "Der Wiener Kongress von 1814/15 ordnete Europa nach den Napoleonischen Kriegen neu. Er stellte zahlreiche Monarchien wieder her und schuf eine langfristige Friedensordnung zwischen den Großmächten.",
+    "difficulty": "medium",
+    "learningObjective": "Die Neuordnung Europas nach Napoleon erklären.",
+    "hints": [
+      "Die Konferenz fand in der österreichischen Hauptstadt statt."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wiener Kongress"
+        },
+        {
+          "id": "b",
+          "text": "Berliner Konferenz von 1884/85"
+        },
+        {
+          "id": "c",
+          "text": "Potsdamer Konferenz"
+        },
+        {
+          "id": "d",
+          "text": "Konferenz von Jalta"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.congress-of-vienna"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:07f97743-25dd-55d9-ab02-e16f73e5483d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche politische Bewegung forderte in den deutschen Staaten im 19. Jahrhundert häufig nationale Einheit und Verfassungsrechte?",
+    "explanation": "Liberale und nationale Bewegungen forderten im 19. Jahrhundert politische Rechte, Verfassungen und einen deutschen Nationalstaat. Ihre Forderungen spielten 1848/49 eine wichtige Rolle.",
+    "difficulty": "medium",
+    "learningObjective": "Ziele der liberalen und nationalen Bewegung in Deutschland benennen.",
+    "hints": [
+      "Die Bewegung trat besonders in der Revolution 1848/49 hervor."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Liberale und nationale Bewegung"
+        },
+        {
+          "id": "b",
+          "text": "Absolutistische Gegenreformation"
+        },
+        {
+          "id": "c",
+          "text": "Feudale Leibeigenschaftsbewegung"
+        },
+        {
+          "id": "d",
+          "text": "Koloniale Unabhängigkeitsbewegung in Südamerika"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.liberal-national-movement"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7f9e522f-87a4-586b-9f04-e6fd4b4e20f4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wo trat 1848/49 die erste deutsche Nationalversammlung zusammen?",
+    "explanation": "Die erste deutsche Nationalversammlung tagte 1848 in der Frankfurter Paulskirche. Sie erarbeitete eine Verfassung für einen deutschen Nationalstaat.",
+    "difficulty": "easy",
+    "learningObjective": "Die Paulskirche als Ort der Nationalversammlung erkennen.",
+    "hints": [
+      "Die Stadt liegt am Main."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Frankfurter Paulskirche"
+        },
+        {
+          "id": "b",
+          "text": "Berliner Reichstag"
+        },
+        {
+          "id": "c",
+          "text": "Schloss Versailles"
+        },
+        {
+          "id": "d",
+          "text": "Wartburg"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.frankfurt-national-assembly"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a97c479d-d9d4-5f77-ab92-a27d8fba4fbc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche technische Erfindung wurde zu einem zentralen Antrieb der frühen Industrialisierung?",
+    "explanation": "Die verbesserte Dampfmaschine stellte eine vielseitig nutzbare Kraftquelle bereit. Sie trieb unter anderem Pumpen und später Maschinen in Fabriken sowie Lokomotiven an.",
+    "difficulty": "easy",
+    "learningObjective": "Die Rolle der Dampfmaschine in der Industrialisierung erklären.",
+    "hints": [
+      "Sie nutzte Wasserdampf als Antrieb."
+    ],
+    "sources": [
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Dampfmaschine"
+        },
+        {
+          "id": "b",
+          "text": "Der Mikrochip"
+        },
+        {
+          "id": "c",
+          "text": "Der Dieselmotor"
+        },
+        {
+          "id": "d",
+          "text": "Der Computer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.industrialization",
+    "competenceId": "history-world.industrialization.steam-engine"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:941a2b44-29b6-51a4-9b7c-8176e94aa37c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Land begann die industrielle Revolution zuerst?",
+    "explanation": "Die industrielle Revolution setzte zuerst in Großbritannien ein. Dort trafen unter anderem Kapital, Rohstoffe, technische Innovationen und geeignete wirtschaftliche Bedingungen zusammen.",
+    "difficulty": "medium",
+    "learningObjective": "Den Ausgangspunkt der industriellen Revolution bestimmen.",
+    "hints": [
+      "Die frühe Industrialisierung begann auf den britischen Inseln."
+    ],
+    "sources": [
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Großbritannien"
+        },
+        {
+          "id": "b",
+          "text": "Portugal"
+        },
+        {
+          "id": "c",
+          "text": "Russland"
+        },
+        {
+          "id": "d",
+          "text": "Griechenland"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.industrialization",
+    "competenceId": "history-world.industrialization.industrial-revolution-origin"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:375f2fad-6682-5532-b992-b3b552ff53b6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Veränderung war typisch für die Industrialisierung im 19. Jahrhundert?",
+    "explanation": "Die Industrialisierung führte zu starkem Städtewachstum. Viele Menschen zogen vom Land in Industriezentren, wo sie Arbeit in Fabriken suchten.",
+    "difficulty": "medium",
+    "learningObjective": "Eine gesellschaftliche Folge der Industrialisierung beschreiben.",
+    "hints": [
+      "Fabriken konzentrierten Arbeitsplätze in wachsenden Städten."
+    ],
+    "sources": [
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Viele Menschen zogen für Fabrikarbeit in Städte."
+        },
+        {
+          "id": "b",
+          "text": "Die Landwirtschaft wurde vollständig abgeschafft."
+        },
+        {
+          "id": "c",
+          "text": "Städte verloren fast alle Einwohner."
+        },
+        {
+          "id": "d",
+          "text": "Handarbeit verschwand innerhalb weniger Jahre vollständig."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.industrialization",
+    "competenceId": "history-world.industrialization.urbanization"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9ff78088-77ab-580f-b6b7-98511dc1af86",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Erklärung beschreibt die Bedeutung der Eisenbahn für die Industrialisierung am besten?",
+    "explanation": "Die Eisenbahn verband Regionen, verkürzte Transportzeiten und erleichterte den Transport schwerer Güter. Sie förderte dadurch Industrie, Handel und Mobilität.",
+    "difficulty": "medium",
+    "learningObjective": "Die wirtschaftliche Bedeutung der Eisenbahn erläutern.",
+    "hints": [
+      "Rohstoffe und Fertigwaren konnten schneller transportiert werden."
+    ],
+    "sources": [
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie beschleunigte den Transport von Menschen, Rohstoffen und Waren."
+        },
+        {
+          "id": "b",
+          "text": "Sie ersetzte die Landwirtschaft als Nahrungsquelle."
+        },
+        {
+          "id": "c",
+          "text": "Sie machte Flüsse und Häfen überflüssig."
+        },
+        {
+          "id": "d",
+          "text": "Sie diente ausschließlich dem Personentransport von Königen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.industrialization",
+    "competenceId": "history-world.industrialization.railway-impact"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6a6acddc-6f4b-5c88-b8f5-4b9e2b8d3f64",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Dokument erklärte 1776 die Unabhängigkeit der britischen Kolonien in Nordamerika?",
+    "explanation": "Die Unabhängigkeitserklärung wurde 1776 vom Kontinentalkongress angenommen. Sie verkündete die Trennung der Kolonien von Großbritannien.",
+    "difficulty": "easy",
+    "learningObjective": "Die amerikanische Unabhängigkeitserklärung identifizieren.",
+    "hints": [
+      "Das Dokument wurde am 4. Juli 1776 angenommen."
+    ],
+    "sources": [
+      {
+        "label": "The Declaration of Independence: A History",
+        "url": "https://www.archives.gov/founding-docs/declaration-history",
+        "publisher": "U.S. National Archives",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Declaration of Independence"
+        },
+        {
+          "id": "b",
+          "text": "Magna Carta"
+        },
+        {
+          "id": "c",
+          "text": "Bill of Rights von 1791"
+        },
+        {
+          "id": "d",
+          "text": "Vertrag von Versailles"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.us-declaration"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b6bfa5e0-8f18-5d4e-b572-fdeec5c8765f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Stadt war 1776 der zentrale Ort der Verabschiedung der amerikanischen Unabhängigkeitserklärung?",
+    "explanation": "Der Kontinentalkongress verabschiedete die Unabhängigkeitserklärung in Philadelphia. Die Stadt war damals ein politisches Zentrum der Kolonien.",
+    "difficulty": "medium",
+    "learningObjective": "Den Ort der Verabschiedung der Unabhängigkeitserklärung benennen.",
+    "hints": [
+      "Dort tagte der Kontinentalkongress im Pennsylvania State House."
+    ],
+    "sources": [
+      {
+        "label": "The Declaration of Independence: A History",
+        "url": "https://www.archives.gov/founding-docs/declaration-history",
+        "publisher": "U.S. National Archives",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Philadelphia"
+        },
+        {
+          "id": "b",
+          "text": "Boston"
+        },
+        {
+          "id": "c",
+          "text": "New York"
+        },
+        {
+          "id": "d",
+          "text": "Washington, D.C."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.philadelphia-1776"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e9afb716-718f-57bf-94e2-0bef98f1eb2d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr wurde die Verfassung der Vereinigten Staaten unterzeichnet?",
+    "explanation": "Die US-Verfassung wurde am 17. September 1787 unterzeichnet. Sie schuf den Rahmen für die Bundesregierung der Vereinigten Staaten.",
+    "difficulty": "easy",
+    "learningObjective": "Die US-Verfassung zeitlich einordnen.",
+    "hints": [
+      "Das Jahr liegt elf Jahre nach der Unabhängigkeitserklärung."
+    ],
+    "sources": [
+      {
+        "label": "Constitution of the United States (1787)",
+        "url": "https://www.archives.gov/milestone-documents/constitution",
+        "publisher": "U.S. National Archives",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1787"
+        },
+        {
+          "id": "b",
+          "text": "1776"
+        },
+        {
+          "id": "c",
+          "text": "1791"
+        },
+        {
+          "id": "d",
+          "text": "1803"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.us-constitution-date"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:943fd3f4-e3f5-5a59-906a-8203aa803319",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist die Bill of Rights in den Vereinigten Staaten?",
+    "explanation": "Die ersten zehn Zusatzartikel zur US-Verfassung wurden 1791 ratifiziert und sind als Bill of Rights bekannt. Sie schützen unter anderem Meinungs-, Religions- und Pressefreiheit.",
+    "difficulty": "medium",
+    "learningObjective": "Die Bill of Rights als Grundrechtskatalog einordnen.",
+    "hints": [
+      "Sie ergänzt die Verfassung um grundlegende Freiheitsrechte."
+    ],
+    "sources": [
+      {
+        "label": "The Bill of Rights: A Transcription",
+        "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
+        "publisher": "U.S. National Archives",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die ersten zehn Zusatzartikel zur US-Verfassung"
+        },
+        {
+          "id": "b",
+          "text": "Die Unabhängigkeitserklärung"
+        },
+        {
+          "id": "c",
+          "text": "Ein Friedensvertrag mit Großbritannien"
+        },
+        {
+          "id": "d",
+          "text": "Ein Gesetz zur Gründung der Bundesstaaten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.us-bill-of-rights"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:99b5afc8-4bab-50bb-b6de-0e455dcac088",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Person war ein zentraler Anführer der Haitianischen Revolution und wurde später Staatsoberhaupt von Haiti?",
+    "explanation": "Jean-Jacques Dessalines erklärte 1804 die Unabhängigkeit Haitis und wurde dessen erster Herrscher. Die Revolution führte zur Abschaffung der Sklaverei und zur Gründung eines unabhängigen Staates.",
+    "difficulty": "hard",
+    "learningObjective": "Die Haitianische Revolution als antikolonialen Umbruch einordnen.",
+    "hints": [
+      "Er erklärte 1804 die Unabhängigkeit Haitis."
+    ],
+    "sources": [
+      {
+        "label": "Haïti – Francophone Caribbean Collections",
+        "url": "https://guides.loc.gov/francophone-caribbean-collections-library-of-congress/haiti",
+        "publisher": "Library of Congress",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Jean-Jacques Dessalines"
+        },
+        {
+          "id": "b",
+          "text": "Napoleon Bonaparte"
+        },
+        {
+          "id": "c",
+          "text": "Toussaint Louverture"
+        },
+        {
+          "id": "d",
+          "text": "Simón Bolívar"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.haitian-revolution"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9c5ac1ee-94fb-5894-9a2f-b4e7ca0d0596",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt die historische Bedeutung der Haitianischen Revolution am treffendsten?",
+    "explanation": "Die Haitianische Revolution war ein erfolgreicher antikolonialer und antisklavereilicher Umbruch. 1804 entstand Haiti als unabhängiger Staat.",
+    "difficulty": "hard",
+    "learningObjective": "Die Bedeutung der Haitianischen Revolution erklären.",
+    "hints": [
+      "Die Revolution richtete sich gegen Sklaverei und französische Kolonialherrschaft."
+    ],
+    "sources": [
+      {
+        "label": "Haïti – Francophone Caribbean Collections",
+        "url": "https://guides.loc.gov/francophone-caribbean-collections-library-of-congress/haiti",
+        "publisher": "Library of Congress",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Versklavte und freie Menschen stürzten die Kolonialherrschaft und gründeten einen unabhängigen Staat."
+        },
+        {
+          "id": "b",
+          "text": "Sie führte zur Gründung des Römischen Reiches."
+        },
+        {
+          "id": "c",
+          "text": "Sie stellte die französische Monarchie dauerhaft wieder her."
+        },
+        {
+          "id": "d",
+          "text": "Sie war ein Aufstand gegen die Industrialisierung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.haiti-independence"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:54425171-f58e-54a5-a3e7-4bf761fd9367",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche europäische Seemacht begann im 15. Jahrhundert systematisch die afrikanische Atlantikküste zu erkunden und Seewege nach Asien zu suchen?",
+    "explanation": "Portugal förderte im 15. Jahrhundert die Erkundung der afrikanischen Atlantikküste. Diese Expansion war Teil der europäischen Suche nach neuen Handelswegen und führte später auch zur Ausweitung kolonialer Gewalt und des Sklavenhandels.",
+    "difficulty": "medium",
+    "learningObjective": "Die frühe portugiesische Seefahrt einordnen.",
+    "hints": [
+      "Die Seefahrer fuhren entlang der westafrikanischen Küste."
+    ],
+    "sources": [
+      {
+        "label": "Chronology – Heilbrunn Timeline of Art History",
+        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Portugal"
+        },
+        {
+          "id": "b",
+          "text": "Schweden"
+        },
+        {
+          "id": "c",
+          "text": "Polen-Litauen"
+        },
+        {
+          "id": "d",
+          "text": "Schweiz"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.portuguese-expansion"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7d527d80-3a6d-5256-bbef-f7dd23618858",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Folge hatte die europäische Expansion über den Atlantik für viele indigene Gesellschaften Amerikas?",
+    "explanation": "Die europäische Expansion führte in vielen Regionen Amerikas zu Eroberung, Landverlust, Zwangsarbeit und eingeschleppten Krankheiten. Die Folgen unterschieden sich regional, waren aber vielfach katastrophal für indigene Gesellschaften.",
+    "difficulty": "hard",
+    "learningObjective": "Die Folgen der europäischen Expansion kritisch beschreiben.",
+    "hints": [
+      "Betrachte politische, demografische und wirtschaftliche Folgen."
+    ],
+    "sources": [
+      {
+        "label": "Mexico, 1000 B.C.–1 A.D.",
+        "url": "https://www.metmuseum.org/de/toah/ht/04/cam.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eroberung, Krankheiten, Landverlust und tiefgreifende gesellschaftliche Umbrüche"
+        },
+        {
+          "id": "b",
+          "text": "Eine sofortige Gleichstellung aller Bevölkerungsgruppen"
+        },
+        {
+          "id": "c",
+          "text": "Das Ende sämtlicher Handelskontakte"
+        },
+        {
+          "id": "d",
+          "text": "Die vollständige Vermeidung von Gewalt und Zwang"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.atlantic-conquest-impact"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3917012a-9cde-59bb-8413-7c0931f8bf8f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche historische Entwicklung bezeichnet man als transatlantischen Sklavenhandel?",
+    "explanation": "Der transatlantische Sklavenhandel verschleppte Millionen Menschen aus Afrika über den Atlantik, vor allem in die Amerikas. Er war eng mit europäischen Kolonialwirtschaften verbunden.",
+    "difficulty": "medium",
+    "learningObjective": "Den Begriff transatlantischer Sklavenhandel definieren.",
+    "hints": [
+      "Es geht um gewaltsame Verschleppung über den Atlantik."
+    ],
+    "sources": [
+      {
+        "label": "A Brief Overview of the Trans-Atlantic Slave Trade",
+        "url": "https://www.slavevoyages.org/voyage/essays",
+        "publisher": "SlaveVoyages / Emory University",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Den gewaltsamen Transport versklavter Menschen über den Atlantik, vor allem aus Afrika nach Amerika."
+        },
+        {
+          "id": "b",
+          "text": "Den Handel mit Seide zwischen China und Europa."
+        },
+        {
+          "id": "c",
+          "text": "Die Auswanderung europäischer Kaufleute nach Asien."
+        },
+        {
+          "id": "d",
+          "text": "Den Austausch von Gewürzen zwischen Mittelmeerhäfen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.transatlantic-slave-trade"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:43e3f807-a617-5c65-8a61-00c12b5e95e6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Bewegung setzte sich im 18. und 19. Jahrhundert zunehmend für die Abschaffung der Sklaverei ein?",
+    "explanation": "Abolitionistische Bewegungen kämpften gegen Sklaverei und Sklavenhandel. Ihre Erfolge führten in verschiedenen Staaten zu gesetzlichen Verboten, auch wenn Ausbeutung und Rassismus fortbestanden.",
+    "difficulty": "medium",
+    "learningObjective": "Abolitionismus als Bewegung zur Abschaffung der Sklaverei erklären.",
+    "hints": [
+      "Das Wort leitet sich von „abschaffen“ ab."
+    ],
+    "sources": [
+      {
+        "label": "The Routes of Enslaved Peoples",
+        "url": "https://www.unesco.org/en/articles/routes-enslaved-peoples-30-years-dedicated-work-peace-and-social-justice?hub=66903",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Abolitionismus"
+        },
+        {
+          "id": "b",
+          "text": "Merkantilismus"
+        },
+        {
+          "id": "c",
+          "text": "Feudalismus"
+        },
+        {
+          "id": "d",
+          "text": "Absolutismus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.abolitionism"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:54e5b37f-62e0-5e24-a290-3a6217fd46c8",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage trifft die Rolle des Wiener Kongresses nach 1815 am besten?",
+    "explanation": "Die europäischen Mächte wollten 1814/15 nach den Napoleonischen Kriegen eine stabile Friedens- und Machtordnung schaffen. Dabei wurden Monarchien restauriert und Grenzen neu geordnet.",
+    "difficulty": "medium",
+    "learningObjective": "Das Ziel der Neuordnung von 1814/15 erklären.",
+    "hints": [
+      "Es ging um eine Friedensordnung nach Napoleon."
+    ],
+    "sources": [
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er sollte nach den Napoleonischen Kriegen ein europäisches Gleichgewicht schaffen."
+        },
+        {
+          "id": "b",
+          "text": "Er gründete die Vereinten Nationen."
+        },
+        {
+          "id": "c",
+          "text": "Er beendete den Ersten Weltkrieg."
+        },
+        {
+          "id": "d",
+          "text": "Er beschloss die deutsche Wiedervereinigung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.early-modern",
+    "competenceId": "history-world.early-modern.vienna-settlement"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3c955905-c18a-5b1b-a142-676da8be558c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr wurde das Deutsche Kaiserreich gegründet?",
+    "explanation": "Das Deutsche Kaiserreich entstand 1871 als konstitutionell-monarchischer Bundesstaat. Der preußische König Wilhelm I. wurde Deutscher Kaiser.",
+    "difficulty": "easy",
+    "learningObjective": "Die Reichsgründung zeitlich einordnen.",
+    "hints": [
+      "Sie folgte auf den Deutsch-Französischen Krieg."
+    ],
+    "sources": [
+      {
+        "label": "Kaiserreich und Erster Weltkrieg",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/kaiserreich-und-erster-weltkrieg/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1871"
+        },
+        {
+          "id": "b",
+          "text": "1848"
+        },
+        {
+          "id": "c",
+          "text": "1918"
+        },
+        {
+          "id": "d",
+          "text": "1933"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.german-empire-founded"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8925f663-9f80-5700-9ce6-7ea2c7c3ccce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wer war bei der Gründung des Deutschen Kaiserreichs 1871 preußischer König und wurde Deutscher Kaiser?",
+    "explanation": "Wilhelm I. war preußischer König und wurde 1871 Deutscher Kaiser. Die Reichsgründung erfolgte im Spiegelsaal von Versailles.",
+    "difficulty": "medium",
+    "learningObjective": "Wilhelm I. mit der Reichsgründung verbinden.",
+    "hints": [
+      "Er war der Großvater von Wilhelm II."
+    ],
+    "sources": [
+      {
+        "label": "Kaiserreich und Erster Weltkrieg",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/kaiserreich-und-erster-weltkrieg/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wilhelm I."
+        },
+        {
+          "id": "b",
+          "text": "Friedrich III."
+        },
+        {
+          "id": "c",
+          "text": "Wilhelm II."
+        },
+        {
+          "id": "d",
+          "text": "Friedrich Wilhelm IV."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.wilhelm-first"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2762fd13-0953-56dd-a5cd-7100a54ad05a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche politische Staatsform hatte das Deutsche Kaiserreich?",
+    "explanation": "Das Deutsche Kaiserreich war ein Bundesstaat mit monarchischem Staatsoberhaupt und Verfassung. Der Kaiser und die Regierung besaßen erhebliche Macht; der Reichstag war nur begrenzt in die Regierungsbildung eingebunden.",
+    "difficulty": "hard",
+    "learningObjective": "Die Staatsform des Kaiserreichs beschreiben.",
+    "hints": [
+      "Es gab einen Kaiser und zugleich eine Verfassung."
+    ],
+    "sources": [
+      {
+        "label": "Das Kaiserreich – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Konstitutionelle Monarchie"
+        },
+        {
+          "id": "b",
+          "text": "Parlamentarische Republik"
+        },
+        {
+          "id": "c",
+          "text": "Militärdiktatur ohne Verfassung"
+        },
+        {
+          "id": "d",
+          "text": "Föderale Räterepublik"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.german-empire-constitution"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ac1698fb-8428-5a33-a3a9-7780ee54a87c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Person prägte als Reichskanzler die Politik des Deutschen Kaiserreichs in den ersten Jahren nach 1871 besonders?",
+    "explanation": "Otto von Bismarck war von 1871 bis 1890 Reichskanzler und prägte die Innen- und Außenpolitik des neu gegründeten Deutschen Reiches.",
+    "difficulty": "easy",
+    "learningObjective": "Bismarcks Rolle im Kaiserreich benennen.",
+    "hints": [
+      "Er war zuvor preußischer Ministerpräsident."
+    ],
+    "sources": [
+      {
+        "label": "Das Kaiserreich – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Otto von Bismarck"
+        },
+        {
+          "id": "b",
+          "text": "Friedrich Ebert"
+        },
+        {
+          "id": "c",
+          "text": "Gustav Stresemann"
+        },
+        {
+          "id": "d",
+          "text": "Konrad Adenauer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.bismarck-chancellor"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:eba4e679-6021-5831-8379-76243173f47b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Entwicklung kennzeichnete die Gründerzeit im Deutschen Reich besonders?",
+    "explanation": "Nach 1871 erlebte das Deutsche Reich einen wirtschaftlichen Aufschwung. Schwerindustrie, Bergbau und Maschinenbau expandierten; zahlreiche Unternehmen wurden gegründet.",
+    "difficulty": "medium",
+    "learningObjective": "Die wirtschaftliche Entwicklung der Gründerzeit erklären.",
+    "hints": [
+      "Besonders Kohle, Eisen und Maschinenbau wuchsen."
+    ],
+    "sources": [
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Starkes Wachstum von Industrie und Unternehmen"
+        },
+        {
+          "id": "b",
+          "text": "Vollständige Rückkehr zur Naturalwirtschaft"
+        },
+        {
+          "id": "c",
+          "text": "Auflösung aller Städte"
+        },
+        {
+          "id": "d",
+          "text": "Ende des Eisenbahnbaus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.german-industrial-boom"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:893c757b-5b02-5dda-b5f2-6342373f934e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Ereignis gilt als unmittelbarer Auslöser der Julikrise 1914?",
+    "explanation": "Am 28. Juni 1914 wurden der österreichisch-ungarische Thronfolger Franz Ferdinand und seine Frau in Sarajevo ermordet. Das Attentat löste eine diplomatische Krise aus, die in den Ersten Weltkrieg mündete.",
+    "difficulty": "medium",
+    "learningObjective": "Das Attentat von Sarajevo als Auslöser der Julikrise einordnen.",
+    "hints": [
+      "Der Thronfolger der Habsburgermonarchie wurde ermordet."
+    ],
+    "sources": [
+      {
+        "label": "Der Erste Weltkrieg – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Attentat von Sarajevo auf den österreichisch-ungarischen Thronfolger"
+        },
+        {
+          "id": "b",
+          "text": "Der Beginn der Weltwirtschaftskrise"
+        },
+        {
+          "id": "c",
+          "text": "Der Bau der Berliner Mauer"
+        },
+        {
+          "id": "d",
+          "text": "Die Russische Revolution von 1917"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.sarajevo-assassination"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ef04e61b-dfb3-51ac-8d6e-93dffe6b50be",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr begann der Erste Weltkrieg?",
+    "explanation": "Der Erste Weltkrieg begann 1914. Nach dem Attentat von Sarajevo eskalierte die Julikrise; im August 1914 standen sich die Bündnissysteme Europas im Krieg gegenüber.",
+    "difficulty": "easy",
+    "learningObjective": "Den Beginn des Ersten Weltkriegs datieren.",
+    "hints": [
+      "Das Jahr liegt zwischen 1910 und 1920."
+    ],
+    "sources": [
+      {
+        "label": "Der Erste Weltkrieg – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1914"
+        },
+        {
+          "id": "b",
+          "text": "1918"
+        },
+        {
+          "id": "c",
+          "text": "1939"
+        },
+        {
+          "id": "d",
+          "text": "1905"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.world-war-one-start"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b65ec4c3-b62d-530b-9e6f-871db4b71af1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Ereignis beendete die Kampfhandlungen des Ersten Weltkriegs an der Westfront im November 1918?",
+    "explanation": "Der Waffenstillstand wurde am 11. November 1918 unterzeichnet. Er beendete die Kampfhandlungen; der Friedensvertrag von Versailles folgte erst 1919.",
+    "difficulty": "medium",
+    "learningObjective": "Waffenstillstand und Friedensvertrag unterscheiden.",
+    "hints": [
+      "Der Waffenstillstand trat im November 1918 in Kraft."
+    ],
+    "sources": [
+      {
+        "label": "Der Erste Weltkrieg – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Waffenstillstand vom 11. November 1918"
+        },
+        {
+          "id": "b",
+          "text": "Der Versailler Vertrag"
+        },
+        {
+          "id": "c",
+          "text": "Die Gründung des Völkerbundes"
+        },
+        {
+          "id": "d",
+          "text": "Die Unterzeichnung des Potsdamer Abkommens"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.ww1-armistice"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ea8b3958-266e-56f9-adc3-cfe0c5032ca6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Staatsform entstand in Deutschland nach der Revolution von 1918/19?",
+    "explanation": "Aus den revolutionären Umbrüchen 1918/19 entstand die Weimarer Republik als parlamentarische Demokratie. Sie löste die Monarchie des Kaiserreichs ab.",
+    "difficulty": "easy",
+    "learningObjective": "Die Staatsform nach 1918/19 benennen.",
+    "hints": [
+      "Die Republik ist nach dem Ort der Verfassungsgebung benannt."
+    ],
+    "sources": [
+      {
+        "label": "Die Weimarer Republik – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Parlamentarische Republik"
+        },
+        {
+          "id": "b",
+          "text": "Absolutistische Monarchie"
+        },
+        {
+          "id": "c",
+          "text": "Kolonialreich"
+        },
+        {
+          "id": "d",
+          "text": "Militärische Besatzungsverwaltung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.weimar-republic"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c325c751-1769-5180-91b8-728e511079f1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Krise belastete die Weimarer Republik ab 1929 besonders schwer?",
+    "explanation": "Die Weltwirtschaftskrise begann 1929 und führte in Deutschland zu Massenarbeitslosigkeit und sozialer Not. Sie schwächte das Vertrauen in die demokratische Republik erheblich.",
+    "difficulty": "easy",
+    "learningObjective": "Die Weltwirtschaftskrise mit dem Niedergang der Weimarer Republik verbinden.",
+    "hints": [
+      "Der Börsenkrach begann im Oktober 1929."
+    ],
+    "sources": [
+      {
+        "label": "Die Weimarer Republik – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Weltwirtschaftskrise"
+        },
+        {
+          "id": "b",
+          "text": "Die Ölkrise von 1973"
+        },
+        {
+          "id": "c",
+          "text": "Die Kubakrise"
+        },
+        {
+          "id": "d",
+          "text": "Die Eurokrise"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.great-depression-weimar"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4e7ad6fc-96ce-5ffb-b87a-047d3c198fa7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wann wurde Adolf Hitler zum Reichskanzler ernannt?",
+    "explanation": "Reichspräsident Paul von Hindenburg ernannte Adolf Hitler am 30. Januar 1933 zum Reichskanzler. In den folgenden Monaten zerstörten die Nationalsozialisten die Demokratie und errichteten eine Diktatur.",
+    "difficulty": "medium",
+    "learningObjective": "Die Ernennung Hitlers zeitlich einordnen.",
+    "hints": [
+      "Das Datum liegt vor dem Reichstagsbrand und dem Ermächtigungsgesetz."
+    ],
+    "sources": [
+      {
+        "label": "Das NS-Regime – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/ns-regime",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "30. Januar 1933"
+        },
+        {
+          "id": "b",
+          "text": "9. November 1918"
+        },
+        {
+          "id": "c",
+          "text": "1. September 1939"
+        },
+        {
+          "id": "d",
+          "text": "8. Mai 1945"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.hitler-appointment"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:28b9a059-031c-5eea-92d1-b233c45e0ecc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Ereignis markiert den Beginn des Zweiten Weltkriegs in Europa?",
+    "explanation": "Mit dem deutschen Überfall auf Polen am 1. September 1939 begann der Zweite Weltkrieg in Europa. Großbritannien und Frankreich erklärten Deutschland kurz darauf den Krieg.",
+    "difficulty": "easy",
+    "learningObjective": "Den Beginn des Zweiten Weltkriegs in Europa bestimmen.",
+    "hints": [
+      "Der Angriff richtete sich gegen den östlichen Nachbarstaat Deutschlands."
+    ],
+    "sources": [
+      {
+        "label": "NS-Regime und Zweiter Weltkrieg",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der deutsche Überfall auf Polen am 1. September 1939"
+        },
+        {
+          "id": "b",
+          "text": "Der Angriff auf Pearl Harbor 1941"
+        },
+        {
+          "id": "c",
+          "text": "Die Landung in der Normandie 1944"
+        },
+        {
+          "id": "d",
+          "text": "Die Kapitulation Deutschlands 1945"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.ww2-start-europe"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:18b652c7-7ae0-567f-841a-2df8a26143d5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was war der Holocaust?",
+    "explanation": "Der Holocaust bezeichnet den systematischen, staatlich organisierten Völkermord an den europäischen Juden durch das nationalsozialistische Deutschland und seine Helfer. Auch andere Gruppen wurden verfolgt und ermordet.",
+    "difficulty": "medium",
+    "learningObjective": "Den Holocaust historisch korrekt definieren.",
+    "hints": [
+      "Es handelt sich um einen nationalsozialistischen Völkermord."
+    ],
+    "sources": [
+      {
+        "label": "NS-Regime und Zweiter Weltkrieg",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der systematische Völkermord der Nationalsozialisten an den europäischen Juden"
+        },
+        {
+          "id": "b",
+          "text": "Ein Friedensvertrag nach dem Ersten Weltkrieg"
+        },
+        {
+          "id": "c",
+          "text": "Eine Wirtschaftskrise der Weimarer Republik"
+        },
+        {
+          "id": "d",
+          "text": "Ein Bündnis demokratischer Staaten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.holocaust-definition"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d4beb96b-92e2-508b-8d1c-9c3249f7e704",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Datum markiert das Ende des Zweiten Weltkriegs in Europa durch die bedingungslose Kapitulation Deutschlands?",
+    "explanation": "Die bedingungslose Kapitulation Deutschlands trat am 8. Mai 1945 in Kraft. Damit endeten die NS-Herrschaft und der Zweite Weltkrieg in Europa.",
+    "difficulty": "easy",
+    "learningObjective": "Das Kriegsende in Europa datieren.",
+    "hints": [
+      "In Deutschland wird der Tag als Ende des Zweiten Weltkriegs in Europa erinnert."
+    ],
+    "sources": [
+      {
+        "label": "NS-Regime und Zweiter Weltkrieg",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "8. Mai 1945"
+        },
+        {
+          "id": "b",
+          "text": "11. November 1918"
+        },
+        {
+          "id": "c",
+          "text": "9. November 1989"
+        },
+        {
+          "id": "d",
+          "text": "3. Oktober 1990"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.ww2-end-europe"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:932ca71d-62f5-5e21-8985-5ea75e5074d4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Organisation wurde 1945 gegründet, um internationale Zusammenarbeit und Frieden zu fördern?",
+    "explanation": "Die Vereinten Nationen wurden 1945 gegründet. Ihre Charta trat am 24. Oktober 1945 in Kraft; die Organisation soll unter anderem internationalen Frieden und Sicherheit fördern.",
+    "difficulty": "medium",
+    "learningObjective": "Die Gründung der Vereinten Nationen einordnen.",
+    "hints": [
+      "Die Organisation entstand nach dem Zweiten Weltkrieg."
+    ],
+    "sources": [
+      {
+        "label": "Milestones in the History of U.S. Foreign Relations",
+        "url": "https://history.state.gov/milestones/all",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Vereinte Nationen (UN)"
+        },
+        {
+          "id": "b",
+          "text": "NATO"
+        },
+        {
+          "id": "c",
+          "text": "Europäische Union"
+        },
+        {
+          "id": "d",
+          "text": "Warschauer Pakt"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.international-order",
+    "competenceId": "history-world.international-order.united-nations-foundation"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d614b882-1d57-5233-8980-6355c72a5a87",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bezeichnet der Begriff „Kalter Krieg“?",
+    "explanation": "Der Kalte Krieg war ein globaler Systemkonflikt zwischen den von den USA und der Sowjetunion geführten Machtblöcken. Er war von Wettrüsten, Krisen und Stellvertreterkonflikten geprägt, ohne dass es zu einem direkten umfassenden Krieg der beiden Supermächte kam.",
+    "difficulty": "medium",
+    "learningObjective": "Den Begriff Kalter Krieg erklären.",
+    "hints": [
+      "Die beiden Supermächte standen für unterschiedliche politische und wirtschaftliche Systeme."
+    ],
+    "sources": [
+      {
+        "label": "Milestones in the History of U.S. Foreign Relations",
+        "url": "https://history.state.gov/milestones/all",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Den politischen, militärischen und ideologischen Konflikt zwischen den USA und der Sowjetunion sowie ihren Bündnissen"
+        },
+        {
+          "id": "b",
+          "text": "Einen direkten Krieg zwischen Frankreich und Spanien im 18. Jahrhundert"
+        },
+        {
+          "id": "c",
+          "text": "Den Ersten Weltkrieg"
+        },
+        {
+          "id": "d",
+          "text": "Den Konflikt zwischen Rom und Karthago"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.cold-war-definition"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4e000c3b-537e-5d99-920d-ced591520c83",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Maßnahme versorgte West-Berlin während der sowjetischen Blockade 1948/49 mit Lebensmitteln und Brennstoff?",
+    "explanation": "Die USA und Großbritannien versorgten West-Berlin während der Blockade über eine Luftbrücke. Flugzeuge transportierten Lebensmittel und Brennstoffe, bis die Blockade im Mai 1949 aufgehoben wurde.",
+    "difficulty": "medium",
+    "learningObjective": "Die Berliner Luftbrücke als Reaktion auf die Blockade erklären.",
+    "hints": [
+      "Die Versorgung erfolgte aus der Luft."
+    ],
+    "sources": [
+      {
+        "label": "The Berlin Airlift, 1948–1949",
+        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Berliner Luftbrücke"
+        },
+        {
+          "id": "b",
+          "text": "Der Marshallplan allein über Land"
+        },
+        {
+          "id": "c",
+          "text": "Der Bau der Berliner Mauer"
+        },
+        {
+          "id": "d",
+          "text": "Der Warschauer Pakt"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.berlin-airlift"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ffdedf2f-4958-5e8e-956b-46fd7f1518b2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was löste die Proteste aus, die am 17. Juni 1953 zum Volksaufstand in der DDR wurden?",
+    "explanation": "Auslöser waren Streiks von Bauarbeitern in Berlin gegen eine staatlich angeordnete Erhöhung der Arbeitsnormen. Aus den Arbeitsprotesten entwickelten sich politische Forderungen und Proteste in vielen Teilen der DDR.",
+    "difficulty": "medium",
+    "learningObjective": "Den unmittelbaren Auslöser des Volksaufstands vom 17. Juni 1953 benennen.",
+    "hints": [
+      "Es ging zunächst um höhere Arbeitsleistungen bei gleichem Lohn."
+    ],
+    "sources": [
+      {
+        "label": "17. Juni 1953 – Volksaufstand in der DDR",
+        "url": "https://www.dhm.de/archiv/presseinfos/Pressemitteilung_2013_17_05.pdf#page=1",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Erhöhung der Arbeitsnormen, gegen die Bauarbeiter streikten"
+        },
+        {
+          "id": "b",
+          "text": "Die Einführung der D-Mark in der Bundesrepublik"
+        },
+        {
+          "id": "c",
+          "text": "Die Öffnung der Berliner Mauer"
+        },
+        {
+          "id": "d",
+          "text": "Die Auflösung der NATO"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.berlin-wall-construction"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:caace4b4-7a18-5bb1-a034-fded952f2231",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie veränderten sich die Forderungen vieler Protestierender während des Volksaufstands vom 17. Juni 1953?",
+    "explanation": "Die Proteste begannen unter anderem mit Forderungen gegen die Normerhöhung. Sie weiteten sich aus und richteten sich zunehmend auch gegen die politischen Verhältnisse; gefordert wurden unter anderem freie Menschen und politische Freiheit.",
+    "difficulty": "hard",
+    "learningObjective": "Die Ausweitung von Arbeitsprotesten zu politischen Forderungen 1953 erklären.",
+    "hints": [
+      "Die Protestierenden sprachen nicht mehr nur über ihre Arbeitsbedingungen."
+    ],
+    "sources": [
+      {
+        "label": "17. Juni 1953 – Volksaufstand in der DDR",
+        "url": "https://www.dhm.de/archiv/presseinfos/Pressemitteilung_2013_17_05.pdf#page=1",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Aus sozialen und betrieblichen Forderungen wurden auch Forderungen nach politischer Freiheit."
+        },
+        {
+          "id": "b",
+          "text": "Sie beschränkten sich ausschließlich auf höhere Exportquoten."
+        },
+        {
+          "id": "c",
+          "text": "Sie verlangten die Wiedereinführung der Monarchie."
+        },
+        {
+          "id": "d",
+          "text": "Sie forderten den Beitritt der DDR zur NATO."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.fall-of-wall"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:129f89d6-ddf3-5d58-93ab-4251a9190420",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wann hob die Sowjetunion die Blockade der westlichen Sektoren Berlins 1949 auf?",
+    "explanation": "Die sowjetischen Behörden beendeten die Blockade der Landwege nach West-Berlin am 12. Mai 1949. Die Luftbrücke hatte die Versorgung der Stadt während der Blockade sichergestellt.",
+    "difficulty": "medium",
+    "learningObjective": "Das Ende der Berliner Blockade zeitlich einordnen.",
+    "hints": [
+      "Die Blockade endete im Frühjahr 1949, nachdem die Luftbrücke erfolgreich fortgeführt worden war."
+    ],
+    "sources": [
+      {
+        "label": "The Berlin Airlift, 1948–1949",
+        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Am 12. Mai 1949"
+        },
+        {
+          "id": "b",
+          "text": "Am 1. September 1949"
+        },
+        {
+          "id": "c",
+          "text": "Am 13. August 1961"
+        },
+        {
+          "id": "d",
+          "text": "Am 9. November 1989"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.german-reunification-date"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:70fdf067-ce7e-5a4e-8c26-3f4b17475951",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Konferenz brachte 1955 Vertreter von 29 asiatischen und afrikanischen Regierungen in Indonesien zusammen?",
+    "explanation": "Bei der Bandung-Konferenz trafen sich im April 1955 Vertreter von 29 asiatischen und afrikanischen Regierungen. Sie diskutierten unter anderem Dekolonisierung, Selbstbestimmung und wirtschaftliche Zusammenarbeit.",
+    "difficulty": "medium",
+    "learningObjective": "Die Bandung-Konferenz in die Geschichte der Dekolonisierung einordnen.",
+    "hints": [
+      "Der Tagungsort liegt auf der indonesischen Insel Java."
+    ],
+    "sources": [
+      {
+        "label": "Bandung Conference (Asian-African Conference), 1955",
+        "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Bandung-Konferenz"
+        },
+        {
+          "id": "b",
+          "text": "Wiener Kongress"
+        },
+        {
+          "id": "c",
+          "text": "Potsdamer Konferenz"
+        },
+        {
+          "id": "d",
+          "text": "Konferenz von Jalta"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.bandung-conference"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:57427f11-41ee-59cb-b753-efc74e593e19",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Ziel stand bei vielen Teilnehmern der Bandung-Konferenz 1955 im Mittelpunkt?",
+    "explanation": "Die Teilnehmer betonten politische Selbstbestimmung, Souveränität, Nichteinmischung und Zusammenarbeit. Die Konferenz wurde zu einer wichtigen Grundlage der späteren Blockfreienbewegung.",
+    "difficulty": "hard",
+    "learningObjective": "Zentrale Prinzipien der Bandung-Konferenz erläutern.",
+    "hints": [
+      "Viele Teilnehmerstaaten hatten erst kurz zuvor Kolonialherrschaft überwunden."
+    ],
+    "sources": [
+      {
+        "label": "Bandung Conference (Asian-African Conference), 1955",
+        "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Selbstbestimmung und Zusammenarbeit unabhängig von den Machtblöcken"
+        },
+        {
+          "id": "b",
+          "text": "Die Wiederherstellung europäischer Kolonialherrschaft"
+        },
+        {
+          "id": "c",
+          "text": "Die Gründung eines gemeinsamen Kolonialreiches"
+        },
+        {
+          "id": "d",
+          "text": "Die Aufteilung Afrikas unter europäischen Staaten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.bandung-principles"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:766e41b6-c868-5bb0-a6ca-03292c49f047",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet Dekolonisierung?",
+    "explanation": "Dekolonisierung bezeichnet den Prozess, in dem Kolonien ihre politische Abhängigkeit überwanden und unabhängige Staaten wurden. Besonders nach 1945 beschleunigte sich dieser Prozess in Asien und Afrika.",
+    "difficulty": "medium",
+    "learningObjective": "Dekolonisierung definieren und zeitlich einordnen.",
+    "hints": [
+      "Viele Unabhängigkeitsbewegungen gewannen nach dem Zweiten Weltkrieg an Stärke."
+    ],
+    "sources": [
+      {
+        "label": "Milestones in the History of U.S. Foreign Relations",
+        "url": "https://history.state.gov/milestones/all",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Beendigung kolonialer Herrschaft und der Weg zu politischer Unabhängigkeit"
+        },
+        {
+          "id": "b",
+          "text": "Die Ausweitung europäischer Kolonien"
+        },
+        {
+          "id": "c",
+          "text": "Die Zusammenlegung mittelalterlicher Fürstentümer"
+        },
+        {
+          "id": "d",
+          "text": "Die Industrialisierung der Landwirtschaft"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "history-world.modern-global",
+    "competenceId": "history-world.modern-global.decolonization"
   }
 ]
