@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import type { PageId, UserProfile } from '../../types';
-import { getAllTaskResults, getCurrentTaskResults, getOpenIncorrectResults, type StoredTaskResult } from '../../storage/learning';
+import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
 import { Icon } from '../../components/Icon';
 
 interface StartPageProps {
@@ -50,12 +50,14 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
 
   useEffect(() => {
     let cancelled = false;
-    Promise.all([
-      getAllTaskResults('knowledge.nature-environment'),
-      getCurrentTaskResults('knowledge.nature-environment'),
-      getOpenIncorrectResults('knowledge.nature-environment'),
-    ])
-      .then(([items, current, openIncorrect]) => { if (!cancelled) { setHistory(items); setCurrentResults(current); setOpenIncorrectCount(openIncorrect.length); } })
+    getAllTaskResults()
+      .then((items) => {
+        if (cancelled) return;
+        const current = getLatestResultPerTask(items);
+        setHistory(items);
+        setCurrentResults(current);
+        setOpenIncorrectCount(current.filter((item) => item.outcome === 'incorrect').length);
+      })
       .catch(() => { if (!cancelled) setHistoryError('Die lokale Lernhistorie konnte gerade nicht geladen werden.'); })
       .finally(() => { if (!cancelled) setHistoryLoaded(true); });
     return () => { cancelled = true; };
@@ -105,11 +107,11 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
         <section className="home-card progress-card">
           <div className="home-card-icon muted-icon"><Icon name="target" size={23} /></div>
           <div className="home-card-content">
-            <span className="card-overline">FORTSCHRITT · NATUR & UMWELT</span>
+            <span className="card-overline">FORTSCHRITT · ALLE LERNBEREICHE</span>
             <h3>Dein Lernstand</h3>
             {!historyLoaded ? <p>Lernhistorie wird geladen …</p> :
               historyError ? <p role="status">{historyError}</p> :
-              currentResults.length === 0 ? <><p>Deine abgeschlossenen Aufgaben aus Natur & Umwelt erscheinen hier.</p><span className="empty-state-label">Noch keine gespeicherten Ergebnisse</span></> :
+              currentResults.length === 0 ? <><p>Deine abgeschlossenen Aufgaben aus allen Wissenswelten und Denkbereichen erscheinen hier.</p><span className="empty-state-label">Noch keine gespeicherten Ergebnisse</span></> :
               <><div className="history-stats">
                 <div><strong>{currentResults.length}</strong><small>Bearbeitet</small></div>
                 <div><strong>{correctCount}</strong><small>Richtig gelöst</small></div>
@@ -133,7 +135,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
         <div className="history-dialog-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setHistoryOpen(false); }}>
           <section className="history-dialog panel" role="dialog" aria-modal="true" aria-labelledby="history-dialog-title">
             <div className="history-dialog-heading">
-              <div><div className="eyebrow">NATUR & UMWELT</div><h2 id="history-dialog-title">Lernhistorie</h2><p>{history.length} gespeicherte Bearbeitungen</p></div>
+              <div><div className="eyebrow">ALLE LERNBEREICHE</div><h2 id="history-dialog-title">Lernhistorie</h2><p>{history.length} gespeicherte Bearbeitungen</p></div>
               <button className="icon-button" onClick={() => setHistoryOpen(false)} aria-label="Lernhistorie schließen">×</button>
             </div>
             {!historyLoaded ? <p className="field-hint">Einträge werden geladen …</p> :
