@@ -1,0 +1,4633 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:96619ae7-d999-400e-ad3b-8f473adbcaf0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.place-value",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welchen Wert hat die Ziffer 5 in der Zahl 4.582?",
+    "explanation": "Die 5 steht an der Hunderterstelle. Ihr Stellenwert ist deshalb 500.",
+    "difficulty": "easy",
+    "learningObjective": "Ziffern in einer vierstelligen Zahl ihrem Stellenwert zuordnen",
+    "hints": [
+      "Betrachte die Stelle direkt links von den Zehnern."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "5"
+        },
+        {
+          "id": "opt-2",
+          "text": "50"
+        },
+        {
+          "id": "opt-3",
+          "text": "500"
+        },
+        {
+          "id": "opt-4",
+          "text": "5.000"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2fef85b3-3801-4758-9fac-3a2cb215c1d2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.place-value",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie lautet der Vorgänger der Zahl 7.000?",
+    "explanation": "Der Vorgänger ist die Zahl, die um 1 kleiner ist: 7.000 − 1 = 6.999.",
+    "difficulty": "easy",
+    "learningObjective": "Vorgänger und Nachfolger natürlicher Zahlen bestimmen",
+    "hints": [
+      "Ziehe 1 ab."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "6999",
+      "acceptedAnswers": [
+        "6999",
+        "6.999"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3a18bd8d-75d6-43e1-af1c-18dd824f56c9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.place-value",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Runde 3.468 auf den nächsten Hunderter.",
+    "explanation": "Die Zehnerziffer ist 6. Sie ist mindestens 5, deshalb wird die Hunderterstelle von 4 auf 5 erhöht: 3.500.",
+    "difficulty": "easy",
+    "learningObjective": "Vierstellige Zahlen auf Hunderter runden",
+    "hints": [
+      "Entscheidend ist die Zehnerziffer."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "3.400"
+        },
+        {
+          "id": "opt-2",
+          "text": "3.460"
+        },
+        {
+          "id": "opt-3",
+          "text": "3.500"
+        },
+        {
+          "id": "opt-4",
+          "text": "3.600"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:18478db0-0546-4e07-869c-ab0a69b7b68b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.place-value",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Ziffer steht in der Zahl 5.764 an der Zehnerstelle?",
+    "explanation": "Von rechts gezählt stehen die 4 an der Einerstelle, die 6 an der Zehnerstelle, die 7 an der Hunderterstelle und die 5 an der Tausenderstelle.",
+    "difficulty": "easy",
+    "learningObjective": "Ziffern in einer vierstelligen Zahl den Stellen Einer, Zehner, Hunderter und Tausender zuordnen",
+    "hints": [
+      "Beginne beim Zählen der Stellen ganz rechts bei den Einern."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "4"
+        },
+        {
+          "id": "opt-2",
+          "text": "5"
+        },
+        {
+          "id": "opt-3",
+          "text": "6"
+        },
+        {
+          "id": "opt-4",
+          "text": "7"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:57c3223f-01ca-4993-a8cc-d0369d5c443b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.operations.calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viel ist 135 + 287?",
+    "explanation": "135 + 287 = 422. Man kann stellenweise rechnen: 100 + 200, 30 + 80 und 5 + 7.",
+    "difficulty": "easy",
+    "learningObjective": "Natürliche Zahlen schriftlich oder halbschriftlich addieren",
+    "hints": [
+      "Addiere Hunderter, Zehner und Einer getrennt."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "412"
+        },
+        {
+          "id": "opt-2",
+          "text": "422"
+        },
+        {
+          "id": "opt-3",
+          "text": "432"
+        },
+        {
+          "id": "opt-4",
+          "text": "442"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:524af929-0607-4bba-8bf3-bc51b025ef81",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.operations.calculate",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Berechne: 700 − 268",
+    "explanation": "700 − 268 = 432. Eine Kontrolle ist 432 + 268 = 700.",
+    "difficulty": "medium",
+    "learningObjective": "Subtraktionen mit Übergang sicher berechnen",
+    "hints": [
+      "Rechne zuerst 700 − 200 und ziehe dann 68 ab."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "432",
+      "acceptedAnswers": [
+        "432"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f5d9d93f-14a6-46e4-8b78-9d25b80486da",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.operations.strategies",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Berechne 24 · 15.",
+    "explanation": "24 · 15 = 24 · (10 + 5) = 240 + 120 = 360.",
+    "difficulty": "medium",
+    "learningObjective": "Multiplikation mit dem Distributivgesetz zerlegen",
+    "hints": [
+      "Zerlege 15 in 10 + 5."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "340"
+        },
+        {
+          "id": "opt-2",
+          "text": "350"
+        },
+        {
+          "id": "opt-3",
+          "text": "360"
+        },
+        {
+          "id": "opt-4",
+          "text": "370"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5c6331b1-c0f9-46c7-9cce-5abd31c11930",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.operations.calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viel ist 936 : 12?",
+    "explanation": "12 · 78 = 936. Daher ist 936 : 12 = 78.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Division durch Umkehraufgabe kontrollieren",
+    "hints": [
+      "Prüfe, welche Zahl mit 12 multipliziert 936 ergibt."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "68"
+        },
+        {
+          "id": "opt-2",
+          "text": "76"
+        },
+        {
+          "id": "opt-3",
+          "text": "78"
+        },
+        {
+          "id": "opt-4",
+          "text": "80"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:158bee94-0bc0-42ef-b83d-e770c23c4feb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.operations.calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Berechne: (18 + 6) · 4",
+    "explanation": "Zuerst wird die Klammer berechnet: 18 + 6 = 24. Danach 24 · 4 = 96.",
+    "difficulty": "medium",
+    "learningObjective": "Rechenregeln mit Klammern anwenden",
+    "hints": [
+      "Die Klammer wird zuerst berechnet."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "72"
+        },
+        {
+          "id": "opt-2",
+          "text": "84"
+        },
+        {
+          "id": "opt-3",
+          "text": "96"
+        },
+        {
+          "id": "opt-4",
+          "text": "102"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c85b4b7e-835c-4aa3-8ab2-4a15f91eda39",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.operations.calculate",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Berechne: 250 − 4 · 35",
+    "explanation": "Punktrechnung geht vor Strichrechnung: 4 · 35 = 140. Danach 250 − 140 = 110.",
+    "difficulty": "medium",
+    "learningObjective": "Vorrangregeln bei gemischten Rechenoperationen anwenden",
+    "hints": [
+      "Multipliziere zuerst 4 und 35."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "110",
+      "acceptedAnswers": [
+        "110"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:bd98478f-cf74-4944-885a-b645097c125f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.operations.strategies",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie lässt sich 48 · 25 besonders einfach berechnen?",
+    "explanation": "25 · 4 = 100. Deshalb gilt 48 · 25 = 12 · 100 = 1.200.",
+    "difficulty": "hard",
+    "learningObjective": "Multiplikationen mithilfe günstiger Zahlzerlegungen vereinfachen",
+    "hints": [
+      "Nutze 25 · 4 = 100 und zerlege 48 in 12 · 4."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "48 · 100 : 4 = 1.200"
+        },
+        {
+          "id": "opt-2",
+          "text": "48 · 20 + 48 = 1.008"
+        },
+        {
+          "id": "opt-3",
+          "text": "48 · 25 = 48 · 5 = 240"
+        },
+        {
+          "id": "opt-4",
+          "text": "48 · 25 = 1.250"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:eda7fdd2-c3a5-4bcd-88fc-3717e5cb4f42",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.fractions-decimals",
+    "competenceId": "math.fractions.represent-and-calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viel sind drei Viertel von 20?",
+    "explanation": "Ein Viertel von 20 sind 20 : 4 = 5. Drei Viertel sind 3 · 5 = 15.",
+    "difficulty": "easy",
+    "learningObjective": "Einen Bruch als Anteil einer Menge bestimmen",
+    "hints": [
+      "Berechne zuerst ein Viertel."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "5"
+        },
+        {
+          "id": "opt-2",
+          "text": "10"
+        },
+        {
+          "id": "opt-3",
+          "text": "15"
+        },
+        {
+          "id": "opt-4",
+          "text": "16"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c37b57fe-fc16-4a4b-9c95-0bdb04d90020",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.fractions-decimals",
+    "competenceId": "math.fractions.represent-and-calculate",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Berechne: 2/5 + 1/5",
+    "explanation": "Bei gleichen Nennern werden die Zähler addiert: 2/5 + 1/5 = 3/5.",
+    "difficulty": "easy",
+    "learningObjective": "Brüche mit gleichem Nenner addieren",
+    "hints": [
+      "Der Nenner bleibt gleich."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "3/5",
+      "acceptedAnswers": [
+        "3/5",
+        "⅗"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5d9e3695-7980-42c2-8043-ab3664487de3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.fractions-decimals",
+    "competenceId": "math.decimals.calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viel ist 0,7 + 0,35?",
+    "explanation": "Schreibe 0,7 als 0,70. Dann gilt 0,70 + 0,35 = 1,05.",
+    "difficulty": "easy",
+    "learningObjective": "Dezimalzahlen stellenrichtig addieren",
+    "hints": [
+      "Schreibe beide Zahlen mit gleich vielen Nachkommastellen."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "0,42"
+        },
+        {
+          "id": "opt-2",
+          "text": "0,75"
+        },
+        {
+          "id": "opt-3",
+          "text": "1,02"
+        },
+        {
+          "id": "opt-4",
+          "text": "1,05"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3c8578fa-e7d9-49af-aca4-ca0187ab2f79",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.fractions-decimals",
+    "competenceId": "math.decimals.calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Berechne 2,4 · 0,5.",
+    "explanation": "Mit 0,5 zu multiplizieren bedeutet, die Hälfte zu nehmen. Die Hälfte von 2,4 ist 1,2.",
+    "difficulty": "medium",
+    "learningObjective": "Dezimalzahlen mit einem einfachen Dezimalfaktor multiplizieren",
+    "hints": [
+      "0,5 entspricht einem Halb."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "0,12"
+        },
+        {
+          "id": "opt-2",
+          "text": "1,2"
+        },
+        {
+          "id": "opt-3",
+          "text": "1,9"
+        },
+        {
+          "id": "opt-4",
+          "text": "12"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6aeba3d7-1782-44f1-b00e-94a02a486bca",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.fractions-decimals",
+    "competenceId": "math.decimals.calculate",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Schreibe den Bruch 3/8 als Dezimalzahl.",
+    "explanation": "3 : 8 = 0,375. Daher entspricht 3/8 der Dezimalzahl 0,375.",
+    "difficulty": "hard",
+    "learningObjective": "Einen Bruch durch Division in eine Dezimalzahl umwandeln",
+    "hints": [
+      "Berechne 3 geteilt durch 8."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "0,375",
+      "acceptedAnswers": [
+        "0,375",
+        "0.375"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fe518645-a775-4357-9775-9d787a5d7665",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.percentages",
+    "competenceId": "math.percentages.calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viel sind 15 % von 80?",
+    "explanation": "10 % von 80 sind 8 und 5 % sind 4. Zusammen sind 15 % also 12.",
+    "difficulty": "medium",
+    "learningObjective": "Einen Prozentsatz einer Grundmenge berechnen",
+    "hints": [
+      "Berechne 10 % und 5 % getrennt."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "8"
+        },
+        {
+          "id": "opt-2",
+          "text": "10"
+        },
+        {
+          "id": "opt-3",
+          "text": "12"
+        },
+        {
+          "id": "opt-4",
+          "text": "15"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c1811d50-0fee-473d-b85e-f9c6ece39987",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.percentages",
+    "competenceId": "math.percentages.calculate",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Preis von 150 € wird um 20 % gesenkt. Wie hoch ist der neue Preis in Euro?",
+    "explanation": "20 % von 150 € sind 30 €. Nach dem Abzug bleiben 150 € − 30 € = 120 €.",
+    "difficulty": "hard",
+    "learningObjective": "Eine prozentuale Verminderung in einen Endpreis umrechnen",
+    "hints": [
+      "Berechne zuerst 20 % von 150 € und ziehe den Betrag ab."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "120",
+      "acceptedAnswers": [
+        "120",
+        "120 €",
+        "120€"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:967faa1e-88d3-4762-8bae-e36d0d716b27",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.percentages",
+    "competenceId": "math.percentages.calculate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Rucksack kostet 240 €. Es gibt 30 % Rabatt. Wie viel kostet er danach?",
+    "explanation": "30 % von 240 € sind 72 €. Der neue Preis beträgt 240 € − 72 € = 168 €.",
+    "difficulty": "hard",
+    "learningObjective": "Rabatt und verminderten Grundwert berechnen",
+    "hints": [
+      "Der Rabattbetrag wird vom ursprünglichen Preis abgezogen."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "72 €"
+        },
+        {
+          "id": "opt-2",
+          "text": "144 €"
+        },
+        {
+          "id": "opt-3",
+          "text": "168 €"
+        },
+        {
+          "id": "opt-4",
+          "text": "210 €"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:274d8c13-0569-4005-a905-73b2d2b20ca0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.divisibility-powers",
+    "competenceId": "math.divisibility.test",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Zahl ist durch 3 teilbar?",
+    "explanation": "Eine Zahl ist durch 3 teilbar, wenn ihre Quersumme durch 3 teilbar ist. Bei 4.572 ist die Quersumme 4 + 5 + 7 + 2 = 18; 18 ist durch 3 teilbar.",
+    "difficulty": "easy",
+    "learningObjective": "Teilbarkeit durch 3 mithilfe der Quersumme prüfen",
+    "hints": [
+      "Addiere die Ziffern jeder Zahl."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "4.571"
+        },
+        {
+          "id": "opt-2",
+          "text": "4.572"
+        },
+        {
+          "id": "opt-3",
+          "text": "4.574"
+        },
+        {
+          "id": "opt-4",
+          "text": "4.576"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0e492fb9-b094-4e76-b597-76ecc3bb0d5f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.divisibility-powers",
+    "competenceId": "math.divisibility.test",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Was ist der kleinste Primfaktor von 91?",
+    "explanation": "91 = 7 · 13. Beide Faktoren sind Primzahlen; der kleinere Primfaktor ist 7.",
+    "difficulty": "medium",
+    "learningObjective": "Eine zusammengesetzte Zahl in Primfaktoren zerlegen",
+    "hints": [
+      "Prüfe die Teilbarkeit durch 7."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "7",
+      "acceptedAnswers": [
+        "7"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ce7fd396-8219-4e04-9188-886b34a5aefc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.divisibility-powers",
+    "competenceId": "math.powers.evaluate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welchen Wert hat 2⁵?",
+    "explanation": "2⁵ bedeutet 2 · 2 · 2 · 2 · 2 = 32.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Potenz als wiederholte Multiplikation auswerten",
+    "hints": [
+      "Multipliziere fünf Zweien miteinander."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "10"
+        },
+        {
+          "id": "opt-2",
+          "text": "16"
+        },
+        {
+          "id": "opt-3",
+          "text": "25"
+        },
+        {
+          "id": "opt-4",
+          "text": "32"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e32c8dd8-a94f-41f5-aa29-54662178a0a8",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.applied-arithmetic",
+    "competenceId": "math.applied-arithmetic.model-and-solve",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Drei Packungen enthalten jeweils 12 Flaschen. Zusätzlich stehen 5 einzelne Flaschen bereit. Wie viele Flaschen sind es insgesamt?",
+    "explanation": "Drei Packungen enthalten 3 · 12 = 36 Flaschen. Mit 5 einzelnen Flaschen sind es 36 + 5 = 41.",
+    "difficulty": "hard",
+    "learningObjective": "Eine mehrschrittige Alltagssituation mit Multiplikation und Addition modellieren",
+    "hints": [
+      "Berechne zuerst die Flaschen in den drei Packungen."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "36"
+        },
+        {
+          "id": "opt-2",
+          "text": "39"
+        },
+        {
+          "id": "opt-3",
+          "text": "41"
+        },
+        {
+          "id": "opt-4",
+          "text": "45"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:99b1dc23-c175-4079-b74e-a66d436ad0bd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.applied-arithmetic",
+    "competenceId": "math.applied-arithmetic.model-and-solve",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "2,5 kg Reis werden gleichmäßig auf 5 Beutel verteilt. Wie viel Kilogramm Reis kommen in jeden Beutel?",
+    "explanation": "2,5 kg : 5 = 0,5 kg. Jeder Beutel enthält ein halbes Kilogramm.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Größenangabe durch gleichmäßiges Aufteilen berechnen",
+    "hints": [
+      "Teile 2,5 durch 5."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "0,5",
+      "acceptedAnswers": [
+        "0,5",
+        "0.5",
+        "0,5 kg",
+        "0.5 kg"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8e5d59ec-f2ea-41c5-a43d-20fcea70bfb2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.applied-arithmetic",
+    "competenceId": "math.applied-arithmetic.model-and-solve",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Eintrittskarte kostet 7,50 €. Wie viel kosten 4 Karten?",
+    "explanation": "4 · 7,50 € = 30,00 €. Vier Karten kosten zusammen 30 €.",
+    "difficulty": "easy",
+    "learningObjective": "Geldbeträge durch Multiplikation berechnen",
+    "hints": [
+      "Verdopple 7,50 € zweimal."
+    ],
+    "sources": [
+      {
+        "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+        "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+        "publisher": "Kultusministerkonferenz (KMK)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "28,00 €"
+        },
+        {
+          "id": "opt-2",
+          "text": "29,50 €"
+        },
+        {
+          "id": "opt-3",
+          "text": "30,00 €"
+        },
+        {
+          "id": "opt-4",
+          "text": "32,50 €"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:89ff7ea0-14f6-4f57-983e-249146b07dbe",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.length-units",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wandle 3,4 Meter in Zentimeter um.",
+    "explanation": "1 Meter entspricht 100 Zentimetern. 3,4 · 100 = 340 Zentimeter.",
+    "difficulty": "easy",
+    "learningObjective": "Längenangaben zwischen Metern und Zentimetern umwandeln",
+    "hints": [
+      "1 m = 100 cm."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "340",
+      "acceptedAnswers": [
+        "340",
+        "340 cm"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:729e19b5-0b8c-452a-8072-eb86874664f5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.length-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viele Meter sind 2 km und 350 m zusammen?",
+    "explanation": "2 km sind 2.000 m. Dazu kommen 350 m: insgesamt 2.350 m.",
+    "difficulty": "easy",
+    "learningObjective": "Zusammengesetzte Längenangaben in eine Einheit umrechnen",
+    "hints": [
+      "Wandle zuerst Kilometer in Meter um."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "2.035 m"
+        },
+        {
+          "id": "opt-2",
+          "text": "2.300 m"
+        },
+        {
+          "id": "opt-3",
+          "text": "2.350 m"
+        },
+        {
+          "id": "opt-4",
+          "text": "2.530 m"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:127a93c6-9a35-447e-8429-8f452c8c26fc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.length-units",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie viele Meter sind 750 Zentimeter?",
+    "explanation": "100 cm sind 1 m. Daher sind 750 cm = 7,5 m.",
+    "difficulty": "easy",
+    "learningObjective": "Zentimeterangaben als Dezimalzahl in Metern darstellen",
+    "hints": [
+      "Teile die Zentimeterzahl durch 100."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "7,5",
+      "acceptedAnswers": [
+        "7,5",
+        "7.5",
+        "7,5 m",
+        "7.5 m"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d1b606d9-30e1-4601-86de-528efbdd149a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.length-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Wanderstrecke ist 4,8 km lang. Wie viele Meter sind das?",
+    "explanation": "1 km = 1.000 m. Also 4,8 · 1.000 = 4.800 m.",
+    "difficulty": "easy",
+    "learningObjective": "Kilometer in Meter umrechnen",
+    "hints": [
+      "Ein Kilometer enthält 1.000 Meter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "480 m"
+        },
+        {
+          "id": "opt-2",
+          "text": "4.080 m"
+        },
+        {
+          "id": "opt-3",
+          "text": "4.800 m"
+        },
+        {
+          "id": "opt-4",
+          "text": "48.000 m"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:da6ea432-f9b3-4de7-a246-0db85dc19aa5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.time-intervals",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie viele Minuten sind 1 Stunde und 45 Minuten?",
+    "explanation": "Eine Stunde hat 60 Minuten. 60 + 45 = 105 Minuten.",
+    "difficulty": "easy",
+    "learningObjective": "Zeitspannen in Minuten ausdrücken",
+    "hints": [
+      "Wandle zuerst die Stunde in Minuten um."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "105",
+      "acceptedAnswers": [
+        "105",
+        "105 Minuten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8a516c02-9053-42fb-8c90-b52aa109d985",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.time-intervals",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Film beginnt um 14:35 Uhr und dauert 50 Minuten. Wann endet er?",
+    "explanation": "Von 14:35 Uhr bis 15:00 Uhr sind es 25 Minuten. Die restlichen 25 Minuten führen bis 15:25 Uhr.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Zeitdauer über eine volle Stunde hinweg berechnen",
+    "hints": [
+      "Rechne zunächst bis 15:00 Uhr."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "15:15 Uhr"
+        },
+        {
+          "id": "opt-2",
+          "text": "15:20 Uhr"
+        },
+        {
+          "id": "opt-3",
+          "text": "15:25 Uhr"
+        },
+        {
+          "id": "opt-4",
+          "text": "15:35 Uhr"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:994529f1-dd71-4d0d-8d10-592e0083e563",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.time-intervals",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie lange dauert es von 9:20 Uhr bis 10:05 Uhr?",
+    "explanation": "Von 9:20 bis 10:00 sind es 40 Minuten, danach noch 5 Minuten. Zusammen 45 Minuten.",
+    "difficulty": "easy",
+    "learningObjective": "Die Dauer zwischen zwei Uhrzeiten bestimmen",
+    "hints": [
+      "Rechne in zwei Abschnitten bis 10:00 Uhr und danach weiter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "45",
+      "acceptedAnswers": [
+        "45",
+        "45 Minuten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e8df3360-4a6e-451e-a215-475c92253f93",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.mass-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viele Gramm sind 2,5 Kilogramm?",
+    "explanation": "1 kg = 1.000 g. Deshalb sind 2,5 kg = 2.500 g.",
+    "difficulty": "easy",
+    "learningObjective": "Kilogramm in Gramm umrechnen",
+    "hints": [
+      "Multipliziere die Kilogrammangabe mit 1.000."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "250 g"
+        },
+        {
+          "id": "opt-2",
+          "text": "2.050 g"
+        },
+        {
+          "id": "opt-3",
+          "text": "2.500 g"
+        },
+        {
+          "id": "opt-4",
+          "text": "25.000 g"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a0473f1d-6473-4996-b625-a21ba147821b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.mass-units",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Paket wiegt 1,75 kg. Dazu kommt ein Gegenstand mit 600 g. Wie schwer ist alles zusammen in Gramm?",
+    "explanation": "1,75 kg = 1.750 g. 1.750 g + 600 g = 2.350 g.",
+    "difficulty": "medium",
+    "learningObjective": "Massen in unterschiedlichen Einheiten addieren",
+    "hints": [
+      "Wandle zuerst 1,75 kg in Gramm um."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "2350",
+      "acceptedAnswers": [
+        "2350",
+        "2.350",
+        "2350 g",
+        "2.350 g"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3bd5bd9b-0782-439b-8050-8fb07ad18239",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.capacity-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viele Milliliter entsprechen 3,6 Litern?",
+    "explanation": "1 Liter entspricht 1.000 Millilitern. 3,6 · 1.000 = 3.600 ml.",
+    "difficulty": "easy",
+    "learningObjective": "Liter in Milliliter umrechnen",
+    "hints": [
+      "1 l = 1.000 ml."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "360 ml"
+        },
+        {
+          "id": "opt-2",
+          "text": "3.060 ml"
+        },
+        {
+          "id": "opt-3",
+          "text": "3.600 ml"
+        },
+        {
+          "id": "opt-4",
+          "text": "36.000 ml"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0dfea1d3-3adc-4b55-8789-cf7741260348",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.capacity-units",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Eine Flasche enthält 750 ml Saft. Es werden weitere 1,25 l eingefüllt. Wie viel Liter sind es insgesamt?",
+    "explanation": "750 ml sind 0,75 l. 0,75 l + 1,25 l = 2 l.",
+    "difficulty": "medium",
+    "learningObjective": "Hohlmaße in Liter umwandeln und addieren",
+    "hints": [
+      "Wandle 750 ml in Liter um."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "2",
+      "acceptedAnswers": [
+        "2",
+        "2 l",
+        "2l"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e21673e4-fa43-46bc-8b36-24746599ac1b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.area-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Rechteck ist 8 cm lang und 5 cm breit. Wie groß ist seine Fläche?",
+    "explanation": "Der Flächeninhalt eines Rechtecks ist Länge · Breite. 8 cm · 5 cm = 40 cm².",
+    "difficulty": "easy",
+    "learningObjective": "Den Flächeninhalt eines Rechtecks berechnen",
+    "hints": [
+      "Multipliziere Länge und Breite."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "13 cm²"
+        },
+        {
+          "id": "opt-2",
+          "text": "26 cm²"
+        },
+        {
+          "id": "opt-3",
+          "text": "40 cm²"
+        },
+        {
+          "id": "opt-4",
+          "text": "80 cm²"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:54e5a660-3f26-4a2d-afb4-67f7bfb53f02",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.geometry.perimeter",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Rechteck ist 8 cm lang und 5 cm breit. Wie groß ist sein Umfang?",
+    "explanation": "Der Umfang ist die Summe aller Seiten: 8 + 5 + 8 + 5 = 26 cm.",
+    "difficulty": "easy",
+    "learningObjective": "Den Umfang eines Rechtecks berechnen",
+    "hints": [
+      "Addiere alle vier Seiten oder rechne 2 · (8 + 5)."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "26",
+      "acceptedAnswers": [
+        "26",
+        "26 cm"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b5bbbbb2-a2ff-4175-af88-bd4f2ecc1695",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.area-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viele Quadratzentimeter sind 1 Quadratmeter?",
+    "explanation": "1 m = 100 cm. Bei Flächen werden beide Seiten umgerechnet: 100 cm · 100 cm = 10.000 cm².",
+    "difficulty": "hard",
+    "learningObjective": "Flächeneinheiten durch quadratische Umrechnung umwandeln",
+    "hints": [
+      "Ein Quadratmeter ist ein Quadrat mit 100 cm Seitenlänge."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "100 cm²"
+        },
+        {
+          "id": "opt-2",
+          "text": "1.000 cm²"
+        },
+        {
+          "id": "opt-3",
+          "text": "10.000 cm²"
+        },
+        {
+          "id": "opt-4",
+          "text": "100.000 cm²"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3e1b93d8-737c-4cf2-af68-32cd8374c922",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.area-units",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wandle 2,4 m² in dm² um.",
+    "explanation": "1 m = 10 dm, daher gilt 1 m² = 100 dm². 2,4 · 100 = 240 dm².",
+    "difficulty": "hard",
+    "learningObjective": "Quadratmeter in Quadratdezimeter umrechnen",
+    "hints": [
+      "Bei Flächen wird der Umrechnungsfaktor 10 quadriert."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "240",
+      "acceptedAnswers": [
+        "240",
+        "240 dm²"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:52cd8f95-138c-435c-bb66-347ff73297ec",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.volume-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Quader ist 4 cm lang, 3 cm breit und 2 cm hoch. Wie groß ist sein Volumen?",
+    "explanation": "Das Volumen eines Quaders ist Länge · Breite · Höhe: 4 · 3 · 2 = 24 cm³.",
+    "difficulty": "medium",
+    "learningObjective": "Das Volumen eines Quaders berechnen",
+    "hints": [
+      "Multipliziere die drei Kantenlängen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "9 cm³"
+        },
+        {
+          "id": "opt-2",
+          "text": "12 cm³"
+        },
+        {
+          "id": "opt-3",
+          "text": "24 cm³"
+        },
+        {
+          "id": "opt-4",
+          "text": "48 cm³"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:700b6d3b-64b6-4376-b497-146ea1a58608",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.volume-units",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie viele Kubikzentimeter entsprechen einem Liter?",
+    "explanation": "1 Liter entspricht 1 dm³. Da 1 dm = 10 cm, gilt 1 dm³ = 10 · 10 · 10 = 1.000 cm³.",
+    "difficulty": "hard",
+    "learningObjective": "Hohlmaße und Rauminhalte ineinander umrechnen",
+    "hints": [
+      "Nutze 1 l = 1 dm³ und rechne dm³ in cm³ um."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "1000",
+      "acceptedAnswers": [
+        "1000",
+        "1.000",
+        "1000 cm³",
+        "1.000 cm³"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fa5b8ad5-1181-4716-b37f-47a9c6bc5fb0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.edge-lengths",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Würfel hat eine Kantenlänge von 7 cm. Wie lang sind alle 12 Kanten zusammen?",
+    "explanation": "Ein Würfel besitzt 12 gleich lange Kanten. Die Gesamtlänge beträgt 12 · 7 cm = 84 cm.",
+    "difficulty": "medium",
+    "learningObjective": "Die Gesamtlänge aller Kanten eines Würfels bestimmen",
+    "hints": [
+      "Ein Würfel besitzt 12 Kanten."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "49 cm"
+        },
+        {
+          "id": "opt-2",
+          "text": "72 cm"
+        },
+        {
+          "id": "opt-3",
+          "text": "84 cm"
+        },
+        {
+          "id": "opt-4",
+          "text": "343 cm"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a43fcaaa-bca4-4d95-887b-8a5562b525d1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.area-units",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein rechteckiger Garten ist 12 m lang und 7 m breit. Wie groß ist seine Fläche?",
+    "explanation": "Der Flächeninhalt beträgt 12 m · 7 m = 84 m².",
+    "difficulty": "medium",
+    "learningObjective": "Den Flächeninhalt eines rechteckigen Alltagsobjekts berechnen",
+    "hints": [
+      "Länge mal Breite ergibt den Flächeninhalt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "84",
+      "acceptedAnswers": [
+        "84",
+        "84 m²"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c1d6db12-c8e5-4585-ae43-9510f7a18058",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.volume-units",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Behälter fasst 0,75 m³ Wasser. Wie viele Liter sind das?",
+    "explanation": "1 m³ entspricht 1.000 Litern. 0,75 · 1.000 = 750 Liter.",
+    "difficulty": "hard",
+    "learningObjective": "Kubikmeter in Liter umrechnen",
+    "hints": [
+      "1 m³ = 1.000 l."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "75 l"
+        },
+        {
+          "id": "opt-2",
+          "text": "250 l"
+        },
+        {
+          "id": "opt-3",
+          "text": "750 l"
+        },
+        {
+          "id": "opt-4",
+          "text": "7.500 l"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3e080ba8-644f-4c54-99f6-693fd3c057bf",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.angles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie groß ist ein rechter Winkel?",
+    "explanation": "Ein rechter Winkel misst genau 90 Grad.",
+    "difficulty": "easy",
+    "learningObjective": "Einen rechten Winkel erkennen und seine Größe kennen",
+    "hints": [
+      "Ein rechter Winkel entspricht einer Vierteldrehung."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "45°"
+        },
+        {
+          "id": "opt-2",
+          "text": "90°"
+        },
+        {
+          "id": "opt-3",
+          "text": "120°"
+        },
+        {
+          "id": "opt-4",
+          "text": "180°"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:28850995-8490-4fa9-bac3-3cd57d7a6199",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.angles",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "In einem Dreieck sind zwei Winkel 50° und 60° groß. Wie groß ist der dritte Winkel?",
+    "explanation": "Die Winkelsumme im Dreieck beträgt 180°. 180° − 50° − 60° = 70°.",
+    "difficulty": "medium",
+    "learningObjective": "Die Winkelsumme im Dreieck zur Bestimmung eines fehlenden Winkels nutzen",
+    "hints": [
+      "Alle drei Innenwinkel ergeben zusammen 180°."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "70",
+      "acceptedAnswers": [
+        "70",
+        "70°"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:54934ca1-1f03-4e9f-85b4-107b73f373e1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.shapes-properties",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viele Seiten hat ein regelmäßiges Sechseck?",
+    "explanation": "Ein Sechseck ist ein Vieleck mit sechs Seiten. Bei einem regelmäßigen Sechseck sind zusätzlich alle Seiten und Winkel gleich groß.",
+    "difficulty": "easy",
+    "learningObjective": "Vielecke anhand ihrer Seitenzahl erkennen",
+    "hints": [
+      "Der Wortbestandteil 'sechs' gibt einen Hinweis."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "5"
+        },
+        {
+          "id": "opt-2",
+          "text": "6"
+        },
+        {
+          "id": "opt-3",
+          "text": "7"
+        },
+        {
+          "id": "opt-4",
+          "text": "8"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6dc2e355-53ae-4b1d-bbd7-823007b6ba82",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.symmetry",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viele Symmetrieachsen hat ein Rechteck, das kein Quadrat ist?",
+    "explanation": "Ein solches Rechteck hat zwei Symmetrieachsen: eine waagerechte und eine senkrechte Mittellinie durch den Mittelpunkt.",
+    "difficulty": "medium",
+    "learningObjective": "Symmetrieachsen eines nichtquadratischen Rechtecks bestimmen",
+    "hints": [
+      "Prüfe die Spiegelung an den beiden Mittellinien."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "1"
+        },
+        {
+          "id": "opt-2",
+          "text": "2"
+        },
+        {
+          "id": "opt-3",
+          "text": "3"
+        },
+        {
+          "id": "opt-4",
+          "text": "4"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1996e0c8-997e-4013-bddf-034d7412b627",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.angles",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Winkel ist 125° groß. Wie heißt dieser Winkeltyp?",
+    "explanation": "Ein Winkel zwischen 90° und 180° heißt stumpfer Winkel. 125° liegt in diesem Bereich.",
+    "difficulty": "easy",
+    "learningObjective": "Winkel nach ihrer Größe klassifizieren",
+    "hints": [
+      "Ein stumpfer Winkel ist größer als 90° und kleiner als 180°."
+    ],
+    "sources": [
+      {
+        "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "stumpf",
+      "acceptedAnswers": [
+        "stumpf",
+        "stumpfer Winkel"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d3baeaa1-2369-43a9-ae24-6d1f9e4c0e68",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.algebra.terms-evaluate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Päckchen enthält x Bonbons. Wie viele Bonbons sind in 4 solchen Päckchen?",
+    "explanation": "Vier gleich große Päckchen enthalten 4 · x Bonbons. Der passende Term ist 4x.",
+    "difficulty": "easy",
+    "learningObjective": "Eine einfache Multiplikation mit einer Variablen als Term darstellen",
+    "hints": [
+      "Vier gleiche Gruppen bedeuten viermal x."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "x + 4"
+        },
+        {
+          "id": "opt-2",
+          "text": "4x"
+        },
+        {
+          "id": "opt-3",
+          "text": "x − 4"
+        },
+        {
+          "id": "opt-4",
+          "text": "x : 4"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:157319c0-2b14-4b5c-8c3b-76db88e84834",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.algebra.terms-evaluate",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Berechne den Wert des Terms 3a + 2 für a = 4.",
+    "explanation": "Setze a = 4 ein: 3 · 4 + 2 = 12 + 2 = 14.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Variable durch einen gegebenen Wert ersetzen und einen Term berechnen",
+    "hints": [
+      "Ersetze a durch 4."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "14",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6fec7143-2620-4a11-a580-0d4d661f1006",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.algebra.solve-equations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Zahl erfüllt die Gleichung x + 7 = 19?",
+    "explanation": "19 − 7 = 12. Daher ist x = 12; die Probe ergibt 12 + 7 = 19.",
+    "difficulty": "easy",
+    "learningObjective": "Eine einfache Gleichung mit einer Rechenoperation lösen",
+    "hints": [
+      "Ziehe auf beiden Seiten 7 ab."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "10"
+        },
+        {
+          "id": "opt-2",
+          "text": "11"
+        },
+        {
+          "id": "opt-3",
+          "text": "12"
+        },
+        {
+          "id": "opt-4",
+          "text": "13"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:79bd55f4-85bf-4af3-bd54-866fdfd8e208",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.algebra.solve-equations",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Löse die Gleichung: x − 9 = 16",
+    "explanation": "Addiere auf beiden Seiten 9: x = 16 + 9 = 25.",
+    "difficulty": "easy",
+    "learningObjective": "Eine einfache Subtraktionsgleichung lösen",
+    "hints": [
+      "Welche Zahl minus 9 ergibt 16?"
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "25",
+      "acceptedAnswers": [
+        "25"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:26aba70d-559a-4abc-89b1-3f04a92a741b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.algebra.terms-evaluate",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welcher Term beschreibt: „Das Dreifache einer Zahl y, vermindert um 5“?",
+    "explanation": "Das Dreifache von y ist 3y. Vermindert um 5 ergibt 3y − 5.",
+    "difficulty": "medium",
+    "learningObjective": "Eine sprachliche Beschreibung in einen algebraischen Term übersetzen",
+    "hints": [
+      "„Das Dreifache“ bedeutet 3 · y."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "3(y − 5)"
+        },
+        {
+          "id": "opt-2",
+          "text": "3y − 5"
+        },
+        {
+          "id": "opt-3",
+          "text": "y − 15"
+        },
+        {
+          "id": "opt-4",
+          "text": "5 − 3y"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cb924e2d-1703-4d29-9d53-548b0516d219",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.algebra.solve-equations",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Löse: 4x = 36",
+    "explanation": "Teile beide Seiten durch 4: x = 36 : 4 = 9.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Multiplikationsgleichung durch Äquivalenzumformung lösen",
+    "hints": [
+      "Teile beide Seiten durch 4."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:651ce169-699b-471d-abe7-4480b1316202",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.algebra.solve-equations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Löse die Gleichung 2x + 5 = 17.",
+    "explanation": "Ziehe zuerst 5 ab: 2x = 12. Teile anschließend durch 2: x = 6.",
+    "difficulty": "medium",
+    "learningObjective": "Eine lineare Gleichung mit zwei Rechenschritten lösen",
+    "hints": [
+      "Mache zuerst die Addition rückgängig, danach die Multiplikation."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "5"
+        },
+        {
+          "id": "opt-2",
+          "text": "6"
+        },
+        {
+          "id": "opt-3",
+          "text": "7"
+        },
+        {
+          "id": "opt-4",
+          "text": "11"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9a2bc008-1e74-46aa-b9ff-51fb7f2eb7a0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.linear-relationships",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Eine Taxifahrt kostet 4 € Grundgebühr und zusätzlich 2 € je Kilometer. Wie viel kostet eine Fahrt über 6 km?",
+    "explanation": "Die Kosten sind 4 € + 2 € · 6 = 4 € + 12 € = 16 €.",
+    "difficulty": "hard",
+    "learningObjective": "Einen einfachen funktionalen Zusammenhang in einer Alltagssituation berechnen",
+    "hints": [
+      "Multipliziere zuerst den Kilometerpreis mit 6 und addiere die Grundgebühr."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "16",
+      "acceptedAnswers": [
+        "16",
+        "16 €"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:91752b8a-2a80-4c62-9928-5af79f981733",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.proportional-relationships",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Maschine füllt in jeder Minute 8 Flaschen. Welche Zuordnung beschreibt die Flaschenzahl nach t Minuten?",
+    "explanation": "Bei gleichbleibender Füllrate werden pro Minute 8 Flaschen gefüllt. Nach t Minuten sind es 8t Flaschen.",
+    "difficulty": "easy",
+    "learningObjective": "Eine direkt proportionale Zuordnung als Term darstellen",
+    "hints": [
+      "Pro Minute kommen 8 Flaschen hinzu."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "t + 8"
+        },
+        {
+          "id": "opt-2",
+          "text": "8 + t"
+        },
+        {
+          "id": "opt-3",
+          "text": "8t"
+        },
+        {
+          "id": "opt-4",
+          "text": "t : 8"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:63d3f8a4-b1ce-4675-9616-34518cb762b7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.proportional-relationships",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Für 3 gleiche Hefte bezahlt man 6 €. Wie viel kosten 5 Hefte bei gleichem Stückpreis?",
+    "explanation": "Ein Heft kostet 6 € : 3 = 2 €. Fünf Hefte kosten 5 · 2 € = 10 €.",
+    "difficulty": "hard",
+    "learningObjective": "Eine direkt proportionale Zuordnung im Sachkontext berechnen",
+    "hints": [
+      "Bestimme zuerst den Preis für ein Heft."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "10",
+      "acceptedAnswers": [
+        "10",
+        "10 €"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:26c63eb4-c285-42d4-8f43-812bcd256dc6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.linear-relationships",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage passt zur Funktion y = 2x + 3?",
+    "explanation": "Der Wert y entsteht, indem man x verdoppelt und anschließend 3 addiert. Der y-Achsenabschnitt ist 3.",
+    "difficulty": "hard",
+    "learningObjective": "Eine lineare Funktionsgleichung inhaltlich interpretieren",
+    "hints": [
+      "Achte auf den Faktor vor x und die Zahl ohne x."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "y ist immer dreimal so groß wie x."
+        },
+        {
+          "id": "opt-2",
+          "text": "Zu 2x wird 3 addiert."
+        },
+        {
+          "id": "opt-3",
+          "text": "y ist 2 größer als x."
+        },
+        {
+          "id": "opt-4",
+          "text": "y bleibt immer 3."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c00581ec-a365-421e-baf5-5ed8ca361e76",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.linear-relationships",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Gegeben ist y = 5x. Welchen Wert hat y für x = 7?",
+    "explanation": "Setze x = 7 ein: y = 5 · 7 = 35.",
+    "difficulty": "easy",
+    "learningObjective": "Einen Funktionswert durch Einsetzen bestimmen",
+    "hints": [
+      "Setze 7 anstelle von x ein."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "35",
+      "acceptedAnswers": [
+        "35"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ab90ad16-27bc-4246-8831-09ef60463892",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.proportional-relationships",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Zuordnungstabelle zeigt: x = 1, 2, 3 und y = 4, 8, 12. Welche Regel passt?",
+    "explanation": "Jeder y-Wert ist das Vierfache des zugehörigen x-Werts. Die Zuordnung lautet y = 4x.",
+    "difficulty": "medium",
+    "learningObjective": "Eine proportionale Regel aus einer Wertetabelle erkennen",
+    "hints": [
+      "Vergleiche jeweils y mit x."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "y = x + 3"
+        },
+        {
+          "id": "opt-2",
+          "text": "y = 4x"
+        },
+        {
+          "id": "opt-3",
+          "text": "y = x²"
+        },
+        {
+          "id": "opt-4",
+          "text": "y = 4 + x"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b8ed392c-cc50-45e3-a1f5-0711c4195f21",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.linear-relationships",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Eine Gerade hat die Funktionsgleichung y = 3x − 2. Berechne y für x = 4.",
+    "explanation": "Einsetzen: y = 3 · 4 − 2 = 12 − 2 = 10.",
+    "difficulty": "medium",
+    "learningObjective": "Einen Funktionswert einer linearen Funktion bestimmen",
+    "hints": [
+      "Setze 4 für x ein und beachte die Reihenfolge der Rechenoperationen."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ba52ea36-bde2-4489-94a4-9582fbc889c2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.equations-functions",
+    "competenceId": "math.functions.linear-relationships",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Fahrradverleih verlangt 5 € Grundpreis und 3 € pro Stunde. Welche Gleichung beschreibt den Gesamtpreis p für h Stunden?",
+    "explanation": "Zum festen Grundpreis von 5 € kommen 3 € je Stunde hinzu. Daher gilt p = 3h + 5.",
+    "difficulty": "hard",
+    "learningObjective": "Einen linearen Zusammenhang aus einem Sachtext modellieren",
+    "hints": [
+      "Der Stundenpreis wird mit h multipliziert; danach kommt die Grundgebühr hinzu."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "p = 5h + 3"
+        },
+        {
+          "id": "opt-2",
+          "text": "p = 3h + 5"
+        },
+        {
+          "id": "opt-3",
+          "text": "p = 3(h + 5)"
+        },
+        {
+          "id": "opt-4",
+          "text": "p = h + 8"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8366fac3-5e49-4b0e-9834-8e6cc3251e94",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.mode",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Die Zahlen 2, 4, 4, 5 und 10 wurden notiert. Welche Zahl kommt am häufigsten vor?",
+    "explanation": "Die 4 kommt zweimal vor; alle anderen Zahlen kommen nur einmal vor. Der Modalwert ist 4.",
+    "difficulty": "easy",
+    "learningObjective": "Den Modalwert einer kleinen Datenreihe bestimmen",
+    "hints": [
+      "Zähle, welche Zahl am häufigsten vorkommt."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "2"
+        },
+        {
+          "id": "opt-2",
+          "text": "4"
+        },
+        {
+          "id": "opt-3",
+          "text": "5"
+        },
+        {
+          "id": "opt-4",
+          "text": "10"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8ecba97d-eb82-453b-9be1-bfdd04ba44aa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.mean",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Berechne den Mittelwert der Zahlen 3, 5 und 7.",
+    "explanation": "Der Mittelwert ist (3 + 5 + 7) : 3 = 15 : 3 = 5.",
+    "difficulty": "easy",
+    "learningObjective": "Den arithmetischen Mittelwert einer kleinen Datenreihe berechnen",
+    "hints": [
+      "Addiere alle Werte und teile durch die Anzahl der Werte."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f2a912ea-8a13-4153-b0af-a6698fb306f7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.median",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Die Messwerte lauten 2, 4, 7, 9 und 12. Wie groß ist der Median?",
+    "explanation": "Die Werte sind bereits sortiert. Bei fünf Werten ist der mittlere, also dritte Wert der Median: 7.",
+    "difficulty": "medium",
+    "learningObjective": "Den Median einer ungeraden Anzahl sortierter Werte bestimmen",
+    "hints": [
+      "Bei fünf sortierten Werten ist der dritte Wert der mittlere."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "4"
+        },
+        {
+          "id": "opt-2",
+          "text": "7"
+        },
+        {
+          "id": "opt-3",
+          "text": "8"
+        },
+        {
+          "id": "opt-4",
+          "text": "9"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:56509e20-bdae-48aa-bad6-62f799e4d63e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.read-data",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "In einer Klasse kommen 12 Kinder mit dem Bus, 8 mit dem Fahrrad und 5 zu Fuß. Wie viele Kinder wurden insgesamt erfasst?",
+    "explanation": "Die Gesamtzahl ist 12 + 8 + 5 = 25 Kinder.",
+    "difficulty": "easy",
+    "learningObjective": "Häufigkeiten aus einer einfachen Datenerhebung zusammenfassen",
+    "hints": [
+      "Addiere die drei Gruppen."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "25",
+      "acceptedAnswers": [
+        "25",
+        "25 Kinder"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a156dc9b-805d-4436-8d3c-803a7513743d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.read-data",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Umfrage ergibt 6 Stimmen für Rot, 9 für Blau und 5 für Grün. Wie viele Stimmen wurden abgegeben?",
+    "explanation": "6 + 9 + 5 = 20 Stimmen insgesamt.",
+    "difficulty": "easy",
+    "learningObjective": "Daten aus einer Häufigkeitsverteilung zusammenfassen",
+    "hints": [
+      "Addiere die Häufigkeiten."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "18"
+        },
+        {
+          "id": "opt-2",
+          "text": "19"
+        },
+        {
+          "id": "opt-3",
+          "text": "20"
+        },
+        {
+          "id": "opt-4",
+          "text": "21"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e1018b5c-b2b5-43ad-b957-2ff169175e36",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.relative-frequency",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Würfel wird 20-mal geworfen. Die Zahl 6 erscheint 5-mal. Wie groß ist die relative Häufigkeit als Bruch?",
+    "explanation": "Die relative Häufigkeit ist Anzahl der Treffer geteilt durch Anzahl der Versuche: 5/20 = 1/4.",
+    "difficulty": "medium",
+    "learningObjective": "Die relative Häufigkeit eines Ergebnisses als Bruch angeben",
+    "hints": [
+      "Teile die Anzahl der Sechsen durch die Zahl aller Würfe."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "1/4",
+      "acceptedAnswers": [
+        "1/4",
+        "¼"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6d633a87-dc64-492c-8b9f-97b49a533011",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.probability.simple-events",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein fairer sechsseitiger Würfel wird einmal geworfen. Wie groß ist die Wahrscheinlichkeit, eine gerade Zahl zu würfeln?",
+    "explanation": "Die geraden Ergebnisse sind 2, 4 und 6. Das sind 3 von 6 gleich wahrscheinlichen Ergebnissen: 3/6 = 1/2.",
+    "difficulty": "medium",
+    "learningObjective": "Die Wahrscheinlichkeit eines Ereignisses bei einem Laplace-Würfel bestimmen",
+    "hints": [
+      "Zähle die geraden Zahlen unter 1 bis 6."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "1/6"
+        },
+        {
+          "id": "opt-2",
+          "text": "1/3"
+        },
+        {
+          "id": "opt-3",
+          "text": "1/2"
+        },
+        {
+          "id": "opt-4",
+          "text": "2/3"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8a7e87c4-001b-405e-93d4-9f37dffea019",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.probability.simple-events",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In einem Beutel liegen 3 rote und 2 blaue Kugeln. Eine Kugel wird zufällig gezogen. Wie groß ist die Wahrscheinlichkeit für Blau?",
+    "explanation": "Es gibt insgesamt 5 Kugeln, davon 2 blaue. Die Wahrscheinlichkeit beträgt 2/5.",
+    "difficulty": "medium",
+    "learningObjective": "Eine einfache Wahrscheinlichkeit aus günstigen und möglichen Ergebnissen berechnen",
+    "hints": [
+      "Es gibt 2 günstige Ergebnisse bei insgesamt 5 Kugeln."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "1/5"
+        },
+        {
+          "id": "opt-2",
+          "text": "2/5"
+        },
+        {
+          "id": "opt-3",
+          "text": "3/5"
+        },
+        {
+          "id": "opt-4",
+          "text": "1/2"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:eda415ae-c1cd-42a6-8df9-170b117e61e2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.probability.simple-events",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Glücksrad hat 4 gleich große Felder: 1 rotes und 3 blaue. Wie groß ist die Wahrscheinlichkeit für Rot als Prozentzahl?",
+    "explanation": "Ein von vier gleich wahrscheinlichen Feldern ist rot. 1/4 = 25 %.",
+    "difficulty": "medium",
+    "learningObjective": "Eine einfache Wahrscheinlichkeit in Prozent ausdrücken",
+    "hints": [
+      "Ein Viertel entspricht 25 Prozent."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "25",
+      "acceptedAnswers": [
+        "25",
+        "25 %",
+        "25%"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f3fd97d6-000d-4925-911a-c352bfdf9957",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.probability.simple-events",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Münze wird zweimal geworfen. Welche Anzahl verschiedener geordneter Ergebnisfolgen ist möglich?",
+    "explanation": "Die vier möglichen Folgen sind Kopf-Kopf, Kopf-Zahl, Zahl-Kopf und Zahl-Zahl. Es gibt also 4 Folgen.",
+    "difficulty": "medium",
+    "learningObjective": "Die Anzahl der Ergebnisse eines zweistufigen Zufallsexperiments bestimmen",
+    "hints": [
+      "Jeder der zwei Würfe hat zwei mögliche Ergebnisse."
+    ],
+    "sources": [
+      {
+        "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "2"
+        },
+        {
+          "id": "opt-2",
+          "text": "3"
+        },
+        {
+          "id": "opt-3",
+          "text": "4"
+        },
+        {
+          "id": "opt-4",
+          "text": "6"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7734ed26-82be-4d5c-96f8-c7f230b0aa35",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.negative-rational",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Zahl ist größer: −3 oder −7?",
+    "explanation": "Auf der Zahlengeraden liegt −3 rechts von −7. Daher ist −3 die größere Zahl.",
+    "difficulty": "easy",
+    "learningObjective": "Negative Zahlen der Größe nach vergleichen",
+    "hints": [
+      "Bei negativen Zahlen ist die Zahl näher an null die größere."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "−7"
+        },
+        {
+          "id": "opt-2",
+          "text": "−3"
+        },
+        {
+          "id": "opt-3",
+          "text": "Beide sind gleich groß"
+        },
+        {
+          "id": "opt-4",
+          "text": "Das lässt sich nicht entscheiden"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2d5b9f82-53d0-4598-bcbf-ee70824418a9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.negative-rational",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Berechne: −8 + 13",
+    "explanation": "Von −8 aus gehst du 13 Schritte nach rechts. Das Ergebnis ist 5.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Addition mit positiven und negativen Zahlen berechnen",
+    "hints": [
+      "Die positive Zahl ist betragsmäßig größer."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "5",
+      "acceptedAnswers": [
+        "5"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:463d6a08-3b3f-4441-a066-b8f7c2715290",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.powers-roots",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Zahl ist gleich √144?",
+    "explanation": "Die Quadratwurzel aus 144 ist 12, denn 12 · 12 = 144.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Quadratzahl und ihre Quadratwurzel einander zuordnen",
+    "hints": [
+      "Gesucht ist eine Zahl, die mit sich selbst multipliziert 144 ergibt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "10"
+        },
+        {
+          "id": "opt-2",
+          "text": "11"
+        },
+        {
+          "id": "opt-3",
+          "text": "12"
+        },
+        {
+          "id": "opt-4",
+          "text": "14"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4534b8ac-0839-4c1a-ae36-39ee919fae93",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.powers-roots",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Schreibe 0,00056 in wissenschaftlicher Schreibweise.",
+    "explanation": "Das Komma wird um vier Stellen nach rechts verschoben: 5,6. Daher wird mit 10⁻⁴ multipliziert: 5,6 · 10⁻⁴.",
+    "difficulty": "hard",
+    "learningObjective": "Sehr kleine Dezimalzahlen in wissenschaftlicher Schreibweise darstellen",
+    "hints": [
+      "Die Zahl vor dem Malzeichen soll zwischen 1 und 10 liegen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "5,6e-4",
+      "acceptedAnswers": [
+        "5,6e-4",
+        "5.6e-4",
+        "5,6×10^-4",
+        "5.6×10^-4"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2f469010-c1c2-48bd-90ff-404b39ebd9f2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.numbers-operations",
+    "competenceId": "math.numbers.powers-roots",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage zu 3² und 2³ ist richtig?",
+    "explanation": "3² = 3 · 3 = 9 und 2³ = 2 · 2 · 2 = 8. Deshalb ist 3² größer.",
+    "difficulty": "easy",
+    "learningObjective": "Potenzen mit kleinen natürlichen Exponenten berechnen und vergleichen",
+    "hints": [
+      "Berechne beide Potenzen als wiederholte Multiplikation."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "3² ist kleiner als 2³."
+        },
+        {
+          "id": "opt-2",
+          "text": "3² ist gleich 2³."
+        },
+        {
+          "id": "opt-3",
+          "text": "3² ist größer als 2³."
+        },
+        {
+          "id": "opt-4",
+          "text": "Beide ergeben 6."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:773312d7-537e-4b02-b510-1df6b3673b07",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.measurement-quantities",
+    "competenceId": "math.measurement.scale",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Auf einer Karte entspricht 1 cm einer Wirklichkeitstrecke von 2 km. Wie weit sind 4,5 cm auf der Karte in Wirklichkeit?",
+    "explanation": "4,5 · 2 km = 9 km. Die reale Strecke beträgt 9 Kilometer.",
+    "difficulty": "hard",
+    "learningObjective": "Einen Kartenmaßstab auf eine reale Strecke anwenden",
+    "hints": [
+      "Multipliziere die Kartenlänge mit 2 km pro Zentimeter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Größen und Messen",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "9",
+      "acceptedAnswers": [
+        "9",
+        "9 km"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f16328b8-6a9a-4327-950c-b8752e6c2242",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.triangles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Dreieck hat die Winkel 35° und 85°. Wie groß ist der dritte Innenwinkel?",
+    "explanation": "Die Innenwinkelsumme im Dreieck beträgt 180°. 180° − 35° − 85° = 60°.",
+    "difficulty": "medium",
+    "learningObjective": "Die Winkelsumme im Dreieck nutzen",
+    "hints": [
+      "Alle drei Innenwinkel zusammen ergeben 180°."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "50°"
+        },
+        {
+          "id": "opt-2",
+          "text": "60°"
+        },
+        {
+          "id": "opt-3",
+          "text": "70°"
+        },
+        {
+          "id": "opt-4",
+          "text": "80°"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4906aac2-87be-4ef4-85ba-bbe84f53d9bb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.triangles",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein gleichschenkliges Dreieck hat einen Spitzenwinkel von 40°. Wie groß ist jeder Basiswinkel?",
+    "explanation": "Die beiden Basiswinkel sind gleich groß. Zusammen sind sie 180° − 40° = 140°. Jeder beträgt 140° : 2 = 70°.",
+    "difficulty": "medium",
+    "learningObjective": "Winkel in einem gleichschenkligen Dreieck berechnen",
+    "hints": [
+      "Ziehe den Spitzenwinkel von 180° ab und teile den Rest durch 2."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "70",
+      "acceptedAnswers": [
+        "70",
+        "70°"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:84a112f2-7d6a-4f7b-8333-894b2112928c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.circle-measure",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie groß ist der Umfang eines Kreises mit Radius 5 cm? Verwende π ≈ 3,14.",
+    "explanation": "Der Kreisumfang ist U = 2 · π · r = 2 · 3,14 · 5 cm = 31,4 cm.",
+    "difficulty": "medium",
+    "learningObjective": "Den Kreisumfang aus dem Radius näherungsweise berechnen",
+    "hints": [
+      "Verwende U = 2πr."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "15,7 cm"
+        },
+        {
+          "id": "opt-2",
+          "text": "25 cm"
+        },
+        {
+          "id": "opt-3",
+          "text": "31,4 cm"
+        },
+        {
+          "id": "opt-4",
+          "text": "78,5 cm"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8657d9d6-f26b-43f9-9750-29fb693db385",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.pythagoras",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein rechtwinkliges Dreieck hat Katheten von 6 cm und 8 cm. Wie lang ist die Hypotenuse?",
+    "explanation": "Nach dem Satz des Pythagoras gilt c² = 6² + 8² = 36 + 64 = 100. Also ist c = 10 cm.",
+    "difficulty": "hard",
+    "learningObjective": "Den Satz des Pythagoras zur Berechnung der Hypotenuse anwenden",
+    "hints": [
+      "Berechne die Summe der Kathetenquadrate und ziehe die Quadratwurzel."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "9 cm"
+        },
+        {
+          "id": "opt-2",
+          "text": "10 cm"
+        },
+        {
+          "id": "opt-3",
+          "text": "12 cm"
+        },
+        {
+          "id": "opt-4",
+          "text": "14 cm"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:24b76f3e-d9d2-45c1-b35e-25cfba849a4d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.pythagoras",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein rechtwinkliges Dreieck hat eine Hypotenuse von 13 cm und eine Kathete von 5 cm. Wie lang ist die andere Kathete?",
+    "explanation": "Nach Pythagoras: b² = 13² − 5² = 169 − 25 = 144. Daher ist b = 12 cm.",
+    "difficulty": "hard",
+    "learningObjective": "Eine Kathete mithilfe des Satzes des Pythagoras bestimmen",
+    "hints": [
+      "Ziehe das Quadrat der bekannten Kathete vom Quadrat der Hypotenuse ab."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "12",
+      "acceptedAnswers": [
+        "12",
+        "12 cm"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:563c96dd-df89-457f-92b3-5e3b3b664d3e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.coordinate-system",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Koordinaten hat der Punkt, der 3 Einheiten nach rechts und 2 Einheiten nach oben vom Ursprung liegt?",
+    "explanation": "Im Koordinatensystem wird zuerst die x-Koordinate (rechts/links), dann die y-Koordinate (oben/unten) angegeben. Der Punkt lautet (3|2).",
+    "difficulty": "easy",
+    "learningObjective": "Punkte im kartesischen Koordinatensystem beschreiben",
+    "hints": [
+      "Zuerst die waagerechte, dann die senkrechte Bewegung angeben."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "(2|3)"
+        },
+        {
+          "id": "opt-2",
+          "text": "(3|2)"
+        },
+        {
+          "id": "opt-3",
+          "text": "(−3|2)"
+        },
+        {
+          "id": "opt-4",
+          "text": "(3|−2)"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:286269e4-31c7-4ef2-a52d-670973ce51e1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.coordinate-system",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie groß ist der Abstand zwischen den Punkten A(1|2) und B(1|7) auf einer senkrechten Gitterlinie?",
+    "explanation": "Die x-Koordinaten sind gleich. Der Abstand ergibt sich aus der Differenz der y-Koordinaten: 7 − 2 = 5 Einheiten.",
+    "difficulty": "medium",
+    "learningObjective": "Den Abstand zweier Punkte auf einer waagerechten oder senkrechten Gitterlinie bestimmen",
+    "hints": [
+      "Bei gleicher x-Koordinate ziehe die y-Werte voneinander ab."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 Einheiten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e6530239-e32b-4e79-8e6e-992135367ffc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.surface-area-volume",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Quader hat die Maße 5 cm, 4 cm und 3 cm. Wie groß ist seine Oberfläche?",
+    "explanation": "Die Oberfläche ist 2(ab + ac + bc) = 2(20 + 15 + 12) = 94 cm².",
+    "difficulty": "hard",
+    "learningObjective": "Die Oberfläche eines Quaders berechnen",
+    "hints": [
+      "Berechne die drei unterschiedlichen Rechtecksflächen und zähle jede zweimal."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "47 cm²"
+        },
+        {
+          "id": "opt-2",
+          "text": "60 cm²"
+        },
+        {
+          "id": "opt-3",
+          "text": "94 cm²"
+        },
+        {
+          "id": "opt-4",
+          "text": "120 cm²"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:75deab38-84c5-4f41-a915-d26161808894",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.surface-area-volume",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Würfel hat eine Kantenlänge von 4 cm. Wie groß ist sein Volumen?",
+    "explanation": "Das Volumen eines Würfels ist a³. Also 4 · 4 · 4 = 64 cm³.",
+    "difficulty": "medium",
+    "learningObjective": "Das Volumen eines Würfels berechnen",
+    "hints": [
+      "Multipliziere die Kantenlänge dreimal mit sich selbst."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "64",
+      "acceptedAnswers": [
+        "64",
+        "64 cm³"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ec91bdf0-3e55-4146-8191-54b4ee5c643a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.similarity",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zwei ähnliche Dreiecke haben entsprechende Seiten im Verhältnis 2 : 5. Eine Seite des kleineren Dreiecks ist 6 cm lang. Wie lang ist die entsprechende Seite des größeren Dreiecks?",
+    "explanation": "Der Vergrößerungsfaktor ist 5/2 = 2,5. Daher ist die entsprechende Seite 6 · 2,5 = 15 cm lang.",
+    "difficulty": "hard",
+    "learningObjective": "Seitenlängen ähnlicher Figuren mit dem Maßstabsfaktor berechnen",
+    "hints": [
+      "Multipliziere die kleine Seite mit 5/2."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "12 cm"
+        },
+        {
+          "id": "opt-2",
+          "text": "13 cm"
+        },
+        {
+          "id": "opt-3",
+          "text": "15 cm"
+        },
+        {
+          "id": "opt-4",
+          "text": "18 cm"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:66f100d5-db61-48b0-8e52-7f2b96672b23",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.angle-relations",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Zwei Geraden schneiden sich. Einer der Winkel beträgt 118°. Wie groß ist der Nebenwinkel?",
+    "explanation": "Nebenwinkel ergänzen sich zu 180°. Daher ist der Nebenwinkel 180° − 118° = 62°.",
+    "difficulty": "medium",
+    "learningObjective": "Nebenwinkel an sich schneidenden Geraden berechnen",
+    "hints": [
+      "Nebenwinkel ergeben zusammen 180°."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "62",
+      "acceptedAnswers": [
+        "62",
+        "62°"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:68cc8099-a783-4eae-bb76-4e3b9cddd467",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.surface-area-volume",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Zylinder hat Radius 3 cm und Höhe 5 cm. Welche Formel beschreibt sein Volumen?",
+    "explanation": "Das Zylindervolumen ist Grundfläche mal Höhe. Die Kreisgrundfläche hat den Flächeninhalt πr², also V = π · 3² · 5 = 45π cm³.",
+    "difficulty": "hard",
+    "learningObjective": "Die Volumenformel eines Zylinders erkennen und anwenden",
+    "hints": [
+      "Volumen = Kreisfläche der Grundfläche mal Höhe."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "15π cm³"
+        },
+        {
+          "id": "opt-2",
+          "text": "30π cm³"
+        },
+        {
+          "id": "opt-3",
+          "text": "45π cm³"
+        },
+        {
+          "id": "opt-4",
+          "text": "90π cm³"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3a5d5877-d289-4a39-9784-20018fa53ee5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.circle-measure",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Kreis hat den Radius 4 cm. Berechne seinen Flächeninhalt mit π ≈ 3,14.",
+    "explanation": "A = πr² = 3,14 · 4² = 3,14 · 16 = 50,24 cm².",
+    "difficulty": "medium",
+    "learningObjective": "Den Flächeninhalt eines Kreises näherungsweise berechnen",
+    "hints": [
+      "Quadriere zuerst den Radius und multipliziere mit π."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "50,24",
+      "acceptedAnswers": [
+        "50,24",
+        "50.24",
+        "50,24 cm²",
+        "50.24 cm²"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5db1f560-828f-4e53-9309-863d48f0df6b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.geometry-space",
+    "competenceId": "math.geometry.triangles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Dreieck hat Grundseite 10 cm und Höhe 6 cm. Wie groß ist seine Fläche?",
+    "explanation": "Der Flächeninhalt ist A = (g · h) : 2 = (10 · 6) : 2 = 30 cm².",
+    "difficulty": "medium",
+    "learningObjective": "Den Flächeninhalt eines Dreiecks berechnen",
+    "hints": [
+      "Multipliziere Grundseite und Höhe und halbiere das Ergebnis."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "16 cm²"
+        },
+        {
+          "id": "opt-2",
+          "text": "30 cm²"
+        },
+        {
+          "id": "opt-3",
+          "text": "60 cm²"
+        },
+        {
+          "id": "opt-4",
+          "text": "80 cm²"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b2937fdb-14dc-48d6-8bda-f31ad130eb4f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.range",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Die Spannweite der Daten 4, 7, 9, 12 und 15 beträgt wie viel?",
+    "explanation": "Die Spannweite ist Maximum minus Minimum: 15 − 4 = 11.",
+    "difficulty": "medium",
+    "learningObjective": "Die Spannweite einer Datenreihe berechnen",
+    "hints": [
+      "Ziehe den kleinsten Wert vom größten Wert ab."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "11",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f0c0e09d-e457-4c63-95ea-0a538c5ac8be",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.relative-frequency",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "In einer Gruppe haben 8 von 40 Personen eine bestimmte Eigenschaft. Wie viel Prozent sind das?",
+    "explanation": "8/40 = 0,2 = 20 %.",
+    "difficulty": "medium",
+    "learningObjective": "Eine relative Häufigkeit in Prozent umrechnen",
+    "hints": [
+      "Berechne 8 geteilt durch 40 und multipliziere mit 100."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "20",
+      "acceptedAnswers": [
+        "20",
+        "20%",
+        "20 %"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:09d5cae3-7f73-4c4d-9524-626b2bbc38bd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.interpret-diagrams",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Bei einer Befragung werden 40 Personen ausgewertet. Ein Kreisdiagramm zeigt für eine Kategorie 25 %. Wie viele Personen gehören zu dieser Kategorie?",
+    "explanation": "25 % von 40 sind 0,25 · 40 = 10 Personen.",
+    "difficulty": "medium",
+    "learningObjective": "Prozentangaben in einem Diagramm auf absolute Häufigkeiten übertragen",
+    "hints": [
+      "Ein Viertel von 40 berechnen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "5"
+        },
+        {
+          "id": "opt-2",
+          "text": "8"
+        },
+        {
+          "id": "opt-3",
+          "text": "10"
+        },
+        {
+          "id": "opt-4",
+          "text": "15"
+        }
+      ],
+      "correctOptionIds": [
+        "opt-3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cfee7b21-af66-4d6e-a031-09bf9573394d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.combinatorics.counting",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Ein Baumdiagramm hat in der ersten Stufe 2 Möglichkeiten und in der zweiten Stufe jeweils 3 Möglichkeiten. Wie viele verschiedene Pfade gibt es insgesamt?",
+    "explanation": "Für jede der 2 Möglichkeiten gibt es 3 weitere Möglichkeiten. Insgesamt 2 · 3 = 6 Pfade.",
+    "difficulty": "medium",
+    "learningObjective": "Die Anzahl von Möglichkeiten in einem zweistufigen Entscheidungsprozess mit dem Produktprinzip bestimmen",
+    "hints": [
+      "Multipliziere die Anzahl der Möglichkeiten jeder Stufe."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "6",
+      "acceptedAnswers": [
+        "6"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4b004011-d3be-4ee3-af99-4c6dfdc01129",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.numbers-mathematics",
+    "topicId": "math.data-statistics-chance",
+    "competenceId": "math.statistics.interpret-diagrams",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Balkendiagramm beginnt auf der senkrechten Achse nicht bei 0, sondern bei 90. Was kann dadurch passieren?",
+    "explanation": "Wenn die Achse abgeschnitten ist, können kleine Unterschiede zwischen den Balken optisch viel größer wirken, als sie tatsächlich sind. Die Darstellung kann dadurch irreführend sein.",
+    "difficulty": "medium",
+    "learningObjective": "Eine verkürzte Diagrammachse als mögliche Ursache irreführender Darstellungen erkennen",
+    "hints": [
+      "Prüfe, ob die Balkenunterschiede durch den abgeschnittenen Achsenbereich übertrieben wirken."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
+        "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
+        "publisher": "Bildungsserver Berlin-Brandenburg",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "opt-1",
+          "text": "Die dargestellten Werte ändern sich automatisch."
+        },
+        {
+          "id": "opt-2",
+          "text": "Unterschiede können größer erscheinen, als sie sind."
+        },
+        {
+          "id": "opt-3",
+          "text": "Alle Werte werden auf null gesetzt."
+        },
+        {
+          "id": "opt-4",
+          "text": "Das Diagramm zeigt dann keine Daten mehr."
+        }
+      ],
+      "correctOptionIds": [
+        "opt-2"
+      ]
+    }
+  }
+]
