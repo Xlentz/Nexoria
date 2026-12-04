@@ -240,7 +240,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     try {
       const completedAt = new Date().toISOString();
       await saveTaskResult({
-        id: `${task.id}:${completedAt}`, taskId: task.id, competenceId: task.competenceId, topicId: task.topicId,
+        id: `${task.id}:${completedAt}`, taskId: task.id, categoryId: task.categoryId, competenceId: task.competenceId, topicId: task.topicId,
         difficulty: task.difficulty, outcome: correct ? (hintUsed ? 'correct_supported' : 'correct_independent') : 'incorrect',
         attemptCount: 1, hintCount: hintUsed ? 1 : 0, completedAt, modelVersion: 1,
         ...(retryMode && retryOrigins[task.id] ? { retryOfResultId: retryOrigins[task.id] } : {}),

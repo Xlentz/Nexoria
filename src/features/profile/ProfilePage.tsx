@@ -79,7 +79,11 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
 
   const currentResults = useMemo(() => getLatestResultPerTask(allResults), [allResults]);
   const areaStats = useMemo(() => LEARNING_AREAS.map((area) => {
-    const items = currentResults.filter((item) => item.competenceId === area.id);
+    const items = currentResults.filter((item) =>
+      item.categoryId === area.id ||
+      (!item.categoryId && area.id === 'knowledge.nature-environment' && item.topicId?.startsWith('nature.')) ||
+      (!item.categoryId && area.id.startsWith('thinking.') && item.topicId?.startsWith('thinking.'))
+    );
     const correct = items.filter((item) => item.outcome !== 'incorrect').length;
     return { ...area, total: items.length, correct, percent: items.length ? Math.round(correct / items.length * 100) : null };
   }), [currentResults]);

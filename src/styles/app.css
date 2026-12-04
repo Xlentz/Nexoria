@@ -570,3 +570,9 @@ button:disabled { cursor: not-allowed; opacity: .5; }
   display: block;
   margin: 0 0 1rem;
 }
+
+.progress-summary {
+  margin-top: 0.75rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}

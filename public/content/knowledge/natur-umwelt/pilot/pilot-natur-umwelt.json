@@ -92,7 +92,7 @@
   {
     "schemaVersion": "1.1",
     "id": "nexoria:knowledge:afc52e8d-46b3-4f04-b3c3-7c8511f5c767",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -101,7 +101,7 @@
     "contentType": "short-answer",
     "title": null,
     "prompt": "Welcher Pflanzenteil nimmt Wasser und Nährsalze aus dem Boden auf?",
-    "explanation": "Pflanzen nehmen Wasser und Nährsalze über ihre Wurzeln aus dem Boden auf.",
+    "explanation": "Die richtige Antwort lautet: Wurzel. Die Pflanze nimmt Wasser und darin gelöste Nährsalze mit ihren Wurzeln aus dem Boden auf.",
     "difficulty": "easy",
     "ageRange": {
       "min": 8,
@@ -121,6 +121,7 @@
     "payload": {
       "expectedAnswer": "Wurzeln",
       "acceptedAnswers": [
+        "Wurzel",
         "Wurzeln"
       ],
       "normalization": [

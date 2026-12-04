@@ -6,6 +6,7 @@ export interface StoredTaskResult {
   id: string;
   taskId: string;
   competenceId: string;
+  categoryId?: string;
   topicId?: string;
   difficulty: DifficultyLevel;
   outcome: TaskOutcome;
@@ -102,21 +103,28 @@ export async function getRecentTaskResults(competenceId: string, limit = 8): Pro
 }
 
 
-export async function getAllTaskResults(competenceId?: string): Promise<StoredTaskResult[]> {
+export async function getAllTaskResults(categoryId?: string): Promise<StoredTaskResult[]> {
   const database = await openLearningDatabase();
   return new Promise((resolve, reject) => {
     const transaction = database.transaction(RESULTS_STORE, 'readonly');
     const store = transaction.objectStore(RESULTS_STORE);
-    const request = competenceId
-      ? store.index('by-competence-and-date').getAll(IDBKeyRange.bound([competenceId, ''], [competenceId, '\\uffff']))
-      : store.getAll();
+    const request = store.getAll();
     request.onsuccess = () => {
-      const results = (request.result as StoredTaskResult[])
-        .sort((a, b) => b.completedAt.localeCompare(a.completedAt));
-      resolve(results);
+      const all = request.result as StoredTaskResult[];
+      const results = categoryId
+        ? all.filter((item) => item.categoryId === categoryId || (!item.categoryId && legacyCategoryForTopic(item.topicId) === categoryId))
+        : all;
+      resolve(results.sort((a, b) => b.completedAt.localeCompare(a.completedAt)));
     };
     request.onerror = () => reject(request.error ?? new Error('Lernhistorie konnte nicht gelesen werden.'));
   });
+}
+
+function legacyCategoryForTopic(topicId?: string): string | undefined {
+  if (!topicId) return undefined;
+  if (topicId.startsWith('nature.')) return 'knowledge.nature-environment';
+  if (topicId.startsWith('thinking.')) return `thinking.${topicId.split('.')[1]}`;
+  return undefined;
 }
 
 

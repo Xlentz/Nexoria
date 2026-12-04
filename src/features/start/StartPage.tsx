@@ -109,12 +109,12 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
             <h3>Dein Lernstand</h3>
             {!historyLoaded ? <p>Lernhistorie wird geladen …</p> :
               historyError ? <p role="status">{historyError}</p> :
-              history.length === 0 ? <><p>Deine abgeschlossenen Pilotaufgaben erscheinen hier.</p><span className="empty-state-label">Noch keine gespeicherten Ergebnisse</span></> :
+              currentResults.length === 0 ? <><p>Deine abgeschlossenen Aufgaben aus Natur & Umwelt erscheinen hier.</p><span className="empty-state-label">Noch keine gespeicherten Ergebnisse</span></> :
               <><div className="history-stats">
-                <div><strong>{currentResults.length}</strong><small>Aufgaben</small></div>
+                <div><strong>{currentResults.length}</strong><small>Bearbeitet</small></div>
                 <div><strong>{correctCount}</strong><small>Richtig gelöst</small></div>
                 <div><strong>{incorrectCount}</strong><small>Noch offen</small></div>
-              </div></>}
+              </div><p className="progress-summary">{Math.round(correctCount / currentResults.length * 100)} % richtig bei {currentResults.length} bearbeiteten Aufgaben</p></>}
             <button className="text-action" onClick={() => onNavigate('wissen')}>Zur Wissenswelt <Icon name="chevron" size={16} /></button>
             {historyLoaded && openIncorrectCount > 0 && <button className="primary-action repeat-wrong-action" onClick={onRepeatWrong}>Gezielt wiederholen · {openIncorrectCount} {openIncorrectCount === 1 ? 'Aufgabe' : 'Aufgaben'}</button>}
           </div>
