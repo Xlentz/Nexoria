@@ -42,9 +42,10 @@ class ContentTests(unittest.TestCase):
 
     def test_nature_environment_pilot_records(self):
         pilot = load_json(BASE/"public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json")
-        self.assertEqual(len(pilot), 20)
+        self.assertEqual(len(pilot), 100)
         ids = [record["id"] for record in pilot]
         self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual(len({record["topicId"] for record in pilot}), 7)
         for record in pilot:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
 

@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://nexoria.invalid/schemas/content-1.0.schema.json",
-  "title": "Nexoria Content Record 1.0",
-  "description": "Kanonisches Content-Format für Wissen und Denken. Lernakademie ist bewusst separat.",
+  "$id": "https://nexoria.invalid/schemas/content-1.1.schema.json",
+  "title": "Nexoria Content Record 1.1",
+  "description": "Contentformat mit stabiler Themen- und Kompetenzzuordnung.",
   "type": "object",
   "required": [
     "schemaVersion",
@@ -20,11 +20,13 @@
     "hints",
     "sources",
     "status",
-    "payload"
+    "payload",
+    "topicId",
+    "competenceId"
   ],
   "properties": {
     "schemaVersion": {
-      "const": "1.0"
+      "const": "1.1"
     },
     "id": {
       "type": "string",
@@ -94,11 +96,10 @@
         "max": {
           "type": "integer",
           "minimum": 0,
-          "maximum": 120,
-          "description": "Optionale Altersobergrenze. Nicht angeben für offene Altersbereiche."
+          "maximum": 120
         }
       },
-      "description": "Altersuntergrenze; max ist optional. Fehlt max, ist der Altersbereich nach oben offen (z. B. ab 15 Jahren)."
+      "description": "max optional; omission means open-ended age range."
     },
     "learningObjective": {
       "type": "string",
@@ -213,6 +214,14 @@
           "$ref": "#/$defs/matching"
         }
       ]
+    },
+    "topicId": {
+      "type": "string",
+      "pattern": "^nature(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
+    },
+    "competenceId": {
+      "type": "string",
+      "pattern": "^nature(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
     }
   },
   "allOf": [

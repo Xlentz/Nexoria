@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 import type { UserProfile } from '../../types';
-import { getAllTaskResults, getOpenIncorrectResults, saveTaskResult, getCompetencePerformance, saveCompetencePerformance, type DifficultyLevel } from '../../storage/learning';
-import { decideAdaptiveDifficulty, orderTasksForPreference, PERFORMANCE_MODEL_VERSION, PILOT_COMPETENCE_ID } from '../../engine/adaptiveDifficulty';
+import { getAllTaskResultsByTopic, getOpenIncorrectResultsByTopic, saveTaskResult, getTopicPerformance, saveTopicPerformance, type DifficultyLevel } from '../../storage/learning';
+import { decideAdaptiveDifficulty, orderTasksByTopicPreference, PERFORMANCE_MODEL_VERSION } from '../../engine/adaptiveDifficulty';
 
 const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
 
@@ -28,6 +28,8 @@ type ContentTask = {
   locale: string;
   domain: 'knowledge';
   categoryId: string;
+  topicId: string;
+  competenceId: string;
   contentType: 'single-choice' | 'short-answer' | 'ordering' | 'matching';
   title: string | null;
   prompt: string;
@@ -94,7 +96,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [hintUsed, setHintUsed] = useState(false);
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
-  const [adaptiveLevel, setAdaptiveLevel] = useState<DifficultyLevel>('easy');
+  const [adaptiveLevels, setAdaptiveLevels] = useState<Record<string, DifficultyLevel>>({});
   const [learningStorageWarning, setLearningStorageWarning] = useState('');
   const [savingResult, setSavingResult] = useState(false);
   const [selectionNotice, setSelectionNotice] = useState('');
@@ -110,40 +112,35 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
         const data: unknown = await response.json();
         if (!Array.isArray(data)) throw new Error('Die Pilotdatei hat kein gültiges Listenformat.');
         const valid = data.filter((item): item is ContentTask =>
-          isRecord(item) && item.domain === 'knowledge' && item.categoryId === CATEGORY_ID && item.status === 'draft' &&
+          isRecord(item) && item.domain === 'knowledge' && item.categoryId === CATEGORY_ID && typeof item.topicId === 'string' && typeof item.competenceId === 'string' && item.status === 'draft' &&
           ['single-choice', 'short-answer', 'ordering', 'matching'].includes(String(item.contentType)) &&
           isRecord(item.payload) && typeof item.prompt === 'string' && typeof item.explanation === 'string'
         );
         if (valid.length !== data.length || valid.length === 0) throw new Error('Die Pilotdatei enthält ungültige oder nicht unterstützte Aufgaben.');
-        // Lernstand des Pilot-Kompetenzbereichs laden; bei leerer Historie Einstieg auf easy.
-        let level: DifficultyLevel = 'easy';
+        const topics = [...new Set(valid.map((item) => item.topicId))];
+        const levels: Record<string, DifficultyLevel> = {};
         try {
-          const performance = await getCompetencePerformance(PILOT_COMPETENCE_ID);
-          if (performance) level = performance.currentDifficulty;
+          await Promise.all(topics.map(async (topicId) => {
+            const performance = await getTopicPerformance(topicId);
+            levels[topicId] = performance?.currentDifficulty ?? 'easy';
+          }));
         } catch {
+          topics.forEach((topicId) => { levels[topicId] = 'easy'; });
           if (!cancelled) setLearningStorageWarning('Lernhistorie ist in diesem Browser nicht verfügbar. Die Aufgaben werden ohne dauerhafte Anpassung ausgewählt.');
         }
         if (!cancelled) {
-          setTaskIndex(0);
-          setScore(0);
-          setFinished(false);
-          setAdaptiveLevel(level);
-              if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
-            const openFailures = await getOpenIncorrectResults(PILOT_COMPETENCE_ID);
+          setTaskIndex(0); setScore(0); setFinished(false); setAdaptiveLevels(levels);
+          if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
+            const failureGroups = await Promise.all(topics.map(async (topicId) => getOpenIncorrectResultsByTopic(topicId)));
+            const openFailures = failureGroups.flat();
             const taskById = new Map(valid.map((item) => [item.id, item]));
             const retryTasks = openFailures.map((failure) => taskById.get(failure.taskId)).filter((item): item is ContentTask => Boolean(item));
             const originMap: Record<string, string> = {};
             for (const failure of openFailures) originMap[failure.taskId] = failure.id;
-            if (!cancelled) {
-              setRetryMode(true);
-              setRetryOrigins(originMap);
-              setTasks(shuffleArray(retryTasks));
-              if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten Aufgaben. Alle bisherigen Fehler wurden bereits richtig wiederholt oder es fehlen passende Aufgaben im Pilotbestand.');
-            }
+            if (!cancelled) { setRetryMode(true); setRetryOrigins(originMap); setTasks(shuffleArray(retryTasks)); if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten Aufgaben.'); }
           } else if (!cancelled) {
-            setRetryMode(false);
-            setRetryOrigins({});
-            setTasks(orderTasksForPreference(valid, profile.difficultyPreference, level, 0));
+            setRetryMode(false); setRetryOrigins({});
+            setTasks(orderTasksByTopicPreference(valid, profile.difficultyPreference, levels, 0));
           }
         }
       })
@@ -217,39 +214,25 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     try {
       const completedAt = new Date().toISOString();
       await saveTaskResult({
-        id: `${task.id}:${completedAt}`, taskId: task.id, competenceId: PILOT_COMPETENCE_ID,
+        id: `${task.id}:${completedAt}`, taskId: task.id, competenceId: task.competenceId, topicId: task.topicId,
         difficulty: task.difficulty, outcome: correct ? (hintUsed ? 'correct_supported' : 'correct_independent') : 'incorrect',
         attemptCount: 1, hintCount: hintUsed ? 1 : 0, completedAt, modelVersion: 1,
         ...(retryMode && retryOrigins[task.id] ? { retryOfResultId: retryOrigins[task.id] } : {}),
       });
       if (profile.difficultyPreference === 'adaptive' && !retryMode) {
         const [allResults, previous] = await Promise.all([
-          getAllTaskResults(PILOT_COMPETENCE_ID),
-          getCompetencePerformance(PILOT_COMPETENCE_ID),
+          getAllTaskResultsByTopic(task.topicId),
+          getTopicPerformance(task.topicId),
         ]);
         const regularResults = allResults.filter((item) => !item.retryOfResultId);
-        // V1 performance records had no event-ID anchor. Migrate their last
-        // adjustment timestamp to an event to prevent reusing old evidence.
-        const migratedAnchor = previous?.lastAdjustmentResultId ?? (
-          previous?.performanceModelVersion === 1 && previous.lastAdjustmentAt
-            ? regularResults.find((item) => item.completedAt <= previous.lastAdjustmentAt!)?.id ?? null
-            : null
-        );
-        const decision = decideAdaptiveDifficulty(
-          previous?.currentDifficulty ?? adaptiveLevel,
-          allResults,
-          migratedAnchor,
-        );
-        setAdaptiveLevel(decision.difficulty);
-        await saveCompetencePerformance({
-          competenceId: PILOT_COMPETENCE_ID,
-          currentDifficulty: decision.difficulty,
-          consecutiveIncorrect: regularResults.slice(0, 3).length === 3 &&
-            regularResults.slice(0, 3).every((item) => item.outcome === 'incorrect') ? 3 : 0,
+        const decision = decideAdaptiveDifficulty(previous?.currentDifficulty ?? adaptiveLevels[task.topicId] ?? 'easy', allResults, task.topicId, previous?.lastAdjustmentResultId ?? null);
+        setAdaptiveLevels((current) => ({ ...current, [task.topicId]: decision.difficulty }));
+        await saveTopicPerformance({
+          topicId: task.topicId, currentDifficulty: decision.difficulty,
+          consecutiveIncorrect: regularResults.slice(0, 3).length === 3 && regularResults.slice(0, 3).every((item) => item.outcome === 'incorrect') ? 3 : 0,
           lastAdjustmentAt: decision.adjustmentResultId ? completedAt : previous?.lastAdjustmentAt ?? null,
-          lastAdjustmentResultId: decision.adjustmentResultId ?? migratedAnchor,
-          performanceModelVersion: PERFORMANCE_MODEL_VERSION,
-          updatedAt: completedAt,
+          lastAdjustmentResultId: decision.adjustmentResultId ?? previous?.lastAdjustmentResultId ?? null,
+          performanceModelVersion: PERFORMANCE_MODEL_VERSION, updatedAt: completedAt,
         });
       }
     } catch {
@@ -263,7 +246,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     if (taskIndex >= tasks.length - 1) { setFinished(true); return; }
     const nextIndex = taskIndex + 1;
     const remaining = tasks.slice(nextIndex);
-    const reordered = orderTasksForPreference(remaining, profile.difficultyPreference, adaptiveLevel, nextIndex);
+    const reordered = orderTasksByTopicPreference(remaining, profile.difficultyPreference, adaptiveLevels, nextIndex);
     setTasks([...tasks.slice(0,nextIndex),...reordered]);
     setTaskIndex(nextIndex);
     if (reordered.length === 0) {

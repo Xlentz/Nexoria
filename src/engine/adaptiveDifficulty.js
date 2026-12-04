@@ -1,11 +1,11 @@
-export const PILOT_COMPETENCE_ID = 'knowledge.nature-environment';
+export const PILOT_COMPETENCE_ID = 'knowledge.nature-environment'; // legacy compatibility only
 export const DIFFICULTY_LEVELS = ['easy', 'medium', 'hard'];
 export const PERFORMANCE_MODEL_VERSION = 2;
 const score = (outcome) => outcome === 'correct_independent' ? 1 : outcome === 'correct_supported' ? 0.6 : 0;
 const newestFirst = (items) => [...items].sort((a,b) => b.completedAt.localeCompare(a.completedAt) || b.id.localeCompare(a.id));
 
-export function decideAdaptiveDifficulty(current, allResults, lastAdjustmentResultId = null) {
-  const eligible = newestFirst(allResults).filter(x => x.competenceId === PILOT_COMPETENCE_ID && !x.retryOfResultId);
+export function decideAdaptiveDifficulty(current, allResults, topicId, lastAdjustmentResultId = null) {
+  const eligible = newestFirst(allResults).filter(x => x.topicId === topicId && !x.retryOfResultId);
   let fresh = eligible;
   if (lastAdjustmentResultId) {
     const anchor = eligible.findIndex(x => x.id === lastAdjustmentResultId);
@@ -42,18 +42,13 @@ export function orderTasksByDifficulty(tasks,target) {
 }
 export function orderTasksForPreference(tasks,preference,adaptive,recentSelectionCount=0) {
   const valid=tasks.filter(x=>DIFFICULTY_LEVELS.includes(x.difficulty));
-  if (preference==='easy') {
-    const lower=valid.filter(x=>x.difficulty!=='hard');
-    return lower.length ? orderTasksByDifficulty(lower,'easy') : [];
-  }
+  if (preference==='easy') { const lower=valid.filter(x=>x.difficulty!=='hard'); return lower.length ? orderTasksByDifficulty(lower,'easy') : []; }
   if (preference==='balanced') {
     const regular=valid.filter(x=>x.difficulty==='easy'||x.difficulty==='medium');
     const hard=orderTasksByDifficulty(valid.filter(x=>x.difficulty==='hard'),'hard');
     if (!regular.length) return [];
     const orderedRegular=orderTasksByDifficulty(regular,'medium');
-    const challenge=recentSelectionCount%8===7 && hard.length>0;
-    if (challenge) return [hard[0],...orderedRegular,...hard.slice(1)];
-    return [...orderedRegular,...hard];
+    return recentSelectionCount%8===7 && hard.length>0 ? [hard[0],...orderedRegular,...hard.slice(1)] : [...orderedRegular,...hard];
   }
   if (preference==='challenging') {
     const preferred=valid.filter(x=>x.difficulty==='medium'||x.difficulty==='hard');
@@ -61,4 +56,14 @@ export function orderTasksForPreference(tasks,preference,adaptive,recentSelectio
     return [...orderTasksByDifficulty(preferred,'hard'),...orderTasksByDifficulty(fallback,'easy')];
   }
   return orderTasksByDifficulty(valid,preferredDifficulty('adaptive',adaptive));
+}
+export function orderTasksByTopicPreference(tasks, preference, topicLevels, recentSelectionCount=0) {
+  let valid = tasks.filter(x => DIFFICULTY_LEVELS.includes(x.difficulty) && typeof x.topicId === 'string');
+  if (preference === 'easy') { const lower=valid.filter(x=>x.difficulty!=='hard'); if(lower.length) valid=lower; }
+  const targetFor = task => preferredDifficulty(preference, topicLevels[task.topicId] || 'easy');
+  return [...valid].sort((a,b) => {
+    const ar=DIFFICULTY_LEVELS.indexOf(targetFor(a)); const br=DIFFICULTY_LEVELS.indexOf(targetFor(b));
+    const ad=Math.abs(DIFFICULTY_LEVELS.indexOf(a.difficulty)-ar); const bd=Math.abs(DIFFICULTY_LEVELS.indexOf(b.difficulty)-br);
+    return ad-bd || (Math.random()-.5);
+  });
 }

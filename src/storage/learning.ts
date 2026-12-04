@@ -6,6 +6,7 @@ export interface StoredTaskResult {
   id: string;
   taskId: string;
   competenceId: string;
+  topicId?: string;
   difficulty: DifficultyLevel;
   outcome: TaskOutcome;
   attemptCount: number;
@@ -26,9 +27,10 @@ export interface StoredCompetencePerformance {
 }
 
 const DATABASE_NAME = 'nexoria-learning';
-const DATABASE_VERSION = 1;
+const DATABASE_VERSION = 2;
 const RESULTS_STORE = 'task-results';
 const PERFORMANCE_STORE = 'competence-performance';
+const TOPIC_PERFORMANCE_STORE = 'topic-performance';
 
 let databasePromise: Promise<IDBDatabase> | null = null;
 
@@ -47,6 +49,13 @@ function openLearningDatabase(): Promise<IDBDatabase> {
       }
       if (!database.objectStoreNames.contains(PERFORMANCE_STORE)) {
         database.createObjectStore(PERFORMANCE_STORE, { keyPath: 'competenceId' });
+      }
+      const resultsStore = request.transaction!.objectStore(RESULTS_STORE);
+      if (!resultsStore.indexNames.contains('by-topic-and-date')) {
+        resultsStore.createIndex('by-topic-and-date', ['topicId', 'completedAt'], { unique: false });
+      }
+      if (!database.objectStoreNames.contains(TOPIC_PERFORMANCE_STORE)) {
+        database.createObjectStore(TOPIC_PERFORMANCE_STORE, { keyPath: 'topicId' });
       }
     };
     request.onsuccess = () => {
@@ -152,6 +161,53 @@ export async function getCompetencePerformance(competenceId: string): Promise<St
   });
 }
 
+
+
+export async function getAllTaskResultsByTopic(topicId: string): Promise<StoredTaskResult[]> {
+  const database = await openLearningDatabase();
+  return new Promise((resolve, reject) => {
+    const transaction = database.transaction(RESULTS_STORE, 'readonly');
+    const request = transaction.objectStore(RESULTS_STORE).index('by-topic-and-date')
+      .getAll(IDBKeyRange.bound([topicId, ''], [topicId, '\uffff']));
+    request.onsuccess = () => resolve((request.result as StoredTaskResult[]).sort((a,b) => b.completedAt.localeCompare(a.completedAt)));
+    request.onerror = () => reject(request.error ?? new Error('Themenbezogene Lernhistorie konnte nicht gelesen werden.'));
+  });
+}
+
+export async function getOpenIncorrectResultsByTopic(topicId: string): Promise<StoredTaskResult[]> {
+  return getLatestResultPerTask(await getAllTaskResultsByTopic(topicId)).filter(item => item.outcome === 'incorrect');
+}
+
+export interface StoredTopicPerformance {
+  topicId: string;
+  currentDifficulty: DifficultyLevel;
+  consecutiveIncorrect: number;
+  lastAdjustmentAt: string | null;
+  lastAdjustmentResultId?: string | null;
+  performanceModelVersion: 2;
+  updatedAt: string;
+}
+
+export async function saveTopicPerformance(performance: StoredTopicPerformance): Promise<void> {
+  const database = await openLearningDatabase();
+  await new Promise<void>((resolve, reject) => {
+    const transaction = database.transaction(TOPIC_PERFORMANCE_STORE, 'readwrite');
+    transaction.objectStore(TOPIC_PERFORMANCE_STORE).put(performance);
+    transaction.oncomplete = () => resolve();
+    transaction.onerror = () => reject(transaction.error ?? new Error('Themenprofil konnte nicht gespeichert werden.'));
+    transaction.onabort = () => reject(transaction.error ?? new Error('Speichern des Themenprofils wurde abgebrochen.'));
+  });
+}
+
+export async function getTopicPerformance(topicId: string): Promise<StoredTopicPerformance | null> {
+  const database = await openLearningDatabase();
+  return new Promise((resolve, reject) => {
+    const transaction = database.transaction(TOPIC_PERFORMANCE_STORE, 'readonly');
+    const request = transaction.objectStore(TOPIC_PERFORMANCE_STORE).get(topicId);
+    request.onsuccess = () => resolve((request.result as StoredTopicPerformance | undefined) ?? null);
+    request.onerror = () => reject(request.error ?? new Error('Themenprofil konnte nicht gelesen werden.'));
+  });
+}
 
 /**
  * Permanently removes all Nexoria learning events and adaptive performance data

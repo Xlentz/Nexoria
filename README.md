@@ -143,3 +143,15 @@ V0.2.6 adds the profile preference for difficulty selection (default: automatic)
 ## Release V0.3.1
 
 V0.3.1 ergänzt die adaptive Schwierigkeitssteuerung für den Pilot Natur & Umwelt sowie die funktionierende Textgrößen-Skalierung. Details und Grenzen: `docs/RELEASE-NOTES-V0.3.1.md`.
+
+
+## V0.5.0 Alpha – Natur & Umwelt / Themen-Adaption
+
+- App-Content-Schema 1.1 mit `topicId` und `competenceId`.
+- 100 Natur-&-Umwelt-Aufgaben im Pilot-Lernpfad (alle `draft`).
+- Neue Lernereignisse und adaptive Profile werden pro `topicId` gespeichert.
+- IndexedDB-Version 2 ergänzt `by-topic-and-date` und `topic-performance`.
+- Legacy-Ergebnisse ohne `topicId` bleiben erhalten, werden aber nicht themenbezogen interpretiert.
+- Content-Validator: 100/100 Aufgaben bestanden.
+- Python Validator Unit Tests: 9/9; Adaptive-Engine Tests: 23/23 bestanden.
+- Vollständiger Vite-Build/Browser-Laufzeittest nicht ausgeführt, weil npm-Abhängigkeiten nicht vollständig installiert werden konnten.
