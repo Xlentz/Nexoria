@@ -266,6 +266,12 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     const reordered = orderTasksForPreference(remaining, profile.difficultyPreference, adaptiveLevel, nextIndex);
     setTasks([...tasks.slice(0,nextIndex),...reordered]);
     setTaskIndex(nextIndex);
+    if (reordered.length === 0) {
+      setSelectionNotice('Für deine aktuelle Schwierigkeitseinstellung sind keine weiteren passenden Aufgaben verfügbar.');
+      setFinished(true);
+    } else {
+      setSelectionNotice('');
+    }
   }
 
 function exitPilot() {
