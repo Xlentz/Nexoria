@@ -1,0 +1,31 @@
+# GitHub Actions – Start hier
+
+## Ziel
+
+Die CI-Prüfung ist bereits in dieses Nexoria-Projekt integriert. Du musst keinen separaten Workflow aus dem früheren Pilotpaket mehr hineinkopieren.
+
+## Schritte
+
+1. Sichere dein bestehendes GitHub-Repository.
+2. Entpacke dieses Paket.
+3. Übertrage den Inhalt von `Nexoria/` in dein bestehendes Repository. Behalte dessen vorhandenen `.git/`-Ordner.
+4. Committe die Änderungen in einen Branch und öffne einen Pull Request gegen `main`.
+5. Öffne im GitHub-Repository den Tab **Actions**.
+6. Wähle **Nexoria – technische Validierung (ohne Deployment)**.
+7. Prüfe, ob alle Schritte grün sind.
+
+## Geprüfte Pipeline
+
+- Content-Validator
+- Content Quality Gate
+- `npm ci`
+- Python- und Node-Tests (`npm test`)
+- TypeScript-Check und Vite-Build (`npm run build`)
+
+## Sicherheitsgrenze
+
+Es gibt in diesem Paket keinen aktiven GitHub-Pages-Deployment-Workflow. Der CI-Workflow hat nur `contents: read` und kann keine Veröffentlichung auslösen.
+
+Die archivierte Datei `docs/archived-workflows/deploy-pages.yml.disabled` ist inaktiv. Eine bestehende GitHub-Pages-Veröffentlichung kann trotzdem weiter erreichbar sein; deren Status muss separat im Repository geprüft werden.
+
+Ein grüner CI-Lauf ist nur ein technischer Nachweis. Die redaktionelle Freigabe der Inhalte und der iPhone-Regressionstest bleiben offen.

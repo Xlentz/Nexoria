@@ -50,23 +50,27 @@ npm run preview
 
 `npm run build` führt den TypeScript-Check, den Vite-Produktionsbuild und die Generierung des Service Workers aus. Der Service-Worker-Cache erhält die Version aus `package.json`; `package.json` und `package-lock.json` müssen deshalb dieselbe Version führen.
 
-## GitHub Pages
+## GitHub Actions – technische Validierung
 
-Der Workflow `.github/workflows/deploy-pages.yml` führt Content-Validierung, Quality Gate, Python-Tests, Node-Tests und Produktionsbuild aus. Nur bei erfolgreichem Build wird das Artefakt an GitHub Pages übergeben.
+Der Workflow `.github/workflows/validate.yml` läuft bei Pull Requests gegen `main`, bei Pushes auf `main` und manuell über **Actions → Nexoria – technische Validierung (ohne Deployment) → Run workflow**.
 
-Projekt-URL:
+Er führt folgende Schritte aus:
 
-```text
-https://xlentz.github.io/Nexoria/
-```
+1. Content-Validator
+2. Content Quality Gate
+3. `npm ci`
+4. `npm test` (Python- und Node-Tests)
+5. `npm run build` (TypeScript-Check, Vite-Build und Service-Worker-Generierung)
 
-Pilotansicht:
+Der Workflow besitzt ausschließlich `contents: read`. Er konfiguriert GitHub Pages nicht, lädt kein Pages-Artefakt hoch und veröffentlicht nichts.
 
-```text
-https://xlentz.github.io/Nexoria/?pilot=1#wissen
-```
+## GitHub Pages und Veröffentlichung
 
-Ein erfolgreicher CI-Lauf belegt den Build und die automatisierten Tests, nicht die redaktionelle Produktionsfreigabe oder den iPhone-Praxistest. Diese Freigabepunkte müssen separat dokumentiert werden.
+Die bisherige automatische Pages-Veröffentlichung wurde vorsorglich deaktiviert. Der frühere Workflow liegt zu Dokumentationszwecken unter `docs/archived-workflows/deploy-pages.yml.disabled` und wird von GitHub Actions nicht ausgeführt.
+
+**Wichtig:** Das Entfernen des Workflows löscht keine bereits veröffentlichte GitHub-Pages-Version. Falls Pages zuvor aktiviert war, kann eine bestehende Veröffentlichung weiterhin erreichbar sein. Vor einer weiteren Veröffentlichung ist der Pages-Status im Repository separat zu prüfen und die öffentliche Zugänglichkeit der `draft`-Daten zu berücksichtigen.
+
+Eine spätere Veröffentlichung benötigt einen separaten, ausdrücklich freigegebenen Deployment-Schritt. Ein grüner CI-Lauf ist keine redaktionelle Freigabe und kein Go-live-Beschluss.
 
 ## Daten und Datenschutz
 

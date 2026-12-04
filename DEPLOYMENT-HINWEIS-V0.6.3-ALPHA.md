@@ -1,26 +1,31 @@
-# Deployment-Hinweis – Nexoria V0.6.3-alpha
+# GitHub-Integrationshinweis – Nexoria V0.6.3-alpha
 
 ## Zweck
 
-Dieses Paket ist ein technischer Alpha-Release-Kandidat. Es ist **keine Produktionsfreigabe**. Die Natur-&-Umwelt-Aufgaben stehen weiterhin auf `draft`; die JSON-Datei ist bei GitHub Pages öffentlich abrufbar.
+Dieses Paket integriert die technische CI-Validierung direkt in den vorhandenen Nexoria-Projektstand. Es ist weiterhin ein Alpha-Release-Kandidat und keine Produktionsfreigabe.
 
-## Übernahme in GitHub
+## Übernahme in das GitHub-Repository
 
 1. Vorhandenen Repository-Stand sichern.
-2. ZIP vollständig entpacken und Projektdateien in das bestehende Repository `Nexoria` übernehmen.
-3. Verzeichnisstruktur einschließlich `.github/workflows/` vollständig erhalten.
-4. `node_modules/`, `dist/` und `.git/` nicht hochladen.
-5. Änderungen auf `main` committen oder den Workflow manuell starten.
-6. GitHub Actions muss alle Schritte erfolgreich abschließen: Content-Validierung, Quality Gate, Python-Tests, `npm ci`, `npm test` und `npm run build`.
-7. Erst nach erfolgreichem Deployment die Alpha auf dem iPhone testen. Ein grüner CI-Lauf ersetzt den iPhone-Test nicht.
+2. ZIP entpacken und den Inhalt des Ordners `Nexoria/` in das bestehende Repository übernehmen.
+3. `.github/workflows/validate.yml` muss exakt an diesem Pfad liegen.
+4. Vorhandene `.git/`-Metadaten des lokalen Repositorys **nicht** ersetzen oder hochladen.
+5. `node_modules/` und `dist/` nicht hochladen.
+6. Änderungen in einen Branch pushen und einen Pull Request gegen `main` öffnen. Alternativ nach eigener Prüfung direkt auf `main` pushen.
+7. Unter **GitHub → Actions** den Lauf „Nexoria – technische Validierung (ohne Deployment)“ prüfen.
 
-## URLs
+## Was der Workflow macht
 
-- App: `https://xlentz.github.io/Nexoria/`
-- Pilot: `https://xlentz.github.io/Nexoria/?pilot=1#wissen`
+- Content-Validator
+- Content Quality Gate
+- `npm ci`
+- Python- und Node-Test-Suite über `npm test`
+- TypeScript-Prüfung und Vite-Produktionsbuild über `npm run build`
 
-## Freigabegrenzen
+Der Workflow veröffentlicht nichts und benötigt keine Pages- oder Deployment-Berechtigungen.
 
-- `draft` ist kein Zugriffsschutz. Alle Dateien unter `public/` werden öffentlich ausgeliefert.
-- Die 100 Aufgaben sind nicht als redaktionell freigegebener Produktionsbestand zu behandeln.
-- Kein öffentlicher Produktions-Go-live, bevor Quellenprüfung, redaktionelle Freigabe, vollständige technische Tests und iPhone-Regression dokumentiert bestanden sind.
+## Veröffentlichungsgrenze
+
+Die Natur-&-Umwelt-Aufgaben stehen weiterhin auf `draft`. `draft` ist kein Zugriffsschutz: Dateien im Verzeichnis `public/` sind bei einer aktiven GitHub-Pages-Veröffentlichung öffentlich abrufbar.
+
+Die frühere automatische Pages-Pipeline wurde deaktiviert und unter `docs/archived-workflows/deploy-pages.yml.disabled` archiviert. Eine bereits bestehende Pages-Veröffentlichung wird durch diese Änderung nicht automatisch gelöscht. Vor einem späteren Go-live sind Pages-Status, öffentliche Datenzugänglichkeit, redaktionelle Freigabe und iPhone-Regression separat zu prüfen.

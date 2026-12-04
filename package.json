@@ -9,9 +9,9 @@
     "build": "tsc --noEmit && vite build && node scripts/generate-sw.mjs",
     "preview": "vite preview",
     "validate:content": "python scripts/validate_content.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json",
-    "test:content": "python -m unittest discover -s tests -v",
+    "test:content": "python -m unittest discover -s tests -p \"test_*.py\" -v",
     "test:adaptive": "node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs",
-    "test": "npm run test:content && python -m unittest discover -s tests -p \"test_*.py\" -v && npm run test:adaptive"
+    "test": "npm run test:content && npm run test:adaptive"
   },
   "dependencies": {
     "react": "^18.3.1",
