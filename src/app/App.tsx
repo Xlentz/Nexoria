@@ -7,7 +7,8 @@ import { ThinkingPage } from '../features/logic/ThinkingPage';
 import { LearningPage } from '../features/academy/LearningPage';
 import { ProfilePage } from '../features/profile/ProfilePage';
 import { loadProfile, saveProfile } from '../storage/profile';
-import { PAGE_META, type PageId, type UserProfile } from '../types';
+import { resetAllLearningData } from '../storage/learning';
+import { DEFAULT_PROFILE, PAGE_META, type PageId, type UserProfile } from '../types';
 
 const validPages: PageId[] = ['start', 'wissen', 'denken', 'lernen', 'profil'];
 
@@ -88,6 +89,15 @@ export default function App() {
     setProfile((current) => ({ ...current, ...patch }));
   }, []);
 
+  const resetEverything = useCallback(async () => {
+    await resetAllLearningData();
+    window.localStorage.removeItem('nexoria.profile.v1');
+    setProfile(DEFAULT_PROFILE);
+    setActivePage('start');
+    window.history.replaceState(null, '', `${window.location.pathname}#start`);
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }, []);
+
   const pageTitle = useMemo(() => PAGE_META[activePage].title, [activePage]);
 
   return (
@@ -118,7 +128,7 @@ export default function App() {
           {activePage === 'denken' && <ThinkingPage />}
           {activePage === 'lernen' && <LearningPage />}
           {activePage === 'profil' && (
-            <ProfilePage profile={profile} onChange={updateProfile} storageAvailable={storageAvailable} />
+            <ProfilePage profile={profile} onChange={updateProfile} storageAvailable={storageAvailable} onResetAll={resetEverything} />
           )}
         </main>
 

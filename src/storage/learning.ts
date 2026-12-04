@@ -150,3 +150,29 @@ export async function getCompetencePerformance(competenceId: string): Promise<St
     request.onerror = () => reject(request.error ?? new Error('Kompetenzprofil konnte nicht gelesen werden.'));
   });
 }
+
+
+/**
+ * Permanently removes all Nexoria learning events and adaptive performance data
+ * from this installation. The app shell, service worker and content packages are untouched.
+ */
+export async function resetAllLearningData(): Promise<void> {
+  if (typeof indexedDB === 'undefined') {
+    throw new Error('Der lokale Lernspeicher ist in diesem Browser nicht verfügbar.');
+  }
+  if (databasePromise) {
+    try {
+      const database = await databasePromise;
+      database.close();
+    } catch {
+      // A failed prior open must not prevent an explicit reset attempt.
+    }
+    databasePromise = null;
+  }
+  await new Promise<void>((resolve, reject) => {
+    const request = indexedDB.deleteDatabase(DATABASE_NAME);
+    request.onsuccess = () => resolve();
+    request.onerror = () => reject(request.error ?? new Error('Der Lernspeicher konnte nicht vollständig gelöscht werden.'));
+    request.onblocked = () => reject(new Error('Der Lernspeicher ist noch in einem anderen Nexoria-Tab geöffnet. Bitte andere Nexoria-Tabs schließen und erneut versuchen.'));
+  });
+}
