@@ -49,5 +49,16 @@ class ContentTests(unittest.TestCase):
         for record in pilot:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
 
+    def test_numbers_mathematics_pilot_records(self):
+        pilot = load_json(BASE/"public/content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json")
+        self.assertEqual(len(pilot), 100)
+        ids = [record["id"] for record in pilot]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertEqual({record["categoryId"] for record in pilot}, {"knowledge.numbers-mathematics"})
+        self.assertEqual({record["status"] for record in pilot}, {"draft"})
+        self.assertEqual({record["contentType"] for record in pilot}, {"single-choice", "short-answer"})
+        for record in pilot:
+            self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
+
 if __name__ == "__main__":
     unittest.main()

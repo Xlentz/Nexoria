@@ -5,14 +5,16 @@ import { getAllTaskResultsByTopic, getLatestResultPerTask, getOpenIncorrectResul
 import { decideAdaptiveDifficulty, orderTasksByTopicPreference, PERFORMANCE_MODEL_VERSION } from '../../engine/adaptiveDifficulty';
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
 
-const PILOT_PATH = 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json';
-
-function getPilotUrl() {
+type KnowledgeWorld = { key: 'nature' | 'math'; categoryId: string; label: string; path: string; icon: string; description: string };
+const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [
+  { key: 'nature', categoryId: 'knowledge.nature-environment', label: 'Natur & Umwelt', path: 'content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json', icon: '🌿', description: 'Entdecke Zusammenhänge in Natur, Klima und Umwelt.' },
+  { key: 'math', categoryId: 'knowledge.numbers-mathematics', label: 'Zahlen & Mathematik', path: 'content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json', icon: '🔢', description: 'Trainiere Rechnen, Größen, Geometrie, Algebra sowie Daten und Zufall.' },
+];
+function getPilotUrl(path: string) {
   // Resolve against the deployed app base (e.g. /Nexoria/), not the current query/hash URL.
   const appBase = new URL(import.meta.env.BASE_URL, document.baseURI);
-  return new URL(PILOT_PATH, appBase).toString();
+  return new URL(path, appBase).toString();
 }
-const CATEGORY_ID = 'knowledge.nature-environment';
 
 type Difficulty = DifficultyLevel;
 type Option = { id: string; text: string };
@@ -79,10 +81,11 @@ function difficultyLabel(value: Difficulty) {
 
 export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [pilotMode, setPilotMode] = useState(() => new URLSearchParams(window.location.search).get('pilot') === '1');
+  const [selectedWorld, setSelectedWorld] = useState<KnowledgeWorld>(() => new URLSearchParams(window.location.search).get('world') === 'math' ? KNOWLEDGE_WORLDS[1] : KNOWLEDGE_WORLDS[0]);
   const [retryMode, setRetryMode] = useState(() => new URLSearchParams(window.location.search).get('repeat') === 'wrong');
   const [retryOrigins, setRetryOrigins] = useState<Record<string, string>>({});
   const [tasks, setTasks] = useState<ContentTask[]>([]);
-  const [catalogStats, setCatalogStats] = useState<{ count: number; types: number; difficulties: number } | null>(null);
+  const [catalogStats, setCatalogStats] = useState<Record<string, { count: number; types: number; difficulties: number }>>({});
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState('');
   const [taskIndex, setTaskIndex] = useState(0);
@@ -104,28 +107,26 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [savingResult, setSavingResult] = useState(false);
   const [selectionNotice, setSelectionNotice] = useState('');
 
-  // Die Karten-Metadaten werden aus derselben Content-Datei gelesen wie die Aufgaben.
-  // Dadurch bleiben Mengenangaben bei jeder Erweiterung automatisch aktuell.
+  // Karten-Metadaten beider integrierter Wissenswelten werden aus ihren Content-Dateien gelesen.
   useEffect(() => {
     let cancelled = false;
-    fetch(getPilotUrl(), { cache: 'no-store' })
-      .then(async (response) => {
+    Promise.all(KNOWLEDGE_WORLDS.map(async (world) => {
+      try {
+        const response = await fetch(getPilotUrl(world.path), { cache: 'no-store' });
         if (!response.ok) throw new Error(`Inhaltsdatei konnte nicht geladen werden (${response.status}).`);
         const data: unknown = await response.json();
         if (!Array.isArray(data)) throw new Error('Ungültiges Aufgabenformat.');
         const valid = data.filter((item): item is ContentTask =>
-          isRecord(item) && item.domain === 'knowledge' && item.categoryId === CATEGORY_ID &&
+          isRecord(item) && item.domain === 'knowledge' && item.categoryId === world.categoryId &&
           typeof item.topicId === 'string' && typeof item.competenceId === 'string' &&
           ['single-choice', 'short-answer', 'ordering', 'matching'].includes(String(item.contentType)) &&
           isRecord(item.payload) && typeof item.prompt === 'string'
         );
-        if (!cancelled) setCatalogStats({
-          count: valid.length,
-          types: new Set(valid.map((item) => item.contentType)).size,
-          difficulties: new Set(valid.map((item) => item.difficulty)).size,
-        });
-      })
-      .catch(() => { if (!cancelled) setCatalogStats(null); });
+        return [world.key, { count: valid.length, types: new Set(valid.map((item) => item.contentType)).size, difficulties: new Set(valid.map((item) => item.difficulty)).size }] as const;
+      } catch {
+        return [world.key, { count: 0, types: 0, difficulties: 0 }] as const;
+      }
+    })).then((entries) => { if (!cancelled) setCatalogStats(Object.fromEntries(entries)); });
     return () => { cancelled = true; };
   }, []);
 
@@ -134,13 +135,13 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     let cancelled = false;
     setLoading(true);
     setLoadError('');
-    fetch(getPilotUrl(), { cache: 'no-store' })
+    fetch(getPilotUrl(selectedWorld.path), { cache: 'no-store' })
       .then(async (response) => {
         if (!response.ok) throw new Error(`Inhaltsdatei konnte nicht geladen werden (${response.status}).`);
         const data: unknown = await response.json();
         if (!Array.isArray(data)) throw new Error('Die Pilotdatei hat kein gültiges Listenformat.');
         const valid = data.filter((item): item is ContentTask =>
-          isRecord(item) && item.domain === 'knowledge' && item.categoryId === CATEGORY_ID && typeof item.topicId === 'string' && typeof item.competenceId === 'string' && item.status === 'draft' &&
+          isRecord(item) && item.domain === 'knowledge' && item.categoryId === selectedWorld.categoryId && typeof item.topicId === 'string' && typeof item.competenceId === 'string' && item.status === 'draft' &&
           ['single-choice', 'short-answer', 'ordering', 'matching'].includes(String(item.contentType)) &&
           isRecord(item.payload) && typeof item.prompt === 'string' && typeof item.explanation === 'string'
         );
@@ -181,7 +182,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
         if (!cancelled) setLoading(false);
       });
     return () => { cancelled = true; };
-  }, [pilotMode, profile.difficultyPreference]);
+  }, [pilotMode, profile.difficultyPreference, selectedWorld]);
 
   function finishOrderingDrag() {
     draggingIndexRef.current = null;
@@ -312,7 +313,7 @@ function exitPilot() {
         {!loading && !loadError && tasks.length > 0 && !finished && task && (
           <section className="pilot-panel" aria-labelledby="pilot-task-title">
             <div className="pilot-progress-row">
-              <div><span className="card-overline">NATUR & UMWELT</span><h2 id="pilot-task-title">Aufgabe {taskIndex + 1} von {tasks.length}</h2></div>
+              <div><span className="card-overline">{selectedWorld.label.toLocaleUpperCase('de-DE')}</span><h2 id="pilot-task-title">Aufgabe {taskIndex + 1} von {tasks.length}</h2></div>
               <span className="difficulty-pill">{difficultyLabel(task.difficulty)}</span>
             </div>
             <div className="progress-track" aria-label={`${taskIndex + 1} von ${tasks.length} Aufgaben`}><span style={{ width: `${((taskIndex + 1) / tasks.length) * 100}%` }} /></div>
@@ -415,16 +416,22 @@ function exitPilot() {
   return (
     <>
       <PageHeading page="wissen" />
-      <section className="knowledge-world-card">
-        <div className="knowledge-world-symbol" aria-hidden="true">🌿</div>
-        <div className="knowledge-world-copy"><span className="card-overline">WISSENSWELT · TESTBETRIEB</span><h2>Natur & Umwelt</h2><p>Entdecke Zusammenhänge in Natur, Klima und Umwelt. Der integrierte Aufgabenbestand wird derzeit im Testbetrieb erprobt.</p><div className="knowledge-world-meta"><span>{catalogStats ? `${catalogStats.count} Aufgaben` : "Aufgabenzahl wird geladen …"}</span><span>{catalogStats ? `${catalogStats.types} Aufgabentypen` : "Aufgabentypen …"}</span><span>{catalogStats ? `${catalogStats.difficulties} Schwierigkeitsstufen` : "Schwierigkeitsstufen …"}</span></div></div>
-        <button className="primary-action knowledge-open" type="button" onClick={() => {
-        window.history.pushState(null, '', `${window.location.pathname}?pilot=1#wissen`);
-        setPilotMode(true);
-      }}>Testaufgaben öffnen</button>
-      </section>
+      {KNOWLEDGE_WORLDS.map((world) => {
+        const stats = catalogStats[world.key];
+        return (
+          <section className="knowledge-world-card" key={world.key}>
+            <div className="knowledge-world-symbol" aria-hidden="true">{world.icon}</div>
+            <div className="knowledge-world-copy"><span className="card-overline">WISSENSWELT · TESTBETRIEB</span><h2>{world.label}</h2><p>{world.description} Der Aufgabenbestand wird derzeit im Testbetrieb erprobt.</p><div className="knowledge-world-meta"><span>{stats ? `${stats.count} Aufgaben` : "Aufgabenzahl wird geladen …"}</span><span>{stats ? `${stats.types} Aufgabentypen` : "Aufgabentypen …"}</span><span>{stats ? `${stats.difficulties} Schwierigkeitsstufen` : "Schwierigkeitsstufen …"}</span></div></div>
+            <button className="primary-action knowledge-open" type="button" disabled={!stats || stats.count === 0} onClick={() => {
+              setSelectedWorld(world);
+              window.history.pushState(null, '', `${window.location.pathname}?pilot=1&world=${world.key}#wissen`);
+              setPilotMode(true);
+            }}>{stats?.count ? 'Testaufgaben öffnen' : 'Noch nicht verfügbar'}</button>
+          </section>
+        );
+      })}
       <div className="knowledge-note"><strong>Hinweis zum Testbetrieb</strong><p>Der Aufgabenbestand ist integriert und im Testbetrieb nutzbar. Die redaktionelle Produktionsfreigabe ist davon getrennt und bleibt bis zum Abschluss der Qualitätsprüfung offen. Lernhistorie und gezielte Wiederholung werden lokal gespeichert.</p></div>
-      <EmptyPanel icon="layers" title="Weitere Wissenswelten folgen" text="Die übrigen sechs Wissenswelten werden schrittweise ergänzt. Die Inhalte bleiben modular und unabhängig von der App-Oberfläche erweiterbar." />
+      <EmptyPanel icon="layers" title="Weitere Wissenswelten folgen" text="Die weiteren Wissenswelten werden schrittweise ergänzt. Die Inhalte bleiben modular und unabhängig von der App-Oberfläche erweiterbar." />
     </>
   );
 }

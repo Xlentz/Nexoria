@@ -380,7 +380,7 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 }
 
 /* Knowledge pilot */
-.knowledge-world-card { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 20px; max-width: 1000px; padding: 25px; border: 1px solid rgba(36, 203, 208, .24); border-radius: 22px; background: linear-gradient(135deg, var(--panel), color-mix(in srgb, var(--panel) 70%, var(--bg))); }
+.knowledge-world-card { margin-bottom: 14px; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 20px; max-width: 1000px; padding: 25px; border: 1px solid rgba(36, 203, 208, .24); border-radius: 22px; background: linear-gradient(135deg, var(--panel), color-mix(in srgb, var(--panel) 70%, var(--bg))); }
 .knowledge-world-symbol { display: grid; place-items: center; width: 66px; height: 66px; border: 1px solid rgba(36, 203, 208, .25); border-radius: 20px; background: rgba(36, 203, 208, .1); font-size: calc(34px * var(--font-scale)); }
 .knowledge-world-copy { min-width: 0; }
 .knowledge-world-copy h2 { margin: 7px 0 7px; font-family: Manrope, sans-serif; font-size: calc(23px * var(--font-scale)); letter-spacing: -.03em; }

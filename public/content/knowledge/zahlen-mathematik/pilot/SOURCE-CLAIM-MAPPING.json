@@ -1,0 +1,1064 @@
+{
+  "sources": [
+    {
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "title": "Bildungsstandards für das Fach Mathematik – Primarbereich",
+      "publisher": "Kultusministerkonferenz (KMK)",
+      "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
+      "sourceType": "official",
+      "topicIds": [
+        "math.measurement-quantities",
+        "math.geometry-space"
+      ],
+      "publishedAt": "2022-06-23",
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Belegt die curricularen Leitideen und Kompetenzen im Primarbereich; nicht die konkrete numerische Musterlösung einzelner Aufgaben.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "title": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
+      "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
+      "sourceType": "official",
+      "topicIds": [
+        "math.numbers-operations",
+        "math.fractions-decimals",
+        "math.percentages",
+        "math.divisibility-powers",
+        "math.applied-arithmetic"
+      ],
+      "publishedAt": "2023-05",
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Curriculare und didaktische Referenz; konkrete Ergebnisse werden zusätzlich rechnerisch unabhängig geprüft.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "title": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
+      "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
+      "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+      "sourceType": "official",
+      "topicIds": [
+        "math.measurement-quantities",
+        "math.geometry-space"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Online-Rahmenlehrplan mit Niveaustufen und Kompetenzformulierungen. Die konkreten Rechenergebnisse wurden unabhängig mathematisch geprüft.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:lisum-mathematik-raum-und-form-2022",
+      "title": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
+      "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
+      "sourceType": "official",
+      "topicIds": [
+        "math.geometry-space"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Fach- und niveaustufenbezogene Diagnose- und Fördermaterialien; curriculare/didaktische Referenz, kein Beleg der konkreten Lösung jeder Aufgabe.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:bb-rlp-mathematik-competence-development",
+      "title": "Kompetenzentwicklung im Fach Mathematik – Rahmenlehrplan Berlin-Brandenburg",
+      "publisher": "Bildungsserver Berlin-Brandenburg",
+      "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzentwicklung/",
+      "sourceType": "official",
+      "topicIds": [
+        "math.equations-functions",
+        "math.data-statistics-chance"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Beschreibt die Leitideen und Kompetenzentwicklung; ist kein Nachweis der konkreten numerischen Lösungen einzelner Aufgaben.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "title": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
+      "publisher": "Bildungsserver Berlin-Brandenburg",
+      "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+      "sourceType": "official",
+      "topicIds": [
+        "math.equations-functions",
+        "math.data-statistics-chance"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Online-Rahmenlehrplan mit Niveaustufen; curriculare Zuordnung, nicht Lösungsschlüsselbeleg.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "title": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
+      "publisher": "Bildungsserver Berlin-Brandenburg",
+      "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
+      "sourceType": "official",
+      "topicIds": [
+        "math.geometry-space"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Curriculare Referenz für geometrische Kompetenzen und Niveaustufen; kein Nachweis einzelner Rechenergebnisse.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:bb-rlp-mathematik-daten-zufall",
+      "title": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
+      "publisher": "Bildungsserver Berlin-Brandenburg",
+      "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
+      "sourceType": "official",
+      "topicIds": [
+        "math.data-statistics-chance"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Curriculare Referenz zu Daten, Kennwerten, Kombinatorik und Wahrscheinlichkeiten; kein Nachweis einzelner Rechenergebnisse.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:bb-rlp-mathematik-zahlen-operationen",
+      "title": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
+      "publisher": "Bildungsserver Berlin-Brandenburg",
+      "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
+      "sourceType": "official",
+      "topicIds": [
+        "math.numbers-operations"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Curriculare Referenz für Zahlen, rationale Zahlen und Potenzschreibweise; konkrete Ergebnisse unabhängig berechnet.",
+      "availabilityStatus": "available"
+    },
+    {
+      "sourceId": "source:bb-rlp-mathematik-groessen-messen",
+      "title": "Rahmenlehrplan Mathematik – Themenbereich Größen und Messen",
+      "publisher": "Bildungsserver Berlin-Brandenburg",
+      "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
+      "sourceType": "official",
+      "topicIds": [
+        "math.measurement-quantities"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-04",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Curriculare Referenz zur Maßstabs- und Größenanwendung; konkrete Rechnung unabhängig geprüft.",
+      "availabilityStatus": "available"
+    }
+  ],
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:96619ae7-d999-400e-ad3b-8f473adbcaf0",
+      "claim": "Curriculare Zuordnung: Ziffern in einer vierstelligen Zahl ihrem Stellenwert zuordnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:2fef85b3-3801-4758-9fac-3a2cb215c1d2",
+      "claim": "Curriculare Zuordnung: Vorgänger und Nachfolger natürlicher Zahlen bestimmen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:3a18bd8d-75d6-43e1-af1c-18dd824f56c9",
+      "claim": "Curriculare Zuordnung: Vierstellige Zahlen auf Hunderter runden. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:18478db0-0546-4e07-869c-ab0a69b7b68b",
+      "claim": "Curriculare Zuordnung: Ziffern in einer vierstelligen Zahl den Stellen Einer, Zehner, Hunderter und Tausender zuordnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: tragfähiges Stellenwertverständnis, dezimales Stellenwertsystem, Lesen und Schreiben von Zahlen)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:57c3223f-01ca-4993-a8cc-d0369d5c443b",
+      "claim": "Curriculare Zuordnung: Natürliche Zahlen schriftlich oder halbschriftlich addieren. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:524af929-0607-4bba-8bf3-bc51b025ef81",
+      "claim": "Curriculare Zuordnung: Subtraktionen mit Übergang sicher berechnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:f5d9d93f-14a6-46e4-8b78-9d25b80486da",
+      "claim": "Curriculare Zuordnung: Multiplikation mit dem Distributivgesetz zerlegen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:5c6331b1-c0f9-46c7-9cce-5abd31c11930",
+      "claim": "Curriculare Zuordnung: Eine Division durch Umkehraufgabe kontrollieren. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:158bee94-0bc0-42ef-b83d-e770c23c4feb",
+      "claim": "Curriculare Zuordnung: Rechenregeln mit Klammern anwenden. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:c85b4b7e-835c-4aa3-8ab2-4a15f91eda39",
+      "claim": "Curriculare Zuordnung: Vorrangregeln bei gemischten Rechenoperationen anwenden. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:bd98478f-cf74-4944-885a-b645097c125f",
+      "claim": "Curriculare Zuordnung: Multiplikationen mithilfe günstiger Zahlzerlegungen vereinfachen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:eda7fdd2-c3a5-4bcd-88fc-3717e5cb4f42",
+      "claim": "Curriculare Zuordnung: Einen Bruch als Anteil einer Menge bestimmen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:c37b57fe-fc16-4a4b-9c95-0bdb04d90020",
+      "claim": "Curriculare Zuordnung: Brüche mit gleichem Nenner addieren. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:5d9e3695-7980-42c2-8043-ab3664487de3",
+      "claim": "Curriculare Zuordnung: Dezimalzahlen stellenrichtig addieren. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:3c8578fa-e7d9-49af-aca4-ca0187ab2f79",
+      "claim": "Curriculare Zuordnung: Dezimalzahlen mit einem einfachen Dezimalfaktor multiplizieren. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:6aeba3d7-1782-44f1-b00e-94a02a486bca",
+      "claim": "Curriculare Zuordnung: Einen Bruch durch Division in eine Dezimalzahl umwandeln. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:fe518645-a775-4357-9775-9d787a5d7665",
+      "claim": "Curriculare Zuordnung: Einen Prozentsatz einer Grundmenge berechnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:c1811d50-0fee-473d-b85e-f9c6ece39987",
+      "claim": "Curriculare Zuordnung: Eine prozentuale Verminderung in einen Endpreis umrechnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:967faa1e-88d3-4762-8bae-e36d0d716b27",
+      "claim": "Curriculare Zuordnung: Rabatt und verminderten Grundwert berechnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:274d8c13-0569-4005-a905-73b2d2b20ca0",
+      "claim": "Curriculare Zuordnung: Teilbarkeit durch 3 mithilfe der Quersumme prüfen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:0e492fb9-b094-4e76-b597-76ecc3bb0d5f",
+      "claim": "Curriculare Zuordnung: Eine zusammengesetzte Zahl in Primfaktoren zerlegen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:ce7fd396-8219-4e04-9188-886b34a5aefc",
+      "claim": "Curriculare Zuordnung: Eine Potenz als wiederholte Multiplikation auswerten. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:e32c8dd8-a94f-41f5-aa29-54662178a0a8",
+      "claim": "Curriculare Zuordnung: Eine mehrschrittige Alltagssituation mit Multiplikation und Addition modellieren. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:99b1dc23-c175-4079-b74e-a66d436ad0bd",
+      "claim": "Curriculare Zuordnung: Eine Größenangabe durch gleichmäßiges Aufteilen berechnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:lisum-zahlen-operationen-2023",
+      "locator": "PDF S. 1–2 (Inhaltsverzeichnis: Zahlvorstellungen, dezimales Stellenwertsystem, Rechenoperationen, Brüche, Potenzieren und Rechenstrategien)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:8e5d59ec-f2ea-41c5-a43d-20fcea70bfb2",
+      "claim": "Curriculare Zuordnung: Geldbeträge durch Multiplikation berechnen. Die Quelle belegt die Relevanz des Kompetenzbereichs, nicht die konkrete Musterlösung.",
+      "sourceId": "source:kmk-mathematik-primar-2022",
+      "locator": "Abschnitt 'Inhaltsbezogene mathematische Kompetenzen', Leitidee 'Zahl und Operation'; zusätzlich LISUM PDF S. 1–2 (Inhaltsverzeichnis: Stellenwert, Addition/Subtraktion, Multiplikation/Division)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenergebnis und Antwortschlüssel separat rechnerisch kontrolliert; Quellenbeleg wird ausdrücklich nur als curriculare Kompetenzreferenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:89ff7ea0-14f6-4f57-983e-249146b07dbe",
+      "claim": "Curriculare Zuordnung: Längenangaben zwischen Metern und Zentimetern umwandeln. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:729e19b5-0b8c-452a-8072-eb86874664f5",
+      "claim": "Curriculare Zuordnung: Zusammengesetzte Längenangaben in eine Einheit umrechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:127a93c6-9a35-447e-8429-8f452c8c26fc",
+      "claim": "Curriculare Zuordnung: Zentimeterangaben als Dezimalzahl in Metern darstellen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:d1b606d9-30e1-4601-86de-528efbdd149a",
+      "claim": "Curriculare Zuordnung: Kilometer in Meter umrechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:da6ea432-f9b3-4de7-a246-0db85dc19aa5",
+      "claim": "Curriculare Zuordnung: Zeitspannen in Minuten ausdrücken. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:8a516c02-9053-42fb-8c90-b52aa109d985",
+      "claim": "Curriculare Zuordnung: Eine Zeitdauer über eine volle Stunde hinweg berechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:994529f1-dd71-4d0d-8d10-592e0083e563",
+      "claim": "Curriculare Zuordnung: Die Dauer zwischen zwei Uhrzeiten bestimmen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:e8df3360-4a6e-451e-a215-475c92253f93",
+      "claim": "Curriculare Zuordnung: Kilogramm in Gramm umrechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:a0473f1d-6473-4996-b625-a21ba147821b",
+      "claim": "Curriculare Zuordnung: Massen in unterschiedlichen Einheiten addieren. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:3bd5bd9b-0782-439b-8050-8fb07ad18239",
+      "claim": "Curriculare Zuordnung: Liter in Milliliter umrechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:0dfea1d3-3adc-4b55-8789-cf7741260348",
+      "claim": "Curriculare Zuordnung: Hohlmaße in Liter umwandeln und addieren. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:e21673e4-fa43-46bc-8b36-24746599ac1b",
+      "claim": "Curriculare Zuordnung: Den Flächeninhalt eines Rechtecks berechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:54e5a660-3f26-4a2d-afb4-67f7bfb53f02",
+      "claim": "Curriculare Zuordnung: Den Umfang eines Rechtecks berechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:b5bbbbb2-a2ff-4175-af88-bd4f2ecc1695",
+      "claim": "Curriculare Zuordnung: Flächeneinheiten durch quadratische Umrechnung umwandeln. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:3e1b93d8-737c-4cf2-af68-32cd8374c922",
+      "claim": "Curriculare Zuordnung: Quadratmeter in Quadratdezimeter umrechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:52cd8f95-138c-435c-bb66-347ff73297ec",
+      "claim": "Curriculare Zuordnung: Das Volumen eines Quaders berechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:700b6d3b-64b6-4376-b497-146ea1a58608",
+      "claim": "Curriculare Zuordnung: Hohlmaße und Rauminhalte ineinander umrechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:fa5b8ad5-1181-4716-b37f-47a9c6bc5fb0",
+      "claim": "Curriculare Zuordnung: Die Gesamtlänge aller Kanten eines Würfels bestimmen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:lisum-mathematik-raum-und-form-2022",
+      "locator": "Leitidee 3 Raum und Form, Materialien zum Beschreiben und Bestimmen geometrischer Objekte und ihrer Eigenschaften.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:a43fcaaa-bca4-4d95-887b-8a5562b525d1",
+      "claim": "Curriculare Zuordnung: Den Flächeninhalt eines rechteckigen Alltagsobjekts berechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:c1d6db12-c8e5-4585-ae43-9510f7a18058",
+      "claim": "Curriculare Zuordnung: Kubikmeter in Liter umrechnen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-online-mathematik-groessen-raum-form",
+      "locator": "Online-Rahmenlehrplan, Themenbereich 'Größen und Messen', Kompetenzformulierungen zu Größenvorstellungen, Einheiten umwandeln, Größen in Kontexten berechnen; ergänzend KMK Bildungsstandards 2022, Leitidee 'Größen und Messen', S. 15.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:3e080ba8-644f-4c54-99f6-693fd3c057bf",
+      "claim": "Curriculare Zuordnung: Einen rechten Winkel erkennen und seine Größe kennen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:lisum-mathematik-raum-und-form-2022",
+      "locator": "Leitidee 3 Raum und Form, Niveaustufe D, Materialabschnitt zu Winkelgrößen und Beziehungen zwischen geometrischen Objekten.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:28850995-8490-4fa9-bac3-3cd57d7a6199",
+      "claim": "Curriculare Zuordnung: Die Winkelsumme im Dreieck zur Bestimmung eines fehlenden Winkels nutzen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:lisum-mathematik-raum-und-form-2022",
+      "locator": "Leitidee 3 Raum und Form, Niveaustufe D, Material zu Aufgabe 60: 'Erkennen der Innenwinkelsumme im Dreieck durch Berechnen'.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:54934ca1-1f03-4e9f-85b4-107b73f373e1",
+      "claim": "Curriculare Zuordnung: Vielecke anhand ihrer Seitenzahl erkennen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:lisum-mathematik-raum-und-form-2022",
+      "locator": "Leitidee 3 Raum und Form, Materialien zum Erkennen, Benennen und Beschreiben geometrischer Objekte.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:6dc2e355-53ae-4b1d-bbd7-823007b6ba82",
+      "claim": "Curriculare Zuordnung: Symmetrieachsen eines nichtquadratischen Rechtecks bestimmen. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:lisum-mathematik-raum-und-form-2022",
+      "locator": "Leitidee 3 Raum und Form, Materialabschnitt 'Symmetrie ebener Figuren'; die exakte Anzahl der Achsen des Rechtecks ist zusätzlich geometrisch geprüft.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:1996e0c8-997e-4013-bddf-034d7412b627",
+      "claim": "Curriculare Zuordnung: Winkel nach ihrer Größe klassifizieren. Die Quelle stützt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:lisum-mathematik-raum-und-form-2022",
+      "locator": "Leitidee 3 Raum und Form, Niveaustufe D, Materialabschnitt zu Winkelgrößen und Beziehungen zwischen geometrischen Objekten.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Die jeweilige Musterlösung wurde unabhängig rechnerisch/geometrisch geprüft. Quellenbeleg ist als curriculare Referenz, nicht als Lösungsbeweis verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:d3baeaa1-2369-43a9-ae24-6d1f9e4c0e68",
+      "claim": "Curriculare Zuordnung: Eine einfache Multiplikation mit einer Variablen als Term darstellen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Terme und Gleichungen darstellen; Niveaustufen B–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:157319c0-2b14-4b5c-8c3b-76db88e84834",
+      "claim": "Curriculare Zuordnung: Eine Variable durch einen gegebenen Wert ersetzen und einen Term berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Terme und Gleichungen darstellen; Niveaustufen B–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:6fec7143-2620-4a11-a580-0d4d661f1006",
+      "claim": "Curriculare Zuordnung: Eine einfache Gleichung mit einer Rechenoperation lösen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Gleichungen und Gleichungssysteme lösen; Niveaustufen B–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:79bd55f4-85bf-4af3-bd54-866fdfd8e208",
+      "claim": "Curriculare Zuordnung: Eine einfache Subtraktionsgleichung lösen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Gleichungen und Gleichungssysteme lösen; Niveaustufen B–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:26aba70d-559a-4abc-89b1-3f04a92a741b",
+      "claim": "Curriculare Zuordnung: Eine sprachliche Beschreibung in einen algebraischen Term übersetzen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Terme und Gleichungen darstellen; Niveaustufen B–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:cb924e2d-1703-4d29-9d53-548b0516d219",
+      "claim": "Curriculare Zuordnung: Eine Multiplikationsgleichung durch Äquivalenzumformung lösen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Gleichungen und Gleichungssysteme lösen; Niveaustufen B–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:651ce169-699b-471d-abe7-4480b1316202",
+      "claim": "Curriculare Zuordnung: Eine lineare Gleichung mit zwei Rechenschritten lösen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Gleichungen und Gleichungssysteme lösen; Niveaustufen B–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:9a2bc008-1e74-46aa-b9ff-51fb7f2eb7a0",
+      "claim": "Curriculare Zuordnung: Einen einfachen funktionalen Zusammenhang in einer Alltagssituation berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen D–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:91752b8a-2a80-4c62-9928-5af79f981733",
+      "claim": "Curriculare Zuordnung: Eine direkt proportionale Zuordnung als Term darstellen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen C–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:63d3f8a4-b1ce-4675-9616-34518cb762b7",
+      "claim": "Curriculare Zuordnung: Eine direkt proportionale Zuordnung im Sachkontext berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen C–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:26c63eb4-c285-42d4-8f43-812bcd256dc6",
+      "claim": "Curriculare Zuordnung: Eine lineare Funktionsgleichung inhaltlich interpretieren. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen D–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:c00581ec-a365-421e-baf5-5ed8ca361e76",
+      "claim": "Curriculare Zuordnung: Einen Funktionswert durch Einsetzen bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen D–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:ab90ad16-27bc-4246-8831-09ef60463892",
+      "claim": "Curriculare Zuordnung: Eine proportionale Regel aus einer Wertetabelle erkennen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen C–E.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:b8ed392c-cc50-45e3-a1f5-0711c4195f21",
+      "claim": "Curriculare Zuordnung: Einen Funktionswert einer linearen Funktion bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen D–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:ba52ea36-bde2-4489-94a4-9582fbc889c2",
+      "claim": "Curriculare Zuordnung: Einen linearen Zusammenhang aus einem Sachtext modellieren. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Gleichungen und Funktionen > Eigenschaften funktionaler Zusammenhänge nutzen; Niveaustufen D–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:8366fac3-5e49-4b0e-9834-8e6cc3251e94",
+      "claim": "Curriculare Zuordnung: Den Modalwert einer kleinen Datenreihe bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Daten erheben, darstellen und statistische Erhebungen auswerten; Niveaustufen B–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:8ecba97d-eb82-453b-9be1-bfdd04ba44aa",
+      "claim": "Curriculare Zuordnung: Den arithmetischen Mittelwert einer kleinen Datenreihe berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Daten erheben, darstellen und statistische Erhebungen auswerten; Niveaustufen B–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:f2a912ea-8a13-4153-b0af-a6698fb306f7",
+      "claim": "Curriculare Zuordnung: Den Median einer ungeraden Anzahl sortierter Werte bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Daten erheben, darstellen und statistische Erhebungen auswerten; Niveaustufen B–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:56509e20-bdae-48aa-bad6-62f799e4d63e",
+      "claim": "Curriculare Zuordnung: Häufigkeiten aus einer einfachen Datenerhebung zusammenfassen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Daten erheben, darstellen und statistische Erhebungen auswerten; Niveaustufen B–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:a156dc9b-805d-4436-8d3c-803a7513743d",
+      "claim": "Curriculare Zuordnung: Daten aus einer Häufigkeitsverteilung zusammenfassen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Daten erheben, darstellen und statistische Erhebungen auswerten; Niveaustufen B–F.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:e1018b5c-b2b5-43ad-b957-2ff169175e36",
+      "claim": "Curriculare Zuordnung: Die relative Häufigkeit eines Ergebnisses als Bruch angeben. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Wahrscheinlichkeiten von Ereignissen bestimmen; Niveaustufe D, relative Häufigkeit.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:6d633a87-dc64-492c-8b9f-97b49a533011",
+      "claim": "Curriculare Zuordnung: Die Wahrscheinlichkeit eines Ereignisses bei einem Laplace-Würfel bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Wahrscheinlichkeiten von Ereignissen bestimmen; Niveaustufen B–G.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:8a7e87c4-001b-405e-93d4-9f37dffea019",
+      "claim": "Curriculare Zuordnung: Eine einfache Wahrscheinlichkeit aus günstigen und möglichen Ergebnissen berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Wahrscheinlichkeiten von Ereignissen bestimmen; Niveaustufen B–G.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:eda415ae-c1cd-42a6-8df9-170b117e61e2",
+      "claim": "Curriculare Zuordnung: Eine einfache Wahrscheinlichkeit in Prozent ausdrücken. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Wahrscheinlichkeiten von Ereignissen bestimmen; Niveaustufen B–G.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:f3fd97d6-000d-4925-911a-c352bfdf9957",
+      "claim": "Curriculare Zuordnung: Die Anzahl der Ergebnisse eines zweistufigen Zufallsexperiments bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht die konkrete Musterlösung.",
+      "sourceId": "source:bb-rlp-mathematik-standards",
+      "locator": "Kompetenzen und Standards > Daten und Zufall > Wahrscheinlichkeiten von Ereignissen bestimmen; Niveaustufen B–G.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Aufgabenlösung und Antwortschlüssel unabhängig rechnerisch geprüft; Quelle als curriculare Referenz verwendet."
+    },
+    {
+      "taskId": "nexoria:knowledge:7734ed26-82be-4d5c-96f8-c7f230b0aa35",
+      "claim": "Curriculare Zuordnung: Negative Zahlen der Größe nach vergleichen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-zahlen-operationen",
+      "locator": "Kompetenzen und Standards > Zahlen und Operationen: rationale Zahlen, Zahlendarstellung und Potenzschreibweise.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:2d5b9f82-53d0-4598-bcbf-ee70824418a9",
+      "claim": "Curriculare Zuordnung: Eine Addition mit positiven und negativen Zahlen berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-zahlen-operationen",
+      "locator": "Kompetenzen und Standards > Zahlen und Operationen: rationale Zahlen, Zahlendarstellung und Potenzschreibweise.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:463d6a08-3b3f-4441-a066-b8f7c2715290",
+      "claim": "Curriculare Zuordnung: Eine Quadratzahl und ihre Quadratwurzel einander zuordnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-zahlen-operationen",
+      "locator": "Kompetenzen und Standards > Zahlen und Operationen: rationale Zahlen, Zahlendarstellung und Potenzschreibweise.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:4534b8ac-0839-4c1a-ae36-39ee919fae93",
+      "claim": "Curriculare Zuordnung: Sehr kleine Dezimalzahlen in wissenschaftlicher Schreibweise darstellen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-zahlen-operationen",
+      "locator": "Kompetenzen und Standards > Zahlen und Operationen: rationale Zahlen, Zahlendarstellung und Potenzschreibweise.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:2f469010-c1c2-48bd-90ff-404b39ebd9f2",
+      "claim": "Curriculare Zuordnung: Potenzen mit kleinen natürlichen Exponenten berechnen und vergleichen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-zahlen-operationen",
+      "locator": "Kompetenzen und Standards > Zahlen und Operationen: rationale Zahlen, Zahlendarstellung und Potenzschreibweise.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:773312d7-537e-4b02-b510-1df6b3673b07",
+      "claim": "Curriculare Zuordnung: Einen Kartenmaßstab auf eine reale Strecke anwenden. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-groessen-messen",
+      "locator": "Themenbereich Größen und Messen: Größen in Sachkontexten und Maßstäben bestimmen und berechnen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:f16328b8-6a9a-4327-950c-b8752e6c2242",
+      "claim": "Curriculare Zuordnung: Die Winkelsumme im Dreieck nutzen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften geometrischer Figuren, Winkel- und Größenbeziehungen beschreiben und berechnen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:4906aac2-87be-4ef4-85ba-bbe84f53d9bb",
+      "claim": "Curriculare Zuordnung: Winkel in einem gleichschenkligen Dreieck berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften geometrischer Figuren, Winkel- und Größenbeziehungen beschreiben und berechnen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:84a112f2-7d6a-4f7b-8333-894b2112928c",
+      "claim": "Curriculare Zuordnung: Den Kreisumfang aus dem Radius näherungsweise berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften und Größenbeziehungen geometrischer Flächen nutzen; Kreisumfang und Kreisfläche als geometrische Berechnungen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:8657d9d6-f26b-43f9-9750-29fb693db385",
+      "claim": "Curriculare Zuordnung: Den Satz des Pythagoras zur Berechnung der Hypotenuse anwenden. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form, Niveaustufen G/H: Satz des Pythagoras für Berechnungen und Argumentationen nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:24b76f3e-d9d2-45c1-b35e-25cfba849a4d",
+      "claim": "Curriculare Zuordnung: Eine Kathete mithilfe des Satzes des Pythagoras bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form, Niveaustufen G/H: Satz des Pythagoras für Berechnungen und Argumentationen nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:563c96dd-df89-457f-92b3-5e3b3b664d3e",
+      "claim": "Curriculare Zuordnung: Punkte im kartesischen Koordinatensystem beschreiben. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Lagebeziehungen und Koordinaten zur Beschreibung geometrischer Objekte nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:286269e4-31c7-4ef2-a52d-670973ce51e1",
+      "claim": "Curriculare Zuordnung: Den Abstand zweier Punkte auf einer waagerechten oder senkrechten Gitterlinie bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Lagebeziehungen und Koordinaten zur Beschreibung geometrischer Objekte nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:e6530239-e32b-4e79-8e6e-992135367ffc",
+      "claim": "Curriculare Zuordnung: Die Oberfläche eines Quaders berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften geometrischer Körper beschreiben und Größenbeziehungen für Berechnungen nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:75deab38-84c5-4f41-a915-d26161808894",
+      "claim": "Curriculare Zuordnung: Das Volumen eines Würfels berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften geometrischer Körper beschreiben und Größenbeziehungen für Berechnungen nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:ec91bdf0-3e55-4146-8191-54b4ee5c643a",
+      "claim": "Curriculare Zuordnung: Seitenlängen ähnlicher Figuren mit dem Maßstabsfaktor berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Lage- und Größenbeziehungen geometrischer Objekte für Berechnungen und Argumentationen nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:66f100d5-db61-48b0-8e52-7f2b96672b23",
+      "claim": "Curriculare Zuordnung: Nebenwinkel an sich schneidenden Geraden berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften geometrischer Figuren, Winkel- und Größenbeziehungen beschreiben und berechnen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:68cc8099-a783-4eae-bb76-4e3b9cddd467",
+      "claim": "Curriculare Zuordnung: Die Volumenformel eines Zylinders erkennen und anwenden. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften geometrischer Körper beschreiben und Größenbeziehungen für Berechnungen nutzen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:3a5d5877-d289-4a39-9784-20018fa53ee5",
+      "claim": "Curriculare Zuordnung: Den Flächeninhalt eines Kreises näherungsweise berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften und Größenbeziehungen geometrischer Flächen nutzen; Kreisumfang und Kreisfläche als geometrische Berechnungen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:5db1f560-828f-4e53-9309-863d48f0df6b",
+      "claim": "Curriculare Zuordnung: Den Flächeninhalt eines Dreiecks berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-raum-form",
+      "locator": "Themenbereich Raum und Form: Eigenschaften geometrischer Figuren, Winkel- und Größenbeziehungen beschreiben und berechnen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:b2937fdb-14dc-48d6-8bda-f31ad130eb4f",
+      "claim": "Curriculare Zuordnung: Die Spannweite einer Datenreihe berechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-daten-zufall",
+      "locator": "Themenbereich Daten und Zufall > Daten > Niveaustufe D: Minimum, Maximum und Spannweite ermitteln und vergleichen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:f0c0e09d-e457-4c63-95ea-0a538c5ac8be",
+      "claim": "Curriculare Zuordnung: Eine relative Häufigkeit in Prozent umrechnen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-daten-zufall",
+      "locator": "Themenbereich Daten und Zufall > Daten > Niveaustufe E: absolute und relative Häufigkeit, auch in Prozent, ermitteln und vergleichen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:09d5cae3-7f73-4c4d-9524-626b2bbc38bd",
+      "claim": "Curriculare Zuordnung: Prozentangaben in einem Diagramm auf absolute Häufigkeiten übertragen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-daten-zufall",
+      "locator": "Themenbereich Daten und Zufall > Daten darstellen und auswerten: Prozentangaben in Diagrammen lesen, interpretieren und mögliche Darstellungsmanipulationen erkennen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:cfee7b21-af66-4d6e-a031-09bf9573394d",
+      "claim": "Curriculare Zuordnung: Die Anzahl von Möglichkeiten in einem zweistufigen Entscheidungsprozess mit dem Produktprinzip bestimmen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-daten-zufall",
+      "locator": "Themenbereich Daten und Zufall > Zählstrategien und Wahrscheinlichkeiten: systematisches Durcharbeiten kombinatorischer Fragestellungen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    },
+    {
+      "taskId": "nexoria:knowledge:4b004011-d3be-4ee3-af99-4c6dfdc01129",
+      "claim": "Curriculare Zuordnung: Eine verkürzte Diagrammachse als mögliche Ursache irreführender Darstellungen erkennen. Die Quelle belegt die Kompetenz-/Themenzuordnung, nicht den konkreten Antwortwert.",
+      "sourceId": "source:bb-rlp-mathematik-daten-zufall",
+      "locator": "Themenbereich Daten und Zufall > Daten darstellen und auswerten: Prozentangaben in Diagrammen lesen, interpretieren und mögliche Darstellungsmanipulationen erkennen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-04",
+      "reviewNote": "Antwortschlüssel und Rechenweg unabhängig mathematisch geprüft; die Quelle dient als curriculare Referenz."
+    }
+  ]
+}

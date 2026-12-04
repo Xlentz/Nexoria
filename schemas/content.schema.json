@@ -217,11 +217,11 @@
     },
     "topicId": {
       "type": "string",
-      "pattern": "^nature(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
+      "pattern": "^(?:nature|math)(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
     },
     "competenceId": {
       "type": "string",
-      "pattern": "^nature(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
+      "pattern": "^(?:nature|math)(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
     }
   },
   "allOf": [

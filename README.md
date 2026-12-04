@@ -33,14 +33,17 @@ Für die Pilotansicht:
 
 ```text
 http://localhost:5173/?pilot=1#wissen
+# Zahlen & Mathematik direkt testen:
+http://localhost:5173/?pilot=1&world=math#wissen
 ```
 
 ## Qualitätsprüfungen und Build
 
 ```bash
 python -m pip install -r requirements-content.txt
-python scripts/validate_content.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json
+python scripts/validate_content.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json public/content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json
 python scripts/quality_gate.py public/content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json
+python scripts/quality_gate.py public/content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json
 python -m unittest discover -s tests -p "test_*.py" -v
 npm ci
 npm test
@@ -83,3 +86,11 @@ Die Anwendung speichert Profil- und Lerninformationen lokal im jeweiligen Browse
 - GitHub-Actions-Workflow um Python-Setup, Quality Gate, vollständige Python-Tests sowie adaptive und Task-Selection-Tests ergänzt.
 - Dokumentation auf den tatsächlichen Alpha-/Pilotstatus aktualisiert.
 - **Nicht enthalten:** redaktionelle Produktionsfreigabe der 100 Aufgaben, vollständiger iPhone-Regressionstest und formale Go-live-Freigabe.
+
+
+## Integrierte Wissenswelten
+
+- Natur & Umwelt: 100 Aufgaben im Alpha-Pilot.
+- Zahlen & Mathematik: 100 Aufgaben im Alpha-Pilot (V0.6.4).
+
+Beide Bestände bleiben im Status `draft`; die technische Integration ist keine redaktionelle Veröffentlichungsfreigabe.

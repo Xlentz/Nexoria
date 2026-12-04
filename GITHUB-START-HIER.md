@@ -2,7 +2,7 @@
 
 ## Ziel
 
-Die CI-Prüfung ist bereits in dieses Nexoria-Projekt integriert. Du musst keinen separaten Workflow aus dem früheren Pilotpaket mehr hineinkopieren.
+Die CI-Prüfung und beide Pilot-Wissenswelten (Natur & Umwelt sowie Zahlen & Mathematik) sind in diesem Nexoria-Projekt integriert. Du musst keinen separaten Workflow aus dem früheren Pilotpaket mehr hineinkopieren.
 
 ## Schritte
 
@@ -16,8 +16,8 @@ Die CI-Prüfung ist bereits in dieses Nexoria-Projekt integriert. Du musst keine
 
 ## Geprüfte Pipeline
 
-- Content-Validator
-- Content Quality Gate
+- Content-Validator für beide Aufgabenbestände (je 100 Aufgaben)
+- Content Quality Gate für Natur & Umwelt und Zahlen & Mathematik
 - `npm ci`
 - Python- und Node-Tests (`npm test`)
 - TypeScript-Check und Vite-Build (`npm run build`)
@@ -27,5 +27,7 @@ Die CI-Prüfung ist bereits in dieses Nexoria-Projekt integriert. Du musst keine
 Es gibt in diesem Paket keinen aktiven GitHub-Pages-Deployment-Workflow. Der CI-Workflow hat nur `contents: read` und kann keine Veröffentlichung auslösen.
 
 Die archivierte Datei `docs/archived-workflows/deploy-pages.yml.disabled` ist inaktiv. Eine bestehende GitHub-Pages-Veröffentlichung kann trotzdem weiter erreichbar sein; deren Status muss separat im Repository geprüft werden.
+
+Direktaufruf zum Testen der Mathematik-Pilotwelt nach dem Build: `?pilot=1&world=math#wissen`.
 
 Ein grüner CI-Lauf ist nur ein technischer Nachweis. Die redaktionelle Freigabe der Inhalte und der iPhone-Regressionstest bleiben offen.

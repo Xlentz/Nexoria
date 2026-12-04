@@ -20,6 +20,7 @@ const staticAssets = [
   './images/nexoria-logo.svg',
   './content/registry/category-registry.json',
   './content/knowledge/natur-umwelt/pilot/pilot-natur-umwelt.json',
+  './content/knowledge/zahlen-mathematik/pilot/pilot-zahlen-mathematik.json',
   ...refs,
 ];
 const uniqueAssets = [...new Set(staticAssets)];

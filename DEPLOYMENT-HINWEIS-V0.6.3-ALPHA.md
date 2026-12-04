@@ -1,4 +1,4 @@
-# GitHub-Integrationshinweis – Nexoria V0.6.3-alpha
+# GitHub-Integrationshinweis – Nexoria V0.6.4-alpha
 
 ## Zweck
 
@@ -26,6 +26,8 @@ Der Workflow veröffentlicht nichts und benötigt keine Pages- oder Deployment-B
 
 ## Veröffentlichungsgrenze
 
-Die Natur-&-Umwelt-Aufgaben stehen weiterhin auf `draft`. `draft` ist kein Zugriffsschutz: Dateien im Verzeichnis `public/` sind bei einer aktiven GitHub-Pages-Veröffentlichung öffentlich abrufbar.
+Die Natur-&-Umwelt-Aufgaben und die 100 Mathematik-Aufgaben stehen weiterhin auf `draft`. `draft` ist kein Zugriffsschutz: Dateien im Verzeichnis `public/` sind bei einer aktiven GitHub-Pages-Veröffentlichung öffentlich abrufbar.
+
+Die Mathematik-Pilotwelt ist in der Wissensseite auswählbar und über `?pilot=1&world=math#wissen` direkt aufrufbar.
 
 Die frühere automatische Pages-Pipeline wurde deaktiviert und unter `docs/archived-workflows/deploy-pages.yml.disabled` archiviert. Eine bereits bestehende Pages-Veröffentlichung wird durch diese Änderung nicht automatisch gelöscht. Vor einem späteren Go-live sind Pages-Status, öffentliche Datenzugänglichkeit, redaktionelle Freigabe und iPhone-Regression separat zu prüfen.
