@@ -1,0 +1,125 @@
+{
+  "release": "NEXORIA V0.9.2.7 – Final Editorial Review",
+  "date": "2026-12-04",
+  "categoryId": "knowledge.science-space",
+  "taskCount": 100,
+  "reviewScope": [
+    "prompt-answer alignment",
+    "single-choice answer key and distractor plausibility",
+    "matching pair consistency",
+    "ordering sequence consistency",
+    "explanation quality and task-specificity",
+    "difficulty plausibility"
+  ],
+  "reviewResult": "EDITORIAL_PASS_WITH_REVISIONS; NOT A RELEASE APPROVAL",
+  "changes": [
+    {
+      "task": 17,
+      "change": "Erklärung fachlich präzisiert: Dunkle Materie als wesentlichen Beitrag ergänzt."
+    },
+    {
+      "task": 25,
+      "change": "Entwicklungsfolge um planetarischen Nebel ergänzt; Schwierigkeit auf medium angepasst; Erklärung konkretisiert."
+    },
+    {
+      "task": 59,
+      "change": "Frage so umformuliert, dass sie die erwartete Kurzantwort Periodendauer eindeutig abfragt."
+    },
+    {
+      "task": 84,
+      "change": "Falsche Reihenfolge korrigiert und die Zustandsänderung fachlich präzisiert."
+    },
+    {
+      "task": 93,
+      "change": "Antwortschlüssel präzisiert: Kontrollgruppe ist eine Vergleichsgruppe, keine Kontrollbedingung; Abgrenzung zu kontrollierten Variablen ergänzt."
+    },
+    {
+      "task": 55,
+      "change": "Erklärung konkretisiert: longitudinale Druckwelle, Verdichtungen und Verdünnungen."
+    },
+    {
+      "task": 31,
+      "change": "Erklärung zur Wiedereintrittserwärmung präzisiert; nicht auf einfache Reibung reduziert."
+    },
+    {
+      "task": 11,
+      "change": "Generischen Erklärungssatz entfernt; konkrete Zuordnungen beibehalten."
+    },
+    {
+      "task": 12,
+      "change": "Generischen Erklärungssatz entfernt; konkrete Zuordnungen beibehalten."
+    },
+    {
+      "task": 24,
+      "change": "Generischen Erklärungssatz entfernt; konkrete Zuordnungen beibehalten."
+    },
+    {
+      "task": 36,
+      "change": "Generischen Erklärungssatz entfernt; konkrete Zuordnungen beibehalten."
+    },
+    {
+      "task": 37,
+      "change": "Generischen Erklärungssatz entfernt; konkrete Zuordnungen beibehalten."
+    },
+    {
+      "task": 62,
+      "change": "Generischen Erklärungssatz entfernt; konkrete Zuordnungen beibehalten."
+    },
+    {
+      "task": 97,
+      "change": "Generischen Erklärungssatz entfernt; konkrete Zuordnungen beibehalten."
+    },
+    {
+      "task": 13,
+      "change": "Generischen Erklärungssatz entfernt; aufgabenspezifische Reihenfolge bleibt."
+    },
+    {
+      "task": 14,
+      "change": "Generischen Erklärungssatz entfernt; aufgabenspezifische Reihenfolge bleibt."
+    },
+    {
+      "task": 39,
+      "change": "Generischen Erklärungssatz entfernt; aufgabenspezifische Reihenfolge bleibt."
+    },
+    {
+      "task": 68,
+      "change": "Generischen Erklärungssatz entfernt; aufgabenspezifische Reihenfolge bleibt."
+    },
+    {
+      "task": 69,
+      "change": "Generischen Erklärungssatz entfernt; aufgabenspezifische Reihenfolge bleibt."
+    }
+  ],
+  "globalFindings": [
+    "All 100 records retain unique content IDs and draft status.",
+    "No age-band metadata is present; age appropriateness cannot be certified against a defined target age.",
+    "The 15 short-option warnings are heuristic warnings, not necessarily content errors; short scientific terms and SI units can be appropriate answers.",
+    "Source claim verification is inherited from the source-claim mapping; this editorial pass does not replace an independent second-person subject-matter review.",
+    "The full TypeScript/Vite production build has not been run in this pass."
+  ],
+  "remainingRisks": [
+    "Independent subject-matter second review is outstanding.",
+    "Age/difficulty calibration needs a defined target age or grade band.",
+    "Full production build and integrated regression are outstanding."
+  ],
+  "publicationDecision": "DO_NOT_PUBLISH; keep all tasks as draft.",
+  "sourceMappingStatusCounts": {
+    "claim_verified_against_opened_source": 97,
+    "claim_verified_against_opened_sources": 1,
+    "claim_verified_against_openstax_section_4_2": 1,
+    "claim_verified_after_answer_logic_correction": 1
+  },
+  "automatedValidation": {
+    "schemaValidation": "PASS 100/100",
+    "qualityGate": "PASS_WITH_EDITORIAL_REVIEW",
+    "blockingIssues": 0,
+    "warnings": 15,
+    "pythonUnitTests": "12/12 PASS",
+    "adaptiveAndRotationTests": "10/10 PASS"
+  },
+  "buildAttempt": {
+    "command": "npm run build",
+    "result": "FAIL",
+    "reason": "Dependencies are missing in the environment: react, react-dom, vite and @vitejs/plugin-react; TypeScript then reports missing JSX intrinsic types. No successful production build can be claimed."
+  }
+}

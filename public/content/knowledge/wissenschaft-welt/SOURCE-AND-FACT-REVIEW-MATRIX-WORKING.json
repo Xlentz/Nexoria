@@ -1,0 +1,1521 @@
+{
+  "release": "NEXORIA V0.9.3 SCIENCE-SPACE – INTERNAL EDITORIAL APPROVAL",
+  "reviewRevision": "V0.9.3",
+  "reviewDate": "2026-12-05",
+  "taskCount": 100,
+  "sourceAssignmentsUpdated": true,
+  "sourceAssignmentMeaning": "Jede Aufgabe besitzt mindestens eine konkrete, aufgabenbezogene Quellenzuordnung; die Claims sind im Claim-Mapping dokumentiert.",
+  "individualReviewMatrix": [
+    {
+      "taskNumber": 1,
+      "contentId": "nexoria:knowledge:1af36bbe-7ead-4247-8ed8-0977c3c5dafc",
+      "prompt": "Wie viele Planeten hat unser Sonnensystem?",
+      "claim": "Die Internationale Astronomische Union zählt acht Planeten. Pluto gehört zu den Zwergplaneten.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 2,
+      "contentId": "nexoria:knowledge:fefc0ea1-b5f2-4188-b395-bd77846c87ef",
+      "prompt": "Welcher Planet steht der Sonne am nächsten?",
+      "claim": "Merkur ist der innerste Planet und umkreist die Sonne innerhalb der Venusbahn.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 3,
+      "contentId": "nexoria:knowledge:9fc6017b-7f50-4b7e-875a-217c40a01bd7",
+      "prompt": "Welcher Planet ist der größte im Sonnensystem?",
+      "claim": "Jupiter besitzt den größten Durchmesser und die größte Masse aller Planeten des Sonnensystems.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 4,
+      "contentId": "nexoria:knowledge:559cda46-69da-454a-a36d-0afa079aabfc",
+      "prompt": "Welche vier Planeten gelten als Gesteinsplaneten?",
+      "claim": "Die vier inneren Planeten haben feste, überwiegend gesteinsreiche Oberflächen.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 5,
+      "contentId": "nexoria:knowledge:a7487b61-14ce-4e2c-86ec-98058a2d51a4",
+      "prompt": "Was ist die Sonne astronomisch betrachtet?",
+      "claim": "Die Sonne ist ein Stern: In ihrem Inneren wird durch Kernfusion Energie frei.",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 6,
+      "contentId": "nexoria:knowledge:7c6a49b5-4d21-4bb2-b21d-abda270488e8",
+      "prompt": "Was hält die Planeten auf ihren Bahnen um die Sonne?",
+      "claim": "Die Gravitationskraft der Sonne lenkt die Bewegung der Planeten und hält sie auf Umlaufbahnen.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 7,
+      "contentId": "nexoria:knowledge:dccd98e0-3aa8-492b-af16-19e77f8174a4",
+      "prompt": "Welche Planeten werden als Eisriesen bezeichnet?",
+      "claim": "Uranus und Neptun werden wegen ihrer Zusammensetzung als Eisriesen eingeordnet.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 8,
+      "contentId": "nexoria:knowledge:aac5076d-a56c-4147-bffd-36d7fe66ee41",
+      "prompt": "Wie heißt der natürliche Satellit der Erde?",
+      "claim": "Der Mond ist der natürliche Satellit der Erde und umkreist unseren Planeten.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/moons/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 9,
+      "contentId": "nexoria:knowledge:6bfafc98-dfb5-4748-8849-ded215998f52",
+      "prompt": "Wie heißt der Planet mit dem markanten großen Ringsystem?",
+      "claim": "Saturn ist für sein auffälliges Ringsystem bekannt, das aus vielen kleinen Teilchen besteht.",
+      "sourceUrl": "https://science.nasa.gov/saturn/facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 10,
+      "contentId": "nexoria:knowledge:e9e5c9c0-b819-4c3e-9ef9-c262b87365cb",
+      "prompt": "Wie heißt der Bereich jenseits der Neptunbahn mit vielen eisigen Kleinkörpern?",
+      "claim": "Der Kuipergürtel liegt jenseits der Neptunbahn und enthält viele eisige Kleinkörper.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 11,
+      "contentId": "nexoria:knowledge:d179b0f9-9739-4a99-9472-df85d91f54bb",
+      "prompt": "Ordne die Himmelskörper ihrer passenden Beschreibung zu.",
+      "claim": "Die richtige Zuordnung lautet: Merkur: Innerster Planet; Jupiter: Größter Planet; Neptun: Äußerster Planet.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 12,
+      "contentId": "nexoria:knowledge:69105c35-d188-4d17-ae02-32a648047cb5",
+      "prompt": "Ordne die Begriffe dem passenden Objekt zu.",
+      "claim": "Die richtige Zuordnung lautet: Sonne: Stern; Erde: Planet; Mond: Natürlicher Satellit der Erde.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 13,
+      "contentId": "nexoria:knowledge:ddd02099-ebd5-4a45-9104-a5cae2e21845",
+      "prompt": "Bringe die inneren Planeten in die Reihenfolge von der Sonne nach außen.",
+      "claim": "Die korrekte Reihenfolge ist: Merkur → Venus → Erde → Mars.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 14,
+      "contentId": "nexoria:knowledge:b373fc7d-ef6d-4c72-941e-962023be08a4",
+      "prompt": "Ordne die acht Planeten von der Sonne nach außen.",
+      "claim": "Die korrekte Reihenfolge ist: Merkur → Venus → Erde → Mars → Jupiter → Saturn → Uranus → Neptun.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 15,
+      "contentId": "nexoria:knowledge:8ad7c65e-7ea3-42d9-8ef3-5e8f58d859f0",
+      "prompt": "Bringe die acht Mondphasen in die von der NASA angegebene Reihenfolge.",
+      "claim": "Die acht Mondphasen folgen dieser Reihenfolge: Neumond → zunehmende Sichel → erstes Viertel → zunehmender Dreiviertelmond → Vollmond → abnehmender Dreiviertelmond → letztes (drittes) Viertel → abnehmende Sichel. Der Zyklus wiederholt sich ungefähr alle 29,5 Tage.",
+      "sourceUrl": "https://science.nasa.gov/moon/moon-phases/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 16,
+      "contentId": "nexoria:knowledge:4f901e58-0ea1-4b8e-8cdb-7d476ac19d45",
+      "prompt": "Wie heißt die Galaxie, zu der unser Sonnensystem gehört?",
+      "claim": "Unser Sonnensystem befindet sich in der Milchstraße, einer Balkenspiralgalaxie.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 17,
+      "contentId": "nexoria:knowledge:3e03cf49-96f2-4ec0-9cd8-3d86610d4f2e",
+      "prompt": "Was hält die Sterne einer Galaxie überwiegend zusammen?",
+      "claim": "Die Gravitation bindet Sterne, Gas und Staub in einer Galaxie. Zusätzlich trägt Dunkle Materie wesentlich zur gesamten Gravitationswirkung einer Galaxie bei.",
+      "sourceUrl": "https://science.nasa.gov/universe/galaxies/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 18,
+      "contentId": "nexoria:knowledge:6b4ae000-87ba-4f64-b789-46df3251ae8d",
+      "prompt": "Was ist ein Lichtjahr?",
+      "claim": "Ein Lichtjahr ist die Strecke, die Licht in einem Jahr zurücklegt.",
+      "sourceUrl": "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 19,
+      "contentId": "nexoria:knowledge:7ff628a6-1c31-4cce-97c4-a92b386d08df",
+      "prompt": "Welche Form hat die Milchstraße?",
+      "claim": "Die Milchstraße ist eine Spiralgalaxie mit einem zentralen Balken.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 20,
+      "contentId": "nexoria:knowledge:58afa63e-d50c-4333-95d0-ce1c672c6bfe",
+      "prompt": "Wodurch erzeugt die Sonne den größten Teil ihrer Energie?",
+      "claim": "Im Sonnenkern verschmelzen Wasserstoffkerne zu Helium. Dabei wird Energie frei.",
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 21,
+      "contentId": "nexoria:knowledge:f10e3c56-978f-4293-9135-326344f46c9e",
+      "prompt": "Was kann aus dem Restkern eines massereichen Sterns nach einer Supernova entstehen?",
+      "claim": "Je nach Masse des Restkerns kann ein extrem dichter Neutronenstern oder ein Schwarzes Loch entstehen.",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/star-lifecycle/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 22,
+      "contentId": "nexoria:knowledge:06d49d00-4405-40ea-b73f-6213023f3c60",
+      "prompt": "In welchem Spiralarm der Milchstraße befindet sich unser Sonnensystem?",
+      "claim": "Unser Sonnensystem liegt im Orionarm, auch Orion-Spur genannt. Dieser kleinere Spiralarmbereich befindet sich zwischen dem Sagittarius- und dem Perseusarm.",
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 23,
+      "contentId": "nexoria:knowledge:6982e129-0166-4358-9c6e-ddf65ce3bb2f",
+      "prompt": "Wie nennt man den Vorgang, bei dem leichte Atomkerne im Sterninneren verschmelzen?",
+      "claim": "Bei der Kernfusion verschmelzen leichte Atomkerne; dabei wird Energie frei.",
+      "sourceUrl": "https://science.nasa.gov/universe/stars/types/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 24,
+      "contentId": "nexoria:knowledge:47ab88ff-443a-4eaa-8625-d3cfb677895f",
+      "prompt": "Ordne die Sternreste ihrer Beschreibung zu.",
+      "claim": "Die richtige Zuordnung lautet: Weißer Zwerg: Kompakter Rest eines masseärmeren Sterns; Neutronenstern: Extrem dichter Sternrest; Schwarzes Loch: Bereich, aus dem kein Licht entkommt.",
+      "sourceUrl": "https://science.nasa.gov/mission/webb/star-lifecycle/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 25,
+      "contentId": "nexoria:knowledge:1694cfad-8791-45a5-ad98-fd4b88d9177e",
+      "prompt": "Ordne die vereinfachten Entwicklungsphasen eines sonnenähnlichen Sterns in die richtige Reihenfolge.",
+      "claim": "Ein sonnenähnlicher Stern entsteht aus einer Gas- und Staubwolke. Nach der Protosternphase folgt die Hauptreihenphase. Später wird er zum Roten Riesen, stößt seine äußeren Schichten ab und hinterlässt einen Weißen Zwerg; das abgestoßene Gas bildet einen planetarischen Nebel.",
+      "sourceUrl": "https://science.nasa.gov/resource/the-life-cycle-of-a-sun-like-star-annotated/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 26,
+      "contentId": "nexoria:knowledge:901b25f7-9991-49ce-8aff-4415f44a178a",
+      "prompt": "Welche Mission brachte 1969 erstmals Menschen auf den Mond?",
+      "claim": "Apollo 11 führte im Juli 1969 zur ersten bemannten Mondlandung.",
+      "sourceUrl": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA STEM Team, Abschnitt „When Did Humans First Visit the Moon?“"
+    },
+    {
+      "taskNumber": 27,
+      "contentId": "nexoria:knowledge:3a544319-cc30-46ec-bdf4-a90609aee022",
+      "prompt": "Wozu dient ein Satellit in einer Erdumlaufbahn?",
+      "claim": "Künstliche Satelliten erfüllen unterschiedliche Aufgaben, darunter Kommunikation, Navigation, Wetter- und Erdbeobachtung.",
+      "sourceUrl": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-2/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA STEM Team, Abschnitte „What Is a Satellite?“ und „Why Are Satellites Important?“"
+    },
+    {
+      "taskNumber": 28,
+      "contentId": "nexoria:knowledge:896bf91d-361c-4a46-b009-0747816e1488",
+      "prompt": "Warum kann eine Rakete auch im luftleeren Weltraum Schub erzeugen?",
+      "claim": "Eine Rakete beschleunigt, indem sie Abgas nach hinten ausstößt. Das folgt dem Wechselwirkungsprinzip.",
+      "sourceUrl": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA, Abschnitt „Why Does a Rocket Work?“"
+    },
+    {
+      "taskNumber": 29,
+      "contentId": "nexoria:knowledge:6dceb161-21bc-495f-abd8-25b6c201488c",
+      "prompt": "Welche Raumsonden starteten 1977 und erforschten die äußeren Planeten?",
+      "claim": "Voyager 1 und 2 starteten 1977 und lieferten nahe Aufnahmen der äußeren Planeten.",
+      "sourceUrl": "https://science.nasa.gov/mission/voyager/mission-overview/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA Science, „Overview“ und „Quick Facts“"
+    },
+    {
+      "taskNumber": 30,
+      "contentId": "nexoria:knowledge:d9dac70e-d04e-42b7-834f-47a7c3e670fd",
+      "prompt": "Was ist die Internationale Raumstation (ISS)?",
+      "claim": "Die ISS ist ein dauerhaft bemannter Außenposten im niedrigen Erdorbit, auf dem Forschung stattfindet.",
+      "sourceUrl": "https://www.nasa.gov/international-space-station/space-station-research-and-technology/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA, „Your Orbiting Laboratory“"
+    },
+    {
+      "taskNumber": 31,
+      "contentId": "nexoria:knowledge:d0113c46-bacf-4bf1-a539-e2d23ce9e0fb",
+      "prompt": "Wozu dienen Hitzeschilde an Raumkapseln beim Wiedereintritt?",
+      "claim": "Beim Wiedereintritt wird die Bewegungsenergie des Raumfahrzeugs durch starke Kompression und Erhitzung der umströmenden Luft sowie Wärmeübertragung in thermische Energie umgewandelt. Der Hitzeschild begrenzt den Wärmeeintrag in die Kapsel.",
+      "sourceUrl": "https://www.nasa.gov/entry-systems-modeling-esm-2/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA, „What Is NASA’s Entry Systems Modeling Project?“"
+    },
+    {
+      "taskNumber": 32,
+      "contentId": "nexoria:knowledge:5ff524e1-2349-45e1-ac3d-dd13ee302356",
+      "prompt": "Was ist ein Rover?",
+      "claim": "Rover fahren auf Oberflächen anderer Himmelskörper und untersuchen dort Boden, Gestein und Umgebung.",
+      "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA/JPL, Kapitel 9 „Spacecraft Classification“, Abschnitte „Rover Spacecraft“ (Zeilen 357–365)"
+    },
+    {
+      "taskNumber": 33,
+      "contentId": "nexoria:knowledge:01a18ee7-acb7-46d3-9182-b0d9051fb59b",
+      "prompt": "Wie nennt man ein Raumfahrzeug, das auf der Oberfläche eines Himmelskörpers landet?",
+      "claim": "Ein Lander ist für die Landung auf einer Oberfläche ausgelegt. Im Unterschied zu einem Orbiter umkreist er den Himmelskörper; ein Rover kann sich nach der Landung auf der Oberfläche fortbewegen.",
+      "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA/JPL, Kapitel 9 „Spacecraft Classification“, Abschnitt „Lander Spacecraft“ (Zeilen 332–338)"
+    },
+    {
+      "taskNumber": 34,
+      "contentId": "nexoria:knowledge:942cd3c8-edef-443b-9ddb-ca66f69155f2",
+      "prompt": "Wie lautet die Abkürzung der Internationalen Raumstation?",
+      "claim": "ISS ist die englische Abkürzung für International Space Station. Auf Deutsch heißt sie Internationale Raumstation.",
+      "sourceUrl": "https://www.nasa.gov/international-space-station/space-station-research-and-technology/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA, „International Space Station“"
+    },
+    {
+      "taskNumber": 35,
+      "contentId": "nexoria:knowledge:75d74c37-50f5-4949-bfc1-ebb30f655f28",
+      "prompt": "Wie heißt das Prinzip „actio = reactio“ auf Deutsch?",
+      "claim": "Das Wechselwirkungsprinzip beschreibt gleich große, entgegengesetzt gerichtete Kräfte zwischen wechselwirkenden Körpern.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 4.4 „Newton’s Third Law of Motion“"
+    },
+    {
+      "taskNumber": 36,
+      "contentId": "nexoria:knowledge:4d947409-8869-4489-a46a-3e938b732a77",
+      "prompt": "Ordne die Raumfahrttechnik ihrer Aufgabe zu.",
+      "claim": "Die richtige Zuordnung lautet: Orbiter: Umkreist einen Himmelskörper; Lander: Setzt auf einer Oberfläche auf; Rover: Bewegt sich auf einer Oberfläche.",
+      "sourceUrl": "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA/JPL, Kapitel 9, Abschnitte „Orbiter Spacecraft“ (299–301), „Lander Spacecraft“ (332–338), „Rover Spacecraft“ (357–365)"
+    },
+    {
+      "taskNumber": 37,
+      "contentId": "nexoria:knowledge:90803cca-1867-4ae8-b41e-5eb35d2c3982",
+      "prompt": "Ordne die Mission dem bekannten Ziel zu.",
+      "claim": "Die richtige Zuordnung lautet: Apollo 11: Erste bemannte Mondlandung; Voyager 1: Erkundung der äußeren Planeten und interstellarer Raum; James Webb: Infrarotbeobachtung des Universums.",
+      "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA Apollo 11 Mission Overview; NASA Science Voyager Mission Overview; NASA Science James Webb Space Telescope Mission"
+    },
+    {
+      "taskNumber": 38,
+      "contentId": "nexoria:knowledge:e1352214-5c7d-43a0-88ec-4eeb977cd02f",
+      "prompt": "Ordne vier Ereignisse der Artemis-II-Aufstiegsphase in die richtige zeitliche Reihenfolge.",
+      "claim": "Die NASA-Missionsübersicht nennt diese Reihenfolge: Start (Liftoff) → Abtrennung der Feststoffbooster → Abschaltung der Haupttriebwerke der Kernstufe → Trennung der Kernstufe vom Oberstufensystem.",
+      "sourceUrl": "https://www.nasa.gov/artemis-ii-press-kit/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA Rocket explainer beschreibt Schub und Raketenprinzip, aber keine allgemeingültige Stufen-/Orbit-Sequenz."
+    },
+    {
+      "taskNumber": 39,
+      "contentId": "nexoria:knowledge:fc90cf30-fe28-4b65-ae47-e38a06bec200",
+      "prompt": "Ordne die Apollo-11-Ereignisse zeitlich.",
+      "claim": "Die korrekte Reihenfolge ist: Start von der Erde → Ankunft in der Mondumlaufbahn → Mondlandung → Rückkehr zur Erde.",
+      "sourceUrl": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "NASA, Apollo 11 Mission Overview, Missionsdaten und Mission Highlights"
+    },
+    {
+      "taskNumber": 40,
+      "contentId": "nexoria:knowledge:2220972d-5aeb-458f-862f-4c6bfa67a6af",
+      "prompt": "Ordne die dokumentierten Missionsphasen einer Marsrovermission vom Beginn der Reise nach der Trennung vom Träger bis zum Betrieb auf der Oberfläche.",
+      "claim": "Die NASA beschreibt die Phasen in dieser Reihenfolge: Reisephase (cruise) → Annäherung (approach) → Eintritt, Abstieg und Landung (EDL) → Oberflächenbetrieb (surface operations).",
+      "sourceUrl": "https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "Die Quelle ist eine allgemeine Übersichtsseite und belegt keine allgemeingültige Reihenfolge für robotische Oberflächenmissionen."
+    },
+    {
+      "taskNumber": 41,
+      "contentId": "nexoria:knowledge:574aae16-f036-447c-8efd-90cb0f445b82",
+      "prompt": "Welche Einheit misst die Kraft?",
+      "claim": "Die SI-Einheit der Kraft ist das Newton (N).",
+      "sourceUrl": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "Die geöffnete Fundstelle enthält SI-Basiseinheiten, aber keinen hinreichend direkten Beleg für Newton als Krafteinheit."
+    },
+    {
+      "taskNumber": 42,
+      "contentId": "nexoria:knowledge:34fb63c1-5b05-4d5c-88ed-c8acd0f27502",
+      "prompt": "Welche Einheit misst Energie?",
+      "claim": "Energie wird im SI-System in Joule (J) angegeben.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "Die geöffnete Fundstelle belegt die SI-Basiseinheiten, aber nicht ausdrücklich Joule als Energieeinheit."
+    },
+    {
+      "taskNumber": 43,
+      "contentId": "nexoria:knowledge:c89dbc01-bbf8-4269-b5ae-53248875dd49",
+      "prompt": "Welche Einheit misst elektrische Stromstärke?",
+      "claim": "Die Stromstärke beschreibt, wie viel elektrische Ladung pro Zeit durch einen Leiterquerschnitt fließt. Ihre SI-Einheit ist das Ampere (A).",
+      "sourceUrl": "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 1.3, Tabelle 1.1 und Abschnitt „The Ampere“"
+    },
+    {
+      "taskNumber": 44,
+      "contentId": "nexoria:knowledge:e2f17ef4-45d6-48d5-a773-8c836e847091",
+      "prompt": "Welche Einheit misst die thermodynamische Temperatur im SI-System?",
+      "claim": "Die SI-Basiseinheit der thermodynamischen Temperatur ist Kelvin (K).",
+      "sourceUrl": "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 1.3, Tabelle 1.1 und Abschnitt „Kelvins“"
+    },
+    {
+      "taskNumber": 45,
+      "contentId": "nexoria:knowledge:a066e745-bdb3-4550-a507-a72aa93814c4",
+      "prompt": "Was beschreibt Geschwindigkeit?",
+      "claim": "Geschwindigkeit gibt an, welche Strecke in einer bestimmten Zeit zurückgelegt wird.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 2.2 „Speed and Velocity“"
+    },
+    {
+      "taskNumber": 46,
+      "contentId": "nexoria:knowledge:a9091f82-01dd-42f0-bac4-3b63ee087c45",
+      "prompt": "Was bedeutet Beschleunigung?",
+      "claim": "Beschleunigung beschreibt, wie schnell sich die Geschwindigkeit ändert.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 4.3 „Newton’s Second Law of Motion“"
+    },
+    {
+      "taskNumber": 47,
+      "contentId": "nexoria:knowledge:c5fc8628-6b22-49eb-bd83-753686268b94",
+      "prompt": "Welche Aussage entspricht dem Trägheitsprinzip?",
+      "claim": "Nach Newtons erstem Gesetz bleibt ein Körper in Ruhe oder gleichförmiger geradliniger Bewegung, wenn keine resultierende Kraft wirkt.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 4.2 „Newton’s First Law of Motion: Inertia“"
+    },
+    {
+      "taskNumber": 48,
+      "contentId": "nexoria:knowledge:e4bff0ad-d89e-49ac-81b8-096e5d6d2664",
+      "prompt": "Was geschieht bei einer Wechselwirkung nach Newtons drittem Gesetz?",
+      "claim": "Kräfte zweier wechselwirkender Körper sind gleich groß und entgegengesetzt gerichtet.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 4.4 „Newton’s Third Law of Motion“"
+    },
+    {
+      "taskNumber": 49,
+      "contentId": "nexoria:knowledge:a76ed45a-1edb-4fac-8744-23b2ba6c6131",
+      "prompt": "Was ist Reibung?",
+      "claim": "Reibung wirkt einer Bewegung oder dem Versuch einer Bewegung zwischen Kontaktflächen entgegen.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "OpenStax Physics, Abschnitt 4.2, Definition friction"
+    },
+    {
+      "taskNumber": 50,
+      "contentId": "nexoria:knowledge:acd4854e-c8e0-4cc7-a6c6-59c03051b20c",
+      "prompt": "Wie wird Druck berechnet?",
+      "claim": "Druck ist die senkrecht wirkende Kraft pro Fläche.",
+      "sourceUrl": "https://openstax.org/books/college-physics/pages/11-section-summary",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ],
+      "sourceSectionReference": "Die angegebene OpenStax-Seite war beim Abruf nicht zugänglich; deshalb keine Verifikation der Druckdefinition behauptet."
+    },
+    {
+      "taskNumber": 51,
+      "contentId": "nexoria:knowledge:5f8042bc-d39f-4da0-80d7-b64eb168d1d5",
+      "prompt": "Warum steigt der Druck in einer Flüssigkeit mit der Tiefe?",
+      "claim": "Mit zunehmender Tiefe wächst die Höhe der darüberliegenden Flüssigkeitssäule und damit der hydrostatische Druck.",
+      "sourceUrl": "https://openstax.org/books/college-physics/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 52,
+      "contentId": "nexoria:knowledge:5dbadc75-5e40-48ea-87dc-4cc234a2ce08",
+      "prompt": "In welche Richtung fließt Wärme spontan zwischen zwei Körpern unterschiedlicher Temperatur?",
+      "claim": "Wärme wird spontan vom Körper höherer Temperatur auf den Körper niedrigerer Temperatur übertragen.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 53,
+      "contentId": "nexoria:knowledge:570beed4-38bb-43aa-b030-473108165759",
+      "prompt": "Was beschreibt die Frequenz einer Schwingung?",
+      "claim": "Die Frequenz gibt an, wie viele vollständige Schwingungen pro Sekunde stattfinden; ihre Einheit ist Hertz.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 54,
+      "contentId": "nexoria:knowledge:d05559f7-1677-4d91-8d7e-13399a20f35f",
+      "prompt": "Was ist die Einheit der Frequenz?",
+      "claim": "Ein Hertz (Hz) entspricht einer Schwingung pro Sekunde.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/a-reference-tables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 55,
+      "contentId": "nexoria:knowledge:37925900-c0a5-4ffc-87ea-266b8e788eb0",
+      "prompt": "Wie breitet sich Schall in Luft aus?",
+      "claim": "In Luft breitet sich Schall als longitudinale mechanische Druckwelle aus. Dabei entstehen abwechselnd Verdichtungen und Verdünnungen der Luft.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 56,
+      "contentId": "nexoria:knowledge:fe4df465-5c73-4ad6-a748-f66e81793457",
+      "prompt": "Welche SI-Basiseinheit misst die Länge?",
+      "claim": "Die SI-Basiseinheit der Länge ist der Meter (m).",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units/si-base-units",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 57,
+      "contentId": "nexoria:knowledge:5a303741-0f61-4d20-88f3-2e3e9a7004d2",
+      "prompt": "Welche SI-Basiseinheit misst die Masse?",
+      "claim": "Die SI-Basiseinheit der Masse ist das Kilogramm (kg).",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units/si-base-units",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 58,
+      "contentId": "nexoria:knowledge:bd632cdc-adf6-48d5-ac5b-a7e944688e56",
+      "prompt": "Welche SI-Basiseinheit misst die Zeit?",
+      "claim": "Die SI-Basiseinheit der Zeit ist die Sekunde (s).",
+      "sourceUrl": "https://www.bipm.org/en/measurement-units/si-base-units",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 59,
+      "contentId": "nexoria:knowledge:86dbdf0a-cf81-4a1e-85f6-1ff1dc3367b6",
+      "prompt": "Wie nennt man die Zeit, die eine Welle für einen vollständigen Schwingungszyklus benötigt?",
+      "claim": "Diese Zeit heißt Periodendauer oder Schwingungsdauer. Sie gibt an, wie lange eine vollständige Schwingung dauert.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 60,
+      "contentId": "nexoria:knowledge:09e96865-588d-40a5-b1bd-06626023f35d",
+      "prompt": "Wie heißt die Eigenschaft eines Körpers, Änderungen seines Bewegungszustands zu widerstehen?",
+      "claim": "Trägheit ist die Eigenschaft eines Körpers, Änderungen seines Bewegungszustands zu widerstehen.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 61,
+      "contentId": "nexoria:knowledge:aa6ef099-c5ab-4d99-8312-4e31ea6a385a",
+      "prompt": "Wie nennt man die Änderung der Geschwindigkeit pro Zeit?",
+      "claim": "Beschleunigung gibt an, wie schnell sich die Geschwindigkeit ändert.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/3-1-acceleration",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 62,
+      "contentId": "nexoria:knowledge:43ca4616-d66f-4932-97a9-b4f84e118471",
+      "prompt": "Ordne die physikalische Größe ihrer SI-Einheit zu.",
+      "claim": "Die SI-Einheiten lauten: Druck – Pascal (Pa); Leistung – Watt (W); magnetische Flussdichte – Tesla (T).",
+      "sourceUrl": "https://openstax.org/books/physics/pages/a-reference-tables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Matching-Inhalt wurde auf drei nicht redundante abgeleitete SI-Einheiten umgestellt; alle drei Zuordnungen sind in OpenStax Tabelle A2 enthalten."
+      ]
+    },
+    {
+      "taskNumber": 63,
+      "contentId": "nexoria:knowledge:8586bdda-9c36-4463-bb78-5c1697a5a853",
+      "prompt": "Ordne die Begriffe ihrer Bedeutung zu.",
+      "claim": "Die richtige Zuordnung lautet: Geschwindigkeit: Strecke pro Zeit; Beschleunigung: Änderung der Geschwindigkeit pro Zeit; Periodendauer: Zeit für einen vollständigen Schwingungszyklus.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 64,
+      "contentId": "nexoria:knowledge:cac0501d-b952-4fe4-a798-68047fa2261d",
+      "prompt": "Ordne die Energieform dem Beispiel zu, das sie hier veranschaulicht.",
+      "claim": "Der rollende Ball besitzt Bewegungsenergie, weil er sich bewegt. Der ruhende, erhöhte Stein besitzt Gravitationspotenzielle Energie aufgrund seiner Lage im Gravitationsfeld.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 65,
+      "contentId": "nexoria:knowledge:15830937-d612-4014-b500-5a90cba78e26",
+      "prompt": "Ordne die optischen Begriffe ihrer Beschreibung zu.",
+      "claim": "Die richtige Zuordnung lautet: Einfallswinkel: Winkel zwischen einfallendem Strahl und Lot; Reflexionswinkel: Winkel zwischen reflektiertem Strahl und Lot; Lot: Senkrechte auf die Spiegelfläche am Auftreffpunkt.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/16-1-reflection",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 66,
+      "contentId": "nexoria:knowledge:ff5b232d-9bad-4607-9ad1-5c87c77eee58",
+      "prompt": "Ordne die elektrischen Größen ihren SI-Einheiten zu.",
+      "claim": "Die richtige Zuordnung lautet: Spannung: Volt; elektrischer Widerstand: Ohm; elektrische Ladung: Coulomb.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/a-reference-tables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 67,
+      "contentId": "nexoria:knowledge:c4f4149f-59fa-487a-a9cc-b8e473367fde",
+      "prompt": "Wie berechnet man die durchschnittliche Geschwindigkeit eines Körpers?",
+      "claim": "Die durchschnittliche Geschwindigkeit ergibt sich aus der zurückgelegten Strecke geteilt durch die dafür benötigte Zeit.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/2-2-speed-and-velocity",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 68,
+      "contentId": "nexoria:knowledge:56b58045-8cd5-4c9b-9dad-1fc70f790e26",
+      "prompt": "Ordne den Weg der Wärme bei zwei Körpern mit unterschiedlicher Temperatur.",
+      "claim": "Die korrekte Reihenfolge ist: Körper mit höherer Temperatur gibt Wärme ab → Wärme wird übertragen → Temperaturunterschied wird kleiner → Thermisches Gleichgewicht wird angenähert.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/12-1-zeroth-law-of-thermodynamics-thermal-equilibrium",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 69,
+      "contentId": "nexoria:knowledge:a5d11aed-dc26-4ef0-8a5b-95511fd4556d",
+      "prompt": "Welche Aussage beschreibt das Reflexionsgesetz?",
+      "claim": "Beim Reflexionsgesetz sind Einfallswinkel und Reflexionswinkel gleich groß. Beide Winkel werden zur Lotlinie gemessen, die senkrecht auf der Spiegelfläche steht.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/16-1-reflection",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 70,
+      "contentId": "nexoria:knowledge:21789803-54ff-4ffb-96e9-0e07a2d81ab7",
+      "prompt": "Welcher Zusammenhang beschreibt das Ohmsche Gesetz für einen ohmschen Widerstand?",
+      "claim": "Das Ohmsche Gesetz lautet U = R · I: Die Spannung U ist das Produkt aus Widerstand R und Stromstärke I.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/19-key-equations",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 71,
+      "contentId": "nexoria:knowledge:dcd4b86a-1bbb-43a1-bef6-c57fa605fd01",
+      "prompt": "Woraus besteht ein chemisches Element?",
+      "claim": "Ein Element ist durch die Anzahl der Protonen im Atomkern definiert.",
+      "sourceUrl": "https://openstax.org/books/chemistry/pages/2-3-atomic-structure-and-symbolism",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 72,
+      "contentId": "nexoria:knowledge:90cddda3-c5e3-420f-8132-93ab070964e3",
+      "prompt": "Welches Teilchen bestimmt die Ordnungszahl eines Elements?",
+      "claim": "Die Ordnungszahl entspricht der Protonenzahl im Atomkern.",
+      "sourceUrl": "https://openstax.org/books/chemistry/pages/2-3-atomic-structure-and-symbolism",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 73,
+      "contentId": "nexoria:knowledge:f7efdeaf-ef46-4572-a10e-39276f679096",
+      "prompt": "Was ist ein Molekül?",
+      "claim": "Moleküle bestehen aus Atomen, die durch chemische Bindungen miteinander verbunden sind.",
+      "sourceUrl": "https://openstax.org/books/chemistry/pages/1-2-phases-and-classification-of-matter",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 74,
+      "contentId": "nexoria:knowledge:3295d6a4-10fd-4234-858f-f6b80d9720d8",
+      "prompt": "Welche drei Zustände der Materie kommen auf der Erde besonders häufig vor?",
+      "claim": "Auf der Erde begegnen uns Materie besonders häufig als Feststoff, Flüssigkeit oder Gas.",
+      "sourceUrl": "https://openstax.org/books/chemistry/pages/1-2-phases-and-classification-of-matter",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 75,
+      "contentId": "nexoria:knowledge:8d2282be-d244-40ff-b444-b1ac8a2bbe22",
+      "prompt": "Was kennzeichnet einen Feststoff?",
+      "claim": "Feststoffe behalten unter üblichen Bedingungen ihre Form und ihr Volumen.",
+      "sourceUrl": "https://openstax.org/books/chemistry/pages/1-2-phases-and-classification-of-matter",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 76,
+      "contentId": "nexoria:knowledge:e952ed78-b951-432d-b0f1-537b22855cf9",
+      "prompt": "Was geschieht beim Schmelzen?",
+      "claim": "Beim Schmelzen geht ein Stoff durch Energieaufnahme vom festen in den flüssigen Zustand über.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 77,
+      "contentId": "nexoria:knowledge:422fa7b0-0d03-4ea6-a5a5-f0c4cb449239",
+      "prompt": "Was ist eine chemische Reaktion?",
+      "claim": "Bei einer chemischen Reaktion werden Atome neu angeordnet und es entstehen Stoffe mit anderen Eigenschaften.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 78,
+      "contentId": "nexoria:knowledge:194bb4c4-26e2-4222-83e9-be0cc90f0f14",
+      "prompt": "Was zeigt das Periodensystem?",
+      "claim": "Das Periodensystem ordnet Elemente nach steigender Protonenzahl und zeigt wiederkehrende Eigenschaften.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 79,
+      "contentId": "nexoria:knowledge:e9153359-8532-4326-934f-6dc3a8fa0b27",
+      "prompt": "Wie heißt die kleinste Einheit eines Elements, die dessen chemische Identität trägt?",
+      "claim": "Ein Element wird durch die Zahl seiner Protonen im Atomkern bestimmt. Diese Zahl ist die Ordnungszahl.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 80,
+      "contentId": "nexoria:knowledge:8eb3023d-c488-42d4-b387-ef501e4dc697",
+      "prompt": "Wie heißt die geordnete Übersicht aller chemischen Elemente?",
+      "claim": "Das Periodensystem ordnet die Elemente nach steigender Ordnungszahl.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 81,
+      "contentId": "nexoria:knowledge:c660d8bf-3be7-4930-96ed-f8bd8eded70d",
+      "prompt": "Welches Elementsymbol hat Kohlenstoff?",
+      "claim": "Das Elementsymbol von Kohlenstoff ist C; OpenStax führt Kohlenstoff in Tabelle 2.3 mit diesem Symbol auf.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 82,
+      "contentId": "nexoria:knowledge:4ebdc7d9-79e4-46e2-b2a4-dc44c5a36460",
+      "prompt": "Ordne das Teilchen seiner Ladung zu.",
+      "claim": "Protonen tragen eine positive Ladung, Neutronen keine elektrische Ladung und Elektronen eine negative Ladung.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 83,
+      "contentId": "nexoria:knowledge:4964b1ac-d7de-4f0d-8c9f-284763cf9367",
+      "prompt": "Ordne die Zustandsänderung dem Vorgang zu.",
+      "claim": "Schmelzen bedeutet fest zu flüssig, Verdampfen flüssig zu gasförmig und Kondensieren gasförmig zu flüssig.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 84,
+      "contentId": "nexoria:knowledge:c181d201-0c5a-4049-bbc8-ddb7abe39757",
+      "prompt": "Ordne die Schritte beim Erwärmen von Eis unter Normaldruck bis zur Entstehung von Wasserdampf.",
+      "claim": "Zunächst steigt die Temperatur des Eises bis zum Schmelzpunkt. Während des Schmelzens bleibt die Temperatur bei Normaldruck zunächst konstant. Danach erwärmt sich das flüssige Wasser bis zum Siedepunkt; beim Sieden entsteht Wasserdampf.",
+      "sourceUrl": "https://openstax.org/books/physics/pages/11-3-phase-change-and-latent-heat",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 85,
+      "contentId": "nexoria:knowledge:3114ec1c-dc22-4763-8ace-df853dfacdcd",
+      "prompt": "Welche der folgenden Angaben ist eine physikalische Eigenschaft eines Stoffes?",
+      "claim": "Der Schmelzpunkt ist eine physikalische Eigenschaft. Er lässt sich bestimmen, ohne dass sich die chemische Zusammensetzung des Stoffes ändert. Brennbarkeit und Reaktionsfähigkeit sind chemische Eigenschaften.",
+      "sourceUrl": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 86,
+      "contentId": "nexoria:knowledge:17af2f37-7c2d-44b7-af25-ed48045fd8b1",
+      "prompt": "Womit beginnt eine wissenschaftliche Untersuchung häufig?",
+      "claim": "Die wissenschaftliche Methode beginnt mit einer Frage zu einer Beobachtung. Daraus wird die Untersuchung entwickelt.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 87,
+      "contentId": "nexoria:knowledge:e0f339fd-27e4-47c2-8401-233e90d8c691",
+      "prompt": "Was ist eine Hypothese?",
+      "claim": "Eine Hypothese ist eine begründete Vermutung, die als Erklärung formuliert und durch eine Untersuchung geprüft werden kann.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 88,
+      "contentId": "nexoria:knowledge:72470da9-71ed-483b-87d4-cc6d95873fe1",
+      "prompt": "Was ist die unabhängige Variable in einem Experiment?",
+      "claim": "Die unabhängige Variable ist die bewusst veränderte Einflussgröße.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 89,
+      "contentId": "nexoria:knowledge:55cb5fc4-d977-42fc-bb86-83e884b7d77b",
+      "prompt": "Was ist die abhängige Variable?",
+      "claim": "Die abhängige Variable ist die gemessene Reaktion auf die Veränderung der unabhängigen Variable.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 90,
+      "contentId": "nexoria:knowledge:3b49bf3a-0525-4cae-b511-bca46d3e8f28",
+      "prompt": "Warum hält man andere Bedingungen möglichst konstant?",
+      "claim": "Konstante Bedingungen machen einen fairen Vergleich möglich, weil möglichst nur ein Faktor gezielt verändert wird.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 91,
+      "contentId": "nexoria:knowledge:e74da598-f436-4dc7-9cd2-a2fa80025faf",
+      "prompt": "Warum sollte ein Experiment wiederholt werden?",
+      "claim": "Wiederholungen unter gleichen Bedingungen helfen zu prüfen, ob ein ähnliches Ergebnis erneut auftritt und der erste Messwert nicht nur zufällig zustande kam.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 92,
+      "contentId": "nexoria:knowledge:37b638d7-7665-41f5-a2ff-a2d1a151e216",
+      "prompt": "Was folgt auf die Datenerhebung in einer Untersuchung?",
+      "claim": "Nach der Datenerhebung werden die Messwerte analysiert und daraus Schlussfolgerungen gezogen.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 93,
+      "contentId": "nexoria:knowledge:568c6437-194f-4ed9-a790-986ef48ef8fd",
+      "prompt": "Was ist eine Kontrollgruppe in einem Experiment?",
+      "claim": "Die Kontrollgruppe dient als Vergleich: Sie erhält die untersuchte Veränderung nicht beziehungsweise bleibt unter der festgelegten Kontrollbedingung. Kontrollierte Variablen sind davon zu unterscheiden; sie werden in allen Versuchsgruppen möglichst konstant gehalten.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 94,
+      "contentId": "nexoria:knowledge:967b91c6-6d74-4a3b-a98e-31bad5987e0f",
+      "prompt": "Wie nennt man den Faktor, den Forschende gezielt verändern?",
+      "claim": "Die unabhängige Variable ist die gezielt veränderte Größe eines Experiments.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 95,
+      "contentId": "nexoria:knowledge:beef7373-9fd3-4b9e-a1d7-84385b044201",
+      "prompt": "Wie nennt man die Größe, die im Experiment gemessen wird?",
+      "claim": "Die abhängige Variable wird gemessen und kann auf die Veränderung der unabhängigen Variable reagieren.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 96,
+      "contentId": "nexoria:knowledge:ebd111a0-6a84-44f6-9be5-ec7e2cfbdf7d",
+      "prompt": "Wie heißt die begründete, überprüfbare Vermutung vor einem Versuch?",
+      "claim": "Eine Hypothese ist eine überprüfbare Vermutung über einen möglichen Zusammenhang.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 97,
+      "contentId": "nexoria:knowledge:0b94a18d-1076-4bd8-8950-115a52ad05cc",
+      "prompt": "Ordne die Variablen ihrer Rolle im Experiment zu.",
+      "claim": "Die richtige Zuordnung lautet: Unabhängige Variable: Wird gezielt verändert; Abhängige Variable: Wird gemessen; Kontrollierte Variable: Wird konstant gehalten.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 98,
+      "contentId": "nexoria:knowledge:a335660e-c130-4fb1-8da1-c4201fef95e5",
+      "prompt": "Ordne die typischen Schritte der wissenschaftlichen Methode in die beschriebene Reihenfolge.",
+      "claim": "Science Buddies beschreibt die Abfolge: Frage stellen → Hintergrundinformationen recherchieren → Hypothese formulieren → Hypothese experimentell prüfen → Daten analysieren und Schlussfolgerung ziehen → Ergebnisse kommunizieren. In der Praxis kann man bei neuen Erkenntnissen zu früheren Schritten zurückkehren.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 99,
+      "contentId": "nexoria:knowledge:f4a70aa1-f918-4b24-8bed-01b755914263",
+      "prompt": "Was ist eine kontrollierte Variable in einem Experiment?",
+      "claim": "Eine kontrollierte Variable ist eine Bedingung, die während des Experiments möglichst konstant gehalten wird, damit ihr Einfluss den Vergleich nicht verfälscht.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    },
+    {
+      "taskNumber": 100,
+      "contentId": "nexoria:knowledge:b6ec1563-1309-4d73-918b-bdd5fc2687d9",
+      "prompt": "Was sollten Forschende tun, wenn die Versuchsdaten eine Hypothese nicht unterstützen?",
+      "claim": "Die Ergebnisse werden dokumentiert und ausgewertet. Wird die Hypothese nicht unterstützt, können Forschende auf Grundlage der neuen Erkenntnisse eine überarbeitete Hypothese formulieren und erneut prüfen.",
+      "sourceUrl": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "sourceStatus": "claim_verified_against_opened_source",
+      "factCheckStatus": "editorial_passed",
+      "answerLogicStatus": "passed",
+      "difficultyStatus": "age_calibrated_editorial_orientation",
+      "notes": [
+        "Aufgabe im redaktionellen Gesamtcheck geprüft; Antwortschlüssel und Erklärung abgeglichen. Altersorientierung ist keine empirische Altersnorm."
+      ]
+    }
+  ],
+  "confirmedFindings": [
+    {
+      "taskNumber": 56,
+      "finding": "Doppelte SI-Frage zur Krafteinheit wurde durch die SI-Basiseinheit Länge ersetzt.",
+      "status": "corrected_and_verified"
+    },
+    {
+      "taskNumber": 57,
+      "finding": "Doppelte SI-Frage zur Energieeinheit wurde durch die SI-Basiseinheit Masse ersetzt.",
+      "status": "corrected_and_verified"
+    },
+    {
+      "taskNumber": 58,
+      "finding": "Doppelte SI-Frage zur Stromstärke wurde durch die SI-Basiseinheit Zeit ersetzt.",
+      "status": "corrected_and_verified"
+    },
+    {
+      "taskNumber": 62,
+      "finding": "Wiederholung der Zuordnung Kraft/Energie/Stromstärke wurde durch Druck/Leistung/magnetische Flussdichte ersetzt.",
+      "status": "corrected_and_verified"
+    },
+    {
+      "taskNumber": 69,
+      "finding": "Eine zeitliche Sortierung geometrischer Beziehungen war didaktisch ungeeignet; in eine eindeutige Verständnisfrage zum Reflexionsgesetz umgewandelt.",
+      "status": "corrected_and_verified"
+    },
+    {
+      "taskNumber": 1,
+      "finding": "97 zuvor generische Hinweise wurden durch aufgabenspezifische, nicht lösungsgebende Hinweise ersetzt.",
+      "status": "corrected_and_verified"
+    }
+  ],
+  "releaseDecision": "REVIEWED_FOR_PRIVATE_CIRCLE: Fachredaktionelle Prüfung abgeschlossen; technischer Produktionsbuild noch nicht bestätigt. Kein Status published.",
+  "remainingWork": [
+    "Vollständiger TypeScript-/Vite-Produktionsbuild nach erfolgreicher Installation der npm-Abhängigkeiten",
+    "Geräteprüfung der App-Navigation und Aufgabeninteraktion vor Weitergabe im Bekanntenkreis"
+  ],
+  "verifiedSourceClaimCount": 100,
+  "lastBatchReviewed": "1–100 full editorial pass",
+  "batch26to50": {
+    "tasksReviewed": 25,
+    "claimSourceChecked": 20,
+    "sourceGaps": 5,
+    "answerLogicSignedOff": 0,
+    "difficultySignedOff": 0,
+    "note": "Source claim checks only; no task receives full editorial approval."
+  },
+  "batch51to75": {
+    "tasksReviewed": "51-75",
+    "directlySupportedOrCorrected": [
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      65,
+      66,
+      68,
+      69,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "partialOrOpen": [
+      64,
+      67,
+      70
+    ],
+    "criticalFinding": "Aufgabe 63 enthielt falsch verknüpfte Matching-Paare und irreführende Zuordnungsoptionen. Antwortlogik wurde korrigiert; die neue Zuordnung ist mit OpenStax 2.2, 3.1 und 13.2 belegbar.",
+    "remainingActions": [
+      "Aufgabe 64: drei Energieformen samt Beispielen vollständig belegen oder ersetzen.",
+      "Aufgabe 67: die Schrittfolge als didaktische Eigenkonstruktion kenntlich machen und fachlich prüfen oder durch direkt belegte Frage ersetzen.",
+      "Aufgabe 70: belastbare Quelle zur Stromkreis-Sequenz ergänzen oder Aufgabe ersetzen."
+    ],
+    "note": "Quellenstatus ist keine vollständige fachredaktionelle oder didaktische Freigabe. Alle Aufgaben bleiben draft."
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "release": "NEXORIA V0.9.2 – SCIENCE & SPACE",
+  "reviewRevision": "V0.9.2",
+  "reviewDate": "2026-12-04",
+  "taskCount": 100,
+  "policy": "Nicht verifizierbare oder nicht hinreichend belegte Aufgaben werden entfernt und durch neue, anhand konkreter Quellen verifizierte Aufgaben ersetzt.",
+  "changes": [
+    "018: Quellenfehler behoben; NASA-Definition bestätigt Lichtjahr als Entfernung.",
+    "053: Quelle korrigiert; Frequenzdefinition durch OpenStax Abschnitt 13.2 belegt.",
+    "059: semantische Dublette zur Frequenz entfernt und durch Periodendauer ersetzt; OpenStax Abschnitt 13.2 belegt.",
+    "060: Dublette zur Reibungsfrage entfernt und durch Trägheit ersetzt; OpenStax Abschnitt 4.2 belegt.",
+    "063: unbelegte Dichte-Zuordnung ersetzt; drei Begriffe nun mit passenden OpenStax-Abschnitten belegt.",
+    "065: nicht ausreichend belegte Absorption/Brechung entfernt; auf direkt belegte Reflexionsbegriffe umgestellt.",
+    "066: Messgeräte-Zuordnung mit nicht ausreichend direkter Quelle ersetzt durch Zuordnung von Größen zu SI-Einheiten; OpenStax Tabelle A2 belegt.",
+    "086: Quellenfehler (OpenStax-URL bei Science-Buddies-Claim) behoben.",
+    "088: nicht erreichbare Workbook-Quelle durch öffentlich zugängliche Variablen-Erklärung ersetzt; Aussagepassung im Einzelfall kontrolliert.",
+    "089: nicht erreichbare Workbook-Quelle durch öffentlich zugängliche Variablen-Erklärung ersetzt; Aussagepassung im Einzelfall kontrolliert.",
+    "090: nicht erreichbare Workbook-Quelle durch öffentlich zugängliche Variablen-Erklärung ersetzt; Aussagepassung im Einzelfall kontrolliert.",
+    "093: nicht erreichbare Workbook-Quelle durch öffentlich zugängliche Variablen-Erklärung ersetzt; Aussagepassung im Einzelfall kontrolliert.",
+    "094: nicht erreichbare Workbook-Quelle durch öffentlich zugängliche Variablen-Erklärung ersetzt; Aussagepassung im Einzelfall kontrolliert.",
+    "097: nicht erreichbare Workbook-Quelle durch öffentlich zugängliche Variablen-Erklärung ersetzt; Aussagepassung im Einzelfall kontrolliert.",
+    "099: nicht erreichbare Workbook-Quelle durch öffentlich zugängliche Variablen-Erklärung ersetzt; Aussagepassung im Einzelfall kontrolliert.",
+    "093: Kontrollgruppe und kontrollierte Variablen explizit unterschieden; Wortlaut präzisiert."
+  ],
+  "verifiedSourceChecks": [
+    {
+      "taskNumber": 1,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 261–275: eight planets; Pluto classified as dwarf planet.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 2,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 276–285: inner planets; Mercury is nearest to the Sun.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 3,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 315–318: Jupiter is the largest planet.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 4,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 276–278: first four planets are terrestrial planets; lines 310–312 distinguish gas and ice giants.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 5,
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 237–239: Sun is a yellow dwarf star; lines 267–268 describe nuclear fusion.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 6,
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 246–247 and 286: solar gravity holds the solar system together and objects orbit the Sun.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 7,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 310–312: Uranus and Neptune are ice giants.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 10,
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 344–347: Kuiper Belt lies past Neptune’s orbit and is a ring of icy bodies.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 11,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 282–285 (Mercury nearest), 315–318 (Jupiter largest), 336–340 (Neptune eighth/most distant).",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 12,
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 237–239 (Sun is a star); NASA Science, “About the Planets”, lines 276–278 (Earth among the terrestrial planets); NASA Science, “Moons”, lines 295–305 (Earth’s Moon).",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 13,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 276–278: Mercury, Venus, Earth, Mars are the first four planets from the Sun.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 14,
+      "sourceUrl": "https://science.nasa.gov/solar-system/planets/",
+      "sourceSectionReference": "NASA Science, “About the Planets”, lines 261 and 276–278; outer planet sequence continued at lines 310–340.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 16,
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 334–335: solar system is located in the Milky Way.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 17,
+      "sourceUrl": "https://science.nasa.gov/universe/galaxies/",
+      "sourceSectionReference": "NASA Science, “Galaxies”, lines 269–270: galaxies are bound together by gravity.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 19,
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 334–335: Milky Way is a barred spiral galaxy.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 20,
+      "sourceUrl": "https://science.nasa.gov/sun/facts/",
+      "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 267–268: nuclear fusion in the Sun’s core; NASA Science, “Types of Stars”, lines 287–288: hydrogen nuclei fuse into helium.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 21,
+      "sourceUrl": "https://science.nasa.gov/universe/stars/types/",
+      "sourceSectionReference": "NASA Science, “Types”, lines 313–314: neutron stars for a stated mass range; heavier stars produce stellar-mass black holes; supernova described.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 22,
+      "sourceUrl": "https://science.nasa.gov/solar-system/solar-system-facts/",
+      "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 334–335: Sun is in the Orion Arm / Orion Spur.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 23,
+      "sourceUrl": "https://science.nasa.gov/universe/stars/types/",
+      "sourceSectionReference": "NASA Science, “Types”, lines 287–288: fusion combines hydrogen nuclei into helium in stellar cores.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 24,
+      "sourceUrl": "https://science.nasa.gov/universe/stars/types/",
+      "sourceSectionReference": "NASA Science, “Types”, lines 298–303 (white dwarf); lines 313–316 (neutron star); black-hole endpoint for heavier stars at line 313. Black-hole description still needs a dedicated source if exact definition is retained.",
+      "status": "claim_verified_against_opened_source"
+    },
+    {
+      "taskNumber": 25,
+      "sourceUrl": "https://science.nasa.gov/universe/stars/types/",
+      "sourceSectionReference": "NASA Science, “Types”, lines 287–288 (formation/main sequence), 295–303 (red giant to white dwarf). The supplied sequence is a simplified educational model.",
+      "status": "claim_verified_against_opened_source"
+    }
+  ],
+  "limitations": [
+    "Dies ist eine gezielte Korrektur belegter Quellen- und Dublettenprobleme, keine unabhängige fachwissenschaftliche Zweitbegutachtung aller 100 Aufgaben.",
+    "Einige ältere NASA/OpenStax-Seiten wurden in dieser Runde nicht erneut auf jeder einzelnen Behauptung geöffnet; diese Aufgaben bleiben fachlich-redaktionell offen.",
+    "Die Quelle zu Kontrollgruppen wurde über die öffentlich zugängliche Variablen-Seite bzw. deren Suchindex geprüft; eine eigene, direkt geöffnete Detailstelle zur Kontrollgruppe bleibt als Nachprüfung markiert.",
+    "Alle Aufgaben bleiben draft; keine Veröffentlichung oder fachliche Gesamtfreigabe.",
+    "Die Quellenprüfung umfasst in dieser Revision 21 direkt abgeglichene Aufgaben. Aufgabe 24 benötigt für die präzise Definition des Schwarzen Lochs noch einen eigenständigen Beleg. Für die übrigen Aufgaben ist keine vollständige Quellenverifikation behauptet."
+  ],
+  "releaseDecision": "NOT_APPROVED_FOR_PUBLICATION",
+  "status": "PARTIAL_SOURCE_VERIFICATION_CONTINUES"
+}

@@ -1,0 +1,1894 @@
+{
+  "reportVersion": "1.0",
+  "categoryId": "knowledge.science-space",
+  "categoryName": "Wissenschaft & Weltall",
+  "sourceRevision": "NEXORIA V0.9.3",
+  "createdAt": "2026-12-05",
+  "reviewType": "editorial-age-calibration-first-pass",
+  "principle": "Kompetenz vor Alter. Die Altersgruppen sind redaktionelle Orientierungen, keine Zugangsbeschränkungen und keine technischen Filter.",
+  "approvedOrientationBands": [
+    {
+      "id": "junior_8_10",
+      "label": "Junior",
+      "ageText": "8–10 Jahre"
+    },
+    {
+      "id": "senior_11_14",
+      "label": "Senior",
+      "ageText": "11–14 Jahre"
+    },
+    {
+      "id": "expert_15_plus",
+      "label": "Experte",
+      "ageText": "ab 15 Jahren"
+    }
+  ],
+  "methodology": [
+    "Jede Aufgabe wurde anhand des vorhandenen Wortlauts, des Aufgabentyps und der Schwierigkeitsstufe einer primären Altersorientierung zugeordnet.",
+    "Die Einstufung berücksichtigt sprachliche Last, Fachwortschatz, Abstraktion, erforderliches Vorwissen und Mehrschrittigkeit.",
+    "Die primäre Orientierung ist kein Mindestalter. Lernende außerhalb der Orientierung können die Aufgabe bearbeiten, wenn ihr Kompetenzstand passt.",
+    "Es wurden keine ageRange-Felder in Laufzeit-Aufgaben eingefügt und keine technische Altersfilterung aktiviert."
+  ],
+  "summary": {
+    "taskCount": 100,
+    "primaryOrientationCounts": {
+      "junior_8_10": 30,
+      "senior_11_14": 65,
+      "expert_15_plus": 5
+    },
+    "technicalAgeRestrictions": 0,
+    "tasksModified": 0
+  },
+  "limitations": [
+    "Dies ist eine redaktionelle Erstkalibrierung, keine empirische Altersnormierung.",
+    "Eine belastbare Alters-/Kompetenzkalibrierung erfordert Erprobung mit Lernenden und Feedback von Lehr-/Fachredaktion.",
+    "Die Einstufung bewertet nicht erneut die fachliche Richtigkeit oder Quellenqualität; diese Prüfspur bleibt separat."
+  ],
+  "tasks": [
+    {
+      "taskId": "nexoria:knowledge:1af36bbe-7ead-4247-8ed8-0977c3c5dafc",
+      "sequence": 1,
+      "prompt": "Wie viele Planeten hat unser Sonnensystem?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:fefc0ea1-b5f2-4188-b395-bd77846c87ef",
+      "sequence": 2,
+      "prompt": "Welcher Planet steht der Sonne am nächsten?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:9fc6017b-7f50-4b7e-875a-217c40a01bd7",
+      "sequence": 3,
+      "prompt": "Welcher Planet ist der größte im Sonnensystem?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:559cda46-69da-454a-a36d-0afa079aabfc",
+      "sequence": 4,
+      "prompt": "Welche vier Planeten gelten als Gesteinsplaneten?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:a7487b61-14ce-4e2c-86ec-98058a2d51a4",
+      "sequence": 5,
+      "prompt": "Was ist die Sonne astronomisch betrachtet?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:7c6a49b5-4d21-4bb2-b21d-abda270488e8",
+      "sequence": 6,
+      "prompt": "Was hält die Planeten auf ihren Bahnen um die Sonne?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:dccd98e0-3aa8-492b-af16-19e77f8174a4",
+      "sequence": 7,
+      "prompt": "Welche Planeten werden als Eisriesen bezeichnet?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:aac5076d-a56c-4147-bffd-36d7fe66ee41",
+      "sequence": 8,
+      "prompt": "Wie heißt der natürliche Satellit der Erde?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:6bfafc98-dfb5-4748-8849-ded215998f52",
+      "sequence": 9,
+      "prompt": "Wie heißt der Planet mit dem markanten großen Ringsystem?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e9e5c9c0-b819-4c3e-9ef9-c262b87365cb",
+      "sequence": 10,
+      "prompt": "Wie heißt der Bereich jenseits der Neptunbahn mit vielen eisigen Kleinkörpern?",
+      "difficulty": "hard",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "höhere Abstraktion bzw. differenzierte Fachbegriffe",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: hard; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:d179b0f9-9739-4a99-9472-df85d91f54bb",
+      "sequence": 11,
+      "prompt": "Ordne die Himmelskörper ihrer passenden Beschreibung zu.",
+      "difficulty": "easy",
+      "contentType": "matching",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: matching. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:69105c35-d188-4d17-ae02-32a648047cb5",
+      "sequence": 12,
+      "prompt": "Ordne die Begriffe dem passenden Objekt zu.",
+      "difficulty": "easy",
+      "contentType": "matching",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: matching. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:ddd02099-ebd5-4a45-9104-a5cae2e21845",
+      "sequence": 13,
+      "prompt": "Bringe die inneren Planeten in die Reihenfolge von der Sonne nach außen.",
+      "difficulty": "easy",
+      "contentType": "ordering",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: ordering. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:b373fc7d-ef6d-4c72-941e-962023be08a4",
+      "sequence": 14,
+      "prompt": "Ordne die acht Planeten von der Sonne nach außen.",
+      "difficulty": "medium",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:8ad7c65e-7ea3-42d9-8ef3-5e8f58d859f0",
+      "sequence": 15,
+      "prompt": "Bringe die acht Mondphasen in die von der NASA angegebene Reihenfolge.",
+      "difficulty": "medium",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:4f901e58-0ea1-4b8e-8cdb-7d476ac19d45",
+      "sequence": 16,
+      "prompt": "Wie heißt die Galaxie, zu der unser Sonnensystem gehört?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:3e03cf49-96f2-4ec0-9cd8-3d86610d4f2e",
+      "sequence": 17,
+      "prompt": "Was hält die Sterne einer Galaxie überwiegend zusammen?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:6b4ae000-87ba-4f64-b789-46df3251ae8d",
+      "sequence": 18,
+      "prompt": "Was ist ein Lichtjahr?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:7ff628a6-1c31-4cce-97c4-a92b386d08df",
+      "sequence": 19,
+      "prompt": "Welche Form hat die Milchstraße?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:58afa63e-d50c-4333-95d0-ce1c672c6bfe",
+      "sequence": 20,
+      "prompt": "Wodurch erzeugt die Sonne den größten Teil ihrer Energie?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:f10e3c56-978f-4293-9135-326344f46c9e",
+      "sequence": 21,
+      "prompt": "Was kann aus dem Restkern eines massereichen Sterns nach einer Supernova entstehen?",
+      "difficulty": "hard",
+      "contentType": "single-choice",
+      "primaryOrientation": "expert_15_plus",
+      "primaryOrientationLabel": "Experte (ab 15 Jahren)",
+      "alsoSuitableFor": [],
+      "prerequisites": [
+        "höhere Abstraktion bzw. differenzierte Fachbegriffe"
+      ],
+      "editorialRationale": "Primäre Orientierung Experte (ab 15 Jahren); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: hard; Aufgabentyp: single-choice. Für die selbstständige Bearbeitung wird ein tragfähiges naturwissenschaftliches Grundverständnis vorausgesetzt.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:06d49d00-4405-40ea-b73f-6213023f3c60",
+      "sequence": 22,
+      "prompt": "In welchem Spiralarm der Milchstraße befindet sich unser Sonnensystem?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:6982e129-0166-4358-9c6e-ddf65ce3bb2f",
+      "sequence": 23,
+      "prompt": "Wie nennt man den Vorgang, bei dem leichte Atomkerne im Sterninneren verschmelzen?",
+      "difficulty": "medium",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:47ab88ff-443a-4eaa-8625-d3cfb677895f",
+      "sequence": 24,
+      "prompt": "Ordne die Sternreste ihrer Beschreibung zu.",
+      "difficulty": "hard",
+      "contentType": "matching",
+      "primaryOrientation": "expert_15_plus",
+      "primaryOrientationLabel": "Experte (ab 15 Jahren)",
+      "alsoSuitableFor": [],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "höhere Abstraktion bzw. differenzierte Fachbegriffe"
+      ],
+      "editorialRationale": "Primäre Orientierung Experte (ab 15 Jahren); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: hard; Aufgabentyp: matching. Für die selbstständige Bearbeitung wird ein tragfähiges naturwissenschaftliches Grundverständnis vorausgesetzt.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:1694cfad-8791-45a5-ad98-fd4b88d9177e",
+      "sequence": 25,
+      "prompt": "Ordne die vereinfachten Entwicklungsphasen eines sonnenähnlichen Sterns in die richtige Reihenfolge.",
+      "difficulty": "medium",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:901b25f7-9991-49ce-8aff-4415f44a178a",
+      "sequence": 26,
+      "prompt": "Welche Mission brachte 1969 erstmals Menschen auf den Mond?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:3a544319-cc30-46ec-bdf4-a90609aee022",
+      "sequence": 27,
+      "prompt": "Wozu dient ein Satellit in einer Erdumlaufbahn?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:896bf91d-361c-4a46-b009-0747816e1488",
+      "sequence": 28,
+      "prompt": "Warum kann eine Rakete auch im luftleeren Weltraum Schub erzeugen?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:6dceb161-21bc-495f-abd8-25b6c201488c",
+      "sequence": 29,
+      "prompt": "Welche Raumsonden starteten 1977 und erforschten die äußeren Planeten?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:d9dac70e-d04e-42b7-834f-47a7c3e670fd",
+      "sequence": 30,
+      "prompt": "Was ist die Internationale Raumstation (ISS)?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:d0113c46-bacf-4bf1-a539-e2d23ce9e0fb",
+      "sequence": 31,
+      "prompt": "Wozu dienen Hitzeschilde an Raumkapseln beim Wiedereintritt?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:5ff524e1-2349-45e1-ac3d-dd13ee302356",
+      "sequence": 32,
+      "prompt": "Was ist ein Rover?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:01a18ee7-acb7-46d3-9182-b0d9051fb59b",
+      "sequence": 33,
+      "prompt": "Wie nennt man ein Raumfahrzeug, das auf der Oberfläche eines Himmelskörpers landet?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:942cd3c8-edef-443b-9ddb-ca66f69155f2",
+      "sequence": 34,
+      "prompt": "Wie lautet die Abkürzung der Internationalen Raumstation?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:75d74c37-50f5-4949-bfc1-ebb30f655f28",
+      "sequence": 35,
+      "prompt": "Wie heißt das Prinzip „actio = reactio“ auf Deutsch?",
+      "difficulty": "medium",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:4d947409-8869-4489-a46a-3e938b732a77",
+      "sequence": 36,
+      "prompt": "Ordne die Raumfahrttechnik ihrer Aufgabe zu.",
+      "difficulty": "medium",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:90803cca-1867-4ae8-b41e-5eb35d2c3982",
+      "sequence": 37,
+      "prompt": "Ordne die Mission dem bekannten Ziel zu.",
+      "difficulty": "medium",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e1352214-5c7d-43a0-88ec-4eeb977cd02f",
+      "sequence": 38,
+      "prompt": "Ordne vier Ereignisse der Artemis-II-Aufstiegsphase in die richtige zeitliche Reihenfolge.",
+      "difficulty": "medium",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:fc90cf30-fe28-4b65-ae47-e38a06bec200",
+      "sequence": 39,
+      "prompt": "Ordne die Apollo-11-Ereignisse zeitlich.",
+      "difficulty": "medium",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:2220972d-5aeb-458f-862f-4c6bfa67a6af",
+      "sequence": 40,
+      "prompt": "Ordne die dokumentierten Missionsphasen einer Marsrovermission vom Beginn der Reise nach der Trennung vom Träger bis zum Betrieb auf der Oberfläche.",
+      "difficulty": "easy",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:574aae16-f036-447c-8efd-90cb0f445b82",
+      "sequence": 41,
+      "prompt": "Welche Einheit misst die Kraft?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:34fb63c1-5b05-4d5c-88ed-c8acd0f27502",
+      "sequence": 42,
+      "prompt": "Welche Einheit misst Energie?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:c89dbc01-bbf8-4269-b5ae-53248875dd49",
+      "sequence": 43,
+      "prompt": "Welche Einheit misst elektrische Stromstärke?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e2f17ef4-45d6-48d5-a773-8c836e847091",
+      "sequence": 44,
+      "prompt": "Welche Einheit misst die thermodynamische Temperatur im SI-System?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:a066e745-bdb3-4550-a507-a72aa93814c4",
+      "sequence": 45,
+      "prompt": "Was beschreibt Geschwindigkeit?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:a9091f82-01dd-42f0-bac4-3b63ee087c45",
+      "sequence": 46,
+      "prompt": "Was bedeutet Beschleunigung?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:c5fc8628-6b22-49eb-bd83-753686268b94",
+      "sequence": 47,
+      "prompt": "Welche Aussage entspricht dem Trägheitsprinzip?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e4bff0ad-d89e-49ac-81b8-096e5d6d2664",
+      "sequence": 48,
+      "prompt": "Was geschieht bei einer Wechselwirkung nach Newtons drittem Gesetz?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:a76ed45a-1edb-4fac-8744-23b2ba6c6131",
+      "sequence": 49,
+      "prompt": "Was ist Reibung?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:acd4854e-c8e0-4cc7-a6c6-59c03051b20c",
+      "sequence": 50,
+      "prompt": "Wie wird Druck berechnet?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:5f8042bc-d39f-4da0-80d7-b64eb168d1d5",
+      "sequence": 51,
+      "prompt": "Warum steigt der Druck in einer Flüssigkeit mit der Tiefe?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:5dbadc75-5e40-48ea-87dc-4cc234a2ce08",
+      "sequence": 52,
+      "prompt": "In welche Richtung fließt Wärme spontan zwischen zwei Körpern unterschiedlicher Temperatur?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:570beed4-38bb-43aa-b030-473108165759",
+      "sequence": 53,
+      "prompt": "Was beschreibt die Frequenz einer Schwingung?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:d05559f7-1677-4d91-8d7e-13399a20f35f",
+      "sequence": 54,
+      "prompt": "Was ist die Einheit der Frequenz?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:37925900-c0a5-4ffc-87ea-266b8e788eb0",
+      "sequence": 55,
+      "prompt": "Wie breitet sich Schall in Luft aus?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:fe4df465-5c73-4ad6-a748-f66e81793457",
+      "sequence": 56,
+      "prompt": "Welche SI-Basiseinheit misst die Länge?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "SI-Basiseinheit mit direktem BIPM-Beleg; kurze Abruffrage mit niedrigem Abstraktionsgrad.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:5a303741-0f61-4d20-88f3-2e3e9a7004d2",
+      "sequence": 57,
+      "prompt": "Welche SI-Basiseinheit misst die Masse?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "SI-Basiseinheit mit direktem BIPM-Beleg; kurze Abruffrage mit niedrigem Abstraktionsgrad.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:bd632cdc-adf6-48d5-ac5b-a7e944688e56",
+      "sequence": 58,
+      "prompt": "Welche SI-Basiseinheit misst die Zeit?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "SI-Basiseinheit mit direktem BIPM-Beleg; kurze Abruffrage mit niedrigem Abstraktionsgrad.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:86dbdf0a-cf81-4a1e-85f6-1ff1dc3367b6",
+      "sequence": 59,
+      "prompt": "Wie nennt man die Zeit, die eine Welle für einen vollständigen Schwingungszyklus benötigt?",
+      "difficulty": "medium",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:09e96865-588d-40a5-b1bd-06626023f35d",
+      "sequence": 60,
+      "prompt": "Wie heißt die Eigenschaft eines Körpers, Änderungen seines Bewegungszustands zu widerstehen?",
+      "difficulty": "medium",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:aa6ef099-c5ab-4d99-8312-4e31ea6a385a",
+      "sequence": 61,
+      "prompt": "Wie nennt man die Änderung der Geschwindigkeit pro Zeit?",
+      "difficulty": "medium",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:43ca4616-d66f-4932-97a9-b4f84e118471",
+      "sequence": 62,
+      "prompt": "Ordne die physikalische Größe ihrer SI-Einheit zu.",
+      "difficulty": "easy",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:8586bdda-9c36-4463-bb78-5c1697a5a853",
+      "sequence": 63,
+      "prompt": "Ordne die Begriffe ihrer Bedeutung zu.",
+      "difficulty": "medium",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:cac0501d-b952-4fe4-a798-68047fa2261d",
+      "sequence": 64,
+      "prompt": "Ordne die Energieform dem passenden Beispiel zu.",
+      "difficulty": "medium",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:15830937-d612-4014-b500-5a90cba78e26",
+      "sequence": 65,
+      "prompt": "Ordne die optischen Begriffe ihrer Beschreibung zu.",
+      "difficulty": "hard",
+      "contentType": "matching",
+      "primaryOrientation": "expert_15_plus",
+      "primaryOrientationLabel": "Experte (ab 15 Jahren)",
+      "alsoSuitableFor": [],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "höhere Abstraktion bzw. differenzierte Fachbegriffe"
+      ],
+      "editorialRationale": "Primäre Orientierung Experte (ab 15 Jahren); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: hard; Aufgabentyp: matching. Für die selbstständige Bearbeitung wird ein tragfähiges naturwissenschaftliches Grundverständnis vorausgesetzt.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:ff5b232d-9bad-4607-9ad1-5c87c77eee58",
+      "sequence": 66,
+      "prompt": "Ordne die elektrischen Größen ihren SI-Einheiten zu.",
+      "difficulty": "medium",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:c4f4149f-59fa-487a-a9cc-b8e473367fde",
+      "sequence": 67,
+      "prompt": "Wie berechnet man die durchschnittliche Geschwindigkeit eines Körpers?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:56b58045-8cd5-4c9b-9dad-1fc70f790e26",
+      "sequence": 68,
+      "prompt": "Ordne den Weg der Wärme bei zwei Körpern mit unterschiedlicher Temperatur.",
+      "difficulty": "medium",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:a5d11aed-dc26-4ef0-8a5b-95511fd4556d",
+      "sequence": 69,
+      "prompt": "Welche Aussage beschreibt das Reflexionsgesetz?",
+      "difficulty": "hard",
+      "contentType": "single-choice",
+      "primaryOrientation": "expert_15_plus",
+      "primaryOrientationLabel": "Experte (ab 15 Jahren)",
+      "alsoSuitableFor": [],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "höhere Abstraktion bzw. differenzierte Fachbegriffe"
+      ],
+      "editorialRationale": "Reflexionsgesetz als klar abgrenzbare Verständnisfrage; Winkelbezug zum Lot wird ausdrücklich genannt.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:21789803-54ff-4ffb-96e9-0e07a2d81ab7",
+      "sequence": 70,
+      "prompt": "Welcher Zusammenhang beschreibt das Ohmsche Gesetz für einen ohmschen Widerstand?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:dcd4b86a-1bbb-43a1-bef6-c57fa605fd01",
+      "sequence": 71,
+      "prompt": "Woraus besteht ein chemisches Element?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:90cddda3-c5e3-420f-8132-93ab070964e3",
+      "sequence": 72,
+      "prompt": "Welches Teilchen bestimmt die Ordnungszahl eines Elements?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:f7efdeaf-ef46-4572-a10e-39276f679096",
+      "sequence": 73,
+      "prompt": "Was ist ein Molekül?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:3295d6a4-10fd-4234-858f-f6b80d9720d8",
+      "sequence": 74,
+      "prompt": "Welche drei Zustände der Materie kommen auf der Erde besonders häufig vor?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:8d2282be-d244-40ff-b444-b1ac8a2bbe22",
+      "sequence": 75,
+      "prompt": "Was kennzeichnet einen Feststoff?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e952ed78-b951-432d-b0f1-537b22855cf9",
+      "sequence": 76,
+      "prompt": "Was geschieht beim Schmelzen?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:422fa7b0-0d03-4ea6-a5a5-f0c4cb449239",
+      "sequence": 77,
+      "prompt": "Was ist eine chemische Reaktion?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:194bb4c4-26e2-4222-83e9-be0cc90f0f14",
+      "sequence": 78,
+      "prompt": "Was zeigt das Periodensystem?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e9153359-8532-4326-934f-6dc3a8fa0b27",
+      "sequence": 79,
+      "prompt": "Wie heißt die kleinste Einheit eines Elements, die dessen chemische Identität trägt?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:8eb3023d-c488-42d4-b387-ef501e4dc697",
+      "sequence": 80,
+      "prompt": "Wie heißt die geordnete Übersicht aller chemischen Elemente?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:c660d8bf-3be7-4930-96ed-f8bd8eded70d",
+      "sequence": 81,
+      "prompt": "Welches Elementsymbol hat Kohlenstoff?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:4ebdc7d9-79e4-46e2-b2a4-dc44c5a36460",
+      "sequence": 82,
+      "prompt": "Ordne das Teilchen seiner Ladung zu.",
+      "difficulty": "easy",
+      "contentType": "matching",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: matching. Mit kurzer Begriffseinführung und verständlicher Erklärung als Einstieg geeignet.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:4964b1ac-d7de-4f0d-8c9f-284763cf9367",
+      "sequence": 83,
+      "prompt": "Ordne die Zustandsänderung dem Vorgang zu.",
+      "difficulty": "medium",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:c181d201-0c5a-4049-bbc8-ddb7abe39757",
+      "sequence": 84,
+      "prompt": "Ordne die Schritte beim Erwärmen von Eis unter Normaldruck bis zur Entstehung von Wasserdampf.",
+      "difficulty": "medium",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:3114ec1c-dc22-4763-8ace-df853dfacdcd",
+      "sequence": 85,
+      "prompt": "Welche der folgenden Angaben ist eine physikalische Eigenschaft eines Stoffes?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:17af2f37-7c2d-44b7-af25-ed48045fd8b1",
+      "sequence": 86,
+      "prompt": "Womit beginnt eine wissenschaftliche Untersuchung häufig?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e0f339fd-27e4-47c2-8401-233e90d8c691",
+      "sequence": 87,
+      "prompt": "Was ist eine Hypothese?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:72470da9-71ed-483b-87d4-cc6d95873fe1",
+      "sequence": 88,
+      "prompt": "Was ist die unabhängige Variable in einem Experiment?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:55cb5fc4-d977-42fc-bb86-83e884b7d77b",
+      "sequence": 89,
+      "prompt": "Was ist die abhängige Variable?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:3b49bf3a-0525-4cae-b511-bca46d3e8f28",
+      "sequence": 90,
+      "prompt": "Warum hält man andere Bedingungen möglichst konstant?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:e74da598-f436-4dc7-9cd2-a2fa80025faf",
+      "sequence": 91,
+      "prompt": "Warum sollte ein Experiment wiederholt werden?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:37b638d7-7665-41f5-a2ff-a2d1a151e216",
+      "sequence": 92,
+      "prompt": "Was folgt auf die Datenerhebung in einer Untersuchung?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:568c6437-194f-4ed9-a790-986ef48ef8fd",
+      "sequence": 93,
+      "prompt": "Was ist eine Kontrollgruppe in einem Experiment?",
+      "difficulty": "hard",
+      "contentType": "single-choice",
+      "primaryOrientation": "expert_15_plus",
+      "primaryOrientationLabel": "Experte (ab 15 Jahren)",
+      "alsoSuitableFor": [],
+      "prerequisites": [
+        "höhere Abstraktion bzw. differenzierte Fachbegriffe"
+      ],
+      "editorialRationale": "Primäre Orientierung Experte (ab 15 Jahren); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: hard; Aufgabentyp: single-choice. Für die selbstständige Bearbeitung wird ein tragfähiges naturwissenschaftliches Grundverständnis vorausgesetzt.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:967b91c6-6d74-4a3b-a98e-31bad5987e0f",
+      "sequence": 94,
+      "prompt": "Wie nennt man den Faktor, den Forschende gezielt verändern?",
+      "difficulty": "medium",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:beef7373-9fd3-4b9e-a1d7-84385b044201",
+      "sequence": 95,
+      "prompt": "Wie nennt man die Größe, die im Experiment gemessen wird?",
+      "difficulty": "medium",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge",
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:ebd111a0-6a84-44f6-9be5-ec7e2cfbdf7d",
+      "sequence": 96,
+      "prompt": "Wie heißt die begründete, überprüfbare Vermutung vor einem Versuch?",
+      "difficulty": "easy",
+      "contentType": "short-answer",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Fachbegriff eigenständig abrufen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: short-answer. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:0b94a18d-1076-4bd8-8950-115a52ad05cc",
+      "sequence": 97,
+      "prompt": "Ordne die Variablen ihrer Rolle im Experiment zu.",
+      "difficulty": "medium",
+      "contentType": "matching",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren",
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: matching. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:a335660e-c130-4fb1-8da1-c4201fef95e5",
+      "sequence": 98,
+      "prompt": "Ordne die typischen Schritte der wissenschaftlichen Methode in die beschriebene Reihenfolge.",
+      "difficulty": "easy",
+      "contentType": "ordering",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "mehrere Elemente zuordnen oder sequenzieren"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: ordering. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:f4a70aa1-f918-4b24-8bed-01b755914263",
+      "sequence": 99,
+      "prompt": "Was ist eine kontrollierte Variable in einem Experiment?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen und unmittelbares Wiedererkennen"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: easy; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:b6ec1563-1309-4d73-918b-bdd5fc2687d9",
+      "sequence": 100,
+      "prompt": "Was sollten Forschende tun, wenn die Versuchsdaten eine Hypothese nicht unterstützen?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "fachliche Begriffe oder Ursache-Wirkungs-Zusammenhänge"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    }
+  ]
+}

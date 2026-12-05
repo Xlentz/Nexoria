@@ -22,6 +22,7 @@ const staticAssets = [
   './content/knowledge/natur-umwelt/tasks.json',
   './content/knowledge/zahlen-mathematik/tasks.json',
   './content/knowledge/geschichte-welt/tasks.json',
+  './content/knowledge/wissenschaft-welt/tasks.json',
   ...refs,
 ];
 const uniqueAssets = [...new Set(staticAssets)];

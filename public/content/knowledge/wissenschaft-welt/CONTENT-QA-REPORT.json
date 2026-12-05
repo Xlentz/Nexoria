@@ -1,0 +1,29 @@
+{
+  "file": "public/content/knowledge/wissenschaft-welt/tasks.json",
+  "taskCount": 100,
+  "uniqueIds": 100,
+  "automatedGate": "PASS_WITH_TECHNICAL_BUILD_PENDING",
+  "blockingIssues": 0,
+  "warnings": [
+    "1:nexoria:knowledge:1af36bbe-7ead-4247-8ed8-0977c3c5dafc: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "2:nexoria:knowledge:fefc0ea1-b5f2-4188-b395-bd77846c87ef: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "3:nexoria:knowledge:9fc6017b-7f50-4b7e-875a-217c40a01bd7: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "6:nexoria:knowledge:7c6a49b5-4d21-4bb2-b21d-abda270488e8: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "16:nexoria:knowledge:4f901e58-0ea1-4b8e-8cdb-7d476ac19d45: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "17:nexoria:knowledge:3e03cf49-96f2-4ec0-9cd8-3d86610d4f2e: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "19:nexoria:knowledge:7ff628a6-1c31-4cce-97c4-a92b386d08df: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "20:nexoria:knowledge:58afa63e-d50c-4333-95d0-ce1c672c6bfe: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "41:nexoria:knowledge:574aae16-f036-447c-8efd-90cb0f445b82: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "42:nexoria:knowledge:34fb63c1-5b05-4d5c-88ed-c8acd0f27502: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "43:nexoria:knowledge:c89dbc01-bbf8-4269-b5ae-53248875dd49: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "44:nexoria:knowledge:e2f17ef4-45d6-48d5-a773-8c836e847091: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "54:nexoria:knowledge:d05559f7-1677-4d91-8d7e-13399a20f35f: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "72:nexoria:knowledge:90cddda3-c5e3-420f-8132-93ab070964e3: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "72:nexoria:knowledge:90cddda3-c5e3-420f-8132-93ab070964e3: Erklärung kurz; nennt sie die Lösung und begründet sie?"
+  ],
+  "notAutomated": [
+    "Empirische Erprobung mit Lernenden; für den begrenzten privaten Testkreis nicht Voraussetzung.",
+    "Vollständiger App-Build und Zielgeräteprüfung bleiben offen."
+  ],
+  "releaseRule": "100 Aufgaben redaktionell reviewed; technische Buildfreigabe bleibt ausstehend. Private Testkreis-Nutzung erst nach Zielgeräte-Smoke-Test."
+}

@@ -1,0 +1,193 @@
+{
+  "version": "1.0",
+  "categoryId": "knowledge.science-space",
+  "checkedAt": "2026-12-04",
+  "sources": [
+    {
+      "key": "solar",
+      "label": "Solar System Facts",
+      "url": "https://science.nasa.gov/solar-system/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "planets",
+      "label": "About the Planets",
+      "url": "https://science.nasa.gov/solar-system/planets/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "stars",
+      "label": "Star Lifecycle",
+      "url": "https://science.nasa.gov/mission/webb/star-lifecycle/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "star_types",
+      "label": "Types of Stars",
+      "url": "https://science.nasa.gov/universe/stars/types/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "galaxies",
+      "label": "Galaxies",
+      "url": "https://science.nasa.gov/universe/galaxies/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "space",
+      "label": "Explore NASA's History",
+      "url": "https://www.nasa.gov/history/explore-nasas-history/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "apollo",
+      "label": "The Apollo Program",
+      "url": "https://www.nasa.gov/the-apollo-program/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "rocket",
+      "label": "What Is a Rocket?",
+      "url": "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "physics",
+      "label": "Physics – OpenStax",
+      "url": "https://openstax.org/books/physics/pages/preface",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "si",
+      "label": "Definitions of SI Base Units",
+      "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units",
+      "publisher": "NIST"
+    },
+    {
+      "key": "chem",
+      "label": "Chemistry – OpenStax, Chapter 1 Summary",
+      "url": "https://openstax.org/books/chemistry/pages/1-summary",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "periodic",
+      "label": "Periodic Table of Elements",
+      "url": "https://www.acs.org/education/whatischemistry/periodictable.html",
+      "publisher": "American Chemical Society"
+    },
+    {
+      "key": "method",
+      "label": "Steps of the Scientific Method",
+      "url": "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method",
+      "publisher": "Science Buddies"
+    },
+    {
+      "key": "variables",
+      "label": "Define Your Variables",
+      "url": "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables",
+      "publisher": "Science Buddies"
+    },
+    {
+      "key": "ph",
+      "label": "14.2 pH and pOH – Chemistry",
+      "url": "https://openstax.org/books/chemistry/pages/14-2-ph-and-poh",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "chemistry_2e_atomic_structure",
+      "label": "2.3 Atomic Structure and Symbolism",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "chemistry_2e_periodic_table",
+      "label": "2.5 The Periodic Table",
+      "url": "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "chemistry_2e_phase_transitions",
+      "label": "10.3 Phase Transitions",
+      "url": "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "chemistry_2e_physical_chemical_properties",
+      "label": "1.3 Physical and Chemical Properties",
+      "url": "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "chemistry_2e_reactions",
+      "label": "4.1 Writing and Balancing Chemical Equations",
+      "url": "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "science_buddies_variables",
+      "label": "What are Variables?",
+      "url": "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables",
+      "publisher": "Science Buddies"
+    },
+    {
+      "key": "nasa_moons",
+      "label": "Moons – natural satellites",
+      "url": "https://science.nasa.gov/solar-system/moons/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "nasa_saturn_facts",
+      "label": "Saturn Facts",
+      "url": "https://science.nasa.gov/saturn/facts/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "nasa_moon_phases",
+      "label": "Moon Phases",
+      "url": "https://science.nasa.gov/moon/moon-phases/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "openstax_college_physics_pressure_depth",
+      "label": "11.4 Variation of Pressure with Depth in a Fluid",
+      "url": "https://openstax.org/books/college-physics/pages/11-4-variation-of-pressure-with-depth-in-a-fluid",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "openstax_physics_temperature_thermal_energy",
+      "label": "11.1 Temperature and Thermal Energy",
+      "url": "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "openstax_physics_sound",
+      "label": "14.1 Speed of Sound, Frequency, and Wavelength",
+      "url": "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "openstax_physics_thermal_equilibrium",
+      "label": "12.1 Zeroth Law of Thermodynamics: Thermal Equilibrium",
+      "url": "https://openstax.org/books/physics/pages/12-1-zeroth-law-of-thermodynamics-thermal-equilibrium",
+      "publisher": "OpenStax"
+    },
+    {
+      "key": "galaxies_darkmatter",
+      "label": "Dark Matter",
+      "url": "https://science.nasa.gov/dark-matter/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "star_lifecycle_sunlike",
+      "label": "The life cycle of a Sun-like star (annotated)",
+      "url": "https://science.nasa.gov/resource/the-life-cycle-of-a-sun-like-star-annotated/",
+      "publisher": "NASA"
+    },
+    {
+      "key": "openstax_phase_change",
+      "label": "Phase Change and Latent Heat",
+      "url": "https://openstax.org/books/physics/pages/11-3-phase-change-and-latent-heat",
+      "publisher": "OpenStax"
+    }
+  ]
+}
