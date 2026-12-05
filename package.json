@@ -1,14 +1,14 @@
 {
   "name": "nexoria",
   "private": true,
-  "version": "0.9.6-rc.2",
+  "version": "0.9.6-rc.3",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
     "build": "tsc --noEmit && vite build && node scripts/generate-sw.mjs",
     "preview": "vite preview",
-    "validate:content": "python scripts/validate_content.py public/content/knowledge/natur-umwelt/tasks.json public/content/knowledge/zahlen-mathematik/tasks.json public/content/knowledge/geschichte-welt/tasks.json public/content/knowledge/wissenschaft-welt/tasks.json public/content/knowledge/technik-digitales/tasks.json public/content/knowledge/sport-bewegung/tasks.json public/content/knowledge/sprache-kommunikation/tasks.json",
+    "validate:content": "python scripts/validate_content.py public/content/knowledge/natur-umwelt/tasks.json public/content/knowledge/zahlen-mathematik/tasks.json public/content/knowledge/geschichte-welt/tasks.json public/content/knowledge/wissenschaft-welt/tasks.json public/content/knowledge/technik-digitales/tasks.json public/content/knowledge/sport-bewegung/tasks.json public/content/knowledge/sprache-kommunikation/tasks.json public/content/logic/logic-reasoning/tasks.json",
     "test:content": "python -m unittest discover -s tests -p \"test_*.py\" -v",
     "test:adaptive": "node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs tests/languageCommunicationIntegration.test.mjs",
     "test": "npm run test:content && npm run test:adaptive",

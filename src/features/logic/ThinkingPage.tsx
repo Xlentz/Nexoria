@@ -1,14 +1,291 @@
-import { EmptyPanel, PageHeading } from '../shared';
+import { useEffect, useMemo, useState } from 'react';
+import { PageHeading } from '../shared';
+import type { DifficultyLevel } from '../../storage/learning';
+import { saveTaskResult } from '../../storage/learning';
+
+type Option = { id: string; text: string };
+type TaskBase = {
+  schemaVersion: string;
+  id: string;
+  contentVersion: number;
+  locale: string;
+  domain: 'thinking';
+  categoryId: string;
+  topicId: string;
+  competenceId: string;
+  title: string | null;
+  prompt: string;
+  explanation: string;
+  difficulty: DifficultyLevel;
+  learningObjective: string;
+  hints: string[];
+  status: 'draft' | 'reviewed' | 'published' | 'retired';
+};
+type SingleChoiceTask = TaskBase & {
+  contentType: 'single-choice';
+  payload: { options: Option[]; correctOptionIds: string[] };
+};
+type ShortAnswerTask = TaskBase & {
+  contentType: 'short-answer';
+  payload: { expectedAnswer: string; acceptedAnswers: string[]; normalization: string[] };
+};
+type ThinkingTask = SingleChoiceTask | ShortAnswerTask;
+
+const CONTENT_PATH = 'content/logic/logic-reasoning/tasks.json';
+
+function contentUrl(path: string) {
+  const appBase = new URL(import.meta.env.BASE_URL, document.baseURI);
+  return new URL(path, appBase).toString();
+}
+
+function isRecord(value: unknown): value is Record<string, unknown> {
+  return typeof value === 'object' && value !== null;
+}
+
+function normalizeAnswer(value: string, rules: string[]) {
+  let answer = value;
+  if (rules.includes('trim')) answer = answer.trim();
+  if (rules.includes('collapse-whitespace')) answer = answer.replace(/\s+/g, ' ');
+  if (rules.includes('case-insensitive')) answer = answer.toLocaleLowerCase('de-DE');
+  return answer;
+}
+
+function difficultyLabel(value: DifficultyLevel) {
+  return value === 'easy' ? 'Leicht' : value === 'medium' ? 'Mittel' : 'Schwer';
+}
 
 export function ThinkingPage() {
+  const [tasks, setTasks] = useState<ThinkingTask[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [loadError, setLoadError] = useState('');
+  const [started, setStarted] = useState(false);
+  const [taskIndex, setTaskIndex] = useState(0);
+  const [selectedOption, setSelectedOption] = useState('');
+  const [shortAnswer, setShortAnswer] = useState('');
+  const [result, setResult] = useState<boolean | null>(null);
+  const [hintIndex, setHintIndex] = useState(0);
+  const [score, setScore] = useState(0);
+  const [finished, setFinished] = useState(false);
+  const [storageWarning, setStorageWarning] = useState('');
+  const [saving, setSaving] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch(contentUrl(CONTENT_PATH), { cache: 'no-store' })
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`Denkaufgaben konnten nicht geladen werden (${response.status}).`);
+        const data: unknown = await response.json();
+        if (!Array.isArray(data)) throw new Error('Die Denkaufgaben-Datei hat kein gültiges Listenformat.');
+        const valid = data.filter((item): item is ThinkingTask =>
+          isRecord(item) &&
+          item.domain === 'thinking' &&
+          item.categoryId === 'thinking.logic-reasoning' &&
+          (item.status === 'draft' || item.status === 'reviewed') &&
+          (item.contentType === 'single-choice' || item.contentType === 'short-answer') &&
+          isRecord(item.payload) &&
+          typeof item.id === 'string' &&
+          typeof item.topicId === 'string' &&
+          typeof item.competenceId === 'string' &&
+          typeof item.prompt === 'string' &&
+          typeof item.explanation === 'string'
+        );
+        if (valid.length !== data.length || valid.length === 0) {
+          throw new Error('Die Pilotdatei enthält ungültige oder nicht freigegebene Denkaufgaben.');
+        }
+        if (!cancelled) setTasks(valid);
+      })
+      .catch((error: unknown) => {
+        if (!cancelled) setLoadError(error instanceof Error ? error.message : 'Unbekannter Ladefehler.');
+      })
+      .finally(() => {
+        if (!cancelled) setLoading(false);
+      });
+    return () => { cancelled = true; };
+  }, []);
+
+  const task = tasks[taskIndex];
+  const shuffledOptions = useMemo(() => {
+    if (!task || task.contentType !== 'single-choice') return [];
+    // Stable option order within a task: no random reshuffle between renders.
+    return task.payload.options;
+  }, [task]);
+
+  function resetSession() {
+    setStarted(false);
+    setTaskIndex(0);
+    setSelectedOption('');
+    setShortAnswer('');
+    setResult(null);
+    setHintIndex(0);
+    setScore(0);
+    setFinished(false);
+    setStorageWarning('');
+  }
+
+  async function checkAnswer() {
+    if (!task || result !== null || saving) return;
+    let correct = false;
+    if (task.contentType === 'single-choice') {
+      correct = task.payload.correctOptionIds.includes(selectedOption);
+    } else {
+      const normalized = normalizeAnswer(shortAnswer, task.payload.normalization);
+      correct = task.payload.acceptedAnswers.some(
+        (accepted) => normalizeAnswer(accepted, task.payload.normalization) === normalized
+      );
+    }
+    setResult(correct);
+    if (correct) setScore((current) => current + 1);
+    setSaving(true);
+    try {
+      await saveTaskResult({
+        id: `${task.id}:${new Date().toISOString()}`,
+        taskId: task.id,
+        categoryId: task.categoryId,
+        competenceId: task.competenceId,
+        topicId: task.topicId,
+        difficulty: task.difficulty,
+        outcome: correct ? (hintIndex > 0 ? 'correct_supported' : 'correct_independent') : 'incorrect',
+        attemptCount: 1,
+        hintCount: hintIndex,
+        completedAt: new Date().toISOString(),
+        modelVersion: 1,
+      });
+    } catch {
+      setStorageWarning('Dein Ergebnis wurde ausgewertet, konnte aber nicht dauerhaft gespeichert werden.');
+    } finally {
+      setSaving(false);
+    }
+  }
+
+  function nextTask() {
+    if (taskIndex >= tasks.length - 1) {
+      setFinished(true);
+      return;
+    }
+    setTaskIndex((current) => current + 1);
+    setSelectedOption('');
+    setShortAnswer('');
+    setResult(null);
+    setHintIndex(0);
+    setStorageWarning('');
+  }
+
+  const answerReady = task?.contentType === 'single-choice'
+    ? selectedOption.length > 0
+    : shortAnswer.trim().length > 0;
+
   return (
     <>
       <PageHeading page="denken" />
-      <EmptyPanel
-        icon="brain"
-        title="Dein Denkraum"
-        text="Hier entstehen Logikaufgaben, Muster, Rätselketten und strategische Herausforderungen. Jede Aufgabe wird später mit einer nachvollziehbaren Erklärung ergänzt."
-      />
+      <div className="pilot-topline">
+        <span className="task-meta">PILOTBEREICH · LOGIK &amp; SCHLUSSFOLGERN</span>
+        <span className="pilot-status">TESTPILOT · 8 AUFGABEN</span>
+      </div>
+
+      {loading && <section className="pilot-panel" aria-live="polite">Denkaufgaben werden geladen …</section>}
+      {!loading && loadError && (
+        <section className="pilot-panel" role="alert">
+          <strong>Der Denk-Pilot ist derzeit nicht verfügbar.</strong>
+          <p>{loadError}</p>
+        </section>
+      )}
+
+      {!loading && !loadError && !started && !finished && (
+        <section className="pilot-panel">
+          <div className="eyebrow">DEIN ERSTER DENK-PILOT</div>
+          <h2>Logik &amp; Schlussfolgern</h2>
+          <p>Untersuche Aussagen, verknüpfe Hinweise und finde heraus, was sich zwingend daraus ableiten lässt.</p>
+          <div className="task-meta">8 Aufgaben <span>·</span> Junior-Pilot (Zielgruppe 8–10 Jahre) <span>·</span> Leicht bis anspruchsvoll</div>
+          <p className="field-hint">Nach jeder Antwort erhältst du eine Erklärung. Hinweise helfen dir weiter und werden als unterstützte Lösung erfasst.</p>
+          <button className="primary-action" type="button" onClick={() => setStarted(true)}>Denk-Pilot starten</button>
+        </section>
+      )}
+
+      {started && task && !finished && (
+        <section className="pilot-panel" aria-labelledby="thinking-task-title">
+          <div className="pilot-progress-row">
+            <div>
+              <div className="eyebrow">LOGIK &amp; SCHLUSSFOLGERN</div>
+              <h2 id="thinking-task-title">{task.title ?? 'Denkaufgabe'}</h2>
+            </div>
+            <span className="task-meta">{taskIndex + 1} / {tasks.length}</span>
+          </div>
+          <div className="progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={tasks.length} aria-valuenow={taskIndex + (result !== null ? 1 : 0)} aria-label="Fortschritt im Denk-Pilot">
+            <span style={{ width: `${((taskIndex + (result !== null ? 1 : 0)) / tasks.length) * 100}%` }} />
+          </div>
+          <div className="task-meta">{difficultyLabel(task.difficulty)} <span>·</span> {task.learningObjective}</div>
+          <p className="task-prompt">{task.prompt}</p>
+
+          {task.contentType === 'single-choice' && (
+            <div className="answer-options" role="group" aria-label="Antwortmöglichkeiten">
+              {shuffledOptions.map((option, index) => (
+                <button
+                  className={`answer-option${selectedOption === option.id ? ' selected' : ''}${result !== null && task.payload.correctOptionIds.includes(option.id) ? ' correct-answer' : ''}`}
+                  type="button"
+                  key={option.id}
+                  onClick={() => setSelectedOption(option.id)}
+                  disabled={result !== null}
+                  aria-pressed={selectedOption === option.id}
+                >
+                  <span className="answer-letter">{String.fromCharCode(65 + index)}</span>
+                  <span>{option.text}</span>
+                </button>
+              ))}
+            </div>
+          )}
+
+          {task.contentType === 'short-answer' && (
+            <label className="task-input-label">
+              <span className="field-hint">Deine Antwort (ein Begriff oder Name)</span>
+              <input
+                className="task-answer-input"
+                type="text"
+                value={shortAnswer}
+                onChange={(event) => setShortAnswer(event.target.value)}
+                placeholder="Ein Begriff (1–2 Wörter) …"
+                maxLength={80}
+                disabled={result !== null}
+              />
+            </label>
+          )}
+
+          {result === null && task.hints.length > 0 && (
+            <div className="hint-area">
+              <button className="secondary-action" type="button" onClick={() => setHintIndex((current) => Math.min(current + 1, task.hints.length))} disabled={hintIndex >= task.hints.length}>
+                {hintIndex === 0 ? 'Hinweis anzeigen' : 'Nächsten Hinweis anzeigen'}
+              </button>
+              {hintIndex > 0 && <p>{task.hints[hintIndex - 1]}</p>}
+            </div>
+          )}
+
+          {result === null && (
+            <button className="primary-action" type="button" onClick={checkAnswer} disabled={!answerReady || saving}>
+              Antwort prüfen
+            </button>
+          )}
+
+          {result !== null && (
+            <div className={`answer-feedback ${result ? 'is-correct' : 'is-incorrect'}`} aria-live="polite">
+              <strong>{result ? 'Richtig gelöst.' : 'Noch nicht richtig.'}</strong>
+              <p>{task.explanation}</p>
+              {task.contentType === 'short-answer' && !result && <p>Gesuchte Lösung: <strong>{task.payload.expectedAnswer}</strong></p>}
+              {storageWarning && <p role="status">{storageWarning}</p>}
+              <button className="primary-action" type="button" onClick={nextTask} disabled={saving}>{taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
+            </div>
+          )}
+        </section>
+      )}
+
+      {finished && (
+        <section className="pilot-result">
+          <div className="eyebrow">PILOT ABGESCHLOSSEN</div>
+          <h2>Dein Denk-Ergebnis</h2>
+          <p className="pilot-score">{score} <span>/ {tasks.length} richtig</span></p>
+          <p>Du hast dich durch acht Logikaufgaben gearbeitet. Entscheidend ist nicht nur das Ergebnis, sondern auch, wie du Hinweise nutzt und Schlussfolgerungen nachvollziehst.</p>
+          {storageWarning && <p role="status">{storageWarning}</p>}
+          <button className="primary-action" type="button" onClick={resetSession}>Noch einmal spielen</button>
+        </section>
+      )}
     </>
   );
 }

@@ -1,0 +1,373 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:145c5cae-92bb-4f77-887f-d42d68b40342",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.statements",
+    "competenceId": "thinking.logic.statements.inference",
+    "contentType": "single-choice",
+    "title": "L01 – Rosen und Blumen",
+    "prompt": "Alle Rosen sind Blumen. Keine Blume ist ein Tier. Welche Aussage folgt zwingend?",
+    "explanation": "Alle Rosen gehören zu den Blumen. Keine Blume ist ein Tier. Deshalb kann auch keine Rose ein Tier sein.",
+    "difficulty": "easy",
+    "learningObjective": "Zwei Aussagen logisch verknüpfen und eine zwingende Schlussfolgerung erkennen.",
+    "hints": [
+      "Überlege zuerst, zu welcher Gruppe alle Rosen gehören.",
+      "Prüfe anschließend, was für alle Blumen gilt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l01-opt-a",
+          "text": "Alle Tiere sind Rosen."
+        },
+        {
+          "id": "l01-opt-b",
+          "text": "Keine Rose ist ein Tier."
+        },
+        {
+          "id": "l01-opt-c",
+          "text": "Manche Blumen sind Tiere."
+        }
+      ],
+      "correctOptionIds": [
+        "l01-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:120323ac-36e7-4c0d-94e9-9f203e156df0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.deduction",
+    "competenceId": "thinking.logic.deduction.constraints",
+    "contentType": "short-answer",
+    "title": "L02 – Wer ist am langsamsten?",
+    "prompt": "Mia ist schneller als Ben. Ben ist schneller als Leon. Wer ist am langsamsten?",
+    "explanation": "Mia ist schneller als Ben und Ben ist schneller als Leon. Leon steht deshalb am Ende der Reihenfolge und ist am langsamsten.",
+    "difficulty": "easy",
+    "learningObjective": "Vergleichsinformationen zu einer eindeutigen Reihenfolge verbinden.",
+    "hints": [
+      "Vergleiche zuerst Mia und Ben.",
+      "Wer ist langsamer als Ben?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Leon",
+      "acceptedAnswers": [
+        "Leon"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:2a984d43-d1d7-4ac8-8267-415e06aa13aa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.assignment",
+    "competenceId": "thinking.logic.assignment.mapping",
+    "contentType": "short-answer",
+    "title": "L03 – Drei Personen, drei Getränke",
+    "prompt": "Noah, Mia und Oskar trinken jeweils genau eines dieser Getränke: Tee, Wasser oder Saft. Jede Person trinkt ein anderes Getränk. Noah trinkt Wasser. Mia trinkt keinen Tee. Oskar trinkt keinen Saft. Welches Getränk trinkt Oskar?",
+    "explanation": "Noah trinkt bereits Wasser. Oskar kann keinen Saft trinken und Wasser ist schon vergeben. Also bleibt für Oskar Tee.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrere Hinweise durch Ausschlussverfahren kombinieren.",
+    "hints": [
+      "Wasser ist bereits Noah zugeordnet.",
+      "Welche Getränke bleiben für Oskar noch übrig?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Tee",
+      "acceptedAnswers": [
+        "Tee"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:c9a441d6-5457-4b66-81b6-2d69f5c8e619",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.statements",
+    "competenceId": "thinking.logic.statements.inference",
+    "contentType": "single-choice",
+    "title": "L04 – Der richtige Schlüssel",
+    "prompt": "Für diese Tür gilt: Sie öffnet sich genau dann, wenn der richtige Schlüssel benutzt wird. Die Tür ist geschlossen geblieben. Was folgt daraus?",
+    "explanation": "Die Tür öffnet sich genau dann, wenn der richtige Schlüssel benutzt wird. Da sie geschlossen geblieben ist, wurde nicht der richtige Schlüssel benutzt.",
+    "difficulty": "medium",
+    "learningObjective": "Eine eindeutige Wenn-und-nur-wenn-Regel korrekt anwenden.",
+    "hints": [
+      "Achte auf die Wörter „genau dann, wenn“.",
+      "Welche Bedingung muss erfüllt sein, damit die Tür offen ist?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l04-opt-a",
+          "text": "Der richtige Schlüssel wurde benutzt."
+        },
+        {
+          "id": "l04-opt-b",
+          "text": "Der richtige Schlüssel wurde nicht benutzt."
+        },
+        {
+          "id": "l04-opt-c",
+          "text": "Es wurden zwei Schlüssel gleichzeitig benutzt."
+        }
+      ],
+      "correctOptionIds": [
+        "l04-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:39420222-056b-4048-9cdd-520349bac035",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.truth-lies",
+    "competenceId": "thinking.logic.truth-lies.consistency",
+    "contentType": "single-choice",
+    "title": "L05 – Die drei Kisten",
+    "prompt": "Anna sagt immer die Wahrheit. Ben lügt immer. Anna sagt: „Der Schatz liegt in der roten Kiste.“ Ben sagt: „Der Schatz liegt nicht in der roten Kiste.“ In welcher Kiste liegt der Schatz?",
+    "explanation": "Anna sagt immer die Wahrheit. Ihre Aussage ist daher richtig: Der Schatz liegt in der roten Kiste. Bens gegenteilige Aussage ist falsch.",
+    "difficulty": "medium",
+    "learningObjective": "Aussagen anhand bekannter Wahrheitsbedingungen bewerten.",
+    "hints": [
+      "Vertraue der Aussage von Anna.",
+      "Welche Kiste nennt Anna?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l05-opt-a",
+          "text": "In der roten Kiste."
+        },
+        {
+          "id": "l05-opt-b",
+          "text": "In der blauen Kiste."
+        },
+        {
+          "id": "l05-opt-c",
+          "text": "In der grünen Kiste."
+        }
+      ],
+      "correctOptionIds": [
+        "l05-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:e8db1c85-7699-4f8b-baa9-4bfe80844e0d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.deduction",
+    "competenceId": "thinking.logic.deduction.constraints",
+    "contentType": "short-answer",
+    "title": "L06 – Wer kam zuerst?",
+    "prompt": "Drei Kinder kamen nacheinander in einen Raum: Alex, Bea und Chris. Alex kam vor Bea. Chris kam nach Bea. Wer kam sicher zuerst?",
+    "explanation": "Alex kam vor Bea und Bea kam vor Chris. Die Reihenfolge lautet Alex, Bea, Chris. Alex kam zuerst.",
+    "difficulty": "easy",
+    "learningObjective": "Mehrere Reihenfolge-Hinweise zu einer eindeutigen Reihenfolge verbinden.",
+    "hints": [
+      "Wer muss vor Bea kommen?",
+      "Chris kommt erst nach Bea."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Alex",
+      "acceptedAnswers": [
+        "Alex"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:79bb32c0-2441-43c1-abc4-0f71d0d8b052",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.deduction",
+    "competenceId": "thinking.logic.deduction.constraints",
+    "contentType": "short-answer",
+    "title": "L07 – Welche Kugelfarbe bleibt?",
+    "prompt": "In einer Schublade liegen nur rote, blaue und grüne Kugeln. Eine Kugel ist nicht rot und auch nicht grün. Welche Farbe hat sie?",
+    "explanation": "Es gibt nur drei mögliche Farben. Rot und Grün sind ausgeschlossen. Deshalb muss die Kugel blau sein.",
+    "difficulty": "easy",
+    "learningObjective": "Möglichkeiten systematisch ausschließen.",
+    "hints": [
+      "Es gibt insgesamt nur drei Farben.",
+      "Streiche die beiden Farben, die ausgeschlossen wurden."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Blau",
+      "acceptedAnswers": [
+        "Blau"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:1a850af6-1522-4d6c-883e-eaa3a9226a60",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.deduction",
+    "competenceId": "thinking.logic.deduction.constraints",
+    "contentType": "short-answer",
+    "title": "L08 – Wer muss ganz vorne stehen?",
+    "prompt": "Vier Personen – Alex, Bea, Chris und Dana – stehen in einer Reihe. Alex steht vor Chris. Dana steht hinter Bea. Bea steht vor Alex. Welche Person muss zwingend ganz vorne stehen?",
+    "explanation": "Bea steht vor Alex. Alex steht vor Chris. Außerdem steht Dana hinter Bea. Damit steht Bea vor allen drei anderen Personen und muss ganz vorne stehen.",
+    "difficulty": "hard",
+    "learningObjective": "Mehrere Reihenfolge-Bedingungen gleichzeitig berücksichtigen und eine zwingende Position ableiten.",
+    "hints": [
+      "Verbinde zuerst die Hinweise zu Alex und Chris.",
+      "Prüfe anschließend, wo Bea im Verhältnis zu Alex und Dana stehen muss."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Bea",
+      "acceptedAnswers": [
+        "Bea"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  }
+]

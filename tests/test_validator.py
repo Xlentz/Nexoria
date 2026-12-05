@@ -59,5 +59,27 @@ class ContentTests(unittest.TestCase):
         for record in records:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
 
+
+    def test_thinking_logic_pilot_records(self):
+        records = load_json(BASE/"public/content/logic/logic-reasoning/tasks.json")
+        self.assertEqual(len(records), 8)
+        self.assertEqual({record["domain"] for record in records}, {"thinking"})
+        self.assertEqual({record["categoryId"] for record in records}, {"thinking.logic-reasoning"})
+        self.assertEqual({record["status"] for record in records}, {"draft"})
+        self.assertEqual({record["contentType"] for record in records}, {"single-choice", "short-answer"})
+        ids = [record["id"] for record in records]
+        self.assertEqual(len(ids), len(set(ids)))
+        for record in records:
+            self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
+            self.assertFalse(record["review"]["checks"]["technical"])
+            payload = record["payload"]
+            if record["contentType"] == "single-choice":
+                option_ids = [option["id"] for option in payload["options"]]
+                self.assertEqual(len(option_ids), len(set(option_ids)))
+                self.assertEqual(len(payload["correctOptionIds"]), 1)
+                self.assertIn(payload["correctOptionIds"][0], option_ids)
+            else:
+                self.assertIn(payload["expectedAnswer"], payload["acceptedAnswers"])
+
 if __name__ == "__main__":
     unittest.main()
