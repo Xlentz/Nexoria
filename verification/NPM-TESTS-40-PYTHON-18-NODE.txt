@@ -1,0 +1,175 @@
+
+> nexoria@0.9.6-rc.2 test
+> npm run test:content && npm run test:adaptive
+
+
+> nexoria@0.9.6-rc.2 test:content
+> python -m unittest discover -s tests -p "test_*.py" -v
+
+test_all_tasks_belong_to_the_language_category (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_all_tasks_belong_to_the_language_category) ... ok
+test_all_tasks_pass_exact_canonical_schema_1_4 (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_all_tasks_pass_exact_canonical_schema_1_4) ... ok
+test_all_tasks_remain_draft_and_schema_1_4 (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_all_tasks_remain_draft_and_schema_1_4) ... ok
+test_category_registry_entry_is_active_and_unique (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_category_registry_entry_is_active_and_unique) ... ok
+test_claim_mapping_covers_all_tasks_and_source_refs_resolve (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_claim_mapping_covers_all_tasks_and_source_refs_resolve) ... ok
+test_competence_references_resolve (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_competence_references_resolve) ... ok
+test_difficulty_distribution_and_expert_challenge (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_difficulty_distribution_and_expert_challenge) ... ok
+test_exactly_100_tasks_and_unique_ids (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_exactly_100_tasks_and_unique_ids) ... ok
+test_global_wrong_answer_review_uses_all_seven_worlds (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_global_wrong_answer_review_uses_all_seven_worlds) ... ok
+test_knowledge_catalog_has_seven_unique_worlds (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_knowledge_catalog_has_seven_unique_worlds) ... ok
+test_no_age_or_difficulty_relabeling (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_no_age_or_difficulty_relabeling) ... ok
+test_no_duplicate_ids_across_existing_knowledge_worlds (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_no_duplicate_ids_across_existing_knowledge_worlds) ... ok
+test_profile_progress_area_is_registered_exactly_once (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_profile_progress_area_is_registered_exactly_once) ... ok
+test_react_knowledge_world_is_registered_exactly_once (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_react_knowledge_world_is_registered_exactly_once) ... ok
+test_service_worker_precaches_language_tasks_exactly_once (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_service_worker_precaches_language_tasks_exactly_once) ... ok
+test_source_task_file_matches_v0510_sha256 (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_source_task_file_matches_v0510_sha256) ... ok
+test_normalization_trims_and_folds_case (test_quality_gate.QualityGateTests.test_normalization_trims_and_folds_case) ... ok
+test_short_answer_expected_in_answer_set (test_quality_gate.QualityGateTests.test_short_answer_expected_in_answer_set) ... ok
+test_short_answer_expected_must_be_accepted (test_quality_gate.QualityGateTests.test_short_answer_expected_must_be_accepted) ... ok
+test_all_one_hundred_tasks_are_reviewed_and_have_review_metadata (test_science_space_integration.ScienceSpaceIntegrationTests.test_all_one_hundred_tasks_are_reviewed_and_have_review_metadata) ... ok
+test_category_is_active_in_registry (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_registered_in_knowledge_ui) ... ok
+test_science_tasks_have_sources_and_claim_mapping (test_science_space_integration.ScienceSpaceIntegrationTests.test_science_tasks_have_sources_and_claim_mapping) ... ok
+test_all_100_tasks_are_available_as_drafts (test_sport_movement_integration.SportMovementIntegrationTests.test_all_100_tasks_are_available_as_drafts) ... ok
+test_category_is_active_in_registry (test_sport_movement_integration.SportMovementIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui_and_precache (test_sport_movement_integration.SportMovementIntegrationTests.test_category_is_registered_in_knowledge_ui_and_precache) ... ok
+test_claim_mapping_covers_every_task (test_sport_movement_integration.SportMovementIntegrationTests.test_claim_mapping_covers_every_task) ... ok
+test_all_100_tasks_are_available_as_drafts (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_all_100_tasks_are_available_as_drafts) ... ok
+test_category_is_active_in_registry (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui_and_precache (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_registered_in_knowledge_ui_and_precache) ... ok
+test_claim_mapping_covers_every_task (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_claim_mapping_covers_every_task) ... ok
+test_domain_mismatch (test_validator.ContentTests.test_domain_mismatch) ... ok
+test_duplicate_option_ids (test_validator.ContentTests.test_duplicate_option_ids) ... ok
+test_knowledge_registry_is_active (test_validator.ContentTests.test_knowledge_registry_is_active) ... ok
+test_nature_environment_category_records (test_validator.ContentTests.test_nature_environment_category_records) ... ok
+test_numbers_mathematics_category_records (test_validator.ContentTests.test_numbers_mathematics_category_records) ... ok
+test_published_with_failed_check (test_validator.ContentTests.test_published_with_failed_check) ... ok
+test_published_without_review (test_validator.ContentTests.test_published_without_review) ... ok
+test_unknown_category (test_validator.ContentTests.test_unknown_category) ... ok
+test_valid_draft (test_validator.ContentTests.test_valid_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 0.147s
+
+OK
+
+> nexoria@0.9.6-rc.2 test:adaptive
+> node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs tests/languageCommunicationIntegration.test.mjs
+
+TAP version 13
+# Subtest: easy preference keeps every task and ranks selected difficulty first
+ok 1 - easy preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 1.124843
+  type: 'test'
+  ...
+# Subtest: medium preference keeps every task and ranks selected difficulty first
+ok 2 - medium preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 0.101963
+  type: 'test'
+  ...
+# Subtest: hard preference keeps every task and ranks selected difficulty first
+ok 3 - hard preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 0.833764
+  type: 'test'
+  ...
+# Subtest: unknown and legacy adaptive preferences safely map to medium
+ok 4 - unknown and legacy adaptive preferences safely map to medium
+  ---
+  duration_ms: 0.117447
+  type: 'test'
+  ...
+# Subtest: difficulty ranking never filters out a level
+ok 5 - difficulty ranking never filters out a level
+  ---
+  duration_ms: 0.096855
+  type: 'test'
+  ...
+# Subtest: Sprache & Kommunikation: 100 Single-Choice-Draft-Aufgaben sind spielmechanisch verfügbar
+ok 6 - Sprache & Kommunikation: 100 Single-Choice-Draft-Aufgaben sind spielmechanisch verfügbar
+  ---
+  duration_ms: 0.737129
+  type: 'test'
+  ...
+# Subtest: Wissenskatalog enthält sieben eindeutige Wissenswelten
+ok 7 - Wissenskatalog enthält sieben eindeutige Wissenswelten
+  ---
+  duration_ms: 0.245239
+  type: 'test'
+  ...
+# Subtest: Wissenswelt ist in der App genau einmal registriert
+ok 8 - Wissenswelt ist in der App genau einmal registriert
+  ---
+  duration_ms: 0.125579
+  type: 'test'
+  ...
+# Subtest: Offline-Precache enthält die Sprachaufgaben-Datei genau einmal
+ok 9 - Offline-Precache enthält die Sprachaufgaben-Datei genau einmal
+  ---
+  duration_ms: 0.870299
+  type: 'test'
+  ...
+# Subtest: easy-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 10 - easy-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 0.774155
+  type: 'test'
+  ...
+# Subtest: medium-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 11 - medium-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 0.131538
+  type: 'test'
+  ...
+# Subtest: hard-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 12 - hard-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 0.16616
+  type: 'test'
+  ...
+# Subtest: Lernpriorisierung erhält die vollständige 100-Aufgaben-Menge
+ok 13 - Lernpriorisierung erhält die vollständige 100-Aufgaben-Menge
+  ---
+  duration_ms: 0.238018
+  type: 'test'
+  ...
+# Subtest: unseen tasks are prioritized, but answered tasks remain in the pool
+ok 14 - unseen tasks are prioritized, but answered tasks remain in the pool
+  ---
+  duration_ms: 1.280087
+  type: 'test'
+  ...
+# Subtest: open failures precede previously answered tasks after all have been attempted
+ok 15 - open failures precede previously answered tasks after all have been attempted
+  ---
+  duration_ms: 0.134702
+  type: 'test'
+  ...
+# Subtest: a completed cycle keeps the full task pool available
+ok 16 - a completed cycle keeps the full task pool available
+  ---
+  duration_ms: 0.968808
+  type: 'test'
+  ...
+# Subtest: latest attempt determines whether a task is an open failure
+ok 17 - latest attempt determines whether a task is an open failure
+  ---
+  duration_ms: 0.204468
+  type: 'test'
+  ...
+# Subtest: 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+ok 18 - 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+  ---
+  duration_ms: 0.267923
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 68.572547

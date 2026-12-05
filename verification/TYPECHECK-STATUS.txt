@@ -1,0 +1,10 @@
+TypeScript status: NOT VERIFIED – missing local dependencies.
+
+The project has no node_modules directory in the ZIP or this working copy. A global tsc --noEmit invocation was attempted, but React and React type declarations are unavailable. The resulting TS2307/JSX intrinsic-element diagnostics are dependency-resolution fallout and cannot establish whether the app typechecks once npm ci has installed the declared packages.
+
+Vite is not installed locally. npm run build was therefore not claimed as passed.
+
+Next step on a machine/CI runner with registry access:
+  npm ci
+  npm run typecheck
+  npm run build

@@ -1,0 +1,28 @@
+{
+  "contentPackageVersion": "0.5.10",
+  "sourcePackage": "NEXORIA-SPRACHE-KOMMUNIKATION-V0.5.10-QUALITAETSSICHERUNG.zip",
+  "sourceTaskFile": "tasks.json",
+  "sourceTaskFileSha256": "f03a9a927630013236a343c4cdbcc6aba548833e2202feff5b279c794ad761af",
+  "schemaVersion": "1.4",
+  "categoryId": "knowledge.language-communication",
+  "taskCount": 100,
+  "statusCounts": {
+    "draft": 100
+  },
+  "contentTypeCounts": {
+    "single-choice": 100
+  },
+  "difficultyCounts": {
+    "easy": 59,
+    "medium": 40,
+    "hard": 1
+  },
+  "topicCount": 16,
+  "competenceCount": 66,
+  "sourceRegisterCount": 82,
+  "claimMappingCount": 104,
+  "ageReassessmentVersion": "0.5.11",
+  "ageReassessmentStatus": "PROPOSED_NOT_PRODUCTION_APPROVED",
+  "productionApproval": false,
+  "note": "The 100 tasks are unchanged from the source package and retain status draft. Age recommendations are editorial metadata, not an app runtime filter."
+}

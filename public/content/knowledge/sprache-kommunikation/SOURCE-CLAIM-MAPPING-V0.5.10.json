@@ -1,0 +1,938 @@
+[
+  {
+    "taskId": "nexoria:knowledge:95c37bdd-efd3-5c8d-9314-0536853c78a3",
+    "claim": "Nomen in einem einfachen Satzkontext erkennen.",
+    "sourceId": "DUDEN-WORTARTEN",
+    "locator": "Tabelle „Nomen“: Großschreibung, Genus und typische Funktion als Subjekt/Objekt; Tabelle „Verb“ und „Adjektiv“ für Abgrenzung der Distraktoren.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:aae2b96c-5b45-544a-8e95-0b736900f310",
+    "claim": "Verben als Wörter für Handlungen, Vorgänge oder Zustände im Satz erkennen.",
+    "sourceId": "DUDEN-WORTARTEN",
+    "locator": "Tabelle „Verb“: finite Verbform, Flexion und Funktion als Prädikat.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:a3171d2f-479f-5645-a53e-a05c67fd95ce",
+    "claim": "Adjektive in einem Satz erkennen.",
+    "sourceId": "DUDEN-WORTARTEN",
+    "locator": "Tabelle „Adjektiv“: Flexion, Steigerbarkeit sowie attributiver/prädikativer Gebrauch.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:10bad36f-6556-51f8-8775-392946562787",
+    "claim": "Ein Personalpronomen in einem einfachen Satzkontext erkennen.",
+    "sourceId": "IDS-PRONOMEN",
+    "locator": "Abschnitt „Definition“: Pronomen als deklinierbare Wortart; Unterarten ausdrücklich einschließlich Personalpronomen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "IDS grammis definiert Pronomen und führt das anaphorische Personalpronomen als Subklasse; die Aufgabe identifiziert „Sie“ als Personalpronomen."
+  },
+  {
+    "taskId": "nexoria:knowledge:1e16eaae-fd25-5062-a075-9cfc1175664b",
+    "claim": "Das Subjekt mithilfe der Wer-oder-was-Frage bestimmen.",
+    "sourceId": "DUDEN-SATZGLIEDER",
+    "locator": "Tabellenzeile „Subjekt“: typische Kennzeichen und Fragewort „Wer oder was?“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:6c9478cb-54ff-593a-b25d-941aa8bbf9e9",
+    "claim": "Das Prädikat in einem einfachen Satz bestimmen.",
+    "sourceId": "DUDEN-SATZGLIEDER",
+    "locator": "Tabellenzeile „Prädikat“: enthält ein bestimmtes (finites) Verb.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:8eff8400-f07b-5cc9-8721-40458c02301b",
+    "claim": "Ein Akkusativobjekt mithilfe der Wen-oder-was-Frage erkennen.",
+    "sourceId": "DUDEN-SATZGLIEDER",
+    "locator": "Tabellenzeile „Akkusativobjekt“: direktes Objekt; Fragewort „Wen oder was?“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:2a755234-8709-5138-b25c-4e8db2f18272",
+    "claim": "Einen mit „weil“ eingeleiteten Nebensatz erkennen.",
+    "sourceId": "IDS-KAUSAL-KONNEKTOREN",
+    "locator": "Eintrag „Kausale Konnektoren“: weil, da und denn werden ausdrücklich als zentrale kausale Konnektoren genannt; die Quelle beschreibt die Grund-Folge-Relation.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "IDS grammis nennt „weil“ ausdrücklich als zentralen kausalen Konnektor. Die Aufgabenformulierung enthält zusätzlich die Nebensatzstellung; der grammatische Nebensatz ist im Beispielsatz klar erkennbar."
+  },
+  {
+    "taskId": "nexoria:knowledge:8e22e103-786b-5da3-a08b-21a6770bd431",
+    "claim": "Nebensätze werden vom übergeordneten Satz mit Komma abgetrennt.",
+    "sourceId": "DUDEN-KOMMA",
+    "locator": "Abschnitt „Das Komma bei Nebensätzen“, Regel D118: Nebensätze werden vom übergeordneten Satz mit Komma abgetrennt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:dea78d75-de14-550f-88c4-b0799a08cdd5",
+    "claim": "Ein substantiviertes Verb nach einem Artikel großschreiben.",
+    "sourceId": "IDS-SUBSTANTIVIERUNG",
+    "locator": "Amtliches Regelwerk, Abschnitt D / §57 „Substantivierungen“: Wörter anderer Wortarten werden großgeschrieben, wenn sie als Substantive gebraucht werden; Erkennungsmerkmal u. a. ein vorausgehender Artikel.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkrete Regelstelle geöffnet; Artikelmerkmal und Großschreibung stimmen mit dem Claim überein."
+  },
+  {
+    "taskId": "nexoria:knowledge:fc6252b1-6051-5b49-abe2-64c61c32f8ab",
+    "claim": "Eine häufige Getrenntschreibung bei Verbverbindungen anwenden.",
+    "sourceId": "DUDEN-SPAZIEREN",
+    "locator": "Duden-Eintrag „spazieren“, Wendungsbeleg unter Bedeutung 1: „spazieren gehen“; die getrennte Schreibung ist im konkreten Ausdruck dokumentiert.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkreter Wörterbucheintrag mit der gesuchten Wendung."
+  },
+  {
+    "taskId": "nexoria:knowledge:1e29879d-c7b4-5430-b8c2-fbce1fddc9b4",
+    "claim": "Ein zusammengesetztes Nomen erkennen.",
+    "sourceId": "IDS-KOMPOSITION",
+    "locator": "Systematische Grammatik, Abschnitt „Komposition“: mindestens zwei Einheiten werden zu einem Kompositum zusammengesetzt; Beispiele u. a. Königsmantel und Kleingarten.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Definition und Beispiele belegen die Zusammensetzung."
+  },
+  {
+    "taskId": "nexoria:knowledge:7cd9d784-fea5-556b-8e54-620f63b7c9e0",
+    "claim": "Ein Präfix als vorangestellten Wortbildungsteil erkennen.",
+    "sourceId": "CAM-WORDFORMATION",
+    "locator": "Abschnitt „Prefixes“: Präfixe werden vor die Basis bzw. den Wortstamm gesetzt; exakt der geprüfte Wortbildungsmechanismus.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:b45f7404-3e91-5152-a91e-4dc068b5bdb9",
+    "claim": "Ein kontextpassendes Synonym auswählen.",
+    "sourceId": "IDS-SYNONYMIE",
+    "locator": "Wissenschaftliche Terminologie, Eintrag „Synonymie“: weitgehende Identität der Inhaltsseite bei unterschiedlicher Ausdrucksseite; Beispiele u. a. Geige/Violine.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "IDS grammis definiert Synonymie und nennt „Geige/Violine“ als Beispiel. Die konkrete kontextuelle Auswahl „rasch“ = „schnell“ ist eine lexikalische Anwendung desselben Prinzips."
+  },
+  {
+    "taskId": "nexoria:knowledge:91e238c6-afbf-52fa-bc9d-bc1f1705a5a5",
+    "claim": "Ein Antonym zu einem geläufigen Adjektiv bestimmen.",
+    "sourceId": "DUDEN-ANTONYM",
+    "locator": "Duden-Eintrag „Antonym“: „Gegensatzwort, Oppositionswort“; Beispiel schwarz–weiß.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Wörterbuchdefinition entspricht dem Lernziel Gegenteil bestimmen."
+  },
+  {
+    "taskId": "nexoria:knowledge:849ebf67-2184-5f51-810c-b2038ff6bc25",
+    "claim": "Die kontextabhängige Bedeutung eines mehrdeutigen Wortes bestimmen.",
+    "sourceId": "IDS-POLYSEMIE",
+    "locator": "Wissenschaftliche Terminologie, Eintrag „Polysemie“: ein Ausdruck kann in verschiedenen Kontexten unterschiedliche, auf eine gemeinsame Wurzel zurückführbare Bedeutungen haben; Kontext hilft bei der Bedeutungsbestimmung.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "IDS grammis erklärt Polysemie und ausdrücklich, dass der Kontext zur Bestimmung der gemeinten Bedeutung beiträgt; das passt zum Beispiel „Bank im Park“."
+  },
+  {
+    "taskId": "nexoria:knowledge:1cf4b531-5c8a-5820-8d34-882c66b70a4d",
+    "claim": "Eine kausale Konjunktion passend einsetzen.",
+    "sourceId": "IDS-KAUSAL-KONNEKTOREN",
+    "locator": "Eintrag „Kausale Konnektoren“: weil wird ausdrücklich als zentraler kausaler Konnektor genannt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "IDS grammis nennt „weil“ ausdrücklich als zentralen kausalen Konnektor; damit ist die Einsetzung als Grundverknüpfung belegt."
+  },
+  {
+    "taskId": "nexoria:knowledge:d28ecc87-460b-5a84-9a87-e8d18d8efca5",
+    "claim": "Mehrdeutige Pronomenbezüge erkennen.",
+    "sourceId": "IDS-PRONOMEN-AMBIGUITY",
+    "locator": "IDS grammis, Abschnitt zu Pronomen: verweist ausdrücklich darauf, dass „er“ bei zwei möglichen Bezugswörtern mehrdeutig sein kann; die Aufgabe nutzt denselben grammatischen Mechanismus.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle behandelt Mehrdeutigkeit eines Personalpronomens bei mehreren möglichen Bezugswörtern ausdrücklich."
+  },
+  {
+    "taskId": "nexoria:knowledge:2c9eb6cb-3571-53c2-93f1-38f2d24187f6",
+    "claim": "Die Zeitform einer Verbform bestimmen.",
+    "sourceId": "IDS-PRATERITUM",
+    "locator": "IDS grammis, Systematische Grammatik „Präteritum“: Der Eintrag beschreibt die Präteritumform als Vergangenheitsform relativ zur Sprechzeit und enthält Beispiele mit „gestern“; das passt unmittelbar zur Bestimmung von „spielten“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.4: Fehlzuordnung zu IDS-INDIREKTE-REDE korrigiert. Die vorherige Quelle behandelte indirekte Redewiedergabe und stützte die Zeitformbestimmung der Aufgabe nicht."
+  },
+  {
+    "taskId": "nexoria:knowledge:569cc866-b21d-5a72-bf16-925ecd77389e",
+    "claim": "Direkte Rede in eine einfache Form der indirekten Rede übertragen.",
+    "sourceId": "IDS-INDIREKTE-REDE",
+    "locator": "Systematische Grammatik, Abschnitt „Mit welchen Mitteln kann Indirektheit zum Ausdruck gebracht werden?“: indirekte Redewiedergabe wird über ein einleitendes Verb/Nomen und u. a. dass-/ob-Sätze, W-Wort-Untersätze oder Verbzweit-Untersätze angezeigt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkreter Grammatikabschnitt zur indirekten Redewiedergabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:b2c2f5b6-35ee-5c70-912f-6e2631ecb461",
+    "claim": "Eine höfliche Bitte im Englischen situationsgerecht formulieren.",
+    "sourceId": "EN-REQ",
+    "locator": "Abschnitt „Requests“: could you … und would you … werden ausdrücklich als höfliche Bitten erklärt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:3fd8c9f0-e70d-57e3-8a37-eedca906a09b",
+    "claim": "Im englischen Gespräch höflich um Wiederholung bitten.",
+    "sourceId": "BC-CHECK-UNDERSTANDING",
+    "locator": "A1-Sprechbeispiel und Phrase-Liste: “Could you say that again, please?” / “Can you repeat that more slowly, please?”.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:5c044a46-16e5-50c8-8611-159bc38f14f6",
+    "claim": "Eine einfache englische Frage nach einem Weg verstehen und verwenden.",
+    "sourceId": "BC-DIRECTIONS",
+    "locator": "British Council Elementary Podcast Support Pack, PDF-Seite 15 (Dokumentseite 14), Exercise 2, Nr. 4: „How do I get to the station?“; derselbe Abschnitt behandelt höfliche indirekte Fragen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Im British-Council-PDF steht „How do I get to the station?“ wörtlich in Exercise 2, Nr. 4. Die Aufgabe fragt nach einer passenden Wegfrage."
+  },
+  {
+    "taskId": "nexoria:knowledge:5c044a46-16e5-50c8-8611-159bc38f14f6",
+    "claim": "A1-Niveaukontext: einfache Fragen und Antworten zu vertrauten Alltagssituationen.",
+    "sourceId": "BC-A1-DESCRIPTOR",
+    "locator": "British Council A1 Elementary: allgemeiner Niveau-/Kompetenzrahmen; die konkrete Wegfrage selbst ist durch den separaten BC-DIRECTIONS-Beleg gestützt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Im British-Council-PDF steht „How do I get to the station?“ wörtlich in Exercise 2, Nr. 4. Die Aufgabe fragt nach einer passenden Wegfrage."
+  },
+  {
+    "taskId": "nexoria:knowledge:cab1f9f6-93f9-5645-a87c-b72a284c6809",
+    "claim": "Eine einfache englische Frage zur Terminabsprache formulieren.",
+    "sourceId": "BC-MAKING-ARRANGEMENTS",
+    "locator": "British Council, Unit 5 „Making arrangements“, Abschnitt „Useful questions“: „Are you free next Tuesday afternoon?“, „What time would you like to meet?“ und „When would be convenient for you?“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkrete Beispielsätze zur Terminabsprache."
+  },
+  {
+    "taskId": "nexoria:knowledge:cab1f9f6-93f9-5645-a87c-b72a284c6809",
+    "claim": "Eine einfache englische Frage zur Terminabsprache formulieren.",
+    "sourceId": "BC-QUESTION-FORMS",
+    "locator": "British Council, A1–A2 „Question forms“, Grammar explanation: Fragewortstellung und Inversion bei englischen Fragen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkrete Grammatikregel zur Fragebildung; Anwendung auf Terminfrage."
+  },
+  {
+    "taskId": "nexoria:knowledge:50fbf8da-f9aa-5b6e-a612-f3d6d2e50b9f",
+    "claim": "Eine höfliche Bitte in einer einfachen Dienstleistungssituation formulieren.",
+    "sourceId": "BC-CAN-COULD",
+    "locator": "Abschnitt „Requests“ enthält ausdrücklich das Muster „Could I have my bill, please?“; dies stützt die höfliche Dienstleistungsbitte „Could I have a glass of water, please?“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "British Council LearnEnglish erklärt „could“ als höfliche Bitte und führt „Could I have my bill, please?“ ausdrücklich als Beispiel auf. Das Muster passt zur Bitte um ein Glas Wasser."
+  },
+  {
+    "taskId": "nexoria:knowledge:04722b93-5a3b-53e6-8f5a-f1f5c4813a2c",
+    "claim": "Eine höfliche englische Bitte um ein langsameres Sprechtempo formulieren.",
+    "sourceId": "BC-CHECK-UNDERSTANDING",
+    "locator": "A1-Sprechbeispiel: “Can you repeat that more slowly, please?” und “Could you say that again, please?”.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Zuordnung wurde in V0.5 neu gesetzt; im aktuellen Audit nicht als Teil der 84 offenen Datensätze gezählt."
+  },
+  {
+    "taskId": "nexoria:knowledge:cead230c-5125-5fab-afa1-d2db31da190f",
+    "claim": "Zustimmung und Unsicherheit in einer Gesprächssituation differenziert ausdrücken.",
+    "sourceId": "BC-AGREE-DISAGREE",
+    "locator": "B1-Dialog und Phrasenliste enthalten „I’m not so sure“, „I like them, but …“ und weitere abgestufte Zustimmungs-/Unsicherheitsformen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Der B1-Dialog enthält „I’m not so sure“ und „I like them, but …“ als abgestufte Zustimmung/Unsicherheit. Die Aufgabenoption verbindet diese Funktionen angemessen."
+  },
+  {
+    "taskId": "nexoria:knowledge:5e2e97be-d1a5-598a-a659-308d66341f4d",
+    "claim": "„Heavy rain“ ist eine typische Kollokation; „thick rain“ wird als untypische Verbindung gegenübergestellt.",
+    "sourceId": "CAM-COLL",
+    "locator": "Collocation: Beispieltabelle typical/incorrect collocations",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Locator ist konkret, aber Cambridge-Seite war im aktuellen Weblauf nicht abrufbar; die Zuordnung heavy rain/thick rain nicht als vollständig live verifiziert ausgeben."
+  },
+  {
+    "taskId": "nexoria:knowledge:7fb4a882-31ec-5571-99e8-5f56a749ab00",
+    "claim": "Das British Council ordnet „Dear Mr Piper“ der formellen und „Hi Tim“ der informellen E-Mail zu.",
+    "sourceId": "BC-EMAIL",
+    "locator": "Unit 4: Starting and finishing emails; Tabelle Formal/Informal",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:d7ecb8d0-cf4d-5bf6-b0fd-a8f277a4827e",
+    "claim": "Eine häufige lexikalische Variante des britischen und amerikanischen Englisch zuordnen.",
+    "sourceId": "CAM-HOLIDAY-VACATION",
+    "locator": "Cambridge Dictionary, Eintrag „holiday“: UK holiday; US vacation; korrespondierender Eintrag „vacation“ kennzeichnet UK holiday.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Britische und amerikanische Varianten sind explizit markiert."
+  },
+  {
+    "taskId": "nexoria:knowledge:994a9cc1-dee7-5bfb-b02e-d588481ffc00",
+    "claim": "Präpositionen drücken räumliche Beziehungen aus; Cambridge nennt unter anderem „on“ als Präposition.",
+    "sourceId": "CAM-PREP",
+    "locator": "Prepositions: uses; räumliche Beziehungen",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "CAM-USING listet Wortbildung, aber teacher als Ableitung teach + -er braucht einen konkreten Suffix-/Derivationsbeleg."
+  },
+  {
+    "taskId": "nexoria:knowledge:5a256dfe-fa10-5888-880e-dea31e17eaa9",
+    "claim": "Die Aussage einer Mengenangabe auf einem einfachen englischsprachigen Produktetikett verstehen.",
+    "sourceId": "CAM-CONTAIN",
+    "locator": "Cambridge Dictionary, Verb „contain“, Bedeutung „to have something inside or include it“; Beispiele beziehen sich auf Flüssigkeitsmengen in Flaschen und Lebensmittel.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Wörterbuchdefinition deckt die Etikettenaussage ab; die Einheit 500 ml wird nicht umgerechnet."
+  },
+  {
+    "taskId": "nexoria:knowledge:e8a7997f-7ce9-5045-b091-f732a439a639",
+    "claim": "British Council nennt Hinweise und Schilder als typische Texte im A2-Leseverstehen.",
+    "sourceId": "BC-READ",
+    "locator": "A2 reading: Beschreibung der Textsorten notices and signs",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:7200a136-b1d3-5e4f-bf1a-a27e35b57fe8",
+    "claim": "Das British Council empfiehlt „I am writing to (+ verb)“, um den Schreibzweck am Anfang klarzustellen.",
+    "sourceId": "BC-WRITE",
+    "locator": "Unit 7: Organising your writing; Abschnitt Writer purpose",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:1d918e9b-d71b-5511-9dd8-c8f9cc310e5f",
+    "claim": "Das British Council nennt „Could you …, please?“ als höfliche Bitte; diese Form lässt sich auf eine Bitte um Wiederholung anwenden.",
+    "sourceId": "BC-CHECKING-COMPREHENSION",
+    "locator": "British Council TeachingEnglish, „Checking comprehension“: empfiehlt verbale Klärungsfragen bei Missverständnissen und zeigt einen Dialog mit verwechselten Zahlen („sixty“/„seventy“).",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die konkrete Zahlenauswahl der Aufgabe ist eine analoge Anwendung desselben explizit gezeigten Klärungsverfahrens."
+  },
+  {
+    "taskId": "nexoria:knowledge:14ec0d66-38a0-5b7d-a61e-c521c0985146",
+    "claim": "British Council beschreibt Leseaufgaben, in denen Informationen aus alltäglichen Texten erschlossen werden.",
+    "sourceId": "CAM-POURING-RAIN",
+    "locator": "Dictionary-Eintrag „pouring rain“ definiert die Kollokation ausdrücklich als stark fallenden Regen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:79996060-8cb6-598c-b702-17c8db93f7e4",
+    "claim": "Cambridge führt Wortbildung und Wortschatzgebrauch als Bereiche des Englischlernens; die konkrete Ableitung folgt dem produktiven Suffix -er.",
+    "sourceId": "CAM-WORDFORMATION",
+    "locator": "Abschnitt „Suffixes“: -er wird ausdrücklich zur Bildung von Nomen für Personen verwendet, die eine Tätigkeit ausüben; Beispiel „employer“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:69791b3b-a269-53b4-99de-c82756e756f1",
+    "claim": "Minimalpaare unterscheiden sich durch einen einzelnen bedeutungsunterscheidenden Laut; Cambridge English führt englische Beispiele wie „sip/ship“ an.",
+    "sourceId": "CAM-MINIMAL",
+    "locator": "PDF-Seite 12, Abschnitt „Speech perception and phonotactics“: Minimalpaare; Beispiele „sip/ship“ und „ship/sheep“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:521feefb-ba1f-5246-bf4f-02c27f4a7140",
+    "claim": "British Council behandelt persönliche Nachrichten und digitale Mitteilungen als typische Alltagstexte.",
+    "sourceId": "CAM-BTW",
+    "locator": "Cambridge Dictionary definiert BTW ausdrücklich als schriftliche Abkürzung für „by the way“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:95b07c93-bb54-5f09-b423-56727b247a1d",
+    "claim": "Ein kurzes Gespräch mit einer höflichen englischen Schlussformel beenden.",
+    "sourceId": "ENGLISHCONNECT-CONVERSATION",
+    "locator": "EnglishConnect Teacher Manual, Appendix „Conversation Group Phrases“, Tabelle „End“: „It was nice talking to you. Bye!“, „Have a great day!“ und „Thank you.“",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Das EnglishConnect-Material führt „It was nice talking to you. Bye!“ und „Have a great day!“ ausdrücklich unter Gesprächsabschlüssen auf."
+  },
+  {
+    "taskId": "nexoria:knowledge:7e5b8121-f30a-5c05-ad24-661eb5a8dd01",
+    "claim": "Aktives Zuhören umfasst aufmerksames Zuhören, Anerkennung von Emotionen und offene/reflektierende Anschlussfragen.",
+    "sourceId": "BARNARD",
+    "locator": "Abschnitte „Wait and then reflect, summarize, or paraphrase“ sowie „Expand understanding by asking open-ended and reflective questions“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:a63059dd-7e1d-5b68-8d8a-fed1b161bbbe",
+    "claim": "Offene Fragen vermeiden reine Ja-Nein-Antworten und geben Raum, Gedanken ausführlicher zu entfalten.",
+    "sourceId": "BARNARD",
+    "locator": "Active Listening: Expand understanding by asking open-ended and reflective questions",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:9148d827-0398-513e-852d-ed632951010a",
+    "claim": "Eine Ich-bezogene Beschreibung von einem pauschalen Vorwurf unterscheiden.",
+    "sourceId": "COLLEGE-POLICING-CONFLICT",
+    "locator": "College of Policing, „Conflict management skills“, Abschnitt „MOREPIES“: I-messages personalisieren Aussagen und zeigen Verantwortung; ergänzend verbal communication: I statt you verwenden.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Explizite Empfehlung für I-Botschaften in Konfliktsituationen."
+  },
+  {
+    "taskId": "nexoria:knowledge:8df88292-003a-5f0a-90e1-6db454ea75d9",
+    "claim": "Sachinformation und Beziehungshinweis in einer Äußerung auseinanderhalten.",
+    "sourceId": "SCHULZ-VON-THUN-QUADRAT",
+    "locator": "Schulz von Thun Institut, Kommunikationsquadrat: Sachinformation auf der Sachebene; Beziehungshinweise werden durch Formulierung, Tonfall, Mimik und Gestik vermittelt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Das Kommunikationsquadrat erläutert Sachinformation auf der Sachebene und Beziehungshinweise über Formulierung, Tonfall, Mimik und Gestik."
+  },
+  {
+    "taskId": "nexoria:knowledge:9a6ff38a-edbd-59ef-87e0-446c6fbdf9a2",
+    "claim": "Konkretes und handlungsorientiertes Feedback erkennen.",
+    "sourceId": "RUTGERS-STAR-FEEDBACK",
+    "locator": "Rutgers University, STAR Feedback Framework, Abschnitte „Specific“ und „Actionable“: Feedback soll konkrete Beobachtungen und umsetzbare Verbesserungsschritte enthalten.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Das Rutgers STAR Framework definiert „Specific“ als konkretes Feedback und „Actionable“ als praktische Verbesserungsvorschläge. Das stützt die Kombination aus konkreter Stärke und umsetzbarem Verbesserungsvorschlag."
+  },
+  {
+    "taskId": "nexoria:knowledge:43b04a35-d76d-5d1c-876c-b1cd9dcc1698",
+    "claim": "Eine Aussage neutral in eigenen Worten wiedergeben und Verständnis prüfen.",
+    "sourceId": "COLLEGE-POLICING-CONFLICT",
+    "locator": "LEAPS-Modell: paraphrase – das Gehörte in eigenen Worten wiedergeben; anschließend Verständnis prüfen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:f082ffec-4eb9-543a-8190-6fefa5b2a912",
+    "claim": "FEMA empfiehlt, ohne Unterbrechung zuzuhören und erst danach angemessen zu reagieren.",
+    "sourceId": "FEMA",
+    "locator": "IS-242.b: Effective Communication; Listen without interruption",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:62d926a8-60e4-5d84-a064-ebcaf740a9aa",
+    "claim": "Eine begründete Position von einer unbegründeten Meinungsäußerung unterscheiden.",
+    "sourceId": "LISUM-ARGUMENT",
+    "locator": "Arbeitsblatt „Argumenttypen unterscheiden“ verlangt, Behauptungen und ihre Begründungen zu erkennen und die Qualität der Begründung zu prüfen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:c8475e0e-0ec7-56df-84b2-2a7689c2020b",
+    "claim": "FEMA betont, dass Kommunikation verständlich sein und sich am Bezugsrahmen des Gegenübers orientieren soll.",
+    "sourceId": "FEMA",
+    "locator": "IS-242.b: Effective Communication; frame of reference",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "FEMA deckt Zielgruppen-/Bezugsrahmen-Kommunikation; für kindgerechte Erklärung ist der Bezug plausibel, aber nicht vollständig spezifisch."
+  },
+  {
+    "taskId": "nexoria:knowledge:c8756865-16af-5e80-bb8b-5413a7e637db",
+    "claim": "In einer angespannten Gruppensituation den Arbeitsstand klären und konkrete nächste Schritte koordinieren.",
+    "sourceId": "COE-CEFR-COMPANION-2020",
+    "locator": "Skala „Facilitating collaborative interaction with peers“: Fragen zur Organisation gemeinsamer Arbeit stellen, Teamziele definieren und nächste Schritte abstimmen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:3319532d-9a1b-5930-9c57-4a3351bebf50",
+    "claim": "Nonverbale Kommunikation umfasst körperliche Ausdrucksformen wie Gestik, Mimik und Körperhaltung.",
+    "sourceId": "UNI-NONVERBAL",
+    "locator": "Chapter 5 „Nonverbal Communication“, Unterabschnitt „Kinesics“ und „Facial Expressions“: Gesten und Gesichtsausdrücke als nonverbale Kommunikation; ein Lächeln kann neben Freude auch Höflichkeit oder Angst signalisieren.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Neue Hochschul-Lehrbuchquelle belegt sowohl Gestik/Mimik als auch die Mehrdeutigkeit eines Lächelns."
+  },
+  {
+    "taskId": "nexoria:knowledge:cf559aab-3c72-5d14-8df1-e027096d0b73",
+    "claim": "Nonverbale Signale sind nicht ohne Kontext eindeutig zu interpretieren.",
+    "sourceId": "UNI-NONVERBAL",
+    "locator": "Chapter 5 „Nonverbal Communication“, Unterabschnitt „Facial Expressions“: Lächeln kann unterschiedliche Funktionen haben; seine Deutung ist nicht außerhalb des situativen Kontexts zuverlässig.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Neue Hochschul-Lehrbuchquelle belegt ausdrücklich die Kontextabhängigkeit."
+  },
+  {
+    "taskId": "nexoria:knowledge:1cc1d279-102c-56bc-ba97-bdedaf5b26e9",
+    "claim": "Kooperative Gesprächsführung ermöglicht mehreren Beteiligten, Beiträge einzubringen.",
+    "sourceId": "COE-CEFR-COMPANION-2020",
+    "locator": "Skala „Facilitating collaborative interaction with peers“: Beiträge anderer einladen und Gesprächsbeiträge in Gruppen ausbalancieren.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:910677b0-66d2-51ee-80a1-84eb826f4ab5",
+    "claim": "Klärende Fragen unterstützen die Verständigung in Interaktionen.",
+    "sourceId": "COE-CEFR-COMPANION-2020",
+    "locator": "Kapitel 3.3.2 „Interaction strategies“, Skala „Asking for clarification“; gezielte Rückfragen zur Klärung von Verständnis.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:e032bd67-c618-545b-9780-ee46e063f493",
+    "claim": "Eine kurze Information sinngemäß und adressatengerecht zwischen zwei Sprachen vermitteln.",
+    "sourceId": "COE-MEDIATION",
+    "locator": "Council of Europe, „Mediation“: Bedeutungsbildung und Ermöglichung von Kommunikation über sprachliche oder kulturelle Barrieren hinweg; Ideen und Informationen vermitteln.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle definiert Mediation ausdrücklich als Bedeutungsvermittlung und Barrierenüberwindung."
+  },
+  {
+    "taskId": "nexoria:knowledge:c4e3f16a-a3a4-5135-b76a-72c865f050b5",
+    "claim": "Kohärente, strukturierte Beiträge unterstützen mündliche Verständlichkeit.",
+    "sourceId": "COE-CEFR-COMPANION-2020",
+    "locator": "Skala „Coherence and cohesion“: Informationen und Textteile durch logische/zeitliche Verknüpfungen zu einem kohärenten Ganzen verbinden.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:58c17eca-7679-5891-abd0-f0e7ee5edb3f",
+    "claim": "Lesestrategien umfassen das Zusammenfassen von Textabschnitten und Gesamttexten.",
+    "sourceId": "LISUM-LESESTRATEGIEN",
+    "locator": "Bildungsserver Berlin-Brandenburg: Lesestrategien, Zusammenfassen",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:05c5a442-8171-53ae-b941-17822c5fdece",
+    "claim": "Ironie kann vom wörtlichen Aussagegehalt abweichen; schriftlich und situativ kann die Absicht missverstanden werden.",
+    "sourceId": "CAMBRIDGE-VERBAL-IRONY",
+    "locator": "Cambridge Handbook of Irony and Thought, Kapitel „Vocal Strategies in Verbal Irony“: beschreibt gesprochene Ironie, die Rolle von Kontext sowie vokale/prosodische Hinweise.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle behandelt ausdrücklich gesprochene verbale Ironie und die Deutung indirekter Bedeutung."
+  },
+  {
+    "taskId": "nexoria:knowledge:ef6541f3-9be6-53a0-9c47-a9732a17a22e",
+    "claim": "Deeskalierende Sprache in Konflikten auswählen.",
+    "sourceId": "COLLEGE-POLICING-CONFLICT",
+    "locator": "College of Policing, „Conflict management skills“: ruhige Ansprache, aktives Zuhören, offene Fragen und Vermeidung von Kritik an der Person; diese Techniken reduzieren Spannung und fördern Kooperation.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Spezifischer Konfliktmanagement- und Deeskalationsabschnitt."
+  },
+  {
+    "taskId": "nexoria:knowledge:dedae207-379d-505a-9767-45a77c8223c7",
+    "claim": "Kommunikative Aufgaben erfordern eine situationsangemessene Wahl von Interaktions- und Vermittlungsformen.",
+    "sourceId": "BBK-WARNKANAELE",
+    "locator": "BBK, „Bundesweiter Warntag“, Abschnitt „Was passiert?“: kommunale Warnkanäle umfassen Lautsprecherwagen und Sirenen; diese werden parallel zu digitalen Warnkanälen eingesetzt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle stützt die Wahl eines akustischen Warnkanals für die unmittelbare Warnung vor Ort."
+  },
+  {
+    "taskId": "nexoria:knowledge:f88f6a8c-d0f3-52b1-84ce-4eb97cb11ca1",
+    "claim": "Argumentative Texte verbinden eine Behauptung mit Gründen und stützenden Beispielen oder Erläuterungen.",
+    "sourceId": "LISUM-ARGUMENT",
+    "locator": "Arbeitsblatt 27 unterscheidet ausdrücklich Behauptung und Begründung und behandelt Argumenttypen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:2f6f2461-341e-533e-b56b-774b96cd8352",
+    "claim": "Argumentation kann Gegenpositionen und Einwände berücksichtigen.",
+    "sourceId": "COE-CEFR-COMPANION-2020",
+    "locator": "Skala „Coherence and cohesion“ nennt ausdrücklich das Einführen eines Gegenarguments in einem einfachen argumentativen Text (B2); die Aufgabe prüft das Erkennen eines solchen Einwands.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:1aa9ae42-362f-5c72-934f-d89bff3e730c",
+    "claim": "Gruppendruck und Konformitätsdruck können das Verhalten und die Entscheidung einer Einzelperson beeinflussen.",
+    "sourceId": "BPB-GROUP-PRESSURE",
+    "locator": "bpb-Material „Wenn die Gruppe Druck macht“: Konformitätsdruck/Gruppenzwang; die Mehrheit kann Verhalten und Entscheidungen Einzelner beeinflussen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Claim an die tatsächliche Aufgabenstellung angepasst; die bpb-Fundstelle belegt den Einfluss der Gruppenmehrheit."
+  },
+  {
+    "taskId": "nexoria:knowledge:8c067754-b94a-547f-a7c6-564d35c07608",
+    "claim": "Ironische Aussagen anhand von Wortlaut und Kontext deuten.",
+    "sourceId": "CAMBRIDGE-VERBAL-IRONY",
+    "locator": "Cambridge Handbook of Irony and Thought, Kapitel „Vocal Strategies in Verbal Irony“: beschreibt gesprochene Ironie und die Rolle von Kontext sowie vokalen/prosodischen Hinweisen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Aufgabe verlangt die Kontextdeutung einer gesprochenen ironischen Äußerung; die Quelle behandelt diesen Kommunikationsmodus."
+  },
+  {
+    "taskId": "nexoria:knowledge:71b19ac7-c7f1-5a00-a382-10b1a8ea28e3",
+    "claim": "Die verstärkende Wirkung einer sprachlichen Wiederholung in einer Rede erkennen.",
+    "sourceId": "SCHULLV-RHETORICAL-DEVICES",
+    "locator": "Eintrag „Anaphora“ beschreibt Wiederholung am Satzanfang und als mögliche Wirkung die Hervorhebung bzw. Betonung der wiederholten Aussage.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "SchulLV erklärt Anapher als Wiederholung am Satzanfang und nennt Hervorhebung/Betonung als mögliche Wirkung. Die Wiederholung „Jetzt handeln wir“ erfüllt die Funktion der Betonung; streng genommen liegt bei identischer Wiederholung am Satzanfang auch eine Anapher vor."
+  },
+  {
+    "taskId": "nexoria:knowledge:d97adfd8-38a0-5f90-a3a9-a82d46e30951",
+    "claim": "Ein Vergleich überträgt eine anschauliche Vorstellung auf einen Sachverhalt und verdeutlicht ihn.",
+    "sourceId": "ARDALPHA-STILMITTEL",
+    "locator": "Landesbildungsserver Baden-Württemberg: Liste rhetorischer Mittel; ARD alpha",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle deckt den Kern des Claims ab; dies ist keine Freigabe der gesamten Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:5e7a1e50-1914-5ba0-8cfe-890272fd30f3",
+    "claim": "Lesestrategien umfassen die Orientierung am Texttyp, das Erschließen von Inhalten und die Bewertung der Textfunktion.",
+    "sourceId": "RLP-DEUTSCH-2024",
+    "locator": "Rahmenlehrplan Deutsch, Abschnitt „Lesen – Lesestrategien nutzen“: Überschriften/Titel zur Entwicklung von Vermutungen über den Textinhalt nutzen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:e1283ae0-18c0-5466-ac5f-ca1a1410ccd9",
+    "claim": "Die zentrale Information eines kurzen Sachtexts knapp wiedergeben.",
+    "sourceId": "LISUM-LESESTRATEGIEN",
+    "locator": "LISUM-Handreichung, Arbeitsblatt 41 „Wiederholungsstrategien“, Abschnitt „Die Zusammenfassung“: Wichtiges erneut nennen, Unwichtiges auslassen, knapp und prägnant formulieren (S. 170).",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkrete didaktische Fundstelle zur Zusammenfassung."
+  },
+  {
+    "taskId": "nexoria:knowledge:c921b4fa-466b-5d0b-8045-c549ebf1a14c",
+    "claim": "Texte sollen hinsichtlich ihrer zentralen Aussagen bewertet werden; Bewertungen und überprüfbare Informationen sind auseinanderzuhalten.",
+    "sourceId": "HARVARD-FACT-OPINION",
+    "locator": "Peer-reviewte Studie: Tatsachenaussagen sind mit objektiven Belegen überprüfbar; Meinungen hängen von persönlichen Werten und Präferenzen ab.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:f2f97e96-b73b-5c2d-94af-c4e90b604918",
+    "claim": "Die Absicht und Haltung eines Textes lassen sich durch sprachliche Gestaltung und Aussagen untersuchen.",
+    "sourceId": "ARDALPHA-COMMENT",
+    "locator": "Abschnitt „Kommentar“: Kommentare enthalten die persönliche Position bzw. Meinung der Autorin/des Autors und sind nicht rein neutrale Nachrichten.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:63fd16df-cee9-596b-944c-6d1aca140e98",
+    "claim": "Hyperbel und Klimax sind sprachliche Mittel; rhetorische Mittel können in Texten eingesetzt werden, die überzeugen oder emotional ansprechen.",
+    "sourceId": "TEACHSAM-ADVERTISING",
+    "locator": "Abschnitt zu rhetorischen Mitteln in Werbeslogans nennt Superlativ, Steigerung/Klimax und Übertreibung/Hyperbel als typische Mittel.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "teachSam nennt Superlativ, Steigerung/Klimax und Übertreibung/Hyperbel als typische Mittel in Werbeslogans. Die konkrete Aufgabe hebt die Häufung von Superlativen hervor."
+  },
+  {
+    "taskId": "nexoria:knowledge:22411e51-55f4-5f65-99f3-6c80345e9ed5",
+    "claim": "Zwei Bedeutungen eines mehrdeutigen Wortes in einem Werbeslogan erklären.",
+    "sourceId": "IDS-POLYSEMIE",
+    "locator": "IDS grammis, „Polysemie“: ein sprachlicher Ausdruck kann in unterschiedlichen Kontexten verschiedene Bedeutungen haben; Kontext hilft, die gemeinte Bedeutung zu bestimmen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "IDS grammis erklärt Polysemie als kontextabhängige Mehrdeutigkeit; die doppelte Lesart von „Spannung“ (elektrisch/übertragen) ist ein passendes Anwendungsbeispiel."
+  },
+  {
+    "taskId": "nexoria:knowledge:90bdfd40-9a00-5fa2-a495-0e9723df034d",
+    "claim": "Informierende Textsorten anhand ihres Zwecks erkennen.",
+    "sourceId": "LISUM-NEWS",
+    "locator": "LISUM-Handreichung, Arbeitsblatt 7 „Nachrichten und Berichte als Zeitungstextsorte“: Nachrichten informieren über Ereignisse; Leadsatz beantwortet W-Fragen wie Wer, Was, Wann, Wie.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkrete Textsortenbeschreibung mit W-Fragen."
+  },
+  {
+    "taskId": "nexoria:knowledge:5393e90a-18b9-5c63-b725-489e3c142cd9",
+    "claim": "Kohäsive Verknüpfungen machen Beziehungen zwischen Aussagen und Textteilen deutlich.",
+    "sourceId": "IDS-DESWEGEN",
+    "locator": "Eintrag „deswegen“ klassifiziert den Konnektor als konsekutiv und erklärt ihn als Markierung einer Folge des vorhergehenden Sachverhalts.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "IDS grammis klassifiziert „deswegen“ als konsekutiv und erklärt es als Markierung einer Folge des Bezugssachverhalts. Das passt zur Ursache-Folge-Verbindung in der Aufgabe."
+  },
+  {
+    "taskId": "nexoria:knowledge:b8d28771-7676-51e9-a062-e8341751c122",
+    "claim": "Eine emotional wertende Aussage ohne unbelegte Zusatzbehauptungen sachlich umformulieren.",
+    "sourceId": "LISUM-NEWS",
+    "locator": "LISUM-Handreichung, Arbeitsblatt 7 „Nachrichten und Berichte“: seriöse Nachrichten vermitteln sachliche Informationen und verzichten auf Wertungen und Meinungsäußerungen.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Konkrete Fundstelle zur neutralen, sachlichen Formulierung."
+  },
+  {
+    "taskId": "nexoria:knowledge:add0ae77-c440-5ffd-8d87-81157c9ce10c",
+    "claim": "Standardsprache und regional geprägte Dialekte anhand ihrer Verbreitung und Verwendung unterscheiden.",
+    "sourceId": "IDS-SPRACHVARIETAETEN",
+    "locator": "Abschnitt „Standardsprache“ definiert die überregionale Standardsprache und ordnet Dialekte als regionale Varietäten ein.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:637c9391-dfde-5825-a387-505981f42b4f",
+    "claim": "Der CEFR Companion Volume enthält Deskriptoren für plurilinguale Kompetenz und den Aufbau eines mehrsprachigen Repertoires.",
+    "sourceId": "COE-CEFR",
+    "locator": "Council of Europe, CEFR Companion volume, Kapitel 2.3 sowie Kapitel 4 „Plurilingual and pluricultural competence“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Der CEFR Companion Volume enthält die Skala „Building on plurilingual repertoire“ und Abschnitte zu plurilingualer/plurikultureller Kompetenz. Das stützt den Begriff eines mehrsprachigen Repertoires; die konkrete Alltagsdefinition ist eine didaktische Vereinfachung."
+  },
+  {
+    "taskId": "nexoria:knowledge:7edf73b7-f133-5230-a373-94a4d7f936de",
+    "claim": "Die europäische Sprachlandschaft umfasst historisch verwandte Sprachgruppen und eigenständige Sprachen.",
+    "sourceId": "CAM-GERMANIC-LANGUAGES",
+    "locator": "Cambridge Handbook of Germanic Linguistics, Buchauszug, Einleitung: Germanisch ist ein Zweig der indogermanischen Sprachfamilie; Deutsch, Englisch und Niederländisch werden ausdrücklich als germanische Sprachen genannt.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Wissenschaftlicher Buchauszug belegt die gemeinsame historische Sprachfamilie."
+  },
+  {
+    "taskId": "nexoria:knowledge:a91e88f2-0e96-5699-aa51-4ea0aa442e9c",
+    "claim": "UNESCO betont sprachliche Vielfalt über unterschiedliche Sprachen und Schriftsysteme hinweg; digitale Inklusion muss verschiedene Schriften berücksichtigen.",
+    "sourceId": "UNESCO-MULTILINGUALISM",
+    "locator": "UNESCO, „Multilingualism and Linguistic diversity“ – Universal Acceptance: Domains und E-Mail-Adressen unabhängig von Schrift und Zeichensatz.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Der Locator behauptet Universal Acceptance; die registrierte UNESCO-Seite zu Mehrsprachigkeit belegt diese technische Initiative nicht nachweisbar. Quelle ersetzen oder Locator anpassen."
+  },
+  {
+    "taskId": "nexoria:knowledge:e567e1f2-45ce-5340-8e86-91e843a8440e",
+    "claim": "Gebärdensprachen sind vollwertige natürliche Sprachen und strukturell von Lautsprachen verschieden.",
+    "sourceId": "source:un-sign-languages",
+    "locator": "Vereinte Nationen, „International Day of Sign Languages“ – Abschnitt zu fully fledged natural languages und structurally distinct from spoken languages.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "UN-Quelle belegt Gebärdensprachen als vollwertige natürliche Sprachen; fachliche Aussage gestützt."
+  },
+  {
+    "taskId": "nexoria:knowledge:ab834b26-721a-55a9-a3f0-9c0f15b6f986",
+    "claim": "Sprachen und Sprachgebrauch sind vielfältig und verändern sich in gesellschaftlichen Kontexten.",
+    "sourceId": "IDS-WORTSCHATZERWEITERUNG",
+    "locator": "IDS grammis, „Wortschatzerweiterung“, Abschnitt „Bedeutungsveränderung“: Bedeutungen von Wörtern können sich im Sprachgebrauch verändern; Beispiele u. a. „Zweck“ und „Fuchs“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Fachquelle belegt Bedeutungswandel als sprachlichen Veränderungsprozess."
+  },
+  {
+    "taskId": "nexoria:knowledge:6a165444-ebd6-5493-9900-59b5f1bddee1",
+    "claim": "Die EU-Kommission beschreibt die europäische Sprachvielfalt als Ergebnis historischer und gesellschaftlicher Kontakte; konkrete Lehnwortdefinition wird als sprachwissenschaftliche Grundkenntnis operationalisiert.",
+    "sourceId": "IDS-ENTLEHNUNG",
+    "locator": "IDS grammis, Wissenschaftliche Terminologie „Entlehnung“: Übernahme eines Wortes oder einer Wortbildungseinheit aus einer Herkunftssprache in eine Zielsprache; entlehnte Wörter heißen Lehnwörter.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Explizite Definition von Lehnwort/Entlehnung."
+  },
+  {
+    "taskId": "nexoria:knowledge:357583aa-e6d9-552d-839b-6f95147f143c",
+    "claim": "UNESCO verbindet sprachliche Vielfalt mit kulturellem Erbe, Inklusion und dem Erhalt von Sprachen, insbesondere indigener und gefährdeter Sprachen.",
+    "sourceId": "UNESCO-MULTILINGUALISM",
+    "locator": "UNESCO, „Multilingualism and Linguistic diversity“ – Abschnitte zu cultural heritage, Indigenous communities und International Decade of Indigenous Languages.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "UNESCO belegt sprachliche Vielfalt, kulturelles Erbe und Schutz indigener Sprachen; Claim im Kern gestützt."
+  },
+  {
+    "taskId": "nexoria:knowledge:80d06781-f53b-5293-ac2c-11669e7774db",
+    "claim": "Mediation fokussiert auf Bedeutungsbildung und Ermöglichung von Kommunikation über sprachliche oder kulturelle Barrieren hinweg.",
+    "sourceId": "COE-MEDIATION",
+    "locator": "Council of Europe, „Mediation“ – Definition und Beispiele: convey ideas and information; make meaning beyond linguistic or cultural barriers.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "CEFR-Mediation belegt Bedeutungsvermittlung und Kommunikation über sprachliche/kulturelle Barrieren."
+  },
+  {
+    "taskId": "nexoria:knowledge:3f7eb2c0-8b50-580a-a3c1-30486e0a7797",
+    "claim": "Verschiedene Sprachen können für denselben Gegenstand unterschiedliche Wortformen verwenden; daraus folgt keine Rangordnung der Sprachen.",
+    "sourceId": "CAMBRIDGE-LANGUAGE-DIVERSITY",
+    "locator": "Cambridge University Press, „An Introduction to Language and Linguistics“, Abschnitt „Universal properties of language“: keine Sprache besitzt das einzig richtige Wort; Sprachsysteme/Varietäten sind nicht grundsätzlich besser oder schlechter.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle stützt sowohl unterschiedliche Wortformen als auch die Zurückweisung einer sprachlichen Rangordnung."
+  },
+  {
+    "taskId": "nexoria:knowledge:c41f17a6-23b7-5f86-adaf-4ad3c5177aa9",
+    "claim": "Der CEFR Companion Volume beschreibt plurilinguale Repertoires und deren flexible Nutzung in Kommunikation.",
+    "sourceId": "COE-CEFR",
+    "locator": "Council of Europe, CEFR Companion volume, Kapitel 2.3 und Kapitel 4 „Plurilingual and pluricultural competence“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Der CEFR Companion Volume beschreibt den Aufbau und die Nutzung eines plurilingualen Repertoires in kommunikativen Situationen. Das stützt die flexible Nutzung verschiedener sprachlicher Ressourcen."
+  },
+  {
+    "taskId": "nexoria:knowledge:4b6d96f7-0714-5a14-82ed-0ae4e43b37fc",
+    "claim": "Der CEFR unterscheidet phonologische Kompetenz von weiteren kommunikativen Sprachkompetenzen.",
+    "sourceId": "CAMBRIDGE-PROFICIENCY-ACCENT",
+    "locator": "Cambridge University Press supplementary material, „Defining Language Proficiency, Fluency, and Accent“: unterscheidet Sprachkompetenz (u. a. Grammatik, Morphologie, Phonologie, Wortschatz) von Akzentmerkmalen (segmentale und prosodische Aussprachemerkmale).",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Quelle trennt Akzentmerkmale von weiteren Dimensionen der Sprachkompetenz; ergänzend stützen Europarat und Meta-Analyse die Priorität von Verständlichkeit gegenüber Akzentnähe."
+  },
+  {
+    "taskId": "nexoria:knowledge:2d1e59e8-8816-5e71-b4bd-299346ae03d2",
+    "claim": "Die EU-Grundrechtecharta schützt sprachliche Vielfalt und untersagt Diskriminierung aufgrund der Zugehörigkeit zu Minderheiten.",
+    "sourceId": "source:eu-linguistic-diversity",
+    "locator": "Europäische Kommission, „Linguistic diversity in the EU“ – Bezug auf Artikel 22 der EU-Grundrechtecharta und Nichtdiskriminierung.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "EU-Sprachenvielfalt/Grundrechtebezug kann Nichtdiskriminierung stützen; konkreten Artikel-22-/Grundrechtefundort verlinken."
+  },
+  {
+    "taskId": "nexoria:knowledge:51cff41c-87c3-54e0-b410-a47119138907",
+    "claim": "W3C empfiehlt klare und möglichst einfache Sprache sowie Erklärungen für ungewöhnliche Wörter und Abkürzungen.",
+    "sourceId": "COE-CEFR-COMPANION-2020",
+    "locator": "Council of Europe, CEFR Companion Volume (2020): Die Strategien „Adapting language“ und „Building on plurilingual repertoire“ behandeln die Anpassung der Sprache an die sprachlichen Fähigkeiten der Gesprächspartner, das Erklären und Klären in verschiedenen Sprachen sowie einfache, klar ausgedrückte Mitteilungen (insbesondere S. 118–119 und 126–128).",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.4: Die vorherige W3C-Quelle stützte zwar einfache Sprache im Kontext digitaler Barrierefreiheit, aber nicht die konkrete mehrsprachige Gesprächssituation. Durch die einschlägigen CEFR-Deskriptoren ersetzt."
+  },
+  {
+    "taskId": "nexoria:knowledge:ce5deecc-faa7-5da4-aa92-ecdb65e152c9",
+    "claim": "Mediation fokussiert auf Bedeutungsvermittlung und das Vermitteln von Ideen und Informationen, nicht auf starre Wort-für-Wort-Übertragung.",
+    "sourceId": "COE-MEDIATION",
+    "locator": "Council of Europe, „Mediation“ – convey ideas and information; collaborate to make sense of a text.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "CEFR-Mediation stützt sinngemäße Bedeutungsvermittlung statt bloßer Wortsubstitution."
+  },
+  {
+    "taskId": "nexoria:knowledge:4a181eae-0cd7-5cb2-9740-5a14a1f42b9f",
+    "claim": "UNICEF empfiehlt respektvollen Ton, Klarheit, erneutes Lesen vor dem Senden und das Vermeiden von SHOUTING in mobiler Nachrichtenkommunikation.",
+    "sourceId": "source:unicef-mobile-messaging",
+    "locator": "UNICEF Superstar Teacher’s Toolbox, PDF S. 33, „Etiquette for mobile messaging“ – communication tone and clarity; respect and consideration.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "UNICEF belegt respektvollen Ton, Klarheit und das Vermeiden von SHOUTING."
+  },
+  {
+    "taskId": "nexoria:knowledge:b45a6205-558b-5bfb-8727-49f6238edd48",
+    "claim": "UNICEF weist darauf hin, dass Ton in mobilen Nachrichten schwer zu vermitteln ist und Witze oder Sarkasmus missverstanden werden können.",
+    "sourceId": "source:unicef-mobile-messaging",
+    "locator": "UNICEF Superstar Teacher’s Toolbox, PDF S. 33, „Mind the tone“ – jokes or sarcasm can be misinterpreted.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "UNICEF sagt ausdrücklich, dass Witze/Sarkasmus online missverstanden werden können."
+  },
+  {
+    "taskId": "nexoria:knowledge:caf846f8-de68-56f6-94b1-47f2d51e23e6",
+    "claim": "UNICEF empfiehlt, Emojis bewusst und passend zu Kontext und Empfänger einzusetzen.",
+    "sourceId": "source:unicef-mobile-messaging",
+    "locator": "UNICEF Superstar Teacher’s Toolbox, PDF S. 33, „Use emojis thoughtfully“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "UNICEF empfiehlt Emojis kontext- und empfängerangemessen einzusetzen."
+  },
+  {
+    "taskId": "nexoria:knowledge:717e0e23-1178-5ffd-9495-a9f21f06328e",
+    "claim": "Die Quelle stützt allgemeine Prinzipien zu klarer und nicht irreführender Kommunikation; Clickbait ist hier als Medienkompetenz-Anwendungsfall didaktisch operationalisiert.",
+    "sourceId": "POLIZEI-CLICKBAIT",
+    "locator": "Polizeiliche Kriminalprävention, Abschnitt „Was ist Clickbaiting?“: reißerische/irreführende Überschriften und emotionale Versprechen sollen Nutzer zum Klicken verleiten.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Clickbait-Claim nun durch eine thematisch direkte Primärquelle der Polizeilichen Kriminalprävention gestützt."
+  },
+  {
+    "taskId": "nexoria:knowledge:25569417-421d-5a50-8f18-52f2c9a82323",
+    "claim": "Behauptungen von Belegen und überprüfbaren Quellen unterscheiden.",
+    "sourceId": "BPB-QUELLENKRITIK",
+    "locator": "PDF S. 3 unterscheidet Sach-/Zusammenhangsinformationen von Behauptungen und Meinungen und beschreibt Quellenprüfung sowie Zwei-Quellen-Prinzip.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "V0.5.3: claimweise anhand der angegebenen konkreten Fundstelle erneut geprüft."
+  },
+  {
+    "taskId": "nexoria:knowledge:7042d721-8bec-5486-b2bd-d3ef251914b6",
+    "claim": "W3C WAI empfiehlt kurze, aussagekräftige Überschriften und semantisch korrekt ausgezeichnete Hierarchien.",
+    "sourceId": "source:w3c-writing-accessibility",
+    "locator": "W3C WAI, „Writing for Web Accessibility“ – Use headings to convey meaning and structure; semantic heading hierarchy.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "W3C Writing for Web Accessibility belegt Überschriften zur Bedeutungs-/Strukturvermittlung."
+  },
+  {
+    "taskId": "nexoria:knowledge:99f3cdcf-0144-59ef-9c6e-feae73de099d",
+    "claim": "W3C empfiehlt Definitionen für ungewöhnliche Wörter und Abkürzungen sowie möglichst klare Sprache.",
+    "sourceId": "source:w3c-accessibility-principles",
+    "locator": "W3C WAI, „Accessibility Principles“ – define unusual words, phrases, idioms and abbreviations; use clearest and simplest language.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "W3C Accessibility Principles stützt klare Sprache und Definition ungewöhnlicher Wörter/Abkürzungen."
+  },
+  {
+    "taskId": "nexoria:knowledge:a7f58215-f55f-5048-a202-cb573e908d1a",
+    "claim": "UNICEF empfiehlt Respekt und Schutz der Privatsphäre sowie keine persönlichen Informationen ohne Erlaubnis zu teilen.",
+    "sourceId": "source:unicef-mobile-messaging",
+    "locator": "UNICEF Superstar Teacher’s Toolbox, PDF S. 33, „Respect and consideration“ – respect privacy; do not share personal information without permission.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "UNICEF belegt Privatsphäre und keine Weitergabe persönlicher Informationen ohne Erlaubnis."
+  },
+  {
+    "taskId": "nexoria:knowledge:98864ec5-fc31-54c9-8600-1734517aab9d",
+    "claim": "UNICEF weist auf Missverständnisse durch schwer erkennbaren Ton hin und empfiehlt klare Kommunikation sowie erneutes Prüfen vor dem Senden.",
+    "sourceId": "source:unicef-mobile-messaging",
+    "locator": "UNICEF Superstar Teacher’s Toolbox, PDF S. 33, „Mind the tone“ und „Check before sending“.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "UNICEF belegt Tonmissverständnisse und erneutes Lesen; das konkrete Nachfragen bei Mehrdeutigkeit ist eine sinnvolle, aber abgeleitete Handlung."
+  },
+  {
+    "taskId": "nexoria:knowledge:8440a1cf-dc1c-57a2-90b7-d0ce9a6a9154",
+    "claim": "Die EU-Kommission/DGT führt fehlende Verneinungen sowie falsche Namen, Zahlen und Daten als schwerwiegende Übersetzungsfehler an.",
+    "sourceId": "EC-DGT-TRANSLATION-QUALITY",
+    "locator": "DGT Translation Quality Evaluation Info Pack, PDF S. 14–15, decision-tree examples: missing negation, wrong country/name, figures/units, deadline/date/time.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Unbelegte UNESCO-Aussage entfernt; Claim auf den Inhalt der tatsächlich verlinkten EU-DGT-Quelle begrenzt."
+  },
+  {
+    "taskId": "nexoria:knowledge:4b6d96f7-0714-5a14-82ed-0ae4e43b37fc",
+    "claim": "Ein hörbarer Akzent ist nicht gleichbedeutend mit Unverständlichkeit; Akzentprägung und Verständlichkeit sind unterscheidbare Dimensionen.",
+    "sourceId": "CAMBRIDGE-ACCENTEDNESS-META",
+    "locator": "Cambridge Core, Abstract und Ergebnisse der Meta-Analyse: accentedness und intelligibility zeigen nur eine schwache Korrelation; ein Akzent bedeutet nicht automatisch Unverständlichkeit.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Die Meta-Analyse stützt die begrenzte Aussage zur Unterscheidung von Akzent und Verständlichkeit; sie wird nicht als Beleg für jede einzelne Dimension der Gesamtsprachkompetenz ausgegeben."
+  },
+  {
+    "taskId": "nexoria:knowledge:4b6d96f7-0714-5a14-82ed-0ae4e43b37fc",
+    "claim": "Akzentnähe ist nicht das alleinige Ziel phonologischer Kompetenz; Verständlichkeit ist für Kommunikation wichtiger als Akzentnähe.",
+    "sourceId": "COE-PHONOLOGICAL-COMPETENCE",
+    "locator": "Council of Europe, „Phonological competence“: erklärt ausdrücklich, dass Verständlichkeit für Kommunikation wichtiger ist als Akzent.",
+    "supportLevel": "direct",
+    "checkedAt": "2026-12-05",
+    "reviewNote": "Offizielle CEFR-Einordnung; ergänzt die Abgrenzung von Akzent und Sprachkompetenz."
+  }
+]

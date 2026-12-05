@@ -1,11 +1,12 @@
 {
-  "appVersion": "0.9.5",
-  "fileCount": 294,
+  "appVersion": "0.9.6-rc.2",
+  "baseVersion": "0.9.5",
+  "fileCount": 316,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
-      "sizeBytes": 1668,
-      "sha256": "c3e91486abbd635e248e4d461ec64df80ac4c58b409ea95545b430e6cffcbcaf"
+      "sizeBytes": 1582,
+      "sha256": "da9537de203bf0694cad19fb8a6ddd129f0fb03f3f1b65dd6dcfd67de02a99af"
     },
     {
       "path": ".gitignore",
@@ -68,6 +69,11 @@
       "sha256": "fb2012ddf58bcc36f3883538b05765be50e8bc1526e96cb7e819ea53874e7303"
     },
     {
+      "path": "INTEGRATION-STATUS-V0.9.6-RC2.md",
+      "sizeBytes": 2836,
+      "sha256": "249327c71b14bf99cdf7bbd9b5802d817e0d9bb87e6be5b74770349df1d8811c"
+    },
+    {
       "path": "MATHEMATIK-FEHLERURSACHE-UND-FIX-V0.6.4.md",
       "sizeBytes": 2082,
       "sha256": "9dae0ce44e7e4b88c27f8cc0eb13b559d3ccc33c32650ae69857b8a8f3db2885"
@@ -104,13 +110,18 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 3943,
-      "sha256": "df9df7712d5dbe46562ade9f9c84cab024bd46e388d13166b895e3ca4775f5ab"
+      "sizeBytes": 5007,
+      "sha256": "ac3de41d99f4cf6152d716e2f314189bc8e97fbf5fb855e16ecde45fc1f7d878"
     },
     {
       "path": "REGRESSION-TESTS.txt",
       "sizeBytes": 5042,
       "sha256": "a07e739872edd6d18cb6df6cf44d04de769eb8149292e1984eabf3aa5e01145e"
+    },
+    {
+      "path": "RELEASE-GATE-CHECKLIST.md",
+      "sizeBytes": 1251,
+      "sha256": "00997e25783ea6c25e79a28ae043b8bf239d6a106ecc3b8fd6fb9c203d079404"
     },
     {
       "path": "RELEASE-NOTES-V0.7.0.md",
@@ -178,6 +189,11 @@
       "sha256": "45bbc73685bd4e5e4ae5a20921a1ed51546ca335d2303da7e7c1b2667b753add"
     },
     {
+      "path": "RELEASE-NOTES-V0.9.6-RC2.md",
+      "sizeBytes": 1793,
+      "sha256": "6195f6bda119143446ae4ba74662fc2be2b3d4149ca15b78361dbadfc0e3557f"
+    },
+    {
       "path": "SOURCE-REVIEW-CONTINUATION-2026-12-04.md",
       "sizeBytes": 666,
       "sha256": "88678f00dbd3d513aaf8a8cbd7a79ad48d6a38d7f13894e04dcd44c09eaa771c"
@@ -201,6 +217,21 @@
       "path": "UPDATE-CONTENT-TECHNIK-DIGITALES.md",
       "sizeBytes": 1259,
       "sha256": "614d7b9c9c296f277f2bbf678e8bd2c7cd232c45c90401968c6a9f9e9c662a73"
+    },
+    {
+      "path": "UPLOAD-UND-START.md",
+      "sizeBytes": 1111,
+      "sha256": "94d5994fb18737eeee02c317156cea4b5108384e951b9703c5f8e28e3b80d244"
+    },
+    {
+      "path": "VERIFICATION-REPORT-V0.9.6-RC2.md",
+      "sizeBytes": 1353,
+      "sha256": "33535ffdf13529a8302e1818dc2e07b60e15e216daba277ca00cb536d82ea9ba"
+    },
+    {
+      "path": "VERIFICATION-RESULTS.txt",
+      "sizeBytes": 2272,
+      "sha256": "be876a9a53da355593e2fb3e16df503f34db9ee3fc15564127c5866d7d8dce3c"
     },
     {
       "path": "docs/APP-SHELL-DECISIONS.md",
@@ -514,13 +545,13 @@
     },
     {
       "path": "package-lock.json",
-      "sizeBytes": 62165,
-      "sha256": "62b41dd389a0d35628c6cba96503fb93d11672ff040befa9f403426d553e4d26"
+      "sizeBytes": 62175,
+      "sha256": "7310b3033c60e2172840ef3d8096b77915e1ab240bd7881c22ab4d675acd8264"
     },
     {
       "path": "package.json",
-      "sizeBytes": 1489,
-      "sha256": "1fae87a06c128e66690b618d82ae75d17785b266b94c4dbab4081da2796cf4bd"
+      "sizeBytes": 1600,
+      "sha256": "72a631fbdc3414fc36ce4a6faaf98b3b677471086d1348e7a15e017be8824de3"
     },
     {
       "path": "public/.nojekyll",
@@ -851,6 +882,56 @@
       "path": "public/content/knowledge/sport-bewegung/tasks.json",
       "sizeBytes": 187793,
       "sha256": "c2e0b6dddcc0fb208f9d6714c1bc899a53ffe353cd6ce7796c9933c428283368"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/AGE-ELIGIBILITY-PROFILE-RULES-V0.5.11.json",
+      "sizeBytes": 1868,
+      "sha256": "ed7317ceaf70fbcf2e2b27137e1d5b0798bd9eb953f8ee2ca467f76af0d7a32c"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/AGE-ELIGIBILITY-REVIEW-V0.5.11.csv",
+      "sizeBytes": 27310,
+      "sha256": "b071bb2f7baf30d0c96703fa6f9c3dc0cb4e1339b62ec825039cc7d7cf53cd5f"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/AGE-REASSESSMENT-REPORT-V0.5.11.md",
+      "sizeBytes": 4209,
+      "sha256": "d29db9a0ae53327f49ed56c0f8a766a94a0cb1142ce1c5df66bcacbe6bcd1ca1"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/CATEGORY-QA-SUMMARY-V0.5.10.json",
+      "sizeBytes": 1197,
+      "sha256": "1bfebb48e507bf5c9614d82b04e5dab473f8769eaea57b39bb2820c1eafc1d5e"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/CONTENT-PACKAGE-MANIFEST-V0.5.10.json",
+      "sizeBytes": 919,
+      "sha256": "3e12294fe3d14660fb75039884f95c82af54a288d96dea0bde247d0d1b2753f0"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/CONTENT-QA-REPORT-V0.5.10.md",
+      "sizeBytes": 7558,
+      "sha256": "d5dca1fe5a7c007abe15f94bcc81fee22d6d6f52f77ae9b1f6c0c163f97db1dc"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/SOURCE-CLAIM-MAPPING-V0.5.10.json",
+      "sizeBytes": 61075,
+      "sha256": "fcfcb36781bd2e2a8d2819a4e7407d997e22ad4719f09e1b0d103429a8d8c562"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/SOURCE-REGISTER-V0.5.10.json",
+      "sizeBytes": 23131,
+      "sha256": "59bcac8db22e0327bb98ca83626680fd00bac2db9971e51ac04d4817cbe32af2"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/competence-registry-v1.0.json",
+      "sizeBytes": 44692,
+      "sha256": "d6acf3ee74da5015460d0f9fb516be05e599c5b57966d1a4fc5e21961e28d3e5"
+    },
+    {
+      "path": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sizeBytes": 180343,
+      "sha256": "f03a9a927630013236a343c4cdbcc6aba548833e2202feff5b279c794ad761af"
     },
     {
       "path": "public/content/knowledge/technik-digitales/BATCH-MANIFESTS.json",
@@ -1268,9 +1349,14 @@
       "sha256": "8bb08db6b17ea421f334198ff884931ad53b201dc5ebe65f24b038c6f211fe4c"
     },
     {
+      "path": "schemas/content-1.4.schema.json",
+      "sizeBytes": 10864,
+      "sha256": "c51290b62bbdb22c427dd19b1c84932d09e97d168ec5cc509fd099120eb206dc"
+    },
+    {
       "path": "schemas/content.schema.json",
-      "sizeBytes": 10640,
-      "sha256": "c022d5f7e110bfd248036a26e19147b26ef9a0f1cd13d9f551db48c6e6df2ccf"
+      "sizeBytes": 11072,
+      "sha256": "b89adedc1b883eb107ac86a066bac24e6174213ed90e5ac7ed1170c91f6b2ec1"
     },
     {
       "path": "scripts/create-preview.py",
@@ -1279,8 +1365,8 @@
     },
     {
       "path": "scripts/generate-sw.mjs",
-      "sizeBytes": 3056,
-      "sha256": "a256d6c8a2d328ab5f9ef8737f259037c61c68535a48e48dfb54e1db2929ae46"
+      "sizeBytes": 3114,
+      "sha256": "88f9308b65344a2a00ab86b4fcc991b46de5993e970ab83cb70b25b6601ab578"
     },
     {
       "path": "scripts/quality_gate.py",
@@ -1354,8 +1440,8 @@
     },
     {
       "path": "src/features/knowledge/KnowledgePage.tsx",
-      "sizeBytes": 27757,
-      "sha256": "0700981bec28bafbe967dce38f05308ee3d808583457e0e58db61b94cfe8ad00"
+      "sizeBytes": 28054,
+      "sha256": "3b30fbde9b3a441a73754013a5024d02a2920b75102231d4954d9610e4c5ab6e"
     },
     {
       "path": "src/features/logic/ThinkingPage.tsx",
@@ -1428,9 +1514,19 @@
       "sha256": "cb38011cb06c8f8fc748b252149ef0cdb6ddc24fd19bc698c1014e80ab79588b"
     },
     {
+      "path": "tests/languageCommunicationIntegration.test.mjs",
+      "sizeBytes": 2836,
+      "sha256": "d811e4e34ad4b771dc6a4d09cebd7584902e193bbf9573fe03f84ad0813ea394"
+    },
+    {
       "path": "tests/taskSelection.test.mjs",
       "sizeBytes": 2025,
       "sha256": "2b60661fbaa6da97c5099c50d2a07f38407d295b2438f874c2ada7296d7ebf30"
+    },
+    {
+      "path": "tests/test_language_communication_integration.py",
+      "sizeBytes": 6985,
+      "sha256": "b4a269ca30896c989a0996848177232dec91a44b5a49deb2a1a4d2f24cdc3038"
     },
     {
       "path": "tests/test_quality_gate.py",
@@ -1461,6 +1557,26 @@
       "path": "tsconfig.json",
       "sizeBytes": 526,
       "sha256": "af38e9ab5cccee73633b7df57b4d8f655c784fbfff1500eadfb66bed94ffb7e4"
+    },
+    {
+      "path": "verification/CONTENT-VALIDATION-700-RECORDS.txt",
+      "sizeBytes": 42504,
+      "sha256": "be5d4ec2ea1c8241f1734d3b385d24ed2df585087aaada19a3d6ec406ba07420"
+    },
+    {
+      "path": "verification/NPM-TESTS-40-PYTHON-18-NODE.txt",
+      "sizeBytes": 10304,
+      "sha256": "28d8fd4829cef98a6544a56ea260ffc0839e21e2b9f8a11be4116757bc125709"
+    },
+    {
+      "path": "verification/SERVICE-WORKER-TEST.txt",
+      "sizeBytes": 396,
+      "sha256": "be0e09e24240c6a8ffca6d92e56e77461eec20f3fd27dad983480b84e0451a11"
+    },
+    {
+      "path": "verification/TYPECHECK-STATUS.txt",
+      "sizeBytes": 613,
+      "sha256": "00dcecd7a3651286a8e4a276401884d48e11b800a8c3f3faf9e61dc4c3e02e54"
     },
     {
       "path": "vite.config.ts",

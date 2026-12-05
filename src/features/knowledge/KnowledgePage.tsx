@@ -6,7 +6,7 @@ import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, sa
 import { orderTasksByTopicPreference } from '../../engine/difficultyPreference';
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
 
-type KnowledgeWorld = { key: 'nature' | 'math' | 'history-world' | 'science-space' | 'technology-digital' | 'sport-movement'; categoryId: string; label: string; path: string; icon: string; description: string };
+type KnowledgeWorld = { key: 'nature' | 'math' | 'history-world' | 'science-space' | 'technology-digital' | 'sport-movement' | 'language-communication'; categoryId: string; label: string; path: string; icon: string; description: string };
 const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [
   { key: 'nature', categoryId: 'knowledge.nature-environment', label: 'Natur & Umwelt', path: 'content/knowledge/natur-umwelt/tasks.json', icon: '🌿', description: 'Entdecke Zusammenhänge in Natur, Klima und Umwelt.' },
   { key: 'math', categoryId: 'knowledge.numbers-mathematics', label: 'Zahlen & Mathematik', path: 'content/knowledge/zahlen-mathematik/tasks.json', icon: '🔢', description: 'Trainiere Rechnen, Größen, Geometrie, Algebra sowie Daten und Zufall.' },
@@ -14,6 +14,7 @@ const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [
   { key: 'science-space', categoryId: 'knowledge.science-space', label: 'Wissenschaft & Weltall', path: 'content/knowledge/wissenschaft-welt/tasks.json', icon: '🔬', description: 'Entdecke Astronomie, Physik, Chemie und wissenschaftliche Methoden.' },
   { key: 'technology-digital', categoryId: 'knowledge.technology-digital', label: 'Technik & Digitales', path: 'content/knowledge/technik-digitales/tasks.json', icon: '💻', description: 'Verstehe Computer, Betriebssysteme, Netzwerke, Programmierung und digitale Daten.' },
   { key: 'sport-movement', categoryId: 'knowledge.sport-movement', label: 'Sport & Bewegung', path: 'content/knowledge/sport-bewegung/tasks.json', icon: '🏃', description: 'Entdecke Körper & Bewegung, Training, Sportgeschichte, Fair Play und Inklusion.' },
+  { key: 'language-communication', categoryId: 'knowledge.language-communication', label: 'Sprache & Kommunikation', path: 'content/knowledge/sprache-kommunikation/tasks.json', icon: '🗣️', description: 'Trainiere Sprache, Grammatik, Textverständnis, Kommunikation und Englisch im Alltag.' },
 ];
 function getContentUrl(path: string) {
   // Resolve against the deployed app base (e.g. /Nexoria/), not the current query/hash URL.
@@ -438,7 +439,7 @@ function exitLearningMode() {
         );
       })}
       <div className="knowledge-note"><strong>Hinweis zur Qualitätssicherung</strong><p>Die Wissenswelten sind regulär in Nexoria integriert. Inhalte werden fortlaufend fachlich, didaktisch und technisch geprüft und erweitert. Lernhistorie und gezielte Wiederholung werden lokal gespeichert.</p></div>
-      <EmptyPanel icon="layers" title="Weitere Wissenswelten folgen" text="Die weiteren Wissenswelten werden schrittweise ergänzt. Die Inhalte bleiben modular und unabhängig von der App-Oberfläche erweiterbar." />
+      <EmptyPanel icon="layers" title="Weitere Themen folgen" text="Die sieben verfügbaren Wissenswelten sind oben aufgeführt. Weitere Themenbereiche können modular ergänzt werden." />
     </>
   );
 }

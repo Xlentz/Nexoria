@@ -1,35 +1,56 @@
-# Nexoria – V0.9.3
+# NEXORIA V0.9.6-rc.2 – Sprache & Kommunikation integriert
 
-Nexoria ist eine lokal im Browser laufende Lern- und Denkplattform. V0.9.3 integriert vier nutzbare Wissenswelten und führt die Kategorie **Wissenschaft & Weltall** mit 100 redaktionell geprüften Aufgaben in den internen privaten Testkreis.
+**Basis:** Nexoria V0.9.5 (React 18, TypeScript, Vite)  
+**Kandidat:** V0.9.6-rc.2  
+**Neue Wissenswelt:** Sprache & Kommunikation  
+**Content-Basis:** Sprache & Kommunikation V0.5.10, Schema 1.4  
+**Freigabestatus:** Integrationskandidat – Produktionsfreigabe ausstehend
+
+Nexoria ist eine lokal im Browser laufende Lern- und Denkplattform. Profil und Lernhistorie werden lokal im Browser gespeichert. Es gibt keine Anmeldung, kein Backend und keine Cloud-Synchronisierung.
 
 ## Produktbereiche
 
 - **Start** – Einstieg und Überblick
-- **Wissen** – Wissenswelten und Aufgaben
+- **Wissen** – sieben Wissenswelten und ihre Aufgaben
 - **Denken** – Logik- und Denkaufgaben
 - **Lernen** – vorbereiteter Lernbereich
-- **Profil** – lokales Profil, Darstellungs- und Schwierigkeitspräferenzen sowie Lernfortschritt/-verlauf
+- **Profil** – lokales Profil, Darstellungs- und Schwierigkeitspräferenzen sowie Lernfortschritt und Lernhistorie
 
-Die App verwendet React 18, TypeScript (strict) und Vite. Profil- und Lerninformationen werden lokal im Browser gespeichert. Es gibt keine Anmeldung, kein Backend und keine Cloud-Synchronisierung.
+## Sieben integrierte Wissenswelten
 
-## Integrierte Wissenswelten
+| Wissenswelt | Aufgaben |
+|---|---:|
+| Natur & Umwelt | 100 |
+| Zahlen & Mathematik | 100 |
+| Geschichte & Welt | 100 |
+| Wissenschaft & Weltall | 100 |
+| Technik & Digitales | 100 |
+| Sport & Bewegung | 100 |
+| **Sprache & Kommunikation** | **100** |
 
-- **Natur & Umwelt** – 100 Aufgaben
-- **Zahlen & Mathematik** – 100 Aufgaben
-- **Geschichte & Welt** – 100 Aufgaben
-- **Wissenschaft & Weltall** – 100 Aufgaben
+Die neue Kategorie ist in der Wissenswelten-Auswahl genau einmal registriert. Die Aufgaben werden aus `public/content/knowledge/sprache-kommunikation/tasks.json` geladen. Die Kategorie erscheint außerdem im Profil-Lernstand, wird bei der globalen Wiederholung falsch beantworteter Aufgaben berücksichtigt und ist im Service-Worker-Precache für den Offline-Betrieb eingetragen.
 
-Die vier Wissenswelten sind in der Navigation der Wissensseite registriert und werden aus getrennten Content-Dateien geladen. Die Schwierigkeitspräferenz Leicht, Mittel oder Schwer priorisiert die Aufgabenreihenfolge; sie filtert keine Schwierigkeitsstufe aus.
+### Sprache & Kommunikation – Aufgabenbestand
 
-### Wissenschaft & Weltall – redaktioneller Status
+- 100 Aufgaben, Schema 1.4
+- 100 Single-Choice-Aufgaben
+- 16 Themenbereiche
+- 66 referenzierte Kompetenzen
+- 82 Quellen im Quellenregister und 104 Claim-Mappings
+- Schwierigkeit: 59 leicht, 40 mittel, 1 schwer
+- Alle 100 Aufgaben behalten unverändert den Status `draft`.
 
-Der Bestand umfasst 100 Aufgaben aus Astronomie, Sternen und Galaxien, Raumfahrt, Physik, Chemie sowie wissenschaftlichem Arbeiten. Alle 100 Aufgaben stehen auf `reviewed`; Quellenzuordnung, Antwortlogik, Erklärungen, Hinweise und Altersorientierung wurden redaktionell geprüft. Die Altersgruppen Junior (8–10), Senior (11–14) und Experte (ab 15) sind Orientierung, keine Zugangsbeschränkung. Maßgeblich bleibt Kompetenz vor Alter.
+Die Aufgaben werden im Integrationskandidaten spielmechanisch geladen. `draft` ist dabei kein Zugriffsschutz und keine redaktionelle Freigabe. Die Inhalte sind für einen kontrollierten Pilotbetrieb vorgesehen. Bei einer öffentlichen statischen Veröffentlichung wären die JSON-Dateien öffentlich abrufbar.
 
-**Technischer Vorbehalt:** Der TypeScript-/Vite-Produktionsbuild konnte in der Arbeitsumgebung wegen nicht installierbarer npm-Abhängigkeiten nicht bestätigt werden. Content-Validierung und Tests sind bestanden. Vor einer Weitergabe ist ein erfolgreicher Build und ein Smoke-Test auf dem Zielgerät erforderlich.
+### Alters- und Schwierigkeitslogik
+
+Die App besitzt derzeit kein Altersprofil Junior/Senior/Experte. Die Altersprüfung V0.5.11 liegt deshalb als redaktionelle Referenz im Content-Ordner und wird nicht als Laufzeitfilter verwendet. Es werden keine Alterswerte in die Aufgaben hineingeschrieben und keine Schwierigkeitsstufen umetikettiert.
+
+Die globale Präferenz **Leicht / Mittel / Schwer** priorisiert die Reihenfolge. Sie entfernt keine Aufgaben aus dem Pool. Bei Sprache & Kommunikation bleiben alle 100 Aufgaben verfügbar; die 41 Aufgaben mit mittlerer oder hoher Schwierigkeit bilden lediglich einen rechnerisch möglichen Challenge-Pool, keine separate Challenge-Oberfläche.
 
 ## Lokal starten
 
-Voraussetzungen: Node.js 20 oder neuer und npm.
+Voraussetzungen: Node.js 20 oder neuer, npm und Python 3.12 oder neuer.
 
 ```bash
 npm ci
@@ -40,28 +61,39 @@ Wissenswelten direkt öffnen:
 
 ```text
 http://localhost:5173/#wissen
-http://localhost:5173/?world=science-space#wissen
+http://localhost:5173/?world=language-communication#wissen
 ```
 
 ## Qualitätsprüfungen und Build
 
 ```bash
 python -m pip install -r requirements-content.txt
-python scripts/validate_content.py public/content/knowledge/natur-umwelt/tasks.json public/content/knowledge/zahlen-mathematik/tasks.json public/content/knowledge/geschichte-welt/tasks.json public/content/knowledge/wissenschaft-welt/tasks.json
-python -m unittest discover -s tests -p "test_*.py" -v
+npm run validate:content
 npm test
+npm run typecheck
 npm run build
 npm run preview
 ```
 
-`npm run build` führt den TypeScript-Check, den Vite-Produktionsbuild und die Generierung des Service Workers aus. `package.json` und `package-lock.json` müssen dieselbe Version führen.
+`npm run build` führt den TypeScript-Check, den Vite-Produktionsbuild und die Generierung des Service Workers aus. `package.json` und `package-lock.json` führen dieselbe Version `0.9.6-rc.2`.
 
-## Privater Testkreis und Hosting
+Die GitHub-Actions-Validierung prüft alle sieben Wissenswelten, führt die Tests aus und erstellt einen Produktionsbuild. Sie deployt nicht.
 
-Diese Revision ist für einen begrenzten privaten Testkreis vorbereitet, nicht für einen öffentlichen Release. Die statischen Aufgaben-JSON-Dateien liegen im Verzeichnis `public/` und sind bei einer GitHub-Pages-Veröffentlichung öffentlich abrufbar. `draft` oder `reviewed` ist kein Zugriffsschutz. **GitHub Pages ist für einen tatsächlich geschlossenen Bekanntenkreis ungeeignet**, sofern kein zusätzlicher Zugriffsschutz vorgeschaltet ist. Für private Nutzung lokale Weitergabe oder zugriffsgeschütztes Hosting verwenden.
+## Noch erforderliche Release-Prüfungen
 
-Die bisherige automatische Pages-Veröffentlichung ist deaktiviert. Eine spätere Veröffentlichung benötigt einen separaten, ausdrücklich freigegebenen Deployment-Schritt.
+Vor einer Produktionsfreigabe sind erforderlich:
+
+1. `npm ci`, TypeScript-Check und Vite-Build in einer Umgebung mit funktionierendem npm-Zugriff
+2. Browser-Smoke-Test der sieben Wissenswelten
+3. iPhone/Safari-Test: Navigation, Aufgabenanzeige, Antwortprüfung und Fortschritt
+4. Offline-Test nach erstmaligem Laden einschließlich der 100 Sprachaufgaben
+5. Persistenztest für Lernhistorie und globale Wiederholung
+6. Redaktionelle Freigabe der 100 Aufgaben; bis dahin bleiben alle Aufgaben `draft`
 
 ## Daten und Datenschutz
 
-Profil- und Lerninformationen werden lokal im jeweiligen Browser gespeichert. Das Löschen der Browserdaten kann lokale Lernstände entfernen. Es gibt keine Konten- oder Cloud-Synchronisierung. Die statischen Aufgaben-JSON-Dateien enthalten keine privaten oder vertraulichen Nutzerdaten.
+Profil- und Lerninformationen werden lokal im jeweiligen Browser gespeichert. Es gibt keine Konten- oder Cloud-Synchronisierung. Die statischen Aufgaben-JSON-Dateien enthalten keine privaten Nutzerdaten. Das Löschen der Browserdaten kann lokale Lernstände entfernen.
+
+## Hinweis zur ZIP-Nutzung
+
+Dieses ZIP ist der vollständige **Quellcode-Stand** der React/Vite-App. `index.html` ist der Vite-Einstieg und kann nicht als einzelne lokale HTML-Datei durch Doppelklick ausgeführt werden. Zum Starten ist `npm ci` und anschließend `npm run dev` erforderlich. Für eine statische Bereitstellung wird zuerst `npm run build` ausgeführt; das auszuliefernde Verzeichnis ist dann `dist/`. `nexoria-shell-preview.html` ist lediglich eine ältere, statische Hüllen-Vorschau und nicht die vollständige interaktive App.
