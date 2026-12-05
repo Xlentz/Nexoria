@@ -1,0 +1,107 @@
+
+> nexoria@0.9.4 test
+> npm run test:content && npm run test:adaptive
+
+
+> nexoria@0.9.4 test:content
+> python -m unittest discover -s tests -p "test_*.py" -v
+
+test_normalization_trims_and_folds_case (test_quality_gate.QualityGateTests.test_normalization_trims_and_folds_case) ... ok
+test_short_answer_expected_in_answer_set (test_quality_gate.QualityGateTests.test_short_answer_expected_in_answer_set) ... ok
+test_short_answer_expected_must_be_accepted (test_quality_gate.QualityGateTests.test_short_answer_expected_must_be_accepted) ... ok
+test_all_one_hundred_tasks_are_reviewed_and_have_review_metadata (test_science_space_integration.ScienceSpaceIntegrationTests.test_all_one_hundred_tasks_are_reviewed_and_have_review_metadata) ... ok
+test_category_is_active_in_registry (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_registered_in_knowledge_ui) ... ok
+test_science_tasks_have_sources_and_claim_mapping (test_science_space_integration.ScienceSpaceIntegrationTests.test_science_tasks_have_sources_and_claim_mapping) ... ok
+test_all_100_tasks_are_available_as_drafts (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_all_100_tasks_are_available_as_drafts) ... ok
+test_category_is_active_in_registry (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui_and_precache (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_registered_in_knowledge_ui_and_precache) ... ok
+test_claim_mapping_covers_every_task (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_claim_mapping_covers_every_task) ... ok
+test_domain_mismatch (test_validator.ContentTests.test_domain_mismatch) ... ok
+test_duplicate_option_ids (test_validator.ContentTests.test_duplicate_option_ids) ... ok
+test_knowledge_registry_is_active (test_validator.ContentTests.test_knowledge_registry_is_active) ... ok
+test_nature_environment_category_records (test_validator.ContentTests.test_nature_environment_category_records) ... ok
+test_numbers_mathematics_category_records (test_validator.ContentTests.test_numbers_mathematics_category_records) ... ok
+test_published_with_failed_check (test_validator.ContentTests.test_published_with_failed_check) ... ok
+test_published_without_review (test_validator.ContentTests.test_published_without_review) ... ok
+test_unknown_category (test_validator.ContentTests.test_unknown_category) ... ok
+test_valid_draft (test_validator.ContentTests.test_valid_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.089s
+
+OK
+
+> nexoria@0.9.4 test:adaptive
+> node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs
+
+TAP version 13
+# Subtest: easy preference keeps every task and ranks selected difficulty first
+ok 1 - easy preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 1.219967
+  type: 'test'
+  ...
+# Subtest: medium preference keeps every task and ranks selected difficulty first
+ok 2 - medium preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 0.104494
+  type: 'test'
+  ...
+# Subtest: hard preference keeps every task and ranks selected difficulty first
+ok 3 - hard preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 0.851233
+  type: 'test'
+  ...
+# Subtest: unknown and legacy adaptive preferences safely map to medium
+ok 4 - unknown and legacy adaptive preferences safely map to medium
+  ---
+  duration_ms: 0.118585
+  type: 'test'
+  ...
+# Subtest: difficulty ranking never filters out a level
+ok 5 - difficulty ranking never filters out a level
+  ---
+  duration_ms: 0.093798
+  type: 'test'
+  ...
+# Subtest: unseen tasks are prioritized, but answered tasks remain in the pool
+ok 6 - unseen tasks are prioritized, but answered tasks remain in the pool
+  ---
+  duration_ms: 1.045209
+  type: 'test'
+  ...
+# Subtest: open failures precede previously answered tasks after all have been attempted
+ok 7 - open failures precede previously answered tasks after all have been attempted
+  ---
+  duration_ms: 0.127308
+  type: 'test'
+  ...
+# Subtest: a completed cycle keeps the full task pool available
+ok 8 - a completed cycle keeps the full task pool available
+  ---
+  duration_ms: 0.802231
+  type: 'test'
+  ...
+# Subtest: latest attempt determines whether a task is an open failure
+ok 9 - latest attempt determines whether a task is an open failure
+  ---
+  duration_ms: 0.299682
+  type: 'test'
+  ...
+# Subtest: 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+ok 10 - 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+  ---
+  duration_ms: 0.321834
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 58.385276

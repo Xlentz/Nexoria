@@ -1,0 +1,29 @@
+test_normalization_trims_and_folds_case (test_quality_gate.QualityGateTests.test_normalization_trims_and_folds_case) ... ok
+test_short_answer_expected_in_answer_set (test_quality_gate.QualityGateTests.test_short_answer_expected_in_answer_set) ... ok
+test_short_answer_expected_must_be_accepted (test_quality_gate.QualityGateTests.test_short_answer_expected_must_be_accepted) ... ok
+test_all_one_hundred_tasks_are_reviewed_and_have_review_metadata (test_science_space_integration.ScienceSpaceIntegrationTests.test_all_one_hundred_tasks_are_reviewed_and_have_review_metadata) ... ok
+test_category_is_active_in_registry (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_registered_in_knowledge_ui) ... ok
+test_science_tasks_have_sources_and_claim_mapping (test_science_space_integration.ScienceSpaceIntegrationTests.test_science_tasks_have_sources_and_claim_mapping) ... ok
+test_all_100_tasks_are_available_as_drafts (test_sport_movement_integration.SportMovementIntegrationTests.test_all_100_tasks_are_available_as_drafts) ... ok
+test_category_is_active_in_registry (test_sport_movement_integration.SportMovementIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui_and_precache (test_sport_movement_integration.SportMovementIntegrationTests.test_category_is_registered_in_knowledge_ui_and_precache) ... ok
+test_claim_mapping_covers_every_task (test_sport_movement_integration.SportMovementIntegrationTests.test_claim_mapping_covers_every_task) ... ok
+test_all_100_tasks_are_available_as_drafts (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_all_100_tasks_are_available_as_drafts) ... ok
+test_category_is_active_in_registry (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui_and_precache (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_registered_in_knowledge_ui_and_precache) ... ok
+test_claim_mapping_covers_every_task (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_claim_mapping_covers_every_task) ... ok
+test_domain_mismatch (test_validator.ContentTests.test_domain_mismatch) ... ok
+test_duplicate_option_ids (test_validator.ContentTests.test_duplicate_option_ids) ... ok
+test_knowledge_registry_is_active (test_validator.ContentTests.test_knowledge_registry_is_active) ... ok
+test_nature_environment_category_records (test_validator.ContentTests.test_nature_environment_category_records) ... ok
+test_numbers_mathematics_category_records (test_validator.ContentTests.test_numbers_mathematics_category_records) ... ok
+test_published_with_failed_check (test_validator.ContentTests.test_published_with_failed_check) ... ok
+test_published_without_review (test_validator.ContentTests.test_published_without_review) ... ok
+test_unknown_category (test_validator.ContentTests.test_unknown_category) ... ok
+test_valid_draft (test_validator.ContentTests.test_valid_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.098s
+
+OK
