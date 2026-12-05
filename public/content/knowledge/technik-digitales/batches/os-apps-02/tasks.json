@@ -1,0 +1,1427 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:49221a44-93b5-5845-9407-d26c1fd8cbeb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Beschreibung passt am besten zu einem Betriebssystem?",
+    "explanation": "Ein Betriebssystem ist Systemsoftware. Es stellt grundlegende Funktionen bereit, koordiniert die Hardware und ermöglicht, dass Anwendungsprogramme ausgeführt werden.",
+    "difficulty": "easy",
+    "learningObjective": "Ein Betriebssystem als grundlegende Systemsoftware erkennen.",
+    "hints": [
+      "Es ist keine einzelne App, sondern die grundlegende Systemsoftware des Geräts."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Programm, das grundlegende Gerätefunktionen koordiniert und andere Programme unterstützt"
+        },
+        {
+          "id": "b",
+          "text": "Ein einzelnes Spiel mit einer bestimmten Aufgabe"
+        },
+        {
+          "id": "c",
+          "text": "Ein Dokument mit geschriebenem Text"
+        },
+        {
+          "id": "d",
+          "text": "Ein Kabel zum Verbinden zweier Geräte"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.os-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1f82ca15-2eec-5b56-86e9-9fd289c4a85c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne jedes Beispiel der passenden Softwareart zu.",
+    "explanation": "Windows, macOS und Linux sind Betriebssysteme. Ein Textverarbeitungsprogramm, ein Tabellenprogramm und ein Bildeditor sind Anwendungsprogramme, die konkrete Aufgaben erfüllen.",
+    "difficulty": "medium",
+    "learningObjective": "Betriebssysteme von Anwendungsprogrammen unterscheiden.",
+    "hints": [
+      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "os",
+          "text": "Betriebssystem"
+        },
+        {
+          "id": "app",
+          "text": "Anwendungsprogramm"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "os_examples",
+          "text": "Windows, macOS und Linux"
+        },
+        {
+          "id": "app_examples",
+          "text": "Texteditor, Tabellenprogramm und Bildeditor"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "os",
+          "rightId": "os_examples"
+        },
+        {
+          "leftId": "app",
+          "rightId": "app_examples"
+        }
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.system-vs-application"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1518f6bc-a995-52d7-a9dc-0f68a8370c49",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt die Rolle eines Betriebssystems zwischen Anwendungen und Hardware am treffendsten?",
+    "explanation": "Das Betriebssystem bildet eine Vermittlungs- und Koordinationsebene. Anwendungen nutzen bereitgestellte Systemfunktionen; das Betriebssystem steuert den Zugriff auf Hardware-Ressourcen.",
+    "difficulty": "medium",
+    "learningObjective": "Die Vermittlungsfunktion eines Betriebssystems erklären.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es stellt grundlegende Dienste bereit und koordiniert den Zugriff auf Hardware"
+        },
+        {
+          "id": "b",
+          "text": "Es ersetzt sämtliche Anwendungsprogramme"
+        },
+        {
+          "id": "c",
+          "text": "Es ist selbst ein physischer Prozessor"
+        },
+        {
+          "id": "d",
+          "text": "Es speichert ausschließlich Fotos und Videos"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.user-hardware-interface"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:97a1ee11-e955-5a83-8b76-6c6a0968c7b8",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Gruppe enthält ausschließlich Beispiele für Betriebssysteme?",
+    "explanation": "Windows, macOS, Linux, Android und ChromeOS sind Betriebssysteme. Die konkreten Geräte und Oberflächen können sich unterscheiden.",
+    "difficulty": "easy",
+    "learningObjective": "Gängige Betriebssysteme anhand neutraler Beispiele erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Topic C: Basic Operations of an Operating System",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
+        "publisher": "OpenTextBC – Key Concepts of Computer Studies",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Windows, macOS, Linux, Android und ChromeOS"
+        },
+        {
+          "id": "b",
+          "text": "Word, Excel, PowerPoint und ein Bildeditor"
+        },
+        {
+          "id": "c",
+          "text": "Tastatur, Bildschirm, Maus und Drucker"
+        },
+        {
+          "id": "d",
+          "text": "PDF, JPG, MP3 und TXT"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.os-examples"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:88afad01-0a39-51cb-9fea-efa692c25b65",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Aufgaben den grundlegenden Betriebssystemfunktionen zu.",
+    "explanation": "Ein Betriebssystem verwaltet Dateien, Speicher und Prozesse, verarbeitet Ein- und Ausgaben und koordiniert den Zugriff laufender Programme auf Ressourcen.",
+    "difficulty": "medium",
+    "learningObjective": "Grundlegende Verwaltungsaufgaben eines Betriebssystems zuordnen.",
+    "hints": [
+      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "f",
+          "text": "Dateiverwaltung"
+        },
+        {
+          "id": "s",
+          "text": "Speicherverwaltung"
+        },
+        {
+          "id": "p",
+          "text": "Prozessverwaltung"
+        },
+        {
+          "id": "io",
+          "text": "Ein- und Ausgabe"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "f2",
+          "text": "Dateien und Ordner organisieren"
+        },
+        {
+          "id": "s2",
+          "text": "Speicherressourcen verwalten"
+        },
+        {
+          "id": "p2",
+          "text": "Laufende Programme koordinieren"
+        },
+        {
+          "id": "io2",
+          "text": "Eingaben und Ausgaben behandeln"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "f",
+          "rightId": "f2"
+        },
+        {
+          "leftId": "s",
+          "rightId": "s2"
+        },
+        {
+          "leftId": "p",
+          "rightId": "p2"
+        },
+        {
+          "leftId": "io",
+          "rightId": "io2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.resource-management"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:58447945-ec39-56dc-b9d3-0ac9f0158ef9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Mehrere Programme sollen gleichzeitig laufen. Warum ist dabei die Koordination durch das Betriebssystem wichtig?",
+    "explanation": "Mehrere Programme benötigen zur Laufzeit gemeinsame Ressourcen wie CPU-Zeit, Speicher und Speicherzugriffe. Das Betriebssystem koordiniert diese Zugriffe, damit die Programme ausgeführt werden können.",
+    "difficulty": "hard",
+    "learningObjective": "Den Zweck der Prozess- und Ressourcenkoordination in einer Mehrprogrammsituation verstehen.",
+    "hints": [
+      "Achte darauf, was mehrere laufende Programme gemeinsam benötigen."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil mehrere Programme gemeinsame Ressourcen benötigen und deren Nutzung koordiniert werden muss"
+        },
+        {
+          "id": "b",
+          "text": "Weil jedes Programm dafür einen eigenen Computer benötigt"
+        },
+        {
+          "id": "c",
+          "text": "Weil das Betriebssystem alle Programme in ein einziges Dokument umwandelt"
+        },
+        {
+          "id": "d",
+          "text": "Weil dadurch keine Hardware mehr benötigt wird"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.process-management"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b1234b17-1df3-59d6-bf88-bf4145f4fd91",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist eine grafische Benutzeroberfläche (GUI)?",
+    "explanation": "Eine GUI stellt Bedienelemente wie Fenster, Symbole und Menüs grafisch dar. Sie ermöglicht die Interaktion mit dem Gerät, ohne dass jede Aktion als Textbefehl eingegeben werden muss.",
+    "difficulty": "easy",
+    "learningObjective": "Eine grafische Benutzeroberfläche erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Bedienoberfläche mit sichtbaren grafischen Elementen"
+        },
+        {
+          "id": "b",
+          "text": "Ein Bauteil im Inneren des Computers"
+        },
+        {
+          "id": "c",
+          "text": "Ein Dateiformat für Musik"
+        },
+        {
+          "id": "d",
+          "text": "Ein Programm, das nur Zahlen berechnet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.gui"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a709bf9a-8fe5-5436-9dd1-ea92e019d81d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Elemente einer grafischen Oberfläche ihrer typischen Funktion zu.",
+    "explanation": "Fenster zeigen Inhalte oder Programme, Menüs bieten Befehle und Symbole dienen als grafische Kennzeichen oder Startpunkte. Ein Zeiger markiert die aktuelle Position der Maussteuerung.",
+    "difficulty": "easy",
+    "learningObjective": "Typische grafische Oberflächenelemente funktional unterscheiden.",
+    "hints": [
+      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "w",
+          "text": "Fenster"
+        },
+        {
+          "id": "m",
+          "text": "Menü"
+        },
+        {
+          "id": "s",
+          "text": "Symbol"
+        },
+        {
+          "id": "z",
+          "text": "Zeiger"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w2",
+          "text": "Zeigt einen Arbeitsbereich oder Programminhalt"
+        },
+        {
+          "id": "m2",
+          "text": "Bietet auswählbare Befehle"
+        },
+        {
+          "id": "s2",
+          "text": "Kennzeichnet ein Programm oder Element grafisch"
+        },
+        {
+          "id": "z2",
+          "text": "Zeigt die aktuelle Position der Maussteuerung"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "w",
+          "rightId": "w2"
+        },
+        {
+          "leftId": "m",
+          "rightId": "m2"
+        },
+        {
+          "leftId": "s",
+          "rightId": "s2"
+        },
+        {
+          "leftId": "z",
+          "rightId": "z2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.gui-elements"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3ea8e3b7-3886-57a8-92d3-1605402786ef",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zwei Computer zeigen unterschiedliche Symbole und Menüs. Beide können trotzdem grundlegende Betriebssystemaufgaben erfüllen. Was folgt daraus?",
+    "explanation": "Betriebssysteme können visuell unterschiedlich aussehen und Funktionen unterschiedlich benennen oder anordnen. Daraus folgt nicht, dass ihre grundlegenden Aufgaben vollständig verschieden sind.",
+    "difficulty": "medium",
+    "learningObjective": "Unterschiedliche Oberflächen von grundlegenden Betriebssystemaufgaben unterscheiden.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Oberfläche kann variieren, obwohl beide Betriebssysteme Programme und Ressourcen verwalten"
+        },
+        {
+          "id": "b",
+          "text": "Nur das Betriebssystem mit den vertrauten Symbolen ist ein echtes Betriebssystem"
+        },
+        {
+          "id": "c",
+          "text": "Unterschiedliche Symbole bedeuten, dass ein Gerät keine Dateien speichern kann"
+        },
+        {
+          "id": "d",
+          "text": "Jedes Betriebssystem muss Menüs an exakt derselben Stelle anzeigen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.interface-variation"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6b11c962-adb3-5e54-bf15-341fcb4369b6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür dient ein Startbereich oder Desktop bei vielen grafischen Betriebssystemen typischerweise?",
+    "explanation": "Startbereiche und Desktops bieten häufig einen Zugang zu Programmen, Dateien oder Einstellungen. Die genaue Gestaltung und Bezeichnung ist vom Betriebssystem abhängig.",
+    "difficulty": "easy",
+    "learningObjective": "Den allgemeinen Zweck eines grafischen Startbereichs verstehen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er bietet einen Zugang zu Programmen und häufig genutzten Funktionen"
+        },
+        {
+          "id": "b",
+          "text": "Er ist der Prozessor des Computers"
+        },
+        {
+          "id": "c",
+          "text": "Er ersetzt den gesamten Datenspeicher"
+        },
+        {
+          "id": "d",
+          "text": "Er ist ausschließlich für das Ausschalten zuständig"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.desktop-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6363215e-f8a6-51a0-819e-f5494d1fa2a2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Person kann kleine Schrift auf dem Bildschirm nur schwer lesen. Welche Bedienhilfe kann Bildschirmtext hörbar machen?",
+    "explanation": "Ein Screenreader wie ChromeVox kann Inhalte und Bedienelemente auf dem Bildschirm vorlesen. Das ist eine mögliche Bedienhilfe; sie ersetzt nicht in jeder Situation alle visuellen Informationen.",
+    "difficulty": "medium",
+    "learningObjective": "Sprachausgabe als Bedienhilfe für Menschen mit Sehbeeinträchtigung erkennen.",
+    "hints": [
+      "Gesucht ist eine Funktion, die Bildschirminhalte vorliest."
+    ],
+    "sources": [
+      {
+        "label": "Integrierten Screenreader von Chromebook verwenden",
+        "url": "https://support.google.com/chrome/answer/7031755?hl=de_ALL",
+        "publisher": "Google Chrome-Hilfe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Screenreader mit Sprachausgabe"
+        },
+        {
+          "id": "b",
+          "text": "Ein Tabellenprogramm"
+        },
+        {
+          "id": "c",
+          "text": "Ein Dateikompressor"
+        },
+        {
+          "id": "d",
+          "text": "Ein Bildschirmschoner"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.operating-systems",
+    "competenceId": "technology-digital.operating-systems.accessibility-interface"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e08a58a2-1c38-5f43-8f79-daf788aedb13",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist eine Anwendungssoftware?",
+    "explanation": "Eine Anwendung ist ein Programm, das eine konkrete Aufgabe für den Nutzer unterstützt, etwa Schreiben, Rechnen, Zeichnen oder Musik abspielen.",
+    "difficulty": "easy",
+    "learningObjective": "Eine App als Programm für eine konkrete Nutzeraufgabe erklären.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Programm für eine bestimmte Nutzeraufgabe"
+        },
+        {
+          "id": "b",
+          "text": "Die gesamte Hardware eines Computers"
+        },
+        {
+          "id": "c",
+          "text": "Ein Ordner, der alle Dateien enthält"
+        },
+        {
+          "id": "d",
+          "text": "Ein Betriebssystemkern"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.application-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:99759718-e7b4-53e0-a3da-f5b7c06f8e51",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Produktivitätsprogramme ihrem typischen Zweck zu.",
+    "explanation": "Textverarbeitungsprogramme dienen dem Erstellen von Dokumenten, Tabellenkalkulationen dem Arbeiten mit Tabellen und Präsentationsprogramme dem Erstellen von Präsentationsfolien.",
+    "difficulty": "easy",
+    "learningObjective": "Textverarbeitung, Tabellenkalkulation und Präsentationssoftware nach Zweck unterscheiden.",
+    "hints": [
+      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+    ],
+    "sources": [
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "t",
+          "text": "Textverarbeitung"
+        },
+        {
+          "id": "k",
+          "text": "Tabellenkalkulation"
+        },
+        {
+          "id": "p",
+          "text": "Präsentationsprogramm"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "t2",
+          "text": "Textdokumente erstellen"
+        },
+        {
+          "id": "k2",
+          "text": "Werte in Tabellen organisieren und berechnen"
+        },
+        {
+          "id": "p2",
+          "text": "Folien für einen Vortrag gestalten"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "t",
+          "rightId": "t2"
+        },
+        {
+          "leftId": "k",
+          "rightId": "k2"
+        },
+        {
+          "leftId": "p",
+          "rightId": "p2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.productivity-types"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c3a68ad2-7cb3-5181-87e7-cb83ceef75ec",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Du möchtest eine Liste mit Ausgaben erstellen und die Gesamtsumme automatisch berechnen. Welche Anwendung passt am besten?",
+    "explanation": "Eine Tabellenkalkulation organisiert Werte in Tabellen und kann mit Formeln Berechnungen durchführen. Für eine einfache Ausgabenliste mit Summe ist sie daher passend.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Tabellenkalkulation für strukturierte Werte und Berechnungen auswählen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Tabellenkalkulation"
+        },
+        {
+          "id": "b",
+          "text": "Ein Bildeditor"
+        },
+        {
+          "id": "c",
+          "text": "Ein Musikplayer"
+        },
+        {
+          "id": "d",
+          "text": "Ein Präsentationsprogramm"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.spreadsheets"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:670abd5b-835f-552c-8161-ccec69801b1b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Du möchtest für einen Vortrag mehrere Folien mit Bildern und Stichpunkten gestalten. Welche Anwendung ist dafür vorgesehen?",
+    "explanation": "Präsentationsprogramme dienen dazu, Folien für Vorträge zu erstellen. Sie sind nicht mit Textverarbeitungs- oder Tabellenprogrammen gleichzusetzen.",
+    "difficulty": "easy",
+    "learningObjective": "Präsentationssoftware für Folien und Vorträge auswählen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Präsentationsprogramm"
+        },
+        {
+          "id": "b",
+          "text": "Ein Dateimanager"
+        },
+        {
+          "id": "c",
+          "text": "Ein Audio-Editor"
+        },
+        {
+          "id": "d",
+          "text": "Ein Betriebssystem"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.presentations"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7372313d-5079-5a8b-927d-a3ee17640449",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Beschreibung trifft auf einen Webbrowser zu?",
+    "explanation": "Ein Webbrowser ist eine Anwendung, mit der Webseiten aufgerufen und dargestellt werden. Er ist nicht selbst das Betriebssystem. Der Zugang zu Webseiten setzt je nach Inhalt und Situation eine passende Netzwerk- bzw. Internetverbindung voraus.",
+    "difficulty": "medium",
+    "learningObjective": "Die Rolle eines Browsers von der eines Betriebssystems unterscheiden.",
+    "hints": [
+      "Ein Browser ist eine Anwendung, nicht die grundlegende Systemsoftware."
+    ],
+    "sources": [
+      {
+        "label": "Browser – Glossary",
+        "url": "https://developer.mozilla.org/de/docs/Glossary/Browser",
+        "publisher": "MDN Web Docs",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Anwendung zum Aufrufen und Darstellen von Webseiten"
+        },
+        {
+          "id": "b",
+          "text": "Das Betriebssystem eines jeden Computers"
+        },
+        {
+          "id": "c",
+          "text": "Ein physischer Anschluss für ein Netzwerkkabel"
+        },
+        {
+          "id": "d",
+          "text": "Ein Programm, das ausschließlich Tabellen berechnet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.browser-role"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7b81f32b-7809-5dac-8949-2c7cf81c5046",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Anwendungen ihrem typischen Einsatzzweck zu.",
+    "explanation": "Bildbearbeitungsprogramme verändern oder gestalten Bilder. Medienplayer geben gespeicherte Musik oder Videos wieder. Videoschnittprogramme bearbeiten Videomaterial.",
+    "difficulty": "medium",
+    "learningObjective": "Bild- und Medienanwendungen nach ihrem Zweck unterscheiden.",
+    "hints": [
+      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+    ],
+    "sources": [
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "b",
+          "text": "Bildbearbeitung"
+        },
+        {
+          "id": "m",
+          "text": "Medienplayer"
+        },
+        {
+          "id": "v",
+          "text": "Videoschnitt"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "b2",
+          "text": "Fotos verändern oder gestalten"
+        },
+        {
+          "id": "m2",
+          "text": "Musik oder Videos abspielen"
+        },
+        {
+          "id": "v2",
+          "text": "Videomaterial schneiden und zusammensetzen"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "b",
+          "rightId": "b2"
+        },
+        {
+          "leftId": "m",
+          "rightId": "m2"
+        },
+        {
+          "leftId": "v",
+          "rightId": "v2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.media-and-image-apps"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1c9013c6-f8ea-55e4-a996-64eb51a0f44b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum kann auf demselben Gerät sowohl ein Schreibprogramm als auch ein Bildeditor sinnvoll sein?",
+    "explanation": "Ein Gerät kann unterschiedliche Anwendungen ausführen. Jede Anwendung unterstützt eine andere Aufgabe; das Betriebssystem stellt die grundlegende Laufzeitumgebung bereit.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nutzen verschiedener Anwendungen auf einem Gerät verstehen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Understanding operating systems",
+        "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+        "publisher": "University of Wollongong",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil unterschiedliche Anwendungen unterschiedliche Aufgaben unterstützen"
+        },
+        {
+          "id": "b",
+          "text": "Weil jedes Gerät genau eine Anwendung haben darf"
+        },
+        {
+          "id": "c",
+          "text": "Weil ein Bildeditor automatisch das Betriebssystem ersetzt"
+        },
+        {
+          "id": "d",
+          "text": "Weil Schreibprogramme nur auf Druckern laufen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.multiple-applications"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7ee73412-3b45-50ce-99e8-8c8f1f3760aa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Du möchtest eine bestimmte App auf einem Chromebook nutzen. Was solltest du vorab prüfen?",
+    "explanation": "Nicht jede Anwendung ist auf jedem Gerät oder Betriebssystem verfügbar. Bei Chromebooks hängt die Verfügbarkeit bestimmter Android-Apps auch davon ab, ob das konkrete Chromebook diese unterstützt.",
+    "difficulty": "medium",
+    "learningObjective": "Die Verfügbarkeit einer Anwendung für ein konkretes Gerät prüfen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Informationen zu Chromebooks",
+        "url": "https://support.google.com/chromebook/answer/3265094?hl=de",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ob die App mit dem konkreten Gerät und Betriebssystem kompatibel ist"
+        },
+        {
+          "id": "b",
+          "text": "Ob die App auf einem anderen Gerät besonders beliebt ist"
+        },
+        {
+          "id": "c",
+          "text": "Ob der Bildschirm des Geräts eine bestimmte Farbe zeigt"
+        },
+        {
+          "id": "d",
+          "text": "Ob alle Apps grundsätzlich auf jedem Betriebssystem laufen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.applications",
+    "competenceId": "technology-digital.applications.compatibility"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ccc96ce4-1575-5ce1-8b1b-ea4e9a0e87eb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage unterscheidet eine Datei von einem Ordner richtig?",
+    "explanation": "Eine Datei enthält gespeicherte Informationen wie ein Dokument oder Bild. Ein Ordner dient dazu, Dateien und weitere Ordner zu organisieren.",
+    "difficulty": "easy",
+    "learningObjective": "Dateien und Ordner begrifflich unterscheiden.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Topic C: Basic Operations of an Operating System",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
+        "publisher": "OpenTextBC – Key Concepts of Computer Studies",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Datei enthält Informationen; ein Ordner organisiert Dateien und weitere Ordner"
+        },
+        {
+          "id": "b",
+          "text": "Eine Datei ist immer ein Programm; ein Ordner ist immer ein Bild"
+        },
+        {
+          "id": "c",
+          "text": "Ein Ordner enthält nur einen einzigen Buchstaben"
+        },
+        {
+          "id": "d",
+          "text": "Dateien und Ordner sind genau dasselbe"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.files-folders",
+    "competenceId": "technology-digital.files-folders.file-folder-distinction"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6bf9d53d-a02c-541f-98be-57b8f3b33aed",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Du hast viele Fotos von verschiedenen Ausflügen. Welche Ablage hilft am ehesten, sie später wiederzufinden?",
+    "explanation": "Eine nachvollziehbare Ordnerstruktur – beispielsweise nach Jahr oder Ausflug – gruppiert zusammengehörige Dateien. Eine sinnvolle Struktur erleichtert das Wiederfinden.",
+    "difficulty": "medium",
+    "learningObjective": "Dateien nach nachvollziehbaren Kriterien in Ordnern organisieren.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Topic C: Basic Operations of an Operating System",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
+        "publisher": "OpenTextBC – Key Concepts of Computer Studies",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ordner nach Jahren oder Ausflügen anlegen und Fotos passend ablegen"
+        },
+        {
+          "id": "b",
+          "text": "Alle Fotos ohne Namen in einen einzigen Ordner legen"
+        },
+        {
+          "id": "c",
+          "text": "Jede Datei in einen eigenen, zufällig benannten Ordner verschieben"
+        },
+        {
+          "id": "d",
+          "text": "Die Fotos nur auf dem Desktop verteilen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.files-folders",
+    "competenceId": "technology-digital.files-folders.organization"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c846346f-0439-50c4-ac84-623ae5ab72b1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welcher Dateiname hilft am besten dabei, ein Dokument später wiederzufinden?",
+    "explanation": "Ein aussagekräftiger Name beschreibt den Inhalt und kann bei Bedarf ein Datum oder Thema enthalten. Allgemeine Namen wie „Neu“ oder „Datei1“ geben wenig Orientierung.",
+    "difficulty": "medium",
+    "learningObjective": "Aussagekräftige Dateinamen als Organisationshilfe beurteilen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Topic C: Basic Operations of an Operating System",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
+        "publisher": "OpenTextBC – Key Concepts of Computer Studies",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Klassenfahrt_Berlin_2026"
+        },
+        {
+          "id": "b",
+          "text": "Neu benanntes Dokument"
+        },
+        {
+          "id": "c",
+          "text": "Datei ohne Themenbezug"
+        },
+        {
+          "id": "d",
+          "text": "Zufällige Zeichenfolge"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.files-folders",
+    "competenceId": "technology-digital.files-folders.naming"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:772f5bee-2d03-5ec3-812f-5fed07d0028b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Du weißt nicht mehr, in welchem Ordner ein Dokument liegt, erinnerst dich aber an ein Wort aus dem Dateinamen. Was ist ein sinnvoller erster Schritt?",
+    "explanation": "Eine Dateisuche kann über den Namen oder ein Schlüsselwort erfolgen. Unter Windows ist die Suche beispielsweise über Taskleiste oder Explorer möglich; konkrete Bedienwege unterscheiden sich zwischen Systemen.",
+    "difficulty": "medium",
+    "learningObjective": "Die Dateisuche anhand von Namen oder Schlüsselwörtern als Alternative zum manuellen Durchsuchen erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Suchen von Dateien und Apps in Windows",
+        "url": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/find-your-files-and-apps-in-windows",
+        "publisher": "Microsoft Support",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Nach dem Dateinamen oder einem passenden Schlüsselwort suchen"
+        },
+        {
+          "id": "b",
+          "text": "Alle Ordner einzeln löschen und neu anlegen"
+        },
+        {
+          "id": "c",
+          "text": "Das Betriebssystem neu installieren"
+        },
+        {
+          "id": "d",
+          "text": "Die Datei anhand ihrer Farbe suchen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.files-folders",
+    "competenceId": "technology-digital.files-folders.search"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:bd784dd0-adac-5948-b204-76090809da17",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Dateiaktion der passenden Beschreibung zu.",
+    "explanation": "Beim Öffnen wird eine Datei aufgerufen. Beim Umbenennen ändert sich ihr Name. Beim Verschieben ändert sich ihr Ablageort. Beim Löschen wird sie entfernt; je nach System kann sie zunächst in einen Papierkorb verschoben werden.",
+    "difficulty": "medium",
+    "learningObjective": "Grundlegende Dateioperationen unterscheiden.",
+    "hints": [
+      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+    ],
+    "sources": [
+      {
+        "label": "Topic C: Basic Operations of an Operating System",
+        "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
+        "publisher": "OpenTextBC – Key Concepts of Computer Studies",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "o",
+          "text": "Öffnen"
+        },
+        {
+          "id": "u",
+          "text": "Umbenennen"
+        },
+        {
+          "id": "v",
+          "text": "Verschieben"
+        },
+        {
+          "id": "l",
+          "text": "Löschen"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "o2",
+          "text": "Datei aufrufen oder anzeigen"
+        },
+        {
+          "id": "u2",
+          "text": "Dateinamen ändern"
+        },
+        {
+          "id": "v2",
+          "text": "Datei an einen anderen Ablageort bringen"
+        },
+        {
+          "id": "l2",
+          "text": "Datei entfernen"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "o",
+          "rightId": "o2"
+        },
+        {
+          "leftId": "u",
+          "rightId": "u2"
+        },
+        {
+          "leftId": "v",
+          "rightId": "v2"
+        },
+        {
+          "leftId": "l",
+          "rightId": "l2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.files-folders",
+    "competenceId": "technology-digital.files-folders.file-operations"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:55e31713-c38c-5819-bed2-547ed06113f0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Datei heißt „ferienfoto.jpg“. Was sagt die Endung „.jpg“ am ehesten aus?",
+    "explanation": "Die Endung .jpg ist ein Hinweis auf ein JPEG-Bildformat. Eine Dateiendung lässt sich jedoch durch Umbenennen ändern, ohne den Dateiinhalt in ein anderes Format umzuwandeln. Deshalb beweist die Endung allein nicht, dass der Inhalt tatsächlich zum angegebenen Format passt.",
+    "difficulty": "hard",
+    "learningObjective": "Dateiendungen als Hinweise auf Dateiformate einordnen, ohne sie als Garantie zu verstehen.",
+    "hints": [
+      "Eine Endung liefert einen Hinweis auf das Format, aber keinen vollständigen Echtheits- oder Kompatibilitätsnachweis."
+    ],
+    "sources": [
+      {
+        "label": "Allgemeine Dateierweiterungen in Windows",
+        "url": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
+        "publisher": "Microsoft Support",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ist ein Hinweis auf das vorgesehene Dateiformat, aber keine sichere Garantie für Inhalt oder Kompatibilität"
+        },
+        {
+          "id": "b",
+          "text": "Sie beweist, dass die Datei fehlerfrei ist"
+        },
+        {
+          "id": "c",
+          "text": "Sie zeigt immer den Speicherort der Datei"
+        },
+        {
+          "id": "d",
+          "text": "Sie garantiert, dass jedes Gerät die Datei öffnen kann"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.files-folders",
+    "competenceId": "technology-digital.files-folders.file-types"
+  }
+]

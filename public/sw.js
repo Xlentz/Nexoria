@@ -1,6 +1,6 @@
 /* This file is replaced during `npm run build` with a build-specific precache list. */
-const CACHE_NAME = 'nexoria-shell-v0.9.3';
-const PRECACHE_URLS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './content/registry/category-registry.json', './content/knowledge/natur-umwelt/tasks.json', './content/knowledge/zahlen-mathematik/tasks.json', './content/knowledge/geschichte-welt/tasks.json', './content/knowledge/wissenschaft-welt/tasks.json'];
+const CACHE_NAME = 'nexoria-shell-v0.9.4';
+const PRECACHE_URLS = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './content/registry/category-registry.json', './content/knowledge/natur-umwelt/tasks.json', './content/knowledge/zahlen-mathematik/tasks.json', './content/knowledge/geschichte-welt/tasks.json', './content/knowledge/wissenschaft-welt/tasks.json', './content/knowledge/technik-digitales/tasks.json'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS)));

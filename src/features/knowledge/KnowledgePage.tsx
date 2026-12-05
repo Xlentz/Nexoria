@@ -6,12 +6,13 @@ import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, sa
 import { orderTasksByTopicPreference } from '../../engine/difficultyPreference';
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
 
-type KnowledgeWorld = { key: 'nature' | 'math' | 'history-world' | 'science-space'; categoryId: string; label: string; path: string; icon: string; description: string };
+type KnowledgeWorld = { key: 'nature' | 'math' | 'history-world' | 'science-space' | 'technology-digital'; categoryId: string; label: string; path: string; icon: string; description: string };
 const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [
   { key: 'nature', categoryId: 'knowledge.nature-environment', label: 'Natur & Umwelt', path: 'content/knowledge/natur-umwelt/tasks.json', icon: '🌿', description: 'Entdecke Zusammenhänge in Natur, Klima und Umwelt.' },
   { key: 'math', categoryId: 'knowledge.numbers-mathematics', label: 'Zahlen & Mathematik', path: 'content/knowledge/zahlen-mathematik/tasks.json', icon: '🔢', description: 'Trainiere Rechnen, Größen, Geometrie, Algebra sowie Daten und Zufall.' },
   { key: 'history-world', categoryId: 'knowledge.history-world', label: 'Geschichte & Welt', path: 'content/knowledge/geschichte-welt/tasks.json', icon: '🏛️', description: 'Entdecke historische Epochen, Kulturen und wichtige Entwicklungen der Weltgeschichte.' },
   { key: 'science-space', categoryId: 'knowledge.science-space', label: 'Wissenschaft & Weltall', path: 'content/knowledge/wissenschaft-welt/tasks.json', icon: '🔬', description: 'Entdecke Astronomie, Physik, Chemie und wissenschaftliche Methoden.' },
+  { key: 'technology-digital', categoryId: 'knowledge.technology-digital', label: 'Technik & Digitales', path: 'content/knowledge/technik-digitales/tasks.json', icon: '💻', description: 'Verstehe Computer, Betriebssysteme, Netzwerke, Programmierung und digitale Daten.' },
 ];
 function getContentUrl(path: string) {
   // Resolve against the deployed app base (e.g. /Nexoria/), not the current query/hash URL.

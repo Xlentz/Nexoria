@@ -1,0 +1,1368 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1b4a09bc-474d-56c6-bba1-6ee0d5cfdf32",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was gehört zur Hardware eines Computers?",
+    "explanation": "Hardware sind die körperlich vorhandenen Teile eines Computers, die man sehen oder berühren kann. Ein Programm gehört dagegen zur Software.",
+    "difficulty": "easy",
+    "learningObjective": "Physische Computerbestandteile von Software unterscheiden.",
+    "hints": [
+      "Denke an etwas, das als Bauteil oder Gerät vorhanden ist."
+    ],
+    "sources": [
+      {
+        "label": "How Computers Work",
+        "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
+        "publisher": "Harvard University, CS50",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Bildschirm, eine Tastatur und ein Prozessor"
+        },
+        {
+          "id": "b",
+          "text": "Ein Schreibprogramm und ein Computerspiel"
+        },
+        {
+          "id": "c",
+          "text": "Ein gespeicherter Text und eine Webseite"
+        },
+        {
+          "id": "d",
+          "text": "Ein Passwort und ein Benutzerkonto"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.fundamentals",
+    "competenceId": "technology-digital.hardware.hardware-software"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:de71719d-c90e-5420-9138-2b01de3eea5f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die vier Grundfunktionen eines Computers ihrer Beschreibung zu.",
+    "explanation": "Eingabe liefert Informationen, Verarbeitung bearbeitet sie, Speicherung hält Informationen fest und Ausgabe macht Ergebnisse zugänglich.",
+    "difficulty": "easy",
+    "learningObjective": "Eingabe, Verarbeitung, Speicherung und Ausgabe unterscheiden.",
+    "hints": [
+      "Überlege, ob Informationen hineinkommen, bearbeitet, behalten oder ausgegeben werden."
+    ],
+    "sources": [
+      {
+        "label": "Introduction to Computers",
+        "url": "https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html",
+        "publisher": "Intel Education",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "input",
+          "text": "Eingabe"
+        },
+        {
+          "id": "processing",
+          "text": "Verarbeitung"
+        },
+        {
+          "id": "storage",
+          "text": "Speicherung"
+        },
+        {
+          "id": "output",
+          "text": "Ausgabe"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "input",
+          "text": "Informationen gelangen in den Computer"
+        },
+        {
+          "id": "processing",
+          "text": "Daten werden bearbeitet"
+        },
+        {
+          "id": "storage",
+          "text": "Informationen werden festgehalten"
+        },
+        {
+          "id": "output",
+          "text": "Ergebnisse werden ausgegeben"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "input",
+          "rightId": "input"
+        },
+        {
+          "leftId": "processing",
+          "rightId": "processing"
+        },
+        {
+          "leftId": "storage",
+          "rightId": "storage"
+        },
+        {
+          "leftId": "output",
+          "rightId": "output"
+        }
+      ]
+    },
+    "topicId": "technology-digital.hardware.fundamentals",
+    "competenceId": "technology-digital.hardware.processing-cycle"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e00a6bf8-4cdd-5a27-b96e-97e3c718fcb2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe erfüllt eine Tastatur normalerweise?",
+    "explanation": "Mit einer Tastatur gibt man Zeichen, Zahlen und Befehle in den Computer ein. Sie ist daher ein Eingabegerät.",
+    "difficulty": "easy",
+    "learningObjective": "Die Tastatur als Eingabegerät erkennen.",
+    "hints": [
+      "Mit der Tastatur werden zum Beispiel Buchstaben geschrieben."
+    ],
+    "sources": [
+      {
+        "label": "What is computer hardware?",
+        "url": "https://www.ibm.com/think/topics/hardware",
+        "publisher": "IBM",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie überträgt Texteingaben und Befehle an den Computer"
+        },
+        {
+          "id": "b",
+          "text": "Sie zeigt Bilder und Texte an"
+        },
+        {
+          "id": "c",
+          "text": "Sie druckt Dokumente auf Papier"
+        },
+        {
+          "id": "d",
+          "text": "Sie kühlt den Prozessor"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.io",
+    "competenceId": "technology-digital.hardware.keyboard-input"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:01cca6ae-608e-566f-b4ee-316083380edd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür wird ein Mikrofon am Computer verwendet?",
+    "explanation": "Ein Mikrofon nimmt Schall auf und überträgt ihn als Audioeingabe an den Computer.",
+    "difficulty": "easy",
+    "learningObjective": "Das Mikrofon als Audio-Eingabegerät einordnen.",
+    "hints": [
+      "Es nimmt deine Stimme auf."
+    ],
+    "sources": [
+      {
+        "label": "Introduction to Computers",
+        "url": "https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html",
+        "publisher": "Intel Education",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Zum Aufnehmen von Sprache oder anderen Geräuschen"
+        },
+        {
+          "id": "b",
+          "text": "Zum Anzeigen von Bildern"
+        },
+        {
+          "id": "c",
+          "text": "Zum Ausgeben von Musik über Lautsprecher"
+        },
+        {
+          "id": "d",
+          "text": "Zum dauerhaften Speichern von Dateien"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.io",
+    "competenceId": "technology-digital.hardware.microphone-input"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:02ff6fd9-4068-5154-ad85-e1129d732dad",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe hat ein Monitor?",
+    "explanation": "Ein Monitor stellt Informationen als sichtbare Ausgabe dar, zum Beispiel Texte, Bilder oder Videos.",
+    "difficulty": "easy",
+    "learningObjective": "Den Monitor als visuelles Ausgabegerät erkennen.",
+    "hints": [
+      "Auf diesem Gerät siehst du die Inhalte."
+    ],
+    "sources": [
+      {
+        "label": "How Computers Work",
+        "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
+        "publisher": "Harvard University, CS50",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er zeigt Bilder und Texte an"
+        },
+        {
+          "id": "b",
+          "text": "Er nimmt Sprache auf"
+        },
+        {
+          "id": "c",
+          "text": "Er speichert Dateien dauerhaft"
+        },
+        {
+          "id": "d",
+          "text": "Er verarbeitet allein alle Rechenaufgaben"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.io",
+    "competenceId": "technology-digital.hardware.monitor-output"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4136ee48-6f88-5867-b3df-446186bace1b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist ein Touchscreen sowohl Eingabe- als auch Ausgabegerät?",
+    "explanation": "Der Bildschirm zeigt Inhalte an und reagiert zugleich auf Berührungen. Er gibt also Informationen aus und nimmt Eingaben entgegen.",
+    "difficulty": "medium",
+    "learningObjective": "Die Doppelfunktion eines Touchscreens erklären.",
+    "hints": [
+      "Du kannst darauf etwas sehen und durch Berühren etwas auswählen."
+    ],
+    "sources": [
+      {
+        "label": "What is computer hardware?",
+        "url": "https://www.ibm.com/think/topics/hardware",
+        "publisher": "IBM",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er zeigt Inhalte an und nimmt Berührungen als Eingabe auf"
+        },
+        {
+          "id": "b",
+          "text": "Er speichert Daten und versorgt den Computer mit Strom"
+        },
+        {
+          "id": "c",
+          "text": "Er kühlt den Prozessor und gibt Töne aus"
+        },
+        {
+          "id": "d",
+          "text": "Er verarbeitet ausschließlich Texteingaben"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.io",
+    "competenceId": "technology-digital.hardware.touchscreen-dual"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0810f98e-788e-52a0-a3cc-03f338b82d59",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Hauptaufgabe hat die CPU (der Prozessor)?",
+    "explanation": "Die CPU führt Programmanweisungen aus und bearbeitet Daten, etwa indem sie Berechnungen durchführt. Sie arbeitet dabei mit dem Speicher und anderen Komponenten zusammen.",
+    "difficulty": "easy",
+    "learningObjective": "Die CPU als zentrale Verarbeitungseinheit beschreiben.",
+    "hints": [
+      "Sie führt Anweisungen aus und rechnet."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie führt Anweisungen aus und verarbeitet Daten"
+        },
+        {
+          "id": "b",
+          "text": "Sie zeigt die Ergebnisse auf einem Bildschirm"
+        },
+        {
+          "id": "c",
+          "text": "Sie speichert alle Dateien dauerhaft"
+        },
+        {
+          "id": "d",
+          "text": "Sie wandelt Steckdosenstrom für alle Bauteile um"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.cpu",
+    "competenceId": "technology-digital.hardware.cpu-function"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2f851413-513d-5742-bb27-51d0cd302b24",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne CPU und RAM ihrer typischen Aufgabe zu.",
+    "explanation": "Die CPU führt Anweisungen aus und verarbeitet Daten. Der RAM hält Daten und Programminhalte vorübergehend bereit, die gerade benötigt werden.",
+    "difficulty": "medium",
+    "learningObjective": "Verarbeitung und kurzfristige Speicherung unterscheiden.",
+    "hints": [
+      "Eine Komponente arbeitet Anweisungen ab, die andere hält benötigte Daten bereit."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "cpu",
+          "text": "CPU"
+        },
+        {
+          "id": "ram",
+          "text": "RAM"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "cpu",
+          "text": "Führt Anweisungen aus und berechnet Ergebnisse"
+        },
+        {
+          "id": "ram",
+          "text": "Hält aktuell benötigte Daten vorübergehend bereit"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "cpu",
+          "rightId": "cpu"
+        },
+        {
+          "leftId": "ram",
+          "rightId": "ram"
+        }
+      ]
+    },
+    "topicId": "technology-digital.hardware.cpu",
+    "competenceId": "technology-digital.hardware.cpu-vs-ram"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d7797abe-7f56-5834-9bd6-fb68ce857e29",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Prozessor besitzt mehrere Rechenkerne. Welche Aussage ist fachlich sinnvoll?",
+    "explanation": "Mehrere Kerne können Aufgaben parallel bearbeiten. Daraus folgt aber keine feste oder proportionale Beschleunigung: Das hängt unter anderem davon ab, ob eine Aufgabe parallel aufgeteilt werden kann.",
+    "difficulty": "hard",
+    "learningObjective": "Mehrkernprozessoren verstehen, ohne eine lineare Leistungssteigerung anzunehmen.",
+    "hints": [
+      "Mehr Kerne können gleichzeitig arbeiten, aber nicht jede Aufgabe lässt sich beliebig aufteilen."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Vier Kerne machen jeden Computer immer genau viermal so schnell"
+        },
+        {
+          "id": "b",
+          "text": "Mehrere Kerne können parallel arbeiten; der Geschwindigkeitsgewinn hängt von der Aufgabe ab"
+        },
+        {
+          "id": "c",
+          "text": "Ein Prozessor mit mehreren Kernen benötigt keinen Arbeitsspeicher"
+        },
+        {
+          "id": "d",
+          "text": "Jeder Kern ist ein eigener vollständiger Computer mit eigenem Betriebssystem"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    "topicId": "technology-digital.hardware.cpu",
+    "competenceId": "technology-digital.hardware.multi-core-limits"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5a681cec-811b-53ac-98dc-6924f0e7841b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür wird der Arbeitsspeicher (RAM) hauptsächlich verwendet?",
+    "explanation": "Der RAM hält Daten und Programmteile bereit, die der Computer gerade verwendet. Er dient als kurzfristiger Arbeitsspeicher und ist nicht mit dem dauerhaften Dateispeicher gleichzusetzen.",
+    "difficulty": "easy",
+    "learningObjective": "RAM als kurzfristigen Arbeitsspeicher erkennen.",
+    "hints": [
+      "Dort liegen Daten, mit denen der Computer gerade arbeitet."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Für Daten und Programme, die gerade benötigt werden"
+        },
+        {
+          "id": "b",
+          "text": "Zum dauerhaften Archivieren aller Fotos"
+        },
+        {
+          "id": "c",
+          "text": "Zum Anzeigen von Bildern auf dem Monitor"
+        },
+        {
+          "id": "d",
+          "text": "Zur Stromversorgung der Hauptplatine"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.memory",
+    "competenceId": "technology-digital.hardware.ram-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6a8b09db-7b32-5842-97b6-d98e8ccc603b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie nennt man einen Arbeitsspeicher wie RAM, dessen Inhalt ohne Stromversorgung verloren geht?",
+    "explanation": "RAM ist flüchtiger Speicher: Er hält seinen Inhalt nur bei Stromversorgung. Deshalb ist er nicht für die dauerhafte Aufbewahrung gespeicherter Dateien gedacht.",
+    "difficulty": "medium",
+    "learningObjective": "Flüchtigen Arbeitsspeicher von nichtflüchtigem Speicher unterscheiden.",
+    "hints": [
+      "Gesucht ist das Fachwort für einen Speicher, der seinen Inhalt ohne Strom nicht behält."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "flüchtig",
+      "acceptedAnswers": [
+        "flüchtig",
+        "volatil",
+        "flüchtiger Speicher",
+        "volatiler Speicher"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "topicId": "technology-digital.hardware.memory",
+    "competenceId": "technology-digital.hardware.memory.volatile-memory"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ef053338-71f3-5bfe-85c7-ba004630fbae",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Du bearbeitest ein Foto. Welche Komponente hält die gerade benötigten Bilddaten typischerweise kurzfristig bereit?",
+    "explanation": "Während der Bearbeitung werden aktuell benötigte Daten im RAM bereitgehalten. Die dauerhafte Speicherung der Datei erfolgt dagegen auf einem Laufwerk oder einem anderen nichtflüchtigen Speichermedium.",
+    "difficulty": "medium",
+    "learningObjective": "RAM und dauerhaften Speicher anhand eines Arbeitsszenarios unterscheiden.",
+    "hints": [
+      "Unterscheide zwischen dem aktuellen Bearbeiten und dem langfristigen Speichern der Datei."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der RAM"
+        },
+        {
+          "id": "b",
+          "text": "Die Tastatur"
+        },
+        {
+          "id": "c",
+          "text": "Das Netzteil"
+        },
+        {
+          "id": "d",
+          "text": "Der Monitor"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.memory",
+    "competenceId": "technology-digital.hardware.ram-vs-storage-scenario"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:40351df2-4c58-559a-9288-64d378c02008",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe hat ein dauerhaftes Speichermedium wie eine SSD?",
+    "explanation": "Ein dauerhaftes Speichermedium bewahrt Dateien und andere Daten auch dann, wenn der Computer ausgeschaltet ist. RAM erfüllt eine andere, kurzfristige Aufgabe.",
+    "difficulty": "easy",
+    "learningObjective": "Den Zweck nichtflüchtiger Datenspeicherung beschreiben.",
+    "hints": [
+      "Die Daten sollen auch nach dem Ausschalten noch vorhanden sein."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es bewahrt Daten auch ohne laufende Stromversorgung auf"
+        },
+        {
+          "id": "b",
+          "text": "Es zeigt Bilder direkt auf der Bildschirmfläche an"
+        },
+        {
+          "id": "c",
+          "text": "Es nimmt Sprache über ein Mikrofon auf"
+        },
+        {
+          "id": "d",
+          "text": "Es führt allein alle Programmanweisungen aus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.storage",
+    "competenceId": "technology-digital.hardware.persistent-storage-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cef32fa4-2b34-5a66-98f5-9d12478d1e8d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie speichert eine klassische HDD Daten?",
+    "explanation": "Eine HDD (Hard Disk Drive) speichert Daten magnetisch auf rotierenden Platten. Sie besitzt daher bewegliche mechanische Teile.",
+    "difficulty": "medium",
+    "learningObjective": "Das grundlegende Funktionsprinzip einer HDD erkennen.",
+    "hints": [
+      "Im Inneren drehen sich Scheiben."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Magnetisch auf rotierenden Platten"
+        },
+        {
+          "id": "b",
+          "text": "Als Lichtmuster auf einem Monitor"
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich im flüchtigen RAM"
+        },
+        {
+          "id": "d",
+          "text": "Als Schallwellen auf einem Lautsprecher"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.storage",
+    "competenceId": "technology-digital.hardware.hdd-principle"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5aa2783d-0d4d-5472-812f-533e1acddd31",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Merkmal kennzeichnet eine SSD im grundlegenden Aufbau?",
+    "explanation": "Eine SSD verwendet nichtflüchtigen Flash-Speicher und besitzt keine rotierenden Magnetscheiben. Die Aussage beschreibt das Grundprinzip, nicht jede mögliche Leistungs- oder Lebensdauereigenschaft.",
+    "difficulty": "medium",
+    "learningObjective": "Das grundlegende Speicherprinzip einer SSD beschreiben.",
+    "hints": [
+      "Sie nutzt Flash-Speicher statt rotierender Magnetscheiben."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie speichert Daten in Flash-Speicher ohne rotierende Platten"
+        },
+        {
+          "id": "b",
+          "text": "Sie speichert Daten ausschließlich auf rotierenden Magnetscheiben"
+        },
+        {
+          "id": "c",
+          "text": "Sie verliert alle Dateien beim Ausschalten"
+        },
+        {
+          "id": "d",
+          "text": "Sie ist ein anderes Wort für Arbeitsspeicher"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.storage",
+    "competenceId": "technology-digital.hardware.ssd-principle"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2aa23c2b-e551-55d7-859e-6efa8d6e9188",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne HDD und SSD den passenden grundlegenden Merkmalen zu.",
+    "explanation": "Eine HDD nutzt rotierende magnetische Platten. Eine SSD nutzt Flash-Speicher ohne bewegliche Platten. Daraus werden hier keine pauschalen Aussagen über jede Leistungs- oder Lebensdauersituation abgeleitet.",
+    "difficulty": "medium",
+    "learningObjective": "HDD und SSD anhand ihres grundlegenden Aufbaus unterscheiden.",
+    "hints": [
+      "Achte auf rotierende Platten gegenüber Flash-Speicher."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "hdd",
+          "text": "HDD"
+        },
+        {
+          "id": "ssd",
+          "text": "SSD"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "hdd",
+          "text": "Magnetische Speicherung auf rotierenden Platten"
+        },
+        {
+          "id": "ssd",
+          "text": "Nichtflüchtiger Flash-Speicher ohne rotierende Platten"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "hdd",
+          "rightId": "hdd"
+        },
+        {
+          "leftId": "ssd",
+          "rightId": "ssd"
+        }
+      ]
+    },
+    "topicId": "technology-digital.hardware.storage",
+    "competenceId": "technology-digital.hardware.hdd-ssd-compare"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a8ec6a16-d544-51b8-91f6-56f993d76218",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe hat das Mainboard (Motherboard) im Computer?",
+    "explanation": "Das Mainboard ist die zentrale Leiterplatte, über die wichtige interne Komponenten miteinander verbunden sind und kommunizieren können.",
+    "difficulty": "medium",
+    "learningObjective": "Das Mainboard als Verbindungsplattform interner Komponenten einordnen.",
+    "hints": [
+      "Es ist die große Platine, an der wichtige Bauteile angeschlossen sind."
+    ],
+    "sources": [
+      {
+        "label": "What is computer hardware?",
+        "url": "https://www.ibm.com/think/topics/hardware",
+        "publisher": "IBM",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es verbindet zentrale interne Komponenten miteinander"
+        },
+        {
+          "id": "b",
+          "text": "Es speichert alle Dateien dauerhaft auf rotierenden Platten"
+        },
+        {
+          "id": "c",
+          "text": "Es zeigt das Bild auf dem Bildschirm an"
+        },
+        {
+          "id": "d",
+          "text": "Es nimmt Töne über ein Mikrofon auf"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.components",
+    "competenceId": "technology-digital.hardware.motherboard-role"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7021213b-79c7-5f49-99de-7ad0187c88eb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür ist eine GPU besonders ausgelegt?",
+    "explanation": "Eine GPU (Graphics Processing Unit) ist auf Grafikverarbeitung spezialisiert, etwa das Berechnen und Darstellen von Bildern und 3D-Grafik. Sie wird nicht ausschließlich für Spiele eingesetzt.",
+    "difficulty": "medium",
+    "learningObjective": "Die GPU als spezialisierte Grafikverarbeitungseinheit erkennen.",
+    "hints": [
+      "Der Name enthält den Hinweis auf Grafik."
+    ],
+    "sources": [
+      {
+        "label": "What is computer hardware?",
+        "url": "https://www.ibm.com/think/topics/hardware",
+        "publisher": "IBM",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Für die Verarbeitung und Darstellung von Grafiken"
+        },
+        {
+          "id": "b",
+          "text": "Für die dauerhafte Speicherung von Dokumenten"
+        },
+        {
+          "id": "c",
+          "text": "Für die Stromversorgung aller Bauteile"
+        },
+        {
+          "id": "d",
+          "text": "Für die Eingabe von Text über Tasten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.components",
+    "competenceId": "technology-digital.hardware.gpu-function"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3b7ad9ca-fbec-553b-b20b-90f181808914",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne CPU und GPU den typischen Aufgaben zu.",
+    "explanation": "Die CPU ist eine vielseitige Verarbeitungseinheit für Programmanweisungen und Berechnungen. Die GPU ist besonders auf Grafik- und viele parallel bearbeitbare Rechenaufgaben ausgerichtet.",
+    "difficulty": "medium",
+    "learningObjective": "Typische Aufgaben von CPU und GPU unterscheiden.",
+    "hints": [
+      "Eine Komponente ist vielseitig, die andere besonders auf Grafik ausgerichtet."
+    ],
+    "sources": [
+      {
+        "label": "Computer Hardware",
+        "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
+        "publisher": "Stanford University, CS101",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "cpu",
+          "text": "CPU"
+        },
+        {
+          "id": "gpu",
+          "text": "GPU"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "cpu",
+          "text": "Führt allgemeine Programmanweisungen aus und bearbeitet vielfältige Berechnungen"
+        },
+        {
+          "id": "gpu",
+          "text": "Ist besonders auf Grafikverarbeitung spezialisiert"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "cpu",
+          "rightId": "cpu"
+        },
+        {
+          "leftId": "gpu",
+          "rightId": "gpu"
+        }
+      ]
+    },
+    "topicId": "technology-digital.hardware.components",
+    "competenceId": "technology-digital.hardware.cpu-gpu-roles"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f27af4be-26be-5f1e-9131-480e800f6b16",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe erfüllt das Netzteil eines Desktop-Computers?",
+    "explanation": "Das Netzteil wandelt die elektrische Energie aus der Steckdose in eine für die internen Computerkomponenten nutzbare Stromversorgung um.",
+    "difficulty": "medium",
+    "learningObjective": "Die grundlegende Funktion des Netzteils erklären.",
+    "hints": [
+      "Es versorgt die Bauteile mit passender elektrischer Energie."
+    ],
+    "sources": [
+      {
+        "label": "What is computer hardware?",
+        "url": "https://www.ibm.com/think/topics/hardware",
+        "publisher": "IBM",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es stellt den internen Komponenten nutzbare elektrische Energie bereit"
+        },
+        {
+          "id": "b",
+          "text": "Es speichert die Dateien des Computers"
+        },
+        {
+          "id": "c",
+          "text": "Es berechnet alle Grafiken"
+        },
+        {
+          "id": "d",
+          "text": "Es kühlt den Prozessor ausschließlich durch Software"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.components",
+    "competenceId": "technology-digital.hardware.power-supply-role"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8209fc20-ac84-5fe6-ba37-a4b532b20beb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum besitzt ein Computer Lüfter oder andere Kühlsysteme?",
+    "explanation": "Beim Betrieb entsteht Wärme. Kühlsysteme führen Wärme ab und helfen, eine Überhitzung der Hardware zu verhindern.",
+    "difficulty": "medium",
+    "learningObjective": "Die Funktion der Kühlung für den sicheren Hardwarebetrieb verstehen.",
+    "hints": [
+      "Die Bauteile können bei der Arbeit warm werden."
+    ],
+    "sources": [
+      {
+        "label": "What is computer hardware?",
+        "url": "https://www.ibm.com/think/topics/hardware",
+        "publisher": "IBM",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie führen Wärme ab und helfen, Überhitzung zu vermeiden"
+        },
+        {
+          "id": "b",
+          "text": "Sie speichern Daten bei ausgeschaltetem Computer"
+        },
+        {
+          "id": "c",
+          "text": "Sie übersetzen Texte in andere Sprachen"
+        },
+        {
+          "id": "d",
+          "text": "Sie ersetzen den Arbeitsspeicher"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.components",
+    "competenceId": "technology-digital.hardware.cooling-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e9dcbe86-6590-595a-89a1-6fe25b7d26c0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist ein Anschluss (Port) am Computer?",
+    "explanation": "Ein Port ist eine physische Schnittstelle, über die externe Geräte mit dem Computer verbunden werden können. Beispiele sind USB- und HDMI-Anschlüsse.",
+    "difficulty": "easy",
+    "learningObjective": "Anschlüsse als Schnittstellen für externe Geräte einordnen.",
+    "hints": [
+      "Dort wird beispielsweise ein Kabel eingesteckt."
+    ],
+    "sources": [
+      {
+        "label": "How Computers Work",
+        "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
+        "publisher": "Harvard University, CS50",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Schnittstelle zum Verbinden externer Geräte"
+        },
+        {
+          "id": "b",
+          "text": "Ein Programm zum Bearbeiten von Bildern"
+        },
+        {
+          "id": "c",
+          "text": "Ein Bauteil, das ausschließlich Daten dauerhaft speichert"
+        },
+        {
+          "id": "d",
+          "text": "Ein Lüfter zur Kühlung des Prozessors"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.hardware.io",
+    "competenceId": "technology-digital.hardware.ports-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne USB und HDMI ihren typischen Einsatzbereichen zu.",
+    "explanation": "USB wird häufig zum Anschließen von Peripheriegeräten und zur Datenübertragung genutzt. HDMI wird typischerweise zur Übertragung von Bild und Ton an ein Display verwendet. Die konkreten Fähigkeiten hängen von Gerät und Standard ab.",
+    "difficulty": "medium",
+    "learningObjective": "Typische Einsatzbereiche von USB und HDMI unterscheiden.",
+    "hints": [
+      "Denke an Maus oder Speicherstick einerseits und Monitor oder Fernseher andererseits."
+    ],
+    "sources": [
+      {
+        "label": "How Computers Work",
+        "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
+        "publisher": "Harvard University, CS50",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "usb",
+          "text": "USB"
+        },
+        {
+          "id": "hdmi",
+          "text": "HDMI"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "usb",
+          "text": "Häufig zum Anschließen von Peripheriegeräten und zur Datenübertragung"
+        },
+        {
+          "id": "hdmi",
+          "text": "Typischerweise zur Übertragung von Bild und Ton an ein Display"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "usb",
+          "rightId": "usb"
+        },
+        {
+          "leftId": "hdmi",
+          "rightId": "hdmi"
+        }
+      ]
+    },
+    "topicId": "technology-digital.hardware.io",
+    "competenceId": "technology-digital.hardware.usb-hdmi-use"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4c6fcb0e-7e74-5d6a-bdc4-d7759441c997",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Geräte ihrer typischen Funktion zu.",
+    "explanation": "Ein Drucker erstellt eine physische Ausgabe, ein Scanner digitalisiert Vorlagen, Lautsprecher geben Ton aus und eine Webcam nimmt Bilder oder Videos auf.",
+    "difficulty": "easy",
+    "learningObjective": "Typische Funktionen von Peripheriegeräten zuordnen.",
+    "hints": [
+      "Überlege, ob das Gerät etwas aufnimmt, ausgibt oder auf Papier bringt."
+    ],
+    "sources": [
+      {
+        "label": "What is computer hardware?",
+        "url": "https://www.ibm.com/think/topics/hardware",
+        "publisher": "IBM",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "printer",
+          "text": "Drucker"
+        },
+        {
+          "id": "scanner",
+          "text": "Scanner"
+        },
+        {
+          "id": "speakers",
+          "text": "Lautsprecher"
+        },
+        {
+          "id": "webcam",
+          "text": "Webcam"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "printer",
+          "text": "Erstellt eine Ausgabe auf Papier"
+        },
+        {
+          "id": "scanner",
+          "text": "Wandelt Papier oder Bilder in digitale Daten um"
+        },
+        {
+          "id": "speakers",
+          "text": "Gibt Töne aus"
+        },
+        {
+          "id": "webcam",
+          "text": "Nimmt Bilder oder Videos auf"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "printer",
+          "rightId": "printer"
+        },
+        {
+          "leftId": "scanner",
+          "rightId": "scanner"
+        },
+        {
+          "leftId": "speakers",
+          "rightId": "speakers"
+        },
+        {
+          "leftId": "webcam",
+          "rightId": "webcam"
+        }
+      ]
+    },
+    "topicId": "technology-digital.hardware.io",
+    "competenceId": "technology-digital.hardware.peripheral-functions"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e331eba8-00fa-55f5-bff2-85111aa20236",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "ordering",
+    "title": null,
+    "prompt": "Bringe den vereinfachten Ablauf in eine sinnvolle Reihenfolge: Du sprichst einen Satz in ein Mikrofon, der Computer verarbeitet die Eingabe und gibt das Ergebnis über Lautsprecher aus.",
+    "explanation": "Das Mikrofon nimmt die Eingabe auf. Der Computer verarbeitet die Information. Anschließend wird das Ergebnis über ein Ausgabegerät wie Lautsprecher ausgegeben. Der Ablauf ist bewusst vereinfacht; reale Systeme können zusätzliche Speicher- und Verarbeitungsschritte enthalten.",
+    "difficulty": "medium",
+    "learningObjective": "Eingabe, Verarbeitung und Ausgabe in einem einfachen Computerszenario in Beziehung setzen.",
+    "hints": [
+      "Beginne mit dem Gerät, in das du sprichst. Was muss danach passieren, bevor ein Ton ausgegeben werden kann?"
+    ],
+    "sources": [
+      {
+        "label": "Introduction to Computers",
+        "url": "https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html",
+        "publisher": "Intel Education",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "items": [
+        {
+          "id": "input",
+          "text": "Das Mikrofon nimmt den Satz auf."
+        },
+        {
+          "id": "process",
+          "text": "Der Computer verarbeitet die Eingabe."
+        },
+        {
+          "id": "output",
+          "text": "Die Lautsprecher geben den Ton aus."
+        }
+      ],
+      "correctOrderIds": [
+        "input",
+        "process",
+        "output"
+      ]
+    },
+    "topicId": "technology-digital.hardware.fundamentals",
+    "competenceId": "technology-digital.hardware.fundamentals.input-process-output"
+  }
+]

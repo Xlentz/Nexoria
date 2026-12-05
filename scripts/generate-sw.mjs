@@ -23,6 +23,7 @@ const staticAssets = [
   './content/knowledge/zahlen-mathematik/tasks.json',
   './content/knowledge/geschichte-welt/tasks.json',
   './content/knowledge/wissenschaft-welt/tasks.json',
+  './content/knowledge/technik-digitales/tasks.json',
   ...refs,
 ];
 const uniqueAssets = [...new Set(staticAssets)];

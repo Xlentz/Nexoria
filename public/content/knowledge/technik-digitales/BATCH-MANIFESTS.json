@@ -1,0 +1,458 @@
+{
+  "categoryId": "knowledge.technology-digital",
+  "categoryLabel": "Technik & Digitales",
+  "totalTasks": 100,
+  "batches": [
+    {
+      "batchId": "nexoria:batch:technology-digital:hardware-01",
+      "categoryId": "knowledge.technology-digital",
+      "topicIds": [
+        "technology-digital.hardware.components",
+        "technology-digital.hardware.cpu",
+        "technology-digital.hardware.fundamentals",
+        "technology-digital.hardware.io",
+        "technology-digital.hardware.memory",
+        "technology-digital.hardware.storage"
+      ],
+      "competenceIds": [
+        "technology-digital.hardware.cooling-purpose",
+        "technology-digital.hardware.cpu-function",
+        "technology-digital.hardware.cpu-gpu-roles",
+        "technology-digital.hardware.cpu-vs-ram",
+        "technology-digital.hardware.fundamentals.input-process-output",
+        "technology-digital.hardware.gpu-function",
+        "technology-digital.hardware.hardware-software",
+        "technology-digital.hardware.hdd-principle",
+        "technology-digital.hardware.hdd-ssd-compare",
+        "technology-digital.hardware.keyboard-input",
+        "technology-digital.hardware.memory.volatile-memory",
+        "technology-digital.hardware.microphone-input",
+        "technology-digital.hardware.monitor-output",
+        "technology-digital.hardware.motherboard-role",
+        "technology-digital.hardware.multi-core-limits",
+        "technology-digital.hardware.peripheral-functions",
+        "technology-digital.hardware.persistent-storage-purpose",
+        "technology-digital.hardware.ports-purpose",
+        "technology-digital.hardware.power-supply-role",
+        "technology-digital.hardware.processing-cycle",
+        "technology-digital.hardware.ram-purpose",
+        "technology-digital.hardware.ram-vs-storage-scenario",
+        "technology-digital.hardware.ssd-principle",
+        "technology-digital.hardware.touchscreen-dual",
+        "technology-digital.hardware.usb-hdmi-use"
+      ],
+      "targetCount": 25,
+      "taskIds": [
+        "nexoria:knowledge:1b4a09bc-474d-56c6-bba1-6ee0d5cfdf32",
+        "nexoria:knowledge:de71719d-c90e-5420-9138-2b01de3eea5f",
+        "nexoria:knowledge:e00a6bf8-4cdd-5a27-b96e-97e3c718fcb2",
+        "nexoria:knowledge:01cca6ae-608e-566f-b4ee-316083380edd",
+        "nexoria:knowledge:02ff6fd9-4068-5154-ad85-e1129d732dad",
+        "nexoria:knowledge:4136ee48-6f88-5867-b3df-446186bace1b",
+        "nexoria:knowledge:0810f98e-788e-52a0-a3cc-03f338b82d59",
+        "nexoria:knowledge:2f851413-513d-5742-bb27-51d0cd302b24",
+        "nexoria:knowledge:d7797abe-7f56-5834-9bd6-fb68ce857e29",
+        "nexoria:knowledge:5a681cec-811b-53ac-98dc-6924f0e7841b",
+        "nexoria:knowledge:6a8b09db-7b32-5842-97b6-d98e8ccc603b",
+        "nexoria:knowledge:ef053338-71f3-5bfe-85c7-ba004630fbae",
+        "nexoria:knowledge:40351df2-4c58-559a-9288-64d378c02008",
+        "nexoria:knowledge:cef32fa4-2b34-5a66-98f5-9d12478d1e8d",
+        "nexoria:knowledge:5aa2783d-0d4d-5472-812f-533e1acddd31",
+        "nexoria:knowledge:2aa23c2b-e551-55d7-859e-6efa8d6e9188",
+        "nexoria:knowledge:a8ec6a16-d544-51b8-91f6-56f993d76218",
+        "nexoria:knowledge:7021213b-79c7-5f49-99de-7ad0187c88eb",
+        "nexoria:knowledge:3b7ad9ca-fbec-553b-b20b-90f181808914",
+        "nexoria:knowledge:f27af4be-26be-5f1e-9131-480e800f6b16",
+        "nexoria:knowledge:8209fc20-ac84-5fe6-ba37-a4b532b20beb",
+        "nexoria:knowledge:e9dcbe86-6590-595a-89a1-6fe25b7d26c0",
+        "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
+        "nexoria:knowledge:4c6fcb0e-7e74-5d6a-bdc4-d7759441c997",
+        "nexoria:knowledge:e331eba8-00fa-55f5-bff2-85111aa20236"
+      ],
+      "sourceIds": [
+        "source:stanford-cs101-hardware",
+        "source:harvard-cs50-computers-work",
+        "source:intel-education-intro-computers",
+        "source:ibm-computer-hardware",
+        "source:ieee-usb-overview",
+        "source:hdmi-licensing-overview"
+      ],
+      "targetAudience": {
+        "ageMin": 8,
+        "ageMax": null,
+        "ageBands": [
+          "Junior (8–10)",
+          "Senior (11–14)",
+          "Experte (15+)"
+        ]
+      },
+      "difficultyPlan": {
+        "easy": null,
+        "medium": null,
+        "hard": null,
+        "actual": {
+          "easy": 10,
+          "medium": 14,
+          "hard": 1
+        },
+        "note": "Ist-Verteilung ergibt sich aus den konkreten Aufgaben; keine erzwungene Quote."
+      },
+      "status": "draft",
+      "gates": {
+        "productionComplete": "complete",
+        "automatedValidation": "pass",
+        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
+        "packageReview": "pending_human_review",
+        "formalRelease": "not_released"
+      },
+      "metrics": {
+        "taskCount": 25,
+        "uniqueTaskIds": 25,
+        "claimMappings": 26,
+        "sources": 6,
+        "crossCategoryPotentialLexicalMatches": 12,
+        "difficultyActual": {
+          "easy": 10,
+          "medium": 14,
+          "hard": 1
+        },
+        "semanticReview": "AI-assisted manual conceptual comparison completed; human sign-off pending"
+      },
+      "notes": [
+        "V0.3: Teilweise automatische Kurzoptionswarnungen redaktionell bewertet; menschliche Endfreigabe und App-Laufzeittest bleiben offen."
+      ]
+    },
+    {
+      "batchId": "nexoria:batch:technology-digital:os-apps-02",
+      "categoryId": "knowledge.technology-digital",
+      "topicIds": [
+        "technology-digital.operating-systems",
+        "technology-digital.applications",
+        "technology-digital.files-folders"
+      ],
+      "competenceIds": [
+        "technology-digital.applications.application-purpose",
+        "technology-digital.applications.browser-role",
+        "technology-digital.applications.compatibility",
+        "technology-digital.applications.media-and-image-apps",
+        "technology-digital.applications.multiple-applications",
+        "technology-digital.applications.presentations",
+        "technology-digital.applications.productivity-types",
+        "technology-digital.applications.spreadsheets",
+        "technology-digital.files-folders.file-folder-distinction",
+        "technology-digital.files-folders.file-operations",
+        "technology-digital.files-folders.file-types",
+        "technology-digital.files-folders.naming",
+        "technology-digital.files-folders.organization",
+        "technology-digital.files-folders.search",
+        "technology-digital.operating-systems.accessibility-interface",
+        "technology-digital.operating-systems.desktop-purpose",
+        "technology-digital.operating-systems.gui",
+        "technology-digital.operating-systems.gui-elements",
+        "technology-digital.operating-systems.interface-variation",
+        "technology-digital.operating-systems.os-examples",
+        "technology-digital.operating-systems.os-purpose",
+        "technology-digital.operating-systems.process-management",
+        "technology-digital.operating-systems.resource-management",
+        "technology-digital.operating-systems.system-vs-application",
+        "technology-digital.operating-systems.user-hardware-interface"
+      ],
+      "targetCount": 25,
+      "taskIds": [
+        "nexoria:knowledge:49221a44-93b5-5845-9407-d26c1fd8cbeb",
+        "nexoria:knowledge:1f82ca15-2eec-5b56-86e9-9fd289c4a85c",
+        "nexoria:knowledge:1518f6bc-a995-52d7-a9dc-0f68a8370c49",
+        "nexoria:knowledge:97a1ee11-e955-5a83-8b76-6c6a0968c7b8",
+        "nexoria:knowledge:88afad01-0a39-51cb-9fea-efa692c25b65",
+        "nexoria:knowledge:58447945-ec39-56dc-b9d3-0ac9f0158ef9",
+        "nexoria:knowledge:b1234b17-1df3-59d6-bf88-bf4145f4fd91",
+        "nexoria:knowledge:a709bf9a-8fe5-5436-9dd1-ea92e019d81d",
+        "nexoria:knowledge:3ea8e3b7-3886-57a8-92d3-1605402786ef",
+        "nexoria:knowledge:6b11c962-adb3-5e54-bf15-341fcb4369b6",
+        "nexoria:knowledge:6363215e-f8a6-51a0-819e-f5494d1fa2a2",
+        "nexoria:knowledge:e08a58a2-1c38-5f43-8f79-daf788aedb13",
+        "nexoria:knowledge:99759718-e7b4-53e0-a3da-f5b7c06f8e51",
+        "nexoria:knowledge:c3a68ad2-7cb3-5181-87e7-cb83ceef75ec",
+        "nexoria:knowledge:670abd5b-835f-552c-8161-ccec69801b1b",
+        "nexoria:knowledge:7372313d-5079-5a8b-927d-a3ee17640449",
+        "nexoria:knowledge:7b81f32b-7809-5dac-8949-2c7cf81c5046",
+        "nexoria:knowledge:1c9013c6-f8ea-55e4-a996-64eb51a0f44b",
+        "nexoria:knowledge:7ee73412-3b45-50ce-99e8-8c8f1f3760aa",
+        "nexoria:knowledge:ccc96ce4-1575-5ce1-8b1b-ea4e9a0e87eb",
+        "nexoria:knowledge:6bf9d53d-a02c-541f-98be-57b8f3b33aed",
+        "nexoria:knowledge:c846346f-0439-50c4-ac84-623ae5ab72b1",
+        "nexoria:knowledge:772f5bee-2d03-5ec3-812f-5fed07d0028b",
+        "nexoria:knowledge:bd784dd0-adac-5948-b204-76090809da17",
+        "nexoria:knowledge:55e31713-c38c-5819-bed2-547ed06113f0"
+      ],
+      "sourceIds": [
+        "source:uow-understanding-operating-systems",
+        "source:microsoft-windows-find-files-apps",
+        "source:google-chromebook-basics",
+        "source:google-recommended-chromebook-apps",
+        "source:open-textbook-operating-system-basics",
+        "source:google-chromevox-screenreader",
+        "source:mdn-browser-glossary",
+        "source:microsoft-common-file-extensions"
+      ],
+      "targetAudience": {
+        "ageMin": 8,
+        "ageMax": null,
+        "ageBands": [
+          "Junior (8–10)",
+          "Senior (11–14)",
+          "Experte (15+)"
+        ]
+      },
+      "difficultyPlan": {
+        "easy": 10,
+        "medium": 13,
+        "hard": 2,
+        "note": "Ist-Verteilung nach redaktioneller Neukalibrierung: 10 leicht, 13 mittel, 2 schwer."
+      },
+      "status": "draft",
+      "gates": {
+        "concept": "complete",
+        "sourceRegister": "complete",
+        "taskProduction": "complete",
+        "automatedValidation": "pass_with_editorial_review",
+        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
+        "appIntegrationTest": "deferred_until_all_100_category_tasks_complete",
+        "formalRelease": "not_released",
+        "packageReview": "pending_human_review"
+      },
+      "metrics": {
+        "taskCount": 25,
+        "sources": 8,
+        "claimMappings": 25,
+        "difficultyActual": {
+          "easy": 10,
+          "medium": 13,
+          "hard": 2
+        }
+      },
+      "notes": [
+        "V0.3: Teilweise automatische Kurzoptionswarnungen redaktionell bewertet; menschliche Endfreigabe und App-Laufzeittest bleiben offen."
+      ]
+    },
+    {
+      "batchId": "nexoria:batch:technology-digital:networks-internet-03",
+      "categoryId": "knowledge.technology-digital",
+      "topicIds": [
+        "technology-digital.networks",
+        "technology-digital.internet",
+        "technology-digital.digital-communication"
+      ],
+      "competenceIds": [
+        "technology-digital.digital-communication.communication-types",
+        "technology-digital.digital-communication.email",
+        "technology-digital.digital-communication.file-transfer",
+        "technology-digital.digital-communication.messaging",
+        "technology-digital.digital-communication.realtime-vs-asynchronous",
+        "technology-digital.digital-communication.video-calls",
+        "technology-digital.internet.client-server",
+        "technology-digital.internet.dns",
+        "technology-digital.internet.domain-name",
+        "technology-digital.internet.ip-address",
+        "technology-digital.internet.network-of-networks",
+        "technology-digital.internet.packets",
+        "technology-digital.internet.protocols",
+        "technology-digital.internet.web-vs-internet",
+        "technology-digital.networks.lan",
+        "technology-digital.networks.modem-access",
+        "technology-digital.networks.network-media",
+        "technology-digital.networks.network-purpose",
+        "technology-digital.networks.router",
+        "technology-digital.networks.router-switch",
+        "technology-digital.networks.switch",
+        "technology-digital.networks.wlan",
+        "technology-digital.internet.open-standards"
+      ],
+      "targetCount": 25,
+      "taskIds": [
+        "nexoria:knowledge:2b2db5fb-a057-543e-a0ba-46e4e40bfbbb",
+        "nexoria:knowledge:3ee9b9ba-abf2-5ae4-bde7-f014a4b77349",
+        "nexoria:knowledge:c1850fbe-b502-5ad5-bb5b-c8fad0d17410",
+        "nexoria:knowledge:a7298c82-6521-5357-910c-0ef1023ef5d3",
+        "nexoria:knowledge:9004c024-204c-5117-98fe-31ab6552fcd4",
+        "nexoria:knowledge:2dd567fc-6bfe-5fb9-bc7b-b0129e0c0cfd",
+        "nexoria:knowledge:5bd1b9aa-cdac-574c-9c8c-59ec7b8fa347",
+        "nexoria:knowledge:721838a4-65ca-5db3-9624-4877ceff5d88",
+        "nexoria:knowledge:a2222b0f-d0e5-5a67-b2d1-4be360bbcc4b",
+        "nexoria:knowledge:1791c59b-7c36-5ad4-bb2c-380ecc6f42c8",
+        "nexoria:knowledge:e85bc211-32af-5246-82da-fbd9997f081d",
+        "nexoria:knowledge:4db43b39-6fbf-5f5d-b953-1333ce7c803b",
+        "nexoria:knowledge:90f4ad8a-afc7-5ae1-8f9e-8f383871a3fc",
+        "nexoria:knowledge:000a7460-3669-56fe-8459-a3a14e4894a2",
+        "nexoria:knowledge:268c5ddf-4bea-5585-b235-1ae22ae6a918",
+        "nexoria:knowledge:b10342a1-06a0-5f2e-bc45-44ca5a9b5c39",
+        "nexoria:knowledge:f9e987f7-a892-5eff-912b-354e8590e32c",
+        "nexoria:knowledge:73f6a9b2-06fa-5756-9c74-a8baf1ecb087",
+        "nexoria:knowledge:8c05f7a1-2cd8-5f9e-8f91-bff666bbf739",
+        "nexoria:knowledge:cbff47dc-b21e-5356-ba4c-cef0efbe6a7c",
+        "nexoria:knowledge:956e08d1-b4c0-5faa-a240-62844c02f810",
+        "nexoria:knowledge:8c90d4a6-362d-5723-8de6-c66d18a600cb",
+        "nexoria:knowledge:f352f0ac-dd54-53e5-90eb-54c1a32f3154",
+        "nexoria:knowledge:666c06d6-01d1-538b-b8a2-649866c2daa5",
+        "nexoria:knowledge:1daa796c-3edc-59b3-8b2e-5f8fb016b995"
+      ],
+      "sourceIds": [
+        "source:internet-society-how-internet-works",
+        "source:cloudflare-router",
+        "source:cloudflare-switch",
+        "source:cloudflare-dns",
+        "source:cloudflare-internet-packets",
+        "source:bundesnetzagentur-wlan",
+        "source:eurostat-digitalisation-2026",
+        "source:internet-society-open-standards"
+      ],
+      "targetAudience": {
+        "ageMin": 8,
+        "ageMax": null,
+        "ageBands": [
+          "Junior (8–10)",
+          "Senior (11–14)",
+          "Experte (15+)"
+        ]
+      },
+      "difficultyPlan": {
+        "easy": 9,
+        "medium": 14,
+        "hard": 2,
+        "note": "Ist-Verteilung wird anhand der tatsächlichen Aufgaben geprüft."
+      },
+      "status": "draft",
+      "gates": {
+        "productionComplete": "complete",
+        "automatedValidation": "passed_structural_checks_only",
+        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
+        "packageReview": "pending_human_review",
+        "appIntegrationTest": "deferred_until_all_100_category_tasks_complete",
+        "formalRelease": "not_released"
+      },
+      "metrics": {
+        "taskCount": 25,
+        "sources": 7,
+        "claimMappings": 25,
+        "difficultyActual": {
+          "easy": 9,
+          "medium": 14,
+          "hard": 2
+        }
+      },
+      "notes": [
+        "V0.3: Teilweise automatische Kurzoptionswarnungen redaktionell bewertet; menschliche Endfreigabe und App-Laufzeittest bleiben offen."
+      ]
+    },
+    {
+      "batchId": "nexoria:batch:technology-digital:programming-data-04",
+      "categoryId": "knowledge.technology-digital",
+      "topicIds": [
+        "technology-digital.programming",
+        "technology-digital.data-logic",
+        "technology-digital.data-representation"
+      ],
+      "competenceIds": [
+        "technology-digital.data-logic.boolean",
+        "technology-digital.data-logic.decomposition",
+        "technology-digital.data-logic.list",
+        "technology-digital.data-logic.operator",
+        "technology-digital.data-representation.binary",
+        "technology-digital.data-representation.bit-byte",
+        "technology-digital.data-representation.compression",
+        "technology-digital.data-representation.text-encoding",
+        "technology-digital.programming.algorithm",
+        "technology-digital.programming.condition",
+        "technology-digital.programming.data-type",
+        "technology-digital.programming.function",
+        "technology-digital.programming.input-output",
+        "technology-digital.programming.loop",
+        "technology-digital.programming.sequence",
+        "technology-digital.programming.syntax",
+        "technology-digital.programming.testing-debugging",
+        "technology-digital.programming.variable",
+        "technology-digital.programming.pseudocode"
+      ],
+      "targetCount": 25,
+      "taskIds": [
+        "nexoria:knowledge:ffe1fd65-5f16-5d0f-b999-7d8b9f460224",
+        "nexoria:knowledge:dd5b6b15-b0aa-547e-bc9d-664ea6244365",
+        "nexoria:knowledge:b15a1744-9566-52e8-b7e8-770a79a416dd",
+        "nexoria:knowledge:80406e2f-8fa5-590b-9157-8c18b09581b5",
+        "nexoria:knowledge:5bc4ec14-504d-520c-a350-73c0a37005f6",
+        "nexoria:knowledge:a10974d2-43a1-511f-b8cf-d21ce01cd4dc",
+        "nexoria:knowledge:b1da25c2-e1cb-51f7-96d2-90d772f9cea1",
+        "nexoria:knowledge:dfc61f30-88ec-577d-9471-c6da1410c738",
+        "nexoria:knowledge:7649372c-95aa-5151-8925-1cf0fa01c072",
+        "nexoria:knowledge:4bb0b32c-02d9-52fa-ad85-e08ecaffaa57",
+        "nexoria:knowledge:9d1577de-1942-5fee-b92e-c048cef88b42",
+        "nexoria:knowledge:23130bec-b036-5cf1-a003-012540561072",
+        "nexoria:knowledge:17f96ac3-2324-5fc3-b64c-37f42fdae947",
+        "nexoria:knowledge:6d59316b-a906-5c50-bb26-bb58e725517d",
+        "nexoria:knowledge:f3adf87a-a687-5981-b89f-a8eb5ebb601a",
+        "nexoria:knowledge:c4058352-43a2-5d12-9edc-659f8e1b8b92",
+        "nexoria:knowledge:2a3d7894-2044-5dde-b044-7a5a1decbf8a",
+        "nexoria:knowledge:fdc0e673-fb21-5248-88f2-4aac3c7e6047",
+        "nexoria:knowledge:1f76cf93-af88-5020-a9d3-10171eb7558b",
+        "nexoria:knowledge:41d1b72c-6c38-5c17-b0e7-d700e118aa3d",
+        "nexoria:knowledge:b6650e52-3d84-51a7-b39e-43fd1122b100",
+        "nexoria:knowledge:46ce144b-9a0b-543c-8489-53dbd3394049",
+        "nexoria:knowledge:d206ad5e-d853-5faf-9ff5-124fb14839f6",
+        "nexoria:knowledge:91489928-fd7b-5431-9bdd-da5f7f2b9a58",
+        "nexoria:knowledge:1bcc66cc-0aff-53e4-83e0-219e29f5a0ee"
+      ],
+      "sourceIds": [
+        "source:openlearn-simple-coding",
+        "source:openlearn-data-processes",
+        "source:teachcomputing-representations-ks3",
+        "source:teachcomputing-data-representations-ks4",
+        "source:nist-csrc-byte",
+        "source:bbc-boolean-logic",
+        "source:computing-at-school-decomposition",
+        "source:openlearn-algorithmic-design-glossary",
+        "source:harvard-cs50-pseudocode"
+      ],
+      "targetAudience": {
+        "ageMin": 8,
+        "ageMax": null,
+        "ageBands": [
+          "Junior (8–10)",
+          "Senior (11–14)",
+          "Experte (15+)"
+        ]
+      },
+      "difficultyPlan": {
+        "easy": 9,
+        "medium": 14,
+        "hard": 2,
+        "note": "Planverteilung aus Konzept; tatsächliche Verteilung wird ausgewiesen."
+      },
+      "status": "draft",
+      "gates": {
+        "productionComplete": "complete",
+        "automatedValidation": "passed_structural_checks_only",
+        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
+        "packageReview": "pending_human_review",
+        "appIntegrationTest": "deferred_until_all_100_category_tasks_complete",
+        "formalRelease": "not_released"
+      },
+      "metrics": {
+        "taskCount": 25,
+        "sources": 8,
+        "claimMappings": 25,
+        "difficultyActual": {
+          "easy": 9,
+          "medium": 14,
+          "hard": 2
+        },
+        "contentTypes": {
+          "single-choice": 19,
+          "matching": 6
+        }
+      },
+      "notes": [
+        "V0.3: Teilweise automatische Kurzoptionswarnungen redaktionell bewertet; menschliche Endfreigabe und App-Laufzeittest bleiben offen."
+      ]
+    }
+  ]
+}
