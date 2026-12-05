@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "batchId": "nexoria:batch:sport-movement:fair-play-inclusion-society-04",
+  "categoryId": "knowledge.sport-movement",
+  "batchNumber": 4,
+  "batchSize": 25,
+  "categoryTarget": 100,
+  "currentCompletedBeforeBatch": 75,
+  "currentCompletedAfterBatch": 100,
+  "status": "draft",
+  "createdAt": "2026-12-05",
+  "locale": "de-DE",
+  "tasksIncluded": true,
+  "appIntegration": false,
+  "editorialApproval": false,
+  "contentTypeDistribution": {
+    "single-choice": 25
+  },
+  "difficultyDistribution": {
+    "easy": 6,
+    "medium": 14,
+    "hard": 5
+  },
+  "sourceCount": 9,
+  "claimMappingCount": 32
+}

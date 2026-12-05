@@ -1,0 +1,16 @@
+{
+  "file": "/mnt/data/NEXORIA-SPORT-BEWEGUNG-BATCH-04-V0.1/tasks.json",
+  "taskCount": 25,
+  "uniqueIds": 25,
+  "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",
+  "blockingIssues": [],
+  "warnings": [],
+  "notAutomated": [
+    "Fachliche Richtigkeit jeder Aussage",
+    "ob jede Quelle genau die Aussage belegt",
+    "semantische Eindeutigkeit der Frage",
+    "didaktische Qualität und echte Schwierigkeit",
+    "Dubletten über andere Kategorien hinweg"
+  ],
+  "releaseRule": "Automatisches PASS ist keine Produktionsfreigabe. Die fünf redaktionellen Prüfungen müssen pro Aufgabe dokumentiert sein."
+}

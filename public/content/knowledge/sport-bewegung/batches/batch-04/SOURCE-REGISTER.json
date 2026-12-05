@@ -1,0 +1,92 @@
+[
+  {
+    "label": "Integrity at competitions",
+    "url": "https://www.olympics.com/ioc/integrity",
+    "publisher": "International Olympic Committee",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S1",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "IOC-Integritätsrahmen; Aussagen nicht ungeprüft auf jede lokale Vereinsordnung übertragen."
+  },
+  {
+    "label": "Prevention of competition manipulation",
+    "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
+    "publisher": "International Olympic Committee",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S2",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "IOC-Regeln zur Wettbewerbsmanipulation; konkreten Meldeweg organisationsabhängig formulieren."
+  },
+  {
+    "label": "DOSB Ethik-Code 2023",
+    "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+    "publisher": "Deutscher Olympischer Sportbund",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S3",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "DOSB-Ethik-Code 2023; Geltungsbereich beachten, keine automatische Rechtswirkung für jede Person behaupten."
+  },
+  {
+    "label": "Der Safe Sport Code",
+    "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+    "publisher": "Deutscher Olympischer Sportbund",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S4",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "DOSB-Muster-Safe-Sport-Code; gilt nicht automatisch für alle Vereine, Einführung erfordert formale Verankerung."
+  },
+  {
+    "label": "FAQs zum Safe Sport Code",
+    "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+    "publisher": "Deutscher Olympischer Sportbund",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S5",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "DOSB-FAQ; Zuständigkeit und Verfahren hängen von der jeweiligen Sportorganisation ab."
+  },
+  {
+    "label": "Inklusion – gleichberechtigte Teilhabe von Menschen mit und ohne Behinderungen",
+    "url": "https://www.dosb.de/themen/mensch-und-sportverein/diversitaet-und-teilhabe/inklusion",
+    "publisher": "Deutscher Olympischer Sportbund",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S6",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "DOSB-Position zur Inklusion; Zieldefinition nicht mit bereits flächendeckend erreichter Praxis verwechseln."
+  },
+  {
+    "label": "Article 30 – Participation in cultural life, recreation, leisure and sport",
+    "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-30-participation-in-cultural-life-recreation-leisure-and-sport.html",
+    "publisher": "Vereinte Nationen",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S7",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "UN-BRK Artikel 30 Absatz 5; normative Verpflichtung der Vertragsstaaten, keine Aussage über vollständige Umsetzung."
+  },
+  {
+    "label": "Classification",
+    "url": "https://www.paralympic.org/classification",
+    "publisher": "International Paralympic Committee",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S8",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "IPC-Klassifizierungsrahmen; sportartspezifisch, nicht als allgemeine medizinische Einordnung darstellen."
+  },
+  {
+    "label": "Unified Sports – Gemeinsam stark",
+    "url": "https://specialolympics.de/berlin/mitmachen/fuer-unified-partnerinnen",
+    "publisher": "Special Olympics Deutschland in Berlin e.V.",
+    "checkedAt": "2026-12-05",
+    "sourceId": "S9",
+    "sourceType": "primary",
+    "status": "inspected",
+    "limits": "Special Olympics Deutschland Berlin; Aussagen zu Unified Sports nicht automatisch auf jede inklusive Sportform übertragen."
+  }
+]

@@ -1,0 +1,1021 @@
+{
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:c6e28701-f39a-542c-8594-3dd4b949b611",
+      "claim": "Körperliche Aktivität umfasst jede durch Skelettmuskeln erzeugte Bewegung mit Energieverbrauch; Gehen zählt dazu.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“; Definition und Beispiele für walking/transport",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:e1e4130f-6c27-5f6c-ad65-f1c83161600a",
+      "claim": "WHO beschreibt körperliche Aktivität als alle Bewegungen, einschließlich Transport, Arbeit, Haushalt, Freizeit und Sport.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“; Aufzählung der Lebensbereiche",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:6d023671-24b6-510b-bb21-cfde43890989",
+      "claim": "Motorische Fähigkeiten stehen mit dem Zustandekommen von Bewegungshandlungen in Beziehung; Fertigkeiten sind sichtbare Vollzüge dieser Handlungen.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1877–1887)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:480bbcbb-d7fe-5210-af08-ef67aa47d50d",
+      "claim": "Der MoMo-Bericht unterscheidet motorische Fähigkeiten von sichtbaren Bewegungsvollzügen und nennt Laufen, Springen, Werfen sowie Dribbeln und Passen als Fertigkeiten.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1881–1887)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:49c4be34-a063-52a7-ad5e-56b2481f5b2d",
+      "claim": "Ausdauer ist eine zentrale motorische Fähigkeitskategorie; der Bericht führt Ausdauertests und längere Lauf-/Fahrradbelastungen auf.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Tab. 5, S. 48–50",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:d2ab6764-b5c5-54d7-8195-4b2fff8a4af4",
+      "claim": "Skelettmuskeln kontrahieren und erzeugen Zugkräfte, die Bewegung ermöglichen.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“; Kontraktion und Kraftübertragung",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:804ad69e-003a-5910-ae66-31632d590d91",
+      "claim": "Der MoMo-Bericht führt Schnelligkeit als eigene motorische Fähigkeitskategorie und unterscheidet unter anderem Aktions- und Reaktionsschnelligkeit.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3, S. 48–49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:42bbe2b5-f59e-5995-9dc4-b63ff052c398",
+      "claim": "Der MoMo-Bericht führt Koordination als zentrale motorische Fähigkeitskategorie und unterscheidet zeit- und präzisionsbezogene koordinative Anforderungen.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Erläuterung, S. 48–49",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:22f8c446-6d5d-5c44-a267-6c04aa2333fd",
+      "claim": "Der MoMo-Bericht führt Beweglichkeit als eigene Kategorie in der dargestellten Systematisierung auf und beschreibt sie gesondert in der Teststruktur.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Tab. 5, S. 48–50",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b",
+      "claim": "Der MoMo-Bericht ordnet Balancieren als Testaufgabe der motorischen Fähigkeiten zu.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Tabelle 5, S. 51 (PDF-Textzeilen 2047–2050)",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:c4d40081-82a9-5243-b768-5e46570594f7",
+      "claim": "Der MoMo-Bericht unterscheidet Reaktionsschnelligkeit von Aktionsschnelligkeit.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Legende, S. 48–49",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:37238d71-9f72-5203-be86-cb245940d193",
+      "claim": "Der MoMo-Bericht nennt Laufen, Springen und Werfen als Grundfertigkeiten.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1881–1884)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:e5e3a3cd-dc47-5f4f-ace2-d15f572cb361",
+      "claim": "Dribbeln, Passen, Kraulen und Radfahren werden im MoMo-Bericht als komplexe sportmotorische Fertigkeiten aufgeführt.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1881–1885)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:676c583c-bbb1-564e-b5ef-9a993b036878",
+      "claim": "Skelettmuskeln kontrahieren und ermöglichen willkürliche Bewegung und Haltung.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Einleitung und Funktion",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
+      "claim": "Skelettmuskeln kontrahieren und erzeugen Zugkräfte; Sehnen übertragen die dabei entstehende Spannung auf Knochen.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Abschnitte zur Kontraktion und Sehnenverbindung; ergänzend 7.1 zum Skelett",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:e9a7def6-32da-5871-ac0c-1b0cc31f0a34",
+      "claim": "Das Skelett stützt den Körper, ermöglicht Muskelwirkung für Bewegung und schützt innere Organe.",
+      "sourceId": "source:openstax-skeletal-system",
+      "locator": "OpenStax, Abschnitt 7.1 „Divisions of the Skeletal System“, Absatz zu den primären Funktionen, Zeilen 31–33",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:8917a550-aea5-55ef-b2c5-b2afed0e112b",
+      "claim": "OpenStax definiert Gelenke als Stellen, an denen benachbarte Knochen oder Knochen und Knorpel zusammenkommen; der Bewegungsgrad variiert.",
+      "sourceId": "source:openstax-joints",
+      "locator": "OpenStax, Abschnitt 9.1 „Classification of Joints“, Einleitungsabsatz",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:6facc221-2481-5b5c-b0c3-f374b87bc9bc",
+      "claim": "OpenStax beschreibt, dass Spannung der kontrahierenden Muskelfasern über Bindegewebe und Sehne auf das Periost und den Knochen übertragen wird.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Passage zur Übertragung der Spannung über Sehnen (nach Abb. 10.3)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:aae25c60-cbfa-5c27-a8da-b6df24db2b35",
+      "claim": "OpenStax beschreibt die Herzkammern als Pumpkammern, die Blut in den Lungen- bzw. Körperkreislauf befördern.",
+      "sourceId": "source:openstax-heart",
+      "locator": "OpenStax, Abschnitt 19.1 „Heart Anatomy“, Abschnitte „Chambers and Circulation through the Heart“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:53c0f9cd-d42b-5105-8401-de0350ac2aaa",
+      "claim": "OpenStax beschreibt den Gasaustausch an der respiratorischen Membran: Sauerstoff tritt ins Blut ein, Kohlendioxid verlässt das Blut.",
+      "sourceId": "source:openstax-gas-exchange",
+      "locator": "OpenStax, Abschnitt 22.4 „Gas Exchange“, Einleitung und Abschnitt „Gas Exchange“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "Die Skelettmuskulatur erzeugt durch Kontraktion Bewegungskräfte.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Einleitung: Kontraktion und Bewegung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Eine Teilbehauptung des Matching-Items; die weiteren Zuordnungen sind separat gemappt."
+    },
+    {
+      "taskId": "nexoria:knowledge:f9af849e-b248-5a0b-a5e0-f64e718c1cfa",
+      "claim": "WHO nennt Radfahren und Gehen zur Fortbewegung ausdrücklich als Beispiele körperlicher Aktivität.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“; Beispiele walking und cycling",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:dcfd3538-cc8f-5328-92f5-562e8b957da1",
+      "claim": "WHO definiert sedentäres Verhalten als waches Verhalten mit niedrigem Energieverbrauch, z. B. Sitzen, Zurücklehnen oder Liegen.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“, Absatz „Sedentary behaviour“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:bede3938-ad70-5994-a63a-1263721d2278",
+      "claim": "NHS empfiehlt ein Aufwärmen vor dem Training und zeigt eine schrittweise Abfolge leichter Bewegungen.",
+      "sourceId": "source:nhs-warm-up",
+      "locator": "NHS, „How to warm up before exercising“, Einleitung und Beispiele ab Zeilen 17–46",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:f9bebfce-48eb-595c-a881-17151f6e8819",
+      "claim": "NHS beschreibt Cool-down als Routine nach dem Training, die beim allmählichen Entspannen und Verlangsamen der Herzfrequenz helfen soll.",
+      "sourceId": "source:nhs-cool-down",
+      "locator": "NHS, „How to stretch after exercising“, Einleitung, Zeilen 14–18",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
+      "claim": "Das Skelett stützt den Körper und bietet Strukturen, an denen Muskeln für Bewegungen wirken können.",
+      "sourceId": "source:openstax-skeletal-system",
+      "locator": "OpenStax, Abschnitt 7.1 „Divisions of the Skeletal System“, Absatz zu Stütz- und Bewegungsfunktion",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Zusätzliche Teilbehauptung des Matching-Items separat dem Abschnitt über die Skelettfunktion zugeordnet."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "Das Skelett stützt den Körper und schützt innere Organe.",
+      "sourceId": "source:openstax-skeletal-system",
+      "locator": "OpenStax, Abschnitt 7.1 „Divisions of the Skeletal System“, Absatz zu den primären Funktionen",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Separate Quellenzuordnung für eine Teilbehauptung des Matching-Items."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "Das Herz pumpt Blut in den Lungen- und Körperkreislauf.",
+      "sourceId": "source:openstax-heart",
+      "locator": "OpenStax, Abschnitt 19.1 „Heart Anatomy“, „Chambers and Circulation through the Heart“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Separate Quellenzuordnung für eine Teilbehauptung des Matching-Items."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "In der Lunge gelangt Sauerstoff ins Blut und Kohlendioxid verlässt das Blut.",
+      "sourceId": "source:openstax-gas-exchange",
+      "locator": "OpenStax, Abschnitt 22.4 „Gas Exchange“, Einleitung und Abschnitt „Gas Exchange“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Separate Quellenzuordnung für eine Teilbehauptung des Matching-Items."
+    },
+    {
+      "taskId": "nexoria:knowledge:86c558f1-c2af-517d-ba24-30bf04ecaba4",
+      "claim": "Ein konkretes Trainingsziel beschreibt eine erkennbare und überprüfbare Zielhandlung oder Leistung.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, Beschreibung eines intentionalen Trainingsprogramms und Bezug zu individuellen Fitnesszielen.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle stützt, dass Trainingsprogramme auf konkrete Fitnessziele ausgerichtet sein sollen. Die beispielhafte Formulierung ist eine didaktische Operationalisierung, keine wörtliche SMART-Definition."
+    },
+    {
+      "taskId": "nexoria:knowledge:cf404907-df63-5a60-866a-7e31da1f4dce",
+      "claim": "Ausdaueraktivitäten wie zügiges Gehen, Radfahren und Schwimmen beanspruchen das Herz-Kreislauf-System über eine gewisse Zeit.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.7 „Components of Physical Fitness“, Definition cardiorespiratory endurance, Zeilen 693–694.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1078b187-33d8-56c2-a6f8-ee1e10bb3db9",
+      "claim": "Muskelkräftigung ist eine eigene Trainingskomponente; Widerstand stellt eine Form der Belastung dar.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.2 „Physical Activity Terminology“, „Resistance Training“, Zeilen 199–204.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:83e90b86-9894-507a-b8f6-7fc68e28bae5",
+      "claim": "Das Lehrbuch führt Flexibilität/Beweglichkeit als eigene Komponente körperlicher Fitness auf.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.2 „Physical Activity Terminology“, „Flexibility Exercise“, Zeilen 206–207.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3ebf04c4-837e-59b8-8dee-6ae1048a79ed",
+      "claim": "Der Fachartikel beschreibt aerobe und anaerobe Energiebereitstellung als zentrale Aspekte der Energieversorgung bei Belastung.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.2 „Physical Activity Terminology“, „Aerobic Exercise“, Zeilen 184–195.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:f9b98b9c-2f48-5b73-8494-fb171bc237a5",
+      "claim": "Der CDC-Talk-Test unterscheidet moderate Intensität (sprechen, nicht singen) von intensiver Aktivität (nur wenige Worte).",
+      "sourceId": "source:cdc-measuring-physical-activity-intensity",
+      "locator": "Abschnitt „Talk Test“; moderate und vigorous intensity.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    },
+    {
+      "taskId": "nexoria:knowledge:5064e23e-1a2f-5122-9b7b-69114ede6cc3",
+      "claim": "Die FITT-Prinzipien umfassen Frequency, Intensity, Time und Type.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, Aufzählung der FITT-Prinzipien.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    },
+    {
+      "taskId": "nexoria:knowledge:236a4818-fa32-5e9a-a775-59602c172d66",
+      "claim": "Das Lehrbuch nennt individuelle Unterschiede als Trainingsprinzip und berücksichtigt unterschiedliche Voraussetzungen.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, „Individual Differences“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1affa2db-1085-55f6-9c2b-a7b77d335199",
+      "claim": "Relative Intensität berücksichtigt die individuelle Beanspruchung, die sich unter anderem in Herzfrequenz und Atmung zeigt; dieselbe äußere Aktivität kann daher unterschiedlich anstrengend sein.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.3 „Measures of Physical Activity“, Unterabschnitt „Intensity“, Zeilen 257–260; relative Intensität anhand von Herzfrequenz und Atmung.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:8086d8fa-89c1-50a2-92c6-eecffa623b85",
+      "claim": "Das Overload-/Progressionsprinzip beschreibt eine schrittweise Anpassung der Trainingsbelastung.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "University of Minnesota, Abschnitt 1.8 „Overload“ und „Progression“; Physiological Reviews, Abschnitt 2.1.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:c00d49fe-8b00-5f31-8866-26e590b3ced3",
+      "claim": "Der Übersichtsartikel beschreibt Trainingsanpassungen als Ergebnis wiederholter Trainingsreize und abgestimmter Erholung.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Physiological Reviews, Abschnitt 2 „Optimizing Training Adaptations“; University of Minnesota, Abschnitt 1.8.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3ec601b9-6994-56d1-b879-37d20bf7ccce",
+      "claim": "Der Fachartikel beschreibt den Rückgang trainingsinduzierter Anpassungen bei längerem Trainingsabbau oder Trainingsstopp.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, „Reversibility Principle“, Zeilen 774–779.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:06ecf180-caf4-56fd-a519-1e46d905a7fb",
+      "claim": "Trainingsbelastung und Erholung müssen in einem angemessenen Verhältnis stehen.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Abschnitt 2.1, Darstellung des Zusammenhangs zwischen Trainingsbelastung, Erholung und Anpassung.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3b273fae-e5ff-58d1-bd99-cef4181b5f0c",
+      "claim": "Belastungsreize und Erholung sind unterschiedliche, aufeinander bezogene Bestandteile des Trainingsprozesses.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Abschnitt 2.1, Beschreibung des Gleichgewichts zwischen Trainingsbelastung und Erholung.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    },
+    {
+      "taskId": "nexoria:knowledge:e012cca0-f52a-5e5e-bc4e-92f7e5823977",
+      "claim": "Die wissenschaftliche Übersicht verknüpft Trainingsanpassung mit Erholung und behandelt Schlaf bzw. Regenerationsfaktoren als Teil der Trainingsplanung.",
+      "sourceId": "source:bjsm-sleep-athlete-consensus-2021",
+      "locator": "Abstract und Schlussfolgerung des Konsensusreviews: Schlaf als wichtiger Faktor für sportliche Leistung und Erholung; Box 3 zur individuellen Schlafbedürfnissen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle bezieht sich primär auf Athletinnen und Athleten. Aufgabe bleibt bewusst allgemein und behauptet weder eine feste Stundenzahl noch einen identischen Bedarf für alle."
+    },
+    {
+      "taskId": "nexoria:knowledge:44c5048f-d493-5076-a726-4ae7bab81ef9",
+      "claim": "Trainingsfortschritte hängen vom Gleichgewicht zwischen Trainingsbelastung und Erholung ab; deshalb müssen beide aufeinander abgestimmt werden.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Abschnitt 2.1, Aussage zum Verhältnis von training load und recovery.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die Belastungs-Erholungs-Balance; daraus folgt keine einheitliche Pausenlänge. Die Aufgabe bleibt bei dieser begrenzten Schlussfolgerung."
+    },
+    {
+      "taskId": "nexoria:knowledge:a9b79a60-647b-54af-9fa4-9896a4579011",
+      "claim": "Die Fachübersicht beschreibt ungünstige Belastungs-Erholungs-Balance und Leistungsabfall; NHS rät bei Beschwerden zur Unterbrechung und gegebenenfalls medizinischem Rat.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Physiological Reviews, Abschnitt 2.1; NHS, Sicherheitshinweise, Abschnitte „Get advice“ und „Stop the exercise“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:8e3692c1-696b-5c6d-94fe-5c88be6df871",
+      "claim": "Wenn die Trainingsanforderung nach Anpassung nicht mehr ausreichend herausfordert, kann ein Leistungsplateau entstehen.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Overload“ und „Progression“; Erläuterung der Anpassung an die bisherige Belastung.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle stützt, dass ein gestörtes Verhältnis von Belastung und Erholung mit ungünstigen Trainingsreaktionen einhergehen kann. Die konkrete Empfehlung, bei ungewöhnlicher Erschöpfung nicht weiter zu steigern, ist eine vorsichtige didaktische Anwendung, keine Diagnose."
+    },
+    {
+      "taskId": "nexoria:knowledge:54759199-da4c-5256-831b-6780b7072b7b",
+      "claim": "WHO empfiehlt 5- bis 17-Jährigen durchschnittlich mindestens 60 Minuten moderat bis intensiv körperlich aktiv pro Tag über die Woche.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Europe, Abschnitt „Children and adolescents (aged 5–17 years)“, Zeile 157.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:0f54a600-86e0-572b-996c-d98c6e64287d",
+      "claim": "WHO empfiehlt Erwachsenen 18–64 Jahre 150–300 Minuten moderate oder 75–150 Minuten intensive aerobe Aktivität pro Woche oder eine Kombination.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Europe, Abschnitt „Adults (aged 18–64 years)“, Zeile 161.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:74505bb3-4464-5c21-bc4a-73252f48a4aa",
+      "claim": "WHO empfiehlt muskel- und knochenstärkende Aktivitäten für 5- bis 17-Jährige mindestens drei Tage pro Woche.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Europe, Abschnitt „Children and adolescents (aged 5–17 years)“, Zeile 158.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1f2cf9a7-c56c-5470-be82-39c5cc48a989",
+      "claim": "Körperliche Aktivität und sedentäres Verhalten sind unterscheidbare Verhaltensdimensionen; sportliche Aktivität schließt lange Sitzzeiten nicht automatisch aus.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Abschnitt „Physical activity“ (Zeile 131) und „Sedentary behaviour“ (Zeile 140); beide Definitionen getrennt.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "WHO definiert körperliche Aktivität und sedentäres Verhalten getrennt; die Aussage, dass beides am selben Tag vorkommen kann, ist eine logische Anwendung dieser Definitionen."
+    },
+    {
+      "taskId": "nexoria:knowledge:47f46e10-05f7-5a74-af00-ba694877edce",
+      "claim": "Trainingshäufigkeit, Intensität und Dauer sind zentrale Merkmale, mit denen körperliche Aktivität bzw. Trainingsbelastung beschrieben werden kann.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, FITT-Prinzip, Zeilen 782–789.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:db4ee1e7-d95d-5f3f-a41b-7be3706646f5",
+      "claim": "RPE erfasst die subjektive Wahrnehmung der Anstrengung während körperlicher Aktivität.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.3 „Measures of Physical Activity“, Unterabschnitt „Rating of Perceived Exertion“, Zeilen 315–321.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle beschreibt RPE ausdrücklich als subjektive Einschätzung der Anstrengung; die Erklärung grenzt sie ergänzend von objektiven Messwerten und Diagnosen ab."
+    },
+    {
+      "taskId": "nexoria:knowledge:9e839000-f331-5b3f-bd29-868d87a1d8ad",
+      "claim": "MET-Werte beschreiben den Energieaufwand (absolute Intensität); relative Intensität kann anhand von Herzfrequenz und Atmung eingeschätzt werden; RPE erfasst subjektive Anstrengung; Schrittzähler messen Schritte, nicht direkt die Intensität.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.3 „Measures of Physical Activity“, Zeilen 257–260 (Intensität), 315–321 (RPE), 333–353 (Schrittzähler und MET).",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    },
+    {
+      "taskId": "nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e",
+      "claim": "Die antiken Sportwettkämpfe wurden in Olympia auf der Peloponnes im antiken Griechenland organisiert.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, Abschnitt „What is the origin of the Olympic Games?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:546a94f5-237a-5b20-8fef-67a85f9b047a",
+      "claim": "Der genaue Beginn der antiken Spiele ist nicht bekannt; 776 v. Chr. wird in schriftlichen Quellen häufig zitiert.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, FAQ „What is the origin of the Olympic Games?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:d886a344-0564-5e85-aec2-3261ed369733",
+      "claim": "Antike Wettkämpfe fanden in Olympia statt; die moderne Olympische Bewegung und das IOC wurden 1894 begründet.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, Abschnitte „Ancient Olympic Games“ und „Evolution of the IOC“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:5edf66c5-077c-5c5b-aaca-914341bd97ab",
+      "claim": "Pierre de Coubertin initiierte die Wiederbelebung der Olympischen Spiele und gründete 1894 das IOC mit.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, Abschnitt „Who was Pierre de Coubertin?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513",
+      "claim": "Das IOC und die Olympische Bewegung wurden am 23. Juni 1894 beim Pariser Kongress gegründet.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 1, Abschnitt „Origin“, Zeilen 5–9",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:8f226830-b735-58f2-a3a8-c76c43696231",
+      "claim": "Demetrius Vikelas war 1894–1896 erster IOC-Präsident; Pierre de Coubertin folgte 1896.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 2, Abschnitt „The IOC Presidents“, Zeilen 37–48",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:fd497529-64fc-5627-be49-664cc28e214e",
+      "claim": "Die Olympische Bewegung umfasst IOC, IFs, NOCs, OCOGs und weitere anerkannte Organisationen sowie Personen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 1, Abschnitt „The Olympic Movement“, Zeilen 10–18",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:49cfec80-259d-54f7-baec-91f369c8e3b3",
+      "claim": "Das IOC ist die höchste Autorität der Olympischen Bewegung und wirkt als Katalysator für Zusammenarbeit.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 1, Abschnitt „The International Olympic Committee“, Zeilen 16–19",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:4c36afe8-3775-5f62-beef-322036e3176f",
+      "claim": "IFs betreuen technische Aspekte ihrer Sportart; NOCs entsenden Teilnehmende; OCOGs organisieren die Spiele vor Ort.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seiten 3–4, Abschnitte „IFs“, „NOCs“ und „OCOGs“, Zeilen 85–105",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:9bfb8896-a818-5c1b-8dcc-d35b1469deb0",
+      "claim": "IFs verwalten eine oder mehrere Sportarten auf Weltebene und verantworten technische Aspekte und Management ihrer Sportart bei den Spielen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 3, Abschnitt „The International Sports Federations“, Zeilen 85–89",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:968aff1e-74bc-57ba-b146-533217531e0f",
+      "claim": "NOCs entsenden Teilnehmende zu den Spielen und fördern die Olympische Bewegung in ihren jeweiligen Ländern.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 4, Abschnitt „The National Olympic Committees“, Zeilen 96–98",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:f275675a-43cb-589e-af29-61852eb10049",
+      "claim": "Das OCOG organisiert unter anderem Anlagen, Wettkampfstätten, Unterbringung und kulturelle Veranstaltungen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 4, Abschnitt „The Organising Committees“, Zeilen 99–106",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279",
+      "claim": "Das IOC Executive Board wurde 1921 gegründet und ist für Verwaltung und Management der IOC-Angelegenheiten verantwortlich.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 2, Abschnitt „The IOC Executive Board“, Zeilen 58–60",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b",
+      "claim": "Die ersten Stoke-Mandeville-Wettbewerbe wurden am 29. Juli 1948 organisiert.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „Stoke Mandeville Games“, Zeilen 54–56",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:ce400095-9237-503a-bf26-76fcbf9d1f1f",
+      "claim": "Guttmann eröffnete 1944 ein Zentrum für Rückenmarksverletzungen; dort entwickelte sich Rehabilitationssport weiter zu Freizeit- und Wettkampfsport.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeilen 45–47",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:11e39378-fe07-580e-97ba-eeadb76583d7",
+      "claim": "Die ersten Paralympischen Spiele fanden 1960 in Rom statt.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „First Paralympic Games“, Zeilen 64–67",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:be436d78-a355-5e38-a760-dd8988d79b78",
+      "claim": "Das IPC wurde am 22. September 1989 in Düsseldorf gegründet.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „International Paralympic Committee is born“, Zeilen 79–84",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:97b3512a-a820-5070-9899-3a056026f5b1",
+      "claim": "IPC dokumentiert 1948 Stoke-Mandeville Games, 1960 erste Paralympische Spiele und 1989 Gründung des IPC.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeilen 54–56, 64–66 und 79–84",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:5a608776-abe7-5be9-b9f3-4c1d3190a7b0",
+      "claim": "Seit Seoul 1988 (Sommer) und Albertville 1992 (Winter) finden die Spiele in denselben Städten und Veranstaltungsorten statt.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeile 69",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:dbefb641-d77b-5442-bc52-97ff5c48a7d5",
+      "claim": "Erste Sportvereine für gehörlose Menschen bestanden laut IPC bereits 1888 in Berlin.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeile 43",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:097ee7a4-2f41-5c69-9327-3e6ef2100198",
+      "claim": "Die ursprüngliche Charta wurde 1978 angenommen; die überarbeitete Charta 2015.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, „International Charter…“, Abschnitt „Evolution of the Charter“, Zeilen 45–48 und 111–123",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:af39f7e7-60ca-50f0-bbb4-44014081a717",
+      "claim": "Artikel 1 erklärt die Praxis von Leibeserziehung, körperlicher Aktivität und Sport zum grundlegenden Recht für alle ohne Diskriminierung.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, International Charter, Artikel 1, Zeilen 109–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:c4a4b48b-bacd-5153-be2e-602f0eed7176",
+      "claim": "Artikel 1.3 fordert inklusive, angepasste und sichere Teilhabemöglichkeiten, ausdrücklich auch für Menschen mit Behinderungen.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, International Charter, Artikel 1.3, Zeilen 113–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:cfc78469-1ce7-577d-ab45-9ce9a2c43e0c",
+      "claim": "UNESCO beschreibt die Charta als rechtsbasierten Referenzrahmen für Politik und Entscheidungsfindung, der inklusiven Zugang fördert.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, Charter overview, Zeilen 9–12; Artikel 1, Zeilen 111–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+      "claim": "IOC: höchste Autorität der Olympischen Bewegung; IPC: globales Leitungsgremium der Paralympischen Bewegung; UNESCO-Charta: normativer Referenzrahmen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet PDF-Seite 1, Zeilen 16–19; IPC History Zeilen 79–84; UNESCO Charter Zeilen 9–12",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+      "claim": "Das IPC wurde 1989 gegründet und ist das globale Leitungsgremium der Paralympischen Bewegung.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „International Paralympic Committee is born“, Zeilen 79–84",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkter Beleg für die IPC-Rolle und Gründung."
+    },
+    {
+      "taskId": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+      "claim": "Die UNESCO-Sportcharta ist ein internationaler Referenzrahmen für sportbezogene Politik und Teilhaberechte.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, Charter overview, Zeilen 9–12; Artikel 1, Zeilen 109–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkter Beleg für die Funktion der Charta als normativer Referenzrahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:d321a1a9-c69b-5099-8007-3aadac3e37ab",
+      "claim": "Fair Play als eigenständige ethische Orientierung in einer Wettkampfsituation anwenden.",
+      "sourceId": "S1",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:d321a1a9-c69b-5099-8007-3aadac3e37ab",
+      "claim": "Fair Play als eigenständige ethische Orientierung in einer Wettkampfsituation anwenden.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:19a70003-f7c2-51f3-8b5f-7a1e98dc53cd",
+      "claim": "Respektvolles Verhalten gegenüber Gegnern unabhängig vom Ergebnis erkennen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:043cb5bd-7425-5394-9a69-d95d46756718",
+      "claim": "Regelkonformität und weitergehende Fairnessüberlegungen unterscheiden.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:043cb5bd-7425-5394-9a69-d95d46756718",
+      "claim": "Regelkonformität und weitergehende Fairnessüberlegungen unterscheiden.",
+      "sourceId": "S1",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:842f2c6d-6b1a-5d98-8851-e78b64cb28fe",
+      "claim": "Sachlichen Umgang mit strittigen Entscheidungen auswählen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:7558684b-59b7-53e7-8cda-997822c8e0d7",
+      "claim": "Mitverantwortung für ein respektvolles Teamumfeld erkennen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:ae2db3a0-f527-584c-b96b-653f2425441d",
+      "claim": "Einen Versuch der Ergebnismanipulation erkennen.",
+      "sourceId": "S1",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:ae2db3a0-f527-584c-b96b-653f2425441d",
+      "claim": "Einen Versuch der Ergebnismanipulation erkennen.",
+      "sourceId": "S2",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:0064ce6d-c3da-50ff-a67b-c514d303ec9c",
+      "claim": "Verdächtige Manipulationsversuche erkennen und einen zuständigen Meldeweg nutzen.",
+      "sourceId": "S2",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:0064ce6d-c3da-50ff-a67b-c514d303ec9c",
+      "claim": "Verdächtige Manipulationsversuche erkennen und einen zuständigen Meldeweg nutzen.",
+      "sourceId": "S1",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:9b3e4d82-75b6-5b60-9ae7-9682478906e1",
+      "claim": "Einen möglichen Interessenkonflikt erkennen und angemessene Transparenz ableiten.",
+      "sourceId": "S1",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:dec48f97-3af5-5da3-bc1b-270aca3008be",
+      "claim": "Den Zusammenhang zwischen Doping und fairen Wettbewerbsbedingungen erklären.",
+      "sourceId": "S1",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:be8ac20d-571e-5975-bd0d-964cd76e2f0f",
+      "claim": "Diskriminierendes Verhalten im Sportumfeld erkennen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:be8ac20d-571e-5975-bd0d-964cd76e2f0f",
+      "claim": "Diskriminierendes Verhalten im Sportumfeld erkennen.",
+      "sourceId": "S4",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:0e1008cc-3525-5c10-8196-2c77bf6bd422",
+      "claim": "Geltungsbereich und Einführungsbedarf des Muster-Safe-Sport-Codes verstehen.",
+      "sourceId": "S4",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:7e8c36f0-4bc4-5caa-8e20-e0ff5e57cd23",
+      "claim": "Prävention und Regelverfahren im Safe-Sport-Kontext unterscheiden.",
+      "sourceId": "S4",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:aeca9809-aec6-5b7c-8339-a5313104a3c1",
+      "claim": "Geeignete Anlaufstellen bei grenzüberschreitendem Verhalten benennen.",
+      "sourceId": "S4",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:aeca9809-aec6-5b7c-8339-a5313104a3c1",
+      "claim": "Geeignete Anlaufstellen bei grenzüberschreitendem Verhalten benennen.",
+      "sourceId": "S5",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:7aa63798-fcd7-5967-a04e-a7b3e4dcb891",
+      "claim": "Sportrechtliche Regelungen und strafrechtliche Schwellen unterscheiden.",
+      "sourceId": "S4",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:7aa63798-fcd7-5967-a04e-a7b3e4dcb891",
+      "claim": "Sportrechtliche Regelungen und strafrechtliche Schwellen unterscheiden.",
+      "sourceId": "S5",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:8a38eece-1066-5247-9551-720bdd37d5ce",
+      "claim": "Das DOSB-Verständnis von Inklusion wiedergeben.",
+      "sourceId": "S6",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:79f38c10-8c67-5c19-b43a-379cbbfe812e",
+      "claim": "Den sportbezogenen Kern von Artikel 30 Absatz 5 erkennen.",
+      "sourceId": "S7",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:87a6385c-d3ac-53f6-b265-c4b7464938c7",
+      "claim": "Sinnvolle Beteiligung in inklusiven Teamangeboten erkennen.",
+      "sourceId": "S9",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:d841ae64-a403-56e8-a0dc-e12afc85d6f2",
+      "claim": "Zweck der Para-Sport-Klassifizierung erklären.",
+      "sourceId": "S8",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:8869d2ef-0885-5ff1-829b-9be38fb04a53",
+      "claim": "Die Sportartspezifik der Klassifizierung verstehen.",
+      "sourceId": "S8",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:484bc43c-fc1e-52a1-88cc-dce761e249dc",
+      "claim": "Die Bedeutung freiwilligen Engagements für Vereinsangebote erkennen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:e69ee9f7-f5cb-56c5-abb4-877e7c541fdf",
+      "claim": "Partizipation als Element verantwortlicher Vereinsführung erkennen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:bc2d9f18-a322-5e86-8db8-ca7b073a25a0",
+      "claim": "Eine mögliche soziale Funktion von Sportangeboten benennen, ohne ihre Wirkung zu übertreiben.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:21b306bd-d845-5467-bf47-bac0c3eed8b5",
+      "claim": "Transparenz und Beteiligung bei Vereinsentscheidungen anwenden.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:a612f83c-b8e4-559b-8bc3-2db0855f7395",
+      "claim": "Respektvolles Zuschauerverhalten in einer konkreten Situation beurteilen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    },
+    {
+      "taskId": "nexoria:knowledge:ad47a8e6-f29c-5889-9b56-4100f821fc3b",
+      "claim": "Respektvolle digitale Kommunikation über Sportlerinnen und Sportler beurteilen.",
+      "sourceId": "S3",
+      "locator": "Themenseite bzw. einschlägiger Abschnitt; direkt geprüfter Seiten-/Suchtreffertext vom 05.12.2026",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt den allgemeinen Sachkern. Präziser Abschnitts-Locator und redaktionelle Altersprüfung bleiben vor Freigabe erforderlich."
+    }
+  ]
+}

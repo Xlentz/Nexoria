@@ -1,0 +1,5402 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c6e28701-f39a-542c-8594-3dd4b949b611",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Tätigkeit zählt eindeutig als körperliche Aktivität?",
+    "explanation": "Gehen ist eine Körperbewegung, die durch Skelettmuskeln erzeugt wird und Energie benötigt. Körperliche Aktivität umfasst auch Wege im Alltag.",
+    "difficulty": "easy",
+    "learningObjective": "Alltagsbewegung als körperliche Aktivität erkennen.",
+    "hints": [
+      "Denke an eine Bewegung, bei der du deinen Körper aktiv fortbewegst."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gehen zu Fuß"
+        },
+        {
+          "id": "b",
+          "text": "Ein Buch still lesen"
+        },
+        {
+          "id": "c",
+          "text": "Im Sitzen schlafen"
+        },
+        {
+          "id": "d",
+          "text": "Still auf einem Stuhl sitzen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e1e4130f-6c27-5f6c-ad65-f1c83161600a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt den Unterschied zwischen Sport und körperlicher Aktivität am besten?",
+    "explanation": "Körperliche Aktivität ist der weitere Begriff. Sie umfasst Sport, aber auch Bewegung im Alltag, bei der Arbeit oder auf Wegen.",
+    "difficulty": "easy",
+    "learningObjective": "Körperliche Aktivität als umfassenderen Begriff als Sport einordnen.",
+    "hints": [
+      "Überlege, ob Bewegung auch außerhalb eines Sportvereins stattfinden kann."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Körperliche Aktivität umfasst auch Alltagsbewegung."
+        },
+        {
+          "id": "b",
+          "text": "Körperliche Aktivität findet nur im Verein statt."
+        },
+        {
+          "id": "c",
+          "text": "Sport und körperliche Aktivität sind immer exakt dasselbe."
+        },
+        {
+          "id": "d",
+          "text": "Nur Wettkämpfe gelten als körperliche Aktivität."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6d023671-24b6-510b-bb21-cfde43890989",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was wird in der Sportwissenschaft mit „Motorik“ im Zusammenhang mit Bewegung bezeichnet?",
+    "explanation": "Motorik umfasst die Grundlagen und Ausführungen menschlicher Bewegung. Dazu gehören Fähigkeiten, die Bewegungen ermöglichen, und Fertigkeiten, die als konkrete Bewegungshandlungen sichtbar werden.",
+    "difficulty": "medium",
+    "learningObjective": "Motorik als Zusammenspiel von Voraussetzungen und ausgeführten Bewegungen verstehen.",
+    "hints": [
+      "Denke an das Können und an die tatsächlich ausgeführte Bewegung."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur die Muskelgröße eines Menschen"
+        },
+        {
+          "id": "b",
+          "text": "Grundlagen und Ausführung menschlicher Bewegungen"
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich die Regeln einer Sportart"
+        },
+        {
+          "id": "d",
+          "text": "Nur die Geschwindigkeit beim Laufen"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:480bbcbb-d7fe-5210-af08-ef67aa47d50d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Beispiele sind motorische Fähigkeiten und welche sind Bewegungsfertigkeiten?",
+    "explanation": "Motorische Fähigkeiten sind grundlegende Voraussetzungen wie Kraft oder Koordination. Fertigkeiten sind konkrete, sichtbare Bewegungshandlungen wie Werfen oder Dribbeln.",
+    "difficulty": "hard",
+    "learningObjective": "Motorische Fähigkeiten und beobachtbare Bewegungsfertigkeiten unterscheiden.",
+    "hints": [
+      "Frage dich: Ist es eine grundlegende Fähigkeit oder eine konkrete Bewegung?"
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Kraft und Koordination sind Fähigkeiten; Werfen und Dribbeln sind Fertigkeiten."
+        },
+        {
+          "id": "b",
+          "text": "Kraft und Werfen sind Fähigkeiten; Koordination und Dribbeln sind Fertigkeiten."
+        },
+        {
+          "id": "c",
+          "text": "Alle vier Beispiele sind motorische Fähigkeiten."
+        },
+        {
+          "id": "d",
+          "text": "Alle vier Beispiele sind Bewegungsfertigkeiten."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:49c4be34-a063-52a7-ad5e-56b2481f5b2d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Situation zeigt vor allem Ausdauer?",
+    "explanation": "Ausdauer zeigt sich darin, eine körperliche Belastung über längere Zeit aufrechterhalten zu können. Ein längerer Lauf ist dafür ein typisches Beispiel.",
+    "difficulty": "easy",
+    "learningObjective": "Ausdauer an einer länger andauernden Belastung erkennen.",
+    "hints": [
+      "Achte darauf, ob die Bewegung über längere Zeit fortgesetzt wird."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Über längere Zeit in gleichmäßigem Tempo laufen"
+        },
+        {
+          "id": "b",
+          "text": "Einmal einen Ball möglichst weit werfen"
+        },
+        {
+          "id": "c",
+          "text": "Ein einzelnes Startsignal schnell beantworten"
+        },
+        {
+          "id": "d",
+          "text": "Eine Körperposition kurz halten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d2ab6764-b5c5-54d7-8195-4b2fff8a4af4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Fähigkeit hilft besonders dabei, einen schweren Gegenstand kontrolliert anzuheben?",
+    "explanation": "Kraft beschreibt die Fähigkeit, Muskelkraft gegen einen Widerstand einzusetzen. Beim Anheben muss der Körper eine äußere Last bewegen.",
+    "difficulty": "easy",
+    "learningObjective": "Kraft anhand einer Bewegung gegen Widerstand erkennen.",
+    "hints": [
+      "Hier muss ein Widerstand überwunden werden."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Kraft"
+        },
+        {
+          "id": "b",
+          "text": "Beweglichkeit"
+        },
+        {
+          "id": "c",
+          "text": "Reaktionsfähigkeit"
+        },
+        {
+          "id": "d",
+          "text": "Ausdauer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:804ad69e-003a-5910-ae66-31632d590d91",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Fähigkeit steht im Vordergrund, wenn jemand eine kurze Strecke möglichst schnell zurücklegt?",
+    "explanation": "Bei einem kurzen Sprint steht die Schnelligkeit der Bewegung im Vordergrund. Reaktionsfähigkeit kann zusätzlich wichtig sein, ist aber nicht dasselbe wie die Laufgeschwindigkeit.",
+    "difficulty": "easy",
+    "learningObjective": "Schnelligkeit von anderen motorischen Fähigkeiten unterscheiden.",
+    "hints": [
+      "Es geht um das Tempo der ausgeführten Bewegung."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Schnelligkeit"
+        },
+        {
+          "id": "b",
+          "text": "Beweglichkeit"
+        },
+        {
+          "id": "c",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "d",
+          "text": "Gleichgewicht"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:42bbe2b5-f59e-5995-9dc4-b63ff052c398",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Person fängt einen unregelmäßig geworfenen Ball sicher und passt ihre Bewegung laufend an. Welche Fähigkeit ist besonders gefragt?",
+    "explanation": "Koordination hilft, Bewegungen passend zu steuern und mehrere Teilbewegungen aufeinander abzustimmen. Beim Fangen muss die Bewegung an Flugbahn und Zeitpunkt angepasst werden.",
+    "difficulty": "medium",
+    "learningObjective": "Koordination als Steuerung und Abstimmung von Bewegungen verstehen.",
+    "hints": [
+      "Die Bewegung muss an eine sich verändernde Situation angepasst werden."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Koordination"
+        },
+        {
+          "id": "b",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "c",
+          "text": "Kraft"
+        },
+        {
+          "id": "d",
+          "text": "Beweglichkeit"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:22f8c446-6d5d-5c44-a267-6c04aa2333fd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt Beweglichkeit im Zusammenhang mit dem Bewegungsapparat am besten?",
+    "explanation": "Beweglichkeit beschreibt, wie weit Gelenke und Körperabschnitte Bewegungen zulassen. Der mögliche Bewegungsumfang hängt unter anderem von den beteiligten Gelenkstrukturen und Geweben ab.",
+    "difficulty": "medium",
+    "learningObjective": "Beweglichkeit als möglichen Bewegungsumfang einordnen.",
+    "hints": [
+      "Denke daran, wie weit sich ein Gelenk beugen oder strecken lässt."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der mögliche Bewegungsumfang"
+        },
+        {
+          "id": "b",
+          "text": "Die Zahl der Knochen im Körper"
+        },
+        {
+          "id": "c",
+          "text": "Die Menge der Luft in der Lunge"
+        },
+        {
+          "id": "d",
+          "text": "Die Dauer eines Wettkampfs"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Fähigkeit hilft dabei, auf einem Bein stehen zu bleiben, ohne das Gleichgewicht zu verlieren?",
+    "explanation": "Gleichgewichtsfähigkeit unterstützt das Halten oder Wiederherstellen einer stabilen Körperposition. Im MoMo-Bericht wird Balancieren als Beispiel einer entsprechenden Testaufgabe genannt.",
+    "difficulty": "medium",
+    "learningObjective": "Gleichgewicht als Fähigkeit zur Stabilisierung des Körpers erkennen.",
+    "hints": [
+      "Es geht darum, eine stabile Körperposition zu halten."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gleichgewicht"
+        },
+        {
+          "id": "b",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "c",
+          "text": "Schnelligkeit"
+        },
+        {
+          "id": "d",
+          "text": "Kraft"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c4d40081-82a9-5243-b768-5e46570594f7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Läufer startet unmittelbar, sobald das Startsignal ertönt. Welche Fähigkeit beschreibt das schnelle Antworten auf das Signal?",
+    "explanation": "Reaktionsfähigkeit bezeichnet das schnelle Antworten auf einen Reiz. Sie unterscheidet sich von der Geschwindigkeit, mit der eine bereits begonnene Bewegung ausgeführt wird.",
+    "difficulty": "medium",
+    "learningObjective": "Reaktionsfähigkeit von Bewegungsschnelligkeit unterscheiden.",
+    "hints": [
+      "Entscheidend ist der Moment zwischen Signal und Bewegungsbeginn."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Reaktionsfähigkeit"
+        },
+        {
+          "id": "b",
+          "text": "Beweglichkeit"
+        },
+        {
+          "id": "c",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "d",
+          "text": "Kraftausdauer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:37238d71-9f72-5203-be86-cb245940d193",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Grundbewegung dem passenden Beispiel zu.",
+    "explanation": "Laufen, Springen und Werfen sind grundlegende motorische Fertigkeiten. Die Beispiele zeigen jeweils eine konkrete Bewegungshandlung.",
+    "difficulty": "easy",
+    "learningObjective": "Grundlegende Bewegungsfertigkeiten anhand von Beispielen erkennen.",
+    "hints": [
+      "Achte auf die ausgeführte Bewegung, nicht auf eine körperliche Voraussetzung."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Laufen"
+        },
+        {
+          "id": "b",
+          "text": "Springen"
+        },
+        {
+          "id": "c",
+          "text": "Werfen"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "Sich durch Schritte fortbewegen"
+        },
+        {
+          "id": "y",
+          "text": "Mit beiden Füßen vom Boden abheben"
+        },
+        {
+          "id": "z",
+          "text": "Einen Gegenstand mit der Hand fortbewegen"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        },
+        {
+          "leftId": "c",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e5e3a3cd-dc47-5f4f-ace2-d15f572cb361",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Tätigkeit ist ein Beispiel für eine komplexe sportmotorische Fertigkeit?",
+    "explanation": "Dribbeln verbindet die Ballkontrolle mit fortlaufender Bewegung und Anpassung an die Situation. Der MoMo-Bericht nennt Dribbeln als komplexe sportmotorische Fertigkeit.",
+    "difficulty": "medium",
+    "learningObjective": "Komplexe sportmotorische Fertigkeiten von Grundfertigkeiten unterscheiden.",
+    "hints": [
+      "Die Bewegung besteht aus mehreren abgestimmten Teilhandlungen."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Dribbeln eines Balls während des Laufens"
+        },
+        {
+          "id": "b",
+          "text": "Ein einzelner Schritt beim Gehen"
+        },
+        {
+          "id": "c",
+          "text": "Einmaliges Aufstehen vom Stuhl"
+        },
+        {
+          "id": "d",
+          "text": "Stillstehen mit geschlossenen Augen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:676c583c-bbb1-564e-b5ef-9a993b036878",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe haben die meisten Skelettmuskeln bei einer bewussten Bewegung?",
+    "explanation": "Skelettmuskeln können sich zusammenziehen und dadurch Bewegungen ermöglichen. Viele von ihnen sind über Sehnen mit Knochen verbunden.",
+    "difficulty": "easy",
+    "learningObjective": "Die Rolle der Skelettmuskulatur bei willkürlicher Bewegung benennen.",
+    "hints": [
+      "Denke an die Muskeln, die du zum Bewegen von Armen und Beinen nutzt."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie erzeugen durch Zusammenziehen Kräfte für Bewegungen."
+        },
+        {
+          "id": "b",
+          "text": "Sie stellen die Luft für die Lunge her."
+        },
+        {
+          "id": "c",
+          "text": "Sie pumpen das Blut durch den Körper."
+        },
+        {
+          "id": "d",
+          "text": "Sie verbinden ausschließlich die Schädelknochen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne den Bestandteilen des Bewegungsapparats ihre grundlegende Aufgabe zu.",
+    "explanation": "Muskeln erzeugen durch Kontraktion Zugkräfte. Sehnen übertragen diese Kräfte auf Knochen. Knochen bilden ein stützendes Gerüst und dienen als Ansatz für Muskeln.",
+    "difficulty": "medium",
+    "learningObjective": "Muskel, Sehne und Knochen funktional unterscheiden.",
+    "hints": [
+      "Verfolge den Weg der Kraft vom Muskel bis zum Knochen."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Muskel"
+        },
+        {
+          "id": "b",
+          "text": "Sehne"
+        },
+        {
+          "id": "c",
+          "text": "Knochen"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "Erzeugt durch Kontraktion Zugkraft"
+        },
+        {
+          "id": "y",
+          "text": "Überträgt die Kraft auf den Knochen"
+        },
+        {
+          "id": "z",
+          "text": "Dient als stützende Struktur und Ansatzpunkt"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        },
+        {
+          "leftId": "c",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e9a7def6-32da-5871-ac0c-1b0cc31f0a34",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche wichtige Aufgabe hat das Skelett?",
+    "explanation": "Das Skelett stützt den Körper, schützt innere Organe und bildet zusammen mit Muskeln und Gelenken die Grundlage für Bewegung.",
+    "difficulty": "easy",
+    "learningObjective": "Stütz-, Schutz- und Bewegungsfunktion des Skeletts erkennen.",
+    "hints": [
+      "Denke an das Gerüst des Körpers und an den Schutz wichtiger Organe."
+    ],
+    "sources": [
+      {
+        "label": "7.1 Divisions of the Skeletal System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es stützt den Körper und schützt wichtige Organe."
+        },
+        {
+          "id": "b",
+          "text": "Es transportiert Sauerstoff aus der Lunge."
+        },
+        {
+          "id": "c",
+          "text": "Es steuert allein alle Bewegungen."
+        },
+        {
+          "id": "d",
+          "text": "Es verdaut die Nahrung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8917a550-aea5-55ef-b2c5-b2afed0e112b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage über Gelenke ist richtig?",
+    "explanation": "Ein Gelenk ist eine Verbindungsstelle zwischen benachbarten Knochen oder zwischen Knochen und Knorpel. Viele Gelenke ermöglichen Bewegungen; manche sind nur wenig oder gar nicht beweglich.",
+    "difficulty": "easy",
+    "learningObjective": "Gelenke als Verbindungen im Skelett verstehen.",
+    "hints": [
+      "Gelenke verbinden benachbarte Teile des Skeletts."
+    ],
+    "sources": [
+      {
+        "label": "9.1 Classification of Joints",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gelenke verbinden benachbarte Knochen oder Knochen und Knorpel."
+        },
+        {
+          "id": "b",
+          "text": "Alle Gelenke sind völlig unbeweglich."
+        },
+        {
+          "id": "c",
+          "text": "Gelenke befinden sich nur in den Händen."
+        },
+        {
+          "id": "d",
+          "text": "Gelenke bestehen ausschließlich aus Muskeln."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6facc221-2481-5b5c-b0c3-f374b87bc9bc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was geschieht bei einer Muskelkontraktion, die einen Knochen bewegt?",
+    "explanation": "Bei der Kontraktion entwickeln Muskelfasern Spannung. Über das Bindegewebe und die Sehne wird diese Zugkraft auf den Knochen übertragen. Der Muskel drückt den Knochen dabei nicht aktiv weg.",
+    "difficulty": "medium",
+    "learningObjective": "Die Kraftübertragung bei einer Muskelkontraktion erklären.",
+    "hints": [
+      "Ein Muskel zieht über seine Sehne am Knochen."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Muskel erzeugt Spannung und zieht über die Sehne am Knochen."
+        },
+        {
+          "id": "b",
+          "text": "Der Muskel drückt den Knochen wie ein Kolben weg."
+        },
+        {
+          "id": "c",
+          "text": "Die Sehne pumpt Blut in den Knochen."
+        },
+        {
+          "id": "d",
+          "text": "Der Knochen verkürzt sich selbst und zieht den Muskel mit."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:aae25c60-cbfa-5c27-a8da-b6df24db2b35",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Hauptaufgabe hat das Herz im Kreislaufsystem?",
+    "explanation": "Das Herz wirkt als Pumpe. Seine Kontraktionen treiben Blut durch den Lungen- und Körperkreislauf.",
+    "difficulty": "medium",
+    "learningObjective": "Die Pumpfunktion des Herzens beschreiben.",
+    "hints": [
+      "Denke daran, welches Organ das Blut in Bewegung hält."
+    ],
+    "sources": [
+      {
+        "label": "19.1 Heart Anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es pumpt Blut durch den Körper und zur Lunge."
+        },
+        {
+          "id": "b",
+          "text": "Es tauscht Sauerstoff direkt mit der Außenluft aus."
+        },
+        {
+          "id": "c",
+          "text": "Es bewegt die Knochen durch Sehnen."
+        },
+        {
+          "id": "d",
+          "text": "Es speichert die gesamte Atemluft."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:53c0f9cd-d42b-5105-8401-de0350ac2aaa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was geschieht beim Gasaustausch in der Lunge?",
+    "explanation": "An den Lungenbläschen gelangt Sauerstoff aus der eingeatmeten Luft ins Blut. Gleichzeitig tritt Kohlendioxid aus dem Blut in die Luft über und kann ausgeatmet werden.",
+    "difficulty": "medium",
+    "learningObjective": "Sauerstoffaufnahme und Kohlendioxidabgabe beim Gasaustausch unterscheiden.",
+    "hints": [
+      "Zwei Gase bewegen sich in entgegengesetzte Richtungen zwischen Luft und Blut."
+    ],
+    "sources": [
+      {
+        "label": "22.4 Gas Exchange",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sauerstoff gelangt ins Blut, Kohlendioxid verlässt das Blut."
+        },
+        {
+          "id": "b",
+          "text": "Beide Gase werden vollständig im Herzen hergestellt."
+        },
+        {
+          "id": "c",
+          "text": "Kohlendioxid gelangt ins Blut und Sauerstoff wird ausgeatmet."
+        },
+        {
+          "id": "d",
+          "text": "In der Lunge findet kein Austausch von Gasen statt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die beteiligten Körpersysteme ihrer grundlegenden Funktion zu.",
+    "explanation": "Muskeln ermöglichen Bewegung, das Skelett stützt und schützt, das Herz pumpt Blut und die Lunge übernimmt den Gasaustausch. Bei Bewegung arbeiten diese Systeme zusammen.",
+    "difficulty": "hard",
+    "learningObjective": "Grundlegende Funktionen beteiligter Körpersysteme unterscheiden.",
+    "hints": [
+      "Jedes System erfüllt eine andere Aufgabe, die beim Bewegen zusammenwirkt."
+    ],
+    "sources": [
+      {
+        "label": "19.1 Heart Anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Skelettmuskulatur"
+        },
+        {
+          "id": "b",
+          "text": "Skelett"
+        },
+        {
+          "id": "c",
+          "text": "Herz"
+        },
+        {
+          "id": "d",
+          "text": "Lunge"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Erzeugt Bewegungskräfte"
+        },
+        {
+          "id": "x",
+          "text": "Stützt den Körper und schützt Organe"
+        },
+        {
+          "id": "y",
+          "text": "Pumpt Blut durch den Kreislauf"
+        },
+        {
+          "id": "z",
+          "text": "Tauscht Sauerstoff und Kohlendioxid aus"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        },
+        {
+          "leftId": "d",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f9af849e-b248-5a0b-a5e0-f64e718c1cfa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Alltagshandlung zählt ebenfalls als körperliche Aktivität?",
+    "explanation": "Radfahren zur Schule oder zur Arbeit ist körperliche Aktivität zur Fortbewegung. Die WHO zählt auch aktive Wege und Alltagsbewegung dazu.",
+    "difficulty": "easy",
+    "learningObjective": "Aktive Fortbewegung im Alltag als körperliche Aktivität erkennen.",
+    "hints": [
+      "Bewegung zählt nicht nur dann, wenn sie als Training geplant ist."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mit dem Fahrrad einen Weg zurücklegen"
+        },
+        {
+          "id": "b",
+          "text": "Im Bus sitzen und fahren"
+        },
+        {
+          "id": "c",
+          "text": "Auf dem Sofa liegen"
+        },
+        {
+          "id": "d",
+          "text": "Still am Schreibtisch sitzen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:dcfd3538-cc8f-5328-92f5-562e8b957da1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Beschreibung passt am besten zu sitzendem Verhalten (sedentary behaviour)?",
+    "explanation": "Die WHO beschreibt sitzendes Verhalten als waches Verhalten mit niedrigem Energieverbrauch, etwa beim Sitzen, Zurücklehnen oder Liegen. Entscheidend ist nicht nur, ob ein Bildschirm genutzt wird.",
+    "difficulty": "medium",
+    "learningObjective": "Sitzendes Verhalten anhand von Körperhaltung, Wachzustand und niedrigem Energieverbrauch einordnen.",
+    "hints": [
+      "Es geht um waches Sitzen oder Liegen mit wenig Energieverbrauch."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wach am Schreibtisch sitzen und lesen"
+        },
+        {
+          "id": "b",
+          "text": "Zügig zu Fuß gehen"
+        },
+        {
+          "id": "c",
+          "text": "Laufend einen Ball dribbeln"
+        },
+        {
+          "id": "d",
+          "text": "Tanzen mit fortlaufender Bewegung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:bede3938-ad70-5994-a63a-1263721d2278",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.movement-preparation",
+    "competenceId": "sport.movement-body.movement-preparation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist ein typisches Ziel des Aufwärmens vor einer intensiveren Bewegungseinheit?",
+    "explanation": "Ein Aufwärmen beginnt mit leichteren Bewegungen und steigert die Aktivität schrittweise. So wird der Körper auf die folgende Belastung vorbereitet. Es ist keine Garantie, dass Verletzungen verhindert werden.",
+    "difficulty": "medium",
+    "learningObjective": "Den Zweck eines allgemeinen Aufwärmens erklären.",
+    "hints": [
+      "Die Belastung wird nicht abrupt begonnen, sondern schrittweise gesteigert."
+    ],
+    "sources": [
+      {
+        "label": "How to warm up before exercising",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+        "publisher": "National Health Service (NHS)",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Den Körper schrittweise auf die folgende Belastung vorbereiten"
+        },
+        {
+          "id": "b",
+          "text": "Den Körper vor der Bewegung vollständig ruhigstellen"
+        },
+        {
+          "id": "c",
+          "text": "Eine intensive Belastung ohne Übergang beginnen"
+        },
+        {
+          "id": "d",
+          "text": "Die Atmung während der gesamten Einheit anhalten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f9bebfce-48eb-595c-a881-17151f6e8819",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.movement-preparation",
+    "competenceId": "sport.movement-body.movement-preparation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt ein Cool-down am besten?",
+    "explanation": "Ein Cool-down beendet eine Bewegungseinheit allmählich. Leichte Bewegungen und passende Dehnübungen können Teil davon sein; die Belastung wird nicht abrupt beendet.",
+    "difficulty": "medium",
+    "learningObjective": "Cool-down als allmählichen Abschluss einer Bewegungseinheit einordnen.",
+    "hints": [
+      "Das Gegenstück zum schrittweisen Aufwärmen ist ein schrittweiser Abschluss."
+    ],
+    "sources": [
+      {
+        "label": "How to stretch after exercising",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+        "publisher": "National Health Service (NHS)",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Belastung nach dem Training allmählich ausklingen lassen"
+        },
+        {
+          "id": "b",
+          "text": "Direkt nach dem Training eine neue Höchstbelastung beginnen"
+        },
+        {
+          "id": "c",
+          "text": "Nach dem Training jede Bewegung vermeiden, ohne Übergang"
+        },
+        {
+          "id": "d",
+          "text": "Das Aufwärmen vollständig ersetzen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:86c558f1-c2af-517d-ba24-30bf04ecaba4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.activity-basics",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Formulierung ist ein konkretes Trainingsziel statt einer allgemeinen Absicht?",
+    "explanation": "Ein konkretes Trainingsziel beschreibt eine erkennbare, überprüfbare Veränderung oder Leistung. „Fitter werden“ bleibt ungenau; ein klarer Bezug zu einer Strecke und Zeit ist messbarer. Ziele müssen dennoch realistisch und individuell passend sein.",
+    "difficulty": "easy",
+    "learningObjective": "Ein konkretes Trainingsziel von einer unbestimmten Absicht unterscheiden.",
+    "hints": [
+      "Ein konkretes Ziel beschreibt, woran man die angestrebte Veränderung erkennen kann."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "In sechs Wochen eine festgelegte Laufstrecke ohne Pause bewältigen."
+        },
+        {
+          "id": "b",
+          "text": "Irgendwie sportlicher werden."
+        },
+        {
+          "id": "c",
+          "text": "Ab und zu vielleicht trainieren."
+        },
+        {
+          "id": "d",
+          "text": "Immer besser sein als alle anderen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cf404907-df63-5a60-866a-7e31da1f4dce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Trainingsform zielt besonders darauf, eine Belastung über längere Zeit aufrechterhalten zu können?",
+    "explanation": "Ausdauertraining zielt darauf, eine körperliche Belastung über längere Zeit aufrechtzuerhalten. Beispiele sind längeres Laufen, Radfahren oder Schwimmen.",
+    "difficulty": "easy",
+    "learningObjective": "Das Ziel von Ausdauertraining benennen.",
+    "hints": [
+      "Gesucht ist die Fähigkeit, nicht schnell zu ermüden."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ausdauertraining"
+        },
+        {
+          "id": "b",
+          "text": "Reines Beweglichkeitstraining"
+        },
+        {
+          "id": "c",
+          "text": "Techniktraining für einen einzelnen Wurf"
+        },
+        {
+          "id": "d",
+          "text": "Entspannung ohne körperliche Belastung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1078b187-33d8-56c2-a6f8-ee1e10bb3db9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt Krafttraining am besten?",
+    "explanation": "Krafttraining beansprucht die Muskulatur gegen einen Widerstand. Der Widerstand kann beispielsweise durch Gewichte, Geräte oder das eigene Körpergewicht entstehen.",
+    "difficulty": "easy",
+    "learningObjective": "Das grundlegende Merkmal von Krafttraining erkennen.",
+    "hints": [
+      "Überlege, was Muskeln bei Liegestützen oder beim Heben eines Gewichts überwinden müssen."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Muskeln arbeiten gegen einen Widerstand."
+        },
+        {
+          "id": "b",
+          "text": "Man bewegt sich ausschließlich möglichst lange ohne Pause."
+        },
+        {
+          "id": "c",
+          "text": "Man trainiert nur die Beweglichkeit der Gelenke."
+        },
+        {
+          "id": "d",
+          "text": "Man übt ausschließlich Atemtechniken."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:83e90b86-9894-507a-b8f6-7fc68e28bae5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.classify-activity",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage zur Beweglichkeit ist am treffendsten?",
+    "explanation": "Beweglichkeit beschreibt, wie weit Gelenke bzw. Körperbereiche Bewegungen ausführen können. Beweglichkeitstraining soll den nutzbaren Bewegungsumfang erhalten oder verbessern.",
+    "difficulty": "easy",
+    "learningObjective": "Beweglichkeit als körperliche Fitnesskomponente beschreiben.",
+    "hints": [
+      "Denke an die Frage, wie weit eine Bewegung ausgeführt werden kann."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie beschreibt den möglichen Bewegungsumfang."
+        },
+        {
+          "id": "b",
+          "text": "Sie beschreibt ausschließlich die Geschwindigkeit beim Sprint."
+        },
+        {
+          "id": "c",
+          "text": "Sie ist dasselbe wie Ausdauer."
+        },
+        {
+          "id": "d",
+          "text": "Sie bedeutet, möglichst viel Gewicht zu heben."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3ebf04c4-837e-59b8-8dee-6ae1048a79ed",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.classify-activity",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet „aerob“ bei einer körperlichen Belastung?",
+    "explanation": "„Aerob“ bezeichnet die Energiegewinnung unter Beteiligung von Sauerstoff. Bei vielen länger andauernden Belastungen spielt die aerobe Energiebereitstellung eine wichtige Rolle. Die Energiesysteme arbeiten im Körper nicht strikt getrennt.",
+    "difficulty": "easy",
+    "learningObjective": "Den Begriff aerob im Trainingskontext erklären.",
+    "hints": [
+      "Das Wort bezieht sich auf die Rolle von Sauerstoff."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Energiegewinnung erfolgt unter Beteiligung von Sauerstoff."
+        },
+        {
+          "id": "b",
+          "text": "Die Bewegung findet ausschließlich im Wasser statt."
+        },
+        {
+          "id": "c",
+          "text": "Die Muskeln arbeiten dabei grundsätzlich ohne Energie."
+        },
+        {
+          "id": "d",
+          "text": "Die Belastung dauert immer genau eine Minute."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f9b98b9c-2f48-5b73-8494-fb171bc237a5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.classify-activity",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die drei Belastungssituationen nach dem Talk-Test ihrer Intensität zu.",
+    "explanation": "Bei moderater Intensität kann eine Person normalerweise sprechen, aber nicht singen. Bei hoher Intensität sind meist nur wenige Wörter möglich, bevor man Luft holen muss. Das ist eine Faustregel; die tatsächliche Belastung hängt auch von der Person ab.",
+    "difficulty": "easy",
+    "learningObjective": "Moderate und hohe Belastungsintensität anhand des Talk-Tests unterscheiden.",
+    "hints": [
+      "Frage dich, wie leicht während der Bewegung noch gesprochen werden kann."
+    ],
+    "sources": [
+      {
+        "label": "Measuring Physical Activity Intensity",
+        "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+        "publisher": "Centers for Disease Control and Prevention",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Zügiges Gehen: Sprechen ist möglich, Singen nicht."
+        },
+        {
+          "id": "b",
+          "text": "Sehr anstrengendes Laufen: nur wenige Wörter am Stück möglich."
+        },
+        {
+          "id": "c",
+          "text": "Ruhiges Sitzen ohne Anstrengung."
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Moderate Intensität"
+        },
+        {
+          "id": "x",
+          "text": "Hohe Intensität"
+        },
+        {
+          "id": "y",
+          "text": "Keine nennenswerte körperliche Belastung"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5064e23e-1a2f-5122-9b7b-69114ede6cc3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Trainingsmerkmale ihrer Bedeutung zu.",
+    "explanation": "Die FITT-Merkmale beschreiben vier Aspekte einer Trainingsbelastung: Häufigkeit, Intensität, Zeit bzw. Dauer und Art der Aktivität. Sie helfen, ein Training zu beschreiben, sind aber allein noch kein individueller Trainingsplan.",
+    "difficulty": "medium",
+    "learningObjective": "Frequenz, Intensität, Zeit und Trainingsart auseinanderhalten.",
+    "hints": [
+      "Die vier Merkmale beantworten unterschiedliche Fragen zu einer Trainingseinheit."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Wie oft wird trainiert?"
+        },
+        {
+          "id": "b",
+          "text": "Wie anstrengend ist die Belastung?"
+        },
+        {
+          "id": "c",
+          "text": "Wie lange dauert die Einheit?"
+        },
+        {
+          "id": "d",
+          "text": "Welche Aktivität wird ausgeführt?"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Häufigkeit"
+        },
+        {
+          "id": "x",
+          "text": "Intensität"
+        },
+        {
+          "id": "y",
+          "text": "Dauer"
+        },
+        {
+          "id": "z",
+          "text": "Art der Aktivität"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        },
+        {
+          "leftId": "d",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:236a4818-fa32-5e9a-a775-59602c172d66",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zwei Personen absolvieren dieselbe Trainingseinheit. Warum kann sie sich für beide unterschiedlich anstrengend anfühlen?",
+    "explanation": "Menschen unterscheiden sich unter anderem in ihrer bisherigen Fitness, Erfahrung und Tagesform. Deshalb kann dieselbe äußere Belastung für verschiedene Personen unterschiedlich anstrengend sein.",
+    "difficulty": "medium",
+    "learningObjective": "Individuelle Unterschiede bei Belastungsempfinden erkennen.",
+    "hints": [
+      "Die äußere Aufgabe ist gleich, aber die Personen bringen unterschiedliche Voraussetzungen mit."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Fitness und Tagesform unterschiedlich sein können."
+        },
+        {
+          "id": "b",
+          "text": "Weil eine Trainingseinheit für alle Menschen exakt gleich anstrengend ist."
+        },
+        {
+          "id": "c",
+          "text": "Weil die Körpergröße allein die Anstrengung vollständig bestimmt."
+        },
+        {
+          "id": "d",
+          "text": "Weil Training nur bei Wettkämpfen anstrengend ist."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1affa2db-1085-55f6-9c2b-a7b77d335199",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zwei Personen gehen mit gleicher Geschwindigkeit. Warum kann sich diese Bewegung für sie unterschiedlich intensiv anfühlen?",
+    "explanation": "Die äußere Belastung kann gleich sein, während die relative Belastung unterschiedlich ausfällt. Eine Person mit geringerer Ausdauer kann dieselbe Geschwindigkeit als anstrengender empfinden. Relative Intensität berücksichtigt also die individuelle Reaktion, nicht nur die äußere Leistung.",
+    "difficulty": "hard",
+    "learningObjective": "Äußere Belastung und individuell empfundene relative Intensität unterscheiden.",
+    "hints": [
+      "Vergleiche die gleiche äußere Aktivität mit den unterschiedlichen körperlichen Voraussetzungen."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil die relative Intensität von den individuellen Voraussetzungen und der körperlichen Reaktion abhängt."
+        },
+        {
+          "id": "b",
+          "text": "Weil gleiche Geschwindigkeit für jeden Menschen dieselbe relative Anstrengung bedeutet."
+        },
+        {
+          "id": "c",
+          "text": "Weil die Intensität ausschließlich von der Kleidung abhängt."
+        },
+        {
+          "id": "d",
+          "text": "Weil die äußere Geschwindigkeit bei beiden Personen tatsächlich unterschiedlich sein muss."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8086d8fa-89c1-50a2-92c6-eecffa623b85",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt progressive Belastungssteigerung im Training?",
+    "explanation": "Progressive Belastungssteigerung bedeutet, die Trainingsanforderung schrittweise zu erhöhen, wenn die bisherige Belastung gut bewältigt wird. Eine sprunghafte Erhöhung ist damit nicht gemeint.",
+    "difficulty": "medium",
+    "learningObjective": "Das Prinzip der schrittweisen Belastungssteigerung erklären.",
+    "hints": [
+      "Entscheidend ist eine allmähliche, nicht abrupte Veränderung."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Belastung wird schrittweise und passend erhöht."
+        },
+        {
+          "id": "b",
+          "text": "Jede Trainingseinheit muss anstrengender sein als die vorherige."
+        },
+        {
+          "id": "c",
+          "text": "Die Belastung wird ohne Rücksicht auf Erholung plötzlich vervielfacht."
+        },
+        {
+          "id": "d",
+          "text": "Man trainiert dauerhaft mit exakt derselben Belastung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c00d49fe-8b00-5f31-8866-26e590b3ced3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum führt eine einzelne Trainingseinheit normalerweise noch nicht zu einer dauerhaften deutlichen Leistungssteigerung?",
+    "explanation": "Trainingsanpassungen entwickeln sich durch wiederholte, passende Belastungsreize und ausreichende Erholung über einen längeren Zeitraum. Eine einzelne Einheit kann kurzfristige Ermüdung verursachen, ist aber für sich allein kein verlässlicher Nachweis einer dauerhaften Anpassung.",
+    "difficulty": "medium",
+    "learningObjective": "Den zeitlichen Charakter von Trainingsanpassung verstehen.",
+    "hints": [
+      "Denke an einen längerfristigen Prozess statt an einen einzelnen Moment."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Anpassungen durch wiederholte Reize und Erholung entstehen."
+        },
+        {
+          "id": "b",
+          "text": "Weil der Körper sich nach jeder einzelnen Einheit vollständig und dauerhaft verändert."
+        },
+        {
+          "id": "c",
+          "text": "Weil Training keine körperlichen Anpassungen auslösen kann."
+        },
+        {
+          "id": "d",
+          "text": "Weil nur Wettkämpfe den Körper anpassen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3ec601b9-6994-56d1-b879-37d20bf7ccce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was meint das Reversibilitätsprinzip im Training?",
+    "explanation": "Das Reversibilitätsprinzip beschreibt, dass bestimmte durch Training erworbene Anpassungen bei längerer deutlicher Verringerung oder Unterbrechung des Trainings wieder zurückgehen können. Das geschieht nicht bei allen Fähigkeiten gleich schnell.",
+    "difficulty": "hard",
+    "learningObjective": "Reversibilität als Trainingsprinzip einordnen.",
+    "hints": [
+      "Es geht darum, was mit erworbenen Anpassungen geschieht, wenn Trainingsreize längere Zeit ausbleiben."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Trainingsanpassungen können bei längerer Trainingspause teilweise zurückgehen."
+        },
+        {
+          "id": "b",
+          "text": "Jede Trainingsanpassung bleibt lebenslang unverändert bestehen."
+        },
+        {
+          "id": "c",
+          "text": "Eine Trainingspause verbessert automatisch jede sportliche Fähigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Das Prinzip bedeutet, dass Training immer rückwärts ausgeführt wird."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:06ecf180-caf4-56fd-a519-1e46d905a7fb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum gehört Erholung zu einem sinnvollen Trainingsprozess?",
+    "explanation": "Training setzt einen Belastungsreiz und kann zunächst ermüden. Erholung ermöglicht dem Körper, sich von dieser Belastung zu erholen und Anpassungsprozesse zu unterstützen. Belastung und Erholung müssen deshalb zusammen betrachtet werden.",
+    "difficulty": "easy",
+    "learningObjective": "Die Funktion von Erholung im Trainingsprozess erklären.",
+    "hints": [
+      "Training beansprucht den Körper; was braucht er danach?"
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil der Körper Zeit braucht, um sich von Belastungen zu erholen."
+        },
+        {
+          "id": "b",
+          "text": "Weil Pausen jede Trainingsanpassung verhindern."
+        },
+        {
+          "id": "c",
+          "text": "Weil Erholung nur für Profisportler wichtig ist."
+        },
+        {
+          "id": "d",
+          "text": "Weil man während einer Pause automatisch fitter wird."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3b273fae-e5ff-58d1-bd99-cef4181b5f0c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage unterscheidet Belastungsreiz und Erholung richtig?",
+    "explanation": "Eine Trainingseinheit stellt einen Belastungsreiz dar. Schlaf und trainingsfreie Zeit sind Beispiele für Erholungsphasen. Beide gehören zu einer sinnvollen Trainingsgestaltung.",
+    "difficulty": "easy",
+    "learningObjective": "Belastungsreiz und Erholung anhand von Beispielen unterscheiden.",
+    "hints": [
+      "Unterscheide zwischen einer Aktivität, die beansprucht, und einer Phase, die Erholung ermöglicht."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine fordernde Laufeinheit ist ein Belastungsreiz; Schlaf und Pausen dienen der Erholung."
+        },
+        {
+          "id": "b",
+          "text": "Schlaf ist ein Belastungsreiz; eine Laufeinheit ist Erholung."
+        },
+        {
+          "id": "c",
+          "text": "Laufen und Schlafen sind beide ausschließlich Belastungsreize."
+        },
+        {
+          "id": "d",
+          "text": "Pausen sind Belastungsreize und Training ist immer Erholung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e012cca0-f52a-5e5e-bc4e-92f7e5823977",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist ausreichender Schlaf für die Regeneration wichtig?",
+    "explanation": "Schlaf ist ein wesentlicher Teil der Erholung. Er unterstützt allgemeine körperliche und geistige Regenerationsprozesse. Er ersetzt aber weder eine passende Trainingsgestaltung noch eine medizinische Behandlung bei Beschwerden.",
+    "difficulty": "easy",
+    "learningObjective": "Schlaf als Bestandteil allgemeiner Erholung einordnen.",
+    "hints": [
+      "Denke daran, dass Erholung nicht nur während einer Trainingspause am Tag stattfindet."
+    ],
+    "sources": [
+      {
+        "label": "Sleep and the athlete: narrative review and 2021 expert consensus recommendations",
+        "url": "https://bjsm.bmj.com/content/55/7/356",
+        "publisher": "British Journal of Sports Medicine",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Schlaf ist ein wichtiger Bestandteil der Erholung des Körpers."
+        },
+        {
+          "id": "b",
+          "text": "Schlaf macht jede Trainingsbelastung sofort wirkungslos."
+        },
+        {
+          "id": "c",
+          "text": "Schlaf ist nur vor Wettkämpfen wichtig."
+        },
+        {
+          "id": "d",
+          "text": "Schlaf kann jede Verletzung selbstständig heilen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:44c5048f-d493-5076-a726-4ae7bab81ef9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum sollte die Erholungszeit zur vorausgegangenen Trainingsbelastung passen?",
+    "explanation": "Eine anstrengende oder umfangreiche Einheit beansprucht den Körper anders als eine leichte Einheit. Trainingsplanung muss deshalb Belastung und Erholung aufeinander abstimmen. Eine einzige feste Pausenlänge für alle Situationen lässt sich daraus nicht ableiten.",
+    "difficulty": "medium",
+    "learningObjective": "Den Zusammenhang zwischen Trainingsbelastung und notwendiger Erholung erklären.",
+    "hints": [
+      "Eine kurze leichte Einheit und eine sehr anstrengende Einheit stellen nicht dieselbe Beanspruchung dar."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Belastung und Erholungsbedarf zusammen betrachtet werden müssen."
+        },
+        {
+          "id": "b",
+          "text": "Weil jede Trainingseinheit unabhängig von ihrer Anstrengung dieselbe Erholung verlangt."
+        },
+        {
+          "id": "c",
+          "text": "Weil Erholung nur nach Wettkämpfen notwendig ist."
+        },
+        {
+          "id": "d",
+          "text": "Weil Pausen den Trainingseffekt grundsätzlich verhindern."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a9b79a60-647b-54af-9fa4-9896a4579011",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist eine sinnvolle Reaktion, wenn man sich ungewöhnlich erschöpft fühlt und die gewohnte Belastung deutlich schwerer fällt?",
+    "explanation": "Ungewöhnliche Erschöpfung ist ein Grund, die Belastung nicht einfach weiter zu steigern. Eine Pause oder geringere Belastung kann sinnvoll sein. Bei anhaltenden Beschwerden oder gesundheitlichen Symptomen sollte fachkundiger Rat eingeholt werden; aus einem einzelnen Zeichen lässt sich keine Diagnose ableiten.",
+    "difficulty": "medium",
+    "learningObjective": "Überlastung nicht mit notwendigem Trainingsfortschritt verwechseln.",
+    "hints": [
+      "Ein Trainingsreiz soll fordern, aber ungewöhnliche Beschwerden sind kein Wettbewerb."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Belastung nicht weiter steigern und auf Erholung achten."
+        },
+        {
+          "id": "b",
+          "text": "Die Belastung sofort verdoppeln, um den Körper abzuhärten."
+        },
+        {
+          "id": "c",
+          "text": "Warnsignale grundsätzlich ignorieren."
+        },
+        {
+          "id": "d",
+          "text": "Ohne Pause bis zur völligen Erschöpfung weitertrainieren."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8e3692c1-696b-5c6d-94fe-5c88be6df871",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was kann passieren, wenn eine Trainingsbelastung über lange Zeit unverändert bleibt, obwohl der Körper sich daran angepasst hat?",
+    "explanation": "Wenn sich der Körper an eine Belastung angepasst hat, kann der Trainingsreiz für weitere Fortschritte zu gering werden. In der Trainingslehre wird ein solcher Stillstand häufig als Plateau bezeichnet. Eine Veränderung muss dabei passend und schrittweise erfolgen.",
+    "difficulty": "medium",
+    "learningObjective": "Ein mögliches Trainingsplateau als Folge gleichbleibender Belastung erkennen.",
+    "hints": [
+      "Überlege, ob ein unveränderter Reiz nach längerer Anpassung noch denselben Effekt hat."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weitere Fortschritte können ausbleiben, weil der Reiz nicht mehr ausreichend herausfordert."
+        },
+        {
+          "id": "b",
+          "text": "Die Leistung steigt zwangsläufig unbegrenzt weiter."
+        },
+        {
+          "id": "c",
+          "text": "Der Körper verliert sofort jede erworbene Fähigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Jede Trainingseinheit wird automatisch gefährlich."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:54759199-da4c-5256-831b-6780b7072b7b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.public-health-guidelines",
+    "competenceId": "sport.training-fitness.interpret-guidelines",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche durchschnittliche tägliche Bewegungszeit empfiehlt die WHO für Kinder und Jugendliche von 5 bis 17 Jahren?",
+    "explanation": "Die WHO empfiehlt Kindern und Jugendlichen von 5 bis 17 Jahren im Durchschnitt mindestens 60 Minuten pro Tag Bewegung mit moderater bis hoher Intensität über die Woche betrachtet. Es handelt sich um einen Durchschnittswert, nicht um eine starre Grenze für jeden einzelnen Tag.",
+    "difficulty": "medium",
+    "learningObjective": "Die WHO-Bewegungsempfehlung für 5- bis 17-Jährige korrekt wiedergeben.",
+    "hints": [
+      "Achte auf die Altersgruppe und darauf, dass der Wert als Tagesdurchschnitt angegeben ist."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mindestens durchschnittlich 60 Minuten pro Tag."
+        },
+        {
+          "id": "b",
+          "text": "Genau 20 Minuten pro Woche."
+        },
+        {
+          "id": "c",
+          "text": "Mindestens 300 Minuten an jedem einzelnen Tag."
+        },
+        {
+          "id": "d",
+          "text": "Nur an drei Tagen im Monat."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0f54a600-86e0-572b-996c-d98c6e64287d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.public-health-guidelines",
+    "competenceId": "sport.training-fitness.interpret-guidelines",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Empfehlung nennt die WHO für Erwachsene von 18 bis 64 Jahren als wöchentlichen Richtwert für Ausdaueraktivität?",
+    "explanation": "Für Erwachsene von 18 bis 64 Jahren nennt die WHO mindestens 150 bis 300 Minuten moderate oder 75 bis 150 Minuten intensive aerobe Aktivität pro Woche – oder eine entsprechende Kombination. Das ist eine allgemeine Gesundheitsempfehlung, kein individueller Trainingsplan.",
+    "difficulty": "medium",
+    "learningObjective": "Die WHO-Empfehlung für Erwachsene nach Intensität und Wochenumfang unterscheiden.",
+    "hints": [
+      "Es gibt zwei alternative Wochenbereiche: einen für moderate und einen für intensive Aktivität."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "150–300 Minuten moderat oder 75–150 Minuten intensiv pro Woche."
+        },
+        {
+          "id": "b",
+          "text": "60 Minuten moderat an jedem Tag ohne Ausnahme."
+        },
+        {
+          "id": "c",
+          "text": "150 Minuten intensive Aktivität an jedem Tag."
+        },
+        {
+          "id": "d",
+          "text": "30 Minuten Bewegung pro Monat."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:74505bb3-4464-5c21-bc4a-73252f48a4aa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.public-health-guidelines",
+    "competenceId": "sport.training-fitness.interpret-guidelines",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie häufig sollen Kinder und Jugendliche laut WHO muskel- und knochenstärkende Aktivitäten einbauen?",
+    "explanation": "Die WHO empfiehlt für Kinder und Jugendliche von 5 bis 17 Jahren, kräftige aerobe Aktivitäten sowie muskel- und knochenstärkende Aktivitäten an mindestens drei Tagen pro Woche einzubauen.",
+    "difficulty": "medium",
+    "learningObjective": "Die ergänzende WHO-Empfehlung zur Muskel- und Knochenstärkung bei jungen Menschen erkennen.",
+    "hints": [
+      "Die Empfehlung nennt eine Mindesthäufigkeit pro Woche."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "An mindestens drei Tagen pro Woche."
+        },
+        {
+          "id": "b",
+          "text": "Nur einmal im Monat."
+        },
+        {
+          "id": "c",
+          "text": "An jedem Tag zwingend mehrere Stunden."
+        },
+        {
+          "id": "d",
+          "text": "Ausschließlich in den Schulferien."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1f2cf9a7-c56c-5470-be82-39c5cc48a989",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.activity-basics",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Kann eine Person regelmäßig Sport treiben und trotzdem viel Zeit mit sitzendem Verhalten verbringen?",
+    "explanation": "Ja. Körperliche Aktivität und sitzendes Verhalten beschreiben unterschiedliche Aspekte des Tages. Eine Person kann beispielsweise regelmäßig trainieren und außerhalb dieser Zeiten dennoch lange sitzen. Deshalb ist es sinnvoll, sowohl aktiv zu sein als auch langes Sitzen zu begrenzen.",
+    "difficulty": "medium",
+    "learningObjective": "Körperliche Aktivität und sitzendes Verhalten als voneinander unterscheidbare Verhaltensdimensionen verstehen.",
+    "hints": [
+      "Betrachte den gesamten Tag und nicht nur die Sporteinheit."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ja. Regelmäßiger Sport schließt lange Sitzzeiten nicht automatisch aus."
+        },
+        {
+          "id": "b",
+          "text": "Nein. Wer Sport treibt, sitzt niemals längere Zeit."
+        },
+        {
+          "id": "c",
+          "text": "Nein. Sitzendes Verhalten gibt es nur bei Menschen ohne Sporterfahrung."
+        },
+        {
+          "id": "d",
+          "text": "Ja, aber nur bei Leistungssportlerinnen und Leistungssportlern."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:47f46e10-05f7-5a74-af00-ba694877edce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Angaben in einem Trainingstagebuch helfen am ehesten, die Belastung verschiedener Einheiten zu vergleichen?",
+    "explanation": "Häufigkeit, Dauer und Intensität beschreiben wichtige Merkmale einer Trainingsbelastung. Werden sie nachvollziehbar festgehalten, lassen sich Einheiten über die Zeit besser vergleichen. Ein einzelner Messwert erklärt die Belastung jedoch nicht vollständig.",
+    "difficulty": "medium",
+    "learningObjective": "Frequenz, Dauer und Intensität als dokumentierbare Belastungsmerkmale erkennen.",
+    "hints": [
+      "Suche Angaben dazu, wie oft, wie lange und wie anstrengend trainiert wurde."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie oft, wie lange und wie intensiv trainiert wurde."
+        },
+        {
+          "id": "b",
+          "text": "Nur die Farbe der Sportkleidung."
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich die Zahl der Zuschauer."
+        },
+        {
+          "id": "d",
+          "text": "Nur die Musik, die während des Trainings lief."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:db4ee1e7-d95d-5f3f-a41b-7be3706646f5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt die subjektive Belastungseinschätzung (RPE) beim Training?",
+    "explanation": "RPE steht für „Rating of Perceived Exertion“ und beschreibt, wie anstrengend eine Person eine Belastung selbst empfindet. Die Einschätzung ist subjektiv und ergänzt andere Beobachtungen oder Messwerte; sie ist keine medizinische Diagnose.",
+    "difficulty": "medium",
+    "learningObjective": "Die subjektive Belastungseinschätzung als Möglichkeit zur Beschreibung der Trainingsintensität erkennen.",
+    "hints": [
+      "Der Begriff beschreibt die eigene Wahrnehmung der Anstrengung."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie anstrengend sich eine Belastung für die Person anfühlt."
+        },
+        {
+          "id": "b",
+          "text": "Wie viele Zuschauer ein Training beobachten."
+        },
+        {
+          "id": "c",
+          "text": "Wie schwer die Sportkleidung ist."
+        },
+        {
+          "id": "d",
+          "text": "Wie viele Kilometer ein Gerät unabhängig von der Person anzeigt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9e839000-f331-5b3f-bd29-868d87a1d8ad",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Welches Verfahren liefert welche Information zur körperlichen Aktivität? Verbinde die Paare.",
+    "explanation": "MET-Werte dienen zur Einordnung des Energieaufwands einer Aktivität und werden für absolute Intensität verwendet. Herzfrequenz und Atmung helfen, die relative Beanspruchung einer Person einzuschätzen. RPE erfasst die subjektiv empfundene Anstrengung. Eine Schrittzahl zählt Schritte, misst aber die Intensität nicht direkt.",
+    "difficulty": "medium",
+    "learningObjective": "Unterschiedliche Verfahren zur Beschreibung und Messung körperlicher Aktivität unterscheiden.",
+    "hints": [
+      "Unterscheide objektive Energieaufwandswerte, persönliche Reaktionen und reine Schrittzählung."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "MET-Wert"
+        },
+        {
+          "id": "b",
+          "text": "Herzfrequenz und Atmung"
+        },
+        {
+          "id": "c",
+          "text": "RPE"
+        },
+        {
+          "id": "d",
+          "text": "Schrittzähler"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Einordnung der absoluten Intensität über den Energieaufwand"
+        },
+        {
+          "id": "x",
+          "text": "Hinweise auf die relative körperliche Beanspruchung"
+        },
+        {
+          "id": "y",
+          "text": "Subjektive Einschätzung der Anstrengung"
+        },
+        {
+          "id": "z",
+          "text": "Zählt Schritte, misst die Intensität aber nicht direkt"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        },
+        {
+          "leftId": "d",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.ancient-sport",
+    "competenceId": "sport-movement.sport-history.place-events-in-time",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wo fanden die antiken Olympischen Spiele statt?",
+    "explanation": "Die antiken Wettkämpfe, die als Olympische Spiele bekannt wurden, wurden in Olympia auf der Peloponnes im antiken Griechenland ausgetragen.",
+    "difficulty": "easy",
+    "learningObjective": "Olympia als historischen Austragungsort der antiken Spiele erkennen.",
+    "hints": [
+      "Gesucht ist nicht eine moderne Hauptstadt, sondern ein antiker Festort in Griechenland."
+    ],
+    "sources": [
+      {
+        "label": "History of the IOC / Origin of the Olympic Games",
+        "url": "https://www.olympics.com/ioc/history",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Olympia"
+        },
+        {
+          "id": "b",
+          "text": "Athen"
+        },
+        {
+          "id": "c",
+          "text": "Rom"
+        },
+        {
+          "id": "d",
+          "text": "Sparta"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:546a94f5-237a-5b20-8fef-67a85f9b047a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.ancient-sport",
+    "competenceId": "sport-movement.sport-history.interpret-historical-context",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was lässt sich über den Beginn der antiken Olympischen Spiele historisch korrekt sagen?",
+    "explanation": "Der genaue Beginn ist nicht bekannt. Das Jahr 776 v. Chr. wird in schriftlichen Quellen häufig genannt, gilt aber nicht als zweifelsfrei gesichertes Gründungsdatum.",
+    "difficulty": "hard",
+    "learningObjective": "Gesicherte Fakten von traditionell überlieferten historischen Datierungen unterscheiden.",
+    "hints": [
+      "Achte auf den Unterschied zwischen „häufig genannt“ und „genau bewiesen“."
+    ],
+    "sources": [
+      {
+        "label": "History of the IOC / Origin of the Olympic Games",
+        "url": "https://www.olympics.com/ioc/history",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der genaue Beginn ist unbekannt; 776 v. Chr. wird häufig als überliefertes Datum genannt."
+        },
+        {
+          "id": "b",
+          "text": "Die Spiele begannen nachweislich exakt 776 v. Chr."
+        },
+        {
+          "id": "c",
+          "text": "Die Spiele wurden erst im Jahr 1896 erfunden."
+        },
+        {
+          "id": "d",
+          "text": "Die Spiele begannen nachweislich im Mittelalter."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d886a344-0564-5e85-aec2-3261ed369733",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.ancient-sport",
+    "competenceId": "sport-movement.sport-history.distinguish-periods",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die historischen Merkmale der passenden Epoche zu.",
+    "explanation": "Die antiken Spiele fanden in Olympia statt. Die moderne Olympische Bewegung entstand im 19. Jahrhundert; das IOC wurde 1894 gegründet.",
+    "difficulty": "easy",
+    "learningObjective": "Antike und moderne Olympische Bewegung zeitlich und institutionell unterscheiden.",
+    "hints": [
+      "Ein Merkmal gehört in die Antike, das andere zur modernen Organisationsgeschichte."
+    ],
+    "sources": [
+      {
+        "label": "History of the IOC / Origin of the Olympic Games",
+        "url": "https://www.olympics.com/ioc/history",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Wettkämpfe in Olympia im antiken Griechenland"
+        },
+        {
+          "id": "b",
+          "text": "Gründung des IOC im Jahr 1894"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "Antike"
+        },
+        {
+          "id": "y",
+          "text": "Moderne Olympische Bewegung"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5edf66c5-077c-5c5b-aaca-914341bd97ab",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.modern-olympic-movement",
+    "competenceId": "sport-movement.sport-history.connect-milestones",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Person ist besonders mit der Wiederbelebung der modernen Olympischen Spiele verbunden?",
+    "explanation": "Pierre de Coubertin entwickelte den Plan zur Wiederbelebung der Olympischen Spiele und war eine zentrale Figur bei der Gründung des IOC.",
+    "difficulty": "easy",
+    "learningObjective": "Pierre de Coubertins historische Rolle erkennen.",
+    "hints": [
+      "Gesucht ist der französische Initiator der modernen Olympischen Bewegung."
+    ],
+    "sources": [
+      {
+        "label": "History of the IOC / Origin of the Olympic Games",
+        "url": "https://www.olympics.com/ioc/history",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Pierre de Coubertin"
+        },
+        {
+          "id": "b",
+          "text": "Ludwig Guttmann"
+        },
+        {
+          "id": "c",
+          "text": "Demetrius Vikelas"
+        },
+        {
+          "id": "d",
+          "text": "Thomas Bach"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.modern-olympic-movement",
+    "competenceId": "sport-movement.sport-history.place-events-in-time",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr wurde das Internationale Olympische Komitee (IOC) gegründet?",
+    "explanation": "Das IOC wurde beim ersten Olympischen Kongress in Paris 1894 gegründet. Das ist von der Austragung der ersten modernen Spiele 1896 zu unterscheiden.",
+    "difficulty": "easy",
+    "learningObjective": "Die Gründung des IOC zeitlich korrekt einordnen.",
+    "hints": [
+      "Gesucht ist das Jahr des Kongresses in Paris, nicht das Jahr der ersten modernen Spiele."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1894"
+        },
+        {
+          "id": "b",
+          "text": "1896"
+        },
+        {
+          "id": "c",
+          "text": "1900"
+        },
+        {
+          "id": "d",
+          "text": "1924"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8f226830-b735-58f2-a3a8-c76c43696231",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.interpret-historical-context",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wer war der erste Präsident des IOC?",
+    "explanation": "Obwohl Pierre de Coubertin als Gründer der modernen Olympischen Spiele bekannt ist, war der Grieche Demetrius Vikelas der erste IOC-Präsident. Coubertin folgte ihm 1896.",
+    "difficulty": "medium",
+    "learningObjective": "Gründerrolle und erstes IOC-Präsidium unterscheiden.",
+    "hints": [
+      "Der Gründer der Bewegung war nicht automatisch der erste Präsident."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Demetrius Vikelas"
+        },
+        {
+          "id": "b",
+          "text": "Pierre de Coubertin"
+        },
+        {
+          "id": "c",
+          "text": "Ludwig Guttmann"
+        },
+        {
+          "id": "d",
+          "text": "Avery Brundage"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fd497529-64fc-5627-be49-664cc28e214e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.identify-organisations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt die Olympische Bewegung am besten?",
+    "explanation": "Die Olympische Bewegung umfasst nicht nur das IOC. Dazu gehören unter anderem internationale Sportfachverbände, nationale Olympische Komitees, Organisationskomitees sowie Athletinnen und Athleten und weitere Beteiligte.",
+    "difficulty": "medium",
+    "learningObjective": "Die Olympische Bewegung als Zusammenschluss verschiedener Beteiligter verstehen.",
+    "hints": [
+      "Sie ist größer als eine einzelne Organisation."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie umfasst verschiedene Organisationen und Personen unter der Autorität des IOC."
+        },
+        {
+          "id": "b",
+          "text": "Sie besteht ausschließlich aus den Athletinnen und Athleten eines Gastgeberlandes."
+        },
+        {
+          "id": "c",
+          "text": "Sie ist ein einzelner Sportverein."
+        },
+        {
+          "id": "d",
+          "text": "Sie umfasst nur die Organisatoren einer Eröffnungsfeier."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:49cfec80-259d-54f7-baec-91f369c8e3b3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.identify-organisations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe beschreibt die Rolle des IOC innerhalb der Olympischen Bewegung?",
+    "explanation": "Das IOC ist laut Olympic Movement Factsheet die höchste Autorität der Olympischen Bewegung und fördert die Zusammenarbeit zwischen den beteiligten Gruppen.",
+    "difficulty": "medium",
+    "learningObjective": "Die übergeordnete Rolle des IOC einordnen.",
+    "hints": [
+      "Achte auf die organisationsübergreifende Koordination."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es koordiniert Zusammenarbeit und ist die höchste Autorität der Olympischen Bewegung."
+        },
+        {
+          "id": "b",
+          "text": "Es legt allein die lokalen Trainingszeiten aller Vereine fest."
+        },
+        {
+          "id": "c",
+          "text": "Es ersetzt sämtliche nationalen Sportverbände."
+        },
+        {
+          "id": "d",
+          "text": "Es organisiert jedes einzelne Training der Nationalteams."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4c36afe8-3775-5f62-beef-322036e3176f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.identify-organisations",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Organisationen ihren im IOC-Factsheet beschriebenen Aufgaben zu.",
+    "explanation": "Internationale Fachverbände betreuen die technischen Aspekte ihrer Sportart. Nationale Olympische Komitees entsenden Teilnehmende. Das Organisationskomitee plant und realisiert die Spiele vor Ort.",
+    "difficulty": "medium",
+    "learningObjective": "Drei zentrale Organisationsformen im olympischen System unterscheiden.",
+    "hints": [
+      "Denke an Sportart-Regeln, nationale Entsendung und die Durchführung vor Ort."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Internationaler Sportfachverband (IF)"
+        },
+        {
+          "id": "b",
+          "text": "Nationales Olympisches Komitee (NOC)"
+        },
+        {
+          "id": "c",
+          "text": "Organisationskomitee der Olympischen Spiele (OCOG)"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "Technische Aspekte und Management einer Sportart auf Weltebene"
+        },
+        {
+          "id": "y",
+          "text": "Teilnehmende des Landes zu den Spielen entsenden"
+        },
+        {
+          "id": "z",
+          "text": "Ablauf und Infrastruktur der Spiele am Gastgeberort organisieren"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        },
+        {
+          "leftId": "c",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9bfb8896-a818-5c1b-8dcc-d35b1469deb0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.identify-organisations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe haben internationale Sportfachverbände (IFs) laut IOC?",
+    "explanation": "Internationale Sportfachverbände verwalten eine oder mehrere Sportarten auf Weltebene und verantworten bei Olympischen Spielen technische Aspekte und die sportartspezifische Durchführung.",
+    "difficulty": "medium",
+    "learningObjective": "Die Rolle internationaler Sportfachverbände erkennen.",
+    "hints": [
+      "Es geht um die fachliche Zuständigkeit für eine Sportart."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie verwalten eine oder mehrere Sportarten auf Weltebene und betreuen deren technische Aspekte."
+        },
+        {
+          "id": "b",
+          "text": "Sie wählen allein die Gastgeberstädte aller Olympischen Spiele."
+        },
+        {
+          "id": "c",
+          "text": "Sie stellen die gesamte Nationalmannschaft jedes Landes zusammen."
+        },
+        {
+          "id": "d",
+          "text": "Sie führen die Sitzungen der UNESCO durch."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:968aff1e-74bc-57ba-b146-533217531e0f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.identify-organisations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe haben nationale Olympische Komitees (NOCs) laut IOC-Factsheet?",
+    "explanation": "NOCs vertreten die Olympische Bewegung in ihren jeweiligen Ländern. Zu ihren Aufgaben gehört unter anderem, Teilnehmende zu den Spielen zu entsenden und die Olympische Bewegung im Land zu fördern.",
+    "difficulty": "medium",
+    "learningObjective": "Die Aufgaben nationaler Olympischer Komitees einordnen.",
+    "hints": [
+      "Die Aufgabe bezieht sich auf die nationale Ebene."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie entsenden Teilnehmende zu den Spielen und fördern die Olympische Bewegung im Land."
+        },
+        {
+          "id": "b",
+          "text": "Sie legen allein die Regeln jeder internationalen Sportart fest."
+        },
+        {
+          "id": "c",
+          "text": "Sie sind für die weltweite medizinische Versorgung aller Athleten zuständig."
+        },
+        {
+          "id": "d",
+          "text": "Sie ersetzen die Organisationskomitees der Gastgeberstädte."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f275675a-43cb-589e-af29-61852eb10049",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.identify-organisations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe hat ein Organisationskomitee der Olympischen Spiele (OCOG)?",
+    "explanation": "Das OCOG ist für die konkrete Organisation am Gastgeberort zuständig. Dazu gehören beispielsweise Wettkampfstätten, Unterbringung und die Durchführung der Veranstaltungen.",
+    "difficulty": "medium",
+    "learningObjective": "Die lokale Durchführung der Olympischen Spiele einer Organisation zuordnen.",
+    "hints": [
+      "Gesucht ist die Organisation, die die Spiele vor Ort vorbereitet."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Das OCOG organisiert die Durchführung der Spiele am Gastgeberort."
+        },
+        {
+          "id": "b",
+          "text": "Das OCOG entscheidet über die Gründung des IOC."
+        },
+        {
+          "id": "c",
+          "text": "Das OCOG verwaltet dauerhaft alle nationalen Sportvereine."
+        },
+        {
+          "id": "d",
+          "text": "Das OCOG ist ein anderer Name für das IPC."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.place-events-in-time",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "In welchem Jahr wurde das Exekutivkomitee des IOC gegründet?",
+    "explanation": "Das IOC-Exekutivkomitee wurde 1921 eingerichtet. Es ist für die allgemeine Verwaltung und das Management der Angelegenheiten des IOC zuständig.",
+    "difficulty": "medium",
+    "learningObjective": "Die Entstehung eines zentralen IOC-Organs zeitlich einordnen.",
+    "hints": [
+      "Die Gründung erfolgte nach der Gründung des IOC selbst."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1921"
+        },
+        {
+          "id": "b",
+          "text": "1894"
+        },
+        {
+          "id": "c",
+          "text": "1948"
+        },
+        {
+          "id": "d",
+          "text": "1989"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.paralympic-movement",
+    "competenceId": "sport-movement.sport-history.place-events-in-time",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wann wurden die ersten Stoke-Mandeville-Wettbewerbe für Rollstuhlsportlerinnen und -sportler veranstaltet?",
+    "explanation": "Am 29. Juli 1948 organisierte Ludwig Guttmann die ersten Stoke-Mandeville-Wettbewerbe. Sie fanden am Tag der Eröffnungsfeier der Olympischen Spiele in London statt.",
+    "difficulty": "medium",
+    "learningObjective": "Den historischen Beginn der Stoke-Mandeville-Wettbewerbe datieren.",
+    "hints": [
+      "Das Ereignis fand parallel zur Eröffnungsfeier der Londoner Spiele 1948 statt."
+    ],
+    "sources": [
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1948"
+        },
+        {
+          "id": "b",
+          "text": "1952"
+        },
+        {
+          "id": "c",
+          "text": "1960"
+        },
+        {
+          "id": "d",
+          "text": "1989"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ce400095-9237-503a-bf26-76fcbf9d1f1f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.paralympic-movement",
+    "competenceId": "sport-movement.sport-history.interpret-historical-context",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Rolle spielte Ludwig Guttmann für die Entstehung der Paralympischen Bewegung?",
+    "explanation": "Ludwig Guttmann leitete ab 1944 ein Zentrum für Rückenmarksverletzungen in Stoke Mandeville. Sport entwickelte sich dort von einer Rehabilitationsmaßnahme weiter zu Freizeit- und Wettkampfsport.",
+    "difficulty": "medium",
+    "learningObjective": "Ludwig Guttmanns Beitrag zur Entwicklung des Behindertensports historisch einordnen.",
+    "hints": [
+      "Es geht um die Verbindung von Rehabilitation und der späteren Entwicklung zum Wettkampfsport."
+    ],
+    "sources": [
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er eröffnete 1944 das Zentrum in Stoke Mandeville und förderte die Entwicklung des Sports."
+        },
+        {
+          "id": "b",
+          "text": "Er gründete 1894 das IOC in Paris."
+        },
+        {
+          "id": "c",
+          "text": "Er war der erste Präsident des IPC ab 1960."
+        },
+        {
+          "id": "d",
+          "text": "Er entwickelte die UNESCO-Sportcharta von 2015."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:11e39378-fe07-580e-97ba-eeadb76583d7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.paralympic-movement",
+    "competenceId": "sport-movement.sport-history.place-events-in-time",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wo fanden 1960 die ersten Paralympischen Spiele statt?",
+    "explanation": "Die ersten Paralympischen Spiele wurden 1960 in Rom in Italien ausgetragen. Laut IPC nahmen 400 Athletinnen und Athleten aus 23 Ländern teil.",
+    "difficulty": "easy",
+    "learningObjective": "Die ersten Paralympischen Spiele zeitlich und geografisch einordnen.",
+    "hints": [
+      "Gesucht ist die italienische Stadt."
+    ],
+    "sources": [
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Rom"
+        },
+        {
+          "id": "b",
+          "text": "London"
+        },
+        {
+          "id": "c",
+          "text": "Berlin"
+        },
+        {
+          "id": "d",
+          "text": "Düsseldorf"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:be436d78-a355-5e38-a760-dd8988d79b78",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.paralympic-movement",
+    "competenceId": "sport-movement.sport-history.place-events-in-time",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wann wurde das Internationale Paralympische Komitee (IPC) gegründet?",
+    "explanation": "Das IPC wurde am 22. September 1989 in Düsseldorf als internationale gemeinnützige Organisation gegründet.",
+    "difficulty": "easy",
+    "learningObjective": "Die Gründung des IPC zeitlich einordnen.",
+    "hints": [
+      "Das Jahr liegt deutlich nach den ersten Paralympischen Spielen 1960."
+    ],
+    "sources": [
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1989"
+        },
+        {
+          "id": "b",
+          "text": "1948"
+        },
+        {
+          "id": "c",
+          "text": "1960"
+        },
+        {
+          "id": "d",
+          "text": "1976"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:97b3512a-a820-5070-9899-3a056026f5b1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.paralympic-movement",
+    "competenceId": "sport-movement.sport-history.connect-milestones",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Meilensteine der Paralympischen Bewegung den Jahreszahlen zu.",
+    "explanation": "1948 fanden die ersten Stoke-Mandeville-Wettbewerbe statt, 1960 die ersten Paralympischen Spiele in Rom und 1989 wurde das IPC gegründet.",
+    "difficulty": "medium",
+    "learningObjective": "Zentrale historische Meilensteine der Paralympischen Bewegung in zeitlicher Reihenfolge einordnen.",
+    "hints": [
+      "Beginne mit den Stoke-Mandeville-Wettbewerben und ende mit der Gründung des IPC."
+    ],
+    "sources": [
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Stoke-Mandeville-Wettbewerbe"
+        },
+        {
+          "id": "b",
+          "text": "Erste Paralympische Spiele"
+        },
+        {
+          "id": "c",
+          "text": "Gründung des IPC"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "1948"
+        },
+        {
+          "id": "y",
+          "text": "1960"
+        },
+        {
+          "id": "z",
+          "text": "1989"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        },
+        {
+          "leftId": "c",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5a608776-abe7-5be9-b9f3-4c1d3190a7b0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.paralympic-movement",
+    "competenceId": "sport-movement.sport-history.connect-milestones",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Seit welchen Sommer- und Winterspielen finden Olympische und Paralympische Spiele laut IPC in denselben Städten und Veranstaltungsorten statt?",
+    "explanation": "Das IPC nennt Seoul 1988 für die Sommerspiele und Albertville 1992 für die Winterspiele als Beginn der gemeinsamen Austragungsorte und Veranstaltungsstätten.",
+    "difficulty": "medium",
+    "learningObjective": "Die Entwicklung gemeinsamer Austragungsorte von Olympischen und Paralympischen Spielen einordnen.",
+    "hints": [
+      "Sommer- und Winterspiele haben unterschiedliche Startjahre dieser Vereinbarung."
+    ],
+    "sources": [
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Seoul 1988 und Albertville 1992"
+        },
+        {
+          "id": "b",
+          "text": "Rom 1960 und Innsbruck 1964"
+        },
+        {
+          "id": "c",
+          "text": "London 1948 und Paris 1924"
+        },
+        {
+          "id": "d",
+          "text": "Düsseldorf 1989 und Athen 1896"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:dbefb641-d77b-5442-bc52-97ff5c48a7d5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.paralympic-movement",
+    "competenceId": "sport-movement.sport-history.interpret-historical-context",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage zur frühen Geschichte des Sports für gehörlose Menschen nennt das IPC?",
+    "explanation": "Das IPC weist darauf hin, dass erste Sportvereine für gehörlose Menschen bereits 1888 in Berlin bestanden. Das zeigt, dass organisierter Sport für Menschen mit Behinderungen eine längere Geschichte hat als die spätere Paralympische Bewegung.",
+    "difficulty": "medium",
+    "learningObjective": "Einen frühen historischen Beleg für organisierten Sport gehörloser Menschen erkennen.",
+    "hints": [
+      "Die Angabe bezieht sich auf Berlin im späten 19. Jahrhundert."
+    ],
+    "sources": [
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1888 in Berlin"
+        },
+        {
+          "id": "b",
+          "text": "1948 in Rom"
+        },
+        {
+          "id": "c",
+          "text": "1960 in London"
+        },
+        {
+          "id": "d",
+          "text": "1989 in Paris"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:097ee7a4-2f41-5c69-9327-3e6ef2100198",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.international-sport-charter",
+    "competenceId": "sport-movement.sport-history.place-events-in-time",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wann wurde die ursprüngliche Internationale Charta für Leibeserziehung und Sport von der UNESCO verabschiedet?",
+    "explanation": "Die ursprüngliche Charta wurde 1978 von der 20. Generalkonferenz der UNESCO angenommen. Die überarbeitete Fassung stammt aus dem Jahr 2015.",
+    "difficulty": "medium",
+    "learningObjective": "Die Entstehung und Überarbeitung der UNESCO-Sportcharta unterscheiden.",
+    "hints": [
+      "Die ursprüngliche Fassung und die überarbeitete Fassung haben unterschiedliche Jahreszahlen."
+    ],
+    "sources": [
+      {
+        "label": "International Charter of Physical Education, Physical Activity and Sport",
+        "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "1978"
+        },
+        {
+          "id": "b",
+          "text": "1989"
+        },
+        {
+          "id": "c",
+          "text": "1994"
+        },
+        {
+          "id": "d",
+          "text": "2015"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:af39f7e7-60ca-50f0-bbb4-44014081a717",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.international-sport-charter",
+    "competenceId": "sport-movement.sport-history.interpret-historical-context",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was stellt die UNESCO-Sportcharta in Artikel 1 heraus?",
+    "explanation": "Artikel 1 erklärt Leibeserziehung, körperliche Aktivität und Sport zu einem grundlegenden Recht für alle Menschen und fordert Zugang ohne Diskriminierung.",
+    "difficulty": "easy",
+    "learningObjective": "Den Grundgedanken von Artikel 1 der UNESCO-Sportcharta wiedergeben.",
+    "hints": [
+      "Achte auf den Anspruch für alle Menschen und den Ausschluss von Diskriminierung."
+    ],
+    "sources": [
+      {
+        "label": "International Charter of Physical Education, Physical Activity and Sport",
+        "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sport und Bewegung sollen ein grundlegendes Recht für alle ohne Diskriminierung sein."
+        },
+        {
+          "id": "b",
+          "text": "Sport soll ausschließlich für Leistungssportler zugänglich sein."
+        },
+        {
+          "id": "c",
+          "text": "Nur Mitgliedstaaten dürfen Sportangebote machen."
+        },
+        {
+          "id": "d",
+          "text": "Sport ist laut Charta nur für Kinder ein Recht."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c4a4b48b-bacd-5153-be2e-602f0eed7176",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.international-sport-charter",
+    "competenceId": "sport-movement.sport-history.interpret-historical-context",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage gibt die UNESCO-Sportcharta zu inklusiven Sportmöglichkeiten wieder?",
+    "explanation": "Artikel 1.3 fordert inklusive, angepasste und sichere Möglichkeiten zur Teilnahme für alle Menschen. Dazu zählt ausdrücklich auch die Beteiligung von Menschen mit Behinderungen.",
+    "difficulty": "medium",
+    "learningObjective": "Den normativen Anspruch auf inklusive und sichere Sportangebote erkennen.",
+    "hints": [
+      "Gesucht ist eine Formulierung, die verschiedene Menschen ausdrücklich einschließt."
+    ],
+    "sources": [
+      {
+        "label": "International Charter of Physical Education, Physical Activity and Sport",
+        "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Inklusive, angepasste und sichere Teilnahmemöglichkeiten sollen allen offenstehen."
+        },
+        {
+          "id": "b",
+          "text": "Sportangebote sollen nur für Menschen ohne Behinderung gestaltet werden."
+        },
+        {
+          "id": "c",
+          "text": "Sichere Sportmöglichkeiten sind nur im Leistungssport wichtig."
+        },
+        {
+          "id": "d",
+          "text": "Die Charta behandelt ausschließlich internationale Wettkämpfe."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cfc78469-1ce7-577d-ab45-9ce9a2c43e0c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.international-sport-charter",
+    "competenceId": "sport-movement.sport-history.interpret-historical-context",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt den Status der UNESCO-Sportcharta am treffendsten?",
+    "explanation": "Die Charta ist ein internationaler normativer Referenzrahmen für sportbezogene Politik und Entscheidungen. Sie beschreibt gemeinsame Grundsätze und Ziele; sie beweist nicht, dass diese überall bereits vollständig umgesetzt sind.",
+    "difficulty": "hard",
+    "learningObjective": "Normative Zielsetzungen von der tatsächlichen Umsetzung unterscheiden.",
+    "hints": [
+      "Eine Charta beschreibt einen Anspruch und einen Orientierungsrahmen, nicht automatisch die Realität in jedem Land."
+    ],
+    "sources": [
+      {
+        "label": "International Charter of Physical Education, Physical Activity and Sport",
+        "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie ist ein normativer Referenzrahmen; die tatsächliche Umsetzung kann davon abweichen."
+        },
+        {
+          "id": "b",
+          "text": "Sie beweist, dass weltweit alle Menschen denselben Zugang zu Sport haben."
+        },
+        {
+          "id": "c",
+          "text": "Sie ist eine verbindliche Regel für den Ablauf olympischer Wettkämpfe."
+        },
+        {
+          "id": "d",
+          "text": "Sie ist ein Regelwerk für die technischen Details jeder Sportart."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.sport-history.sport-organisations",
+    "competenceId": "sport-movement.sport-history.identify-organisations",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Aussagen der passenden historischen Organisation oder dem Dokument zu.",
+    "explanation": "Das IOC ist die höchste Autorität der Olympischen Bewegung. Das IPC ist das globale Leitungsgremium der Paralympischen Bewegung. Die UNESCO-Sportcharta formuliert internationale Grundsätze für Sport und Bewegung.",
+    "difficulty": "medium",
+    "learningObjective": "IOC, IPC und UNESCO-Sportcharta nach ihrer jeweiligen Rolle unterscheiden.",
+    "hints": [
+      "Achte darauf, welche Bewegung geführt und welches Dokument Grundsätze festlegt."
+    ],
+    "sources": [
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "Paralympics History – Evolution of the Paralympic Movement",
+        "url": "https://www.paralympic.org/ipc/history",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "International Charter of Physical Education, Physical Activity and Sport",
+        "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "IOC"
+        },
+        {
+          "id": "b",
+          "text": "IPC"
+        },
+        {
+          "id": "c",
+          "text": "UNESCO-Sportcharta"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "Höchste Autorität der Olympischen Bewegung"
+        },
+        {
+          "id": "y",
+          "text": "Globales Leitungsgremium der Paralympischen Bewegung"
+        },
+        {
+          "id": "z",
+          "text": "Internationaler Referenzrahmen für Sportpolitik und Teilhaberechte"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        },
+        {
+          "leftId": "c",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d321a1a9-c69b-5099-8007-3aadac3e37ab",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.fair-play.competition",
+    "competenceId": "sport-movement.fair-play.judge-situations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Spielerin bemerkt, dass der Schiedsrichter einen für ihr Team günstigen Fehler gemacht hat. Welche Handlung entspricht besonders dem Fair-Play-Gedanken?",
+    "explanation": "Fair Play meint mehr als das bloße Ausnutzen dessen, was gerade nicht geahndet wird. Ehrlichkeit und Respekt gehören zu den zentralen ethischen Werten des Sports.",
+    "difficulty": "easy",
+    "learningObjective": "Fair Play als eigenständige ethische Orientierung in einer Wettkampfsituation anwenden.",
+    "hints": [
+      "Entscheidend ist nicht nur, was regeltechnisch unentdeckt bleibt, sondern was fair ist."
+    ],
+    "sources": [
+      {
+        "label": "Integrity at competitions",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie weist sachlich auf den möglichen Fehler hin."
+        },
+        {
+          "id": "b",
+          "text": "Sie nutzt den Fehler aus und bestreitet jede Kenntnis."
+        },
+        {
+          "id": "c",
+          "text": "Sie fordert den Gegner auf, das Spiel abzubrechen."
+        },
+        {
+          "id": "d",
+          "text": "Sie verlässt ohne Erklärung das Spielfeld."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:19a70003-f7c2-51f3-8b5f-7a1e98dc53cd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.fair-play.competition",
+    "competenceId": "sport-movement.fair-play.respect-opponents",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie sollte ein Team nach einem knappen Sieg mit dem unterlegenen Team umgehen?",
+    "explanation": "Respekt und die Achtung der persönlichen Würde sind im DOSB-Ethik-Code als Grundlagen eines fairen Miteinanders beschrieben.",
+    "difficulty": "easy",
+    "learningObjective": "Respektvolles Verhalten gegenüber Gegnern unabhängig vom Ergebnis erkennen.",
+    "hints": [
+      "Ein Sieg hebt die Würde und den Anspruch auf respektvolle Behandlung des Gegners nicht auf."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es gratuliert respektvoll und verzichtet auf Spott."
+        },
+        {
+          "id": "b",
+          "text": "Es verspottet die Gegenspieler, weil der Sieg verdient war."
+        },
+        {
+          "id": "c",
+          "text": "Es verweigert grundsätzlich den sportlichen Gruß."
+        },
+        {
+          "id": "d",
+          "text": "Es erklärt den Gegner öffentlich für unfähig."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:043cb5bd-7425-5394-9a69-d95d46756718",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.fair-play.competition",
+    "competenceId": "sport-movement.fair-play.rules-and-spirit",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Aktion ist nach dem Regelwerk erlaubt, benachteiligt aber absichtlich einen verletzten Gegner, der gerade nicht weiterspielen kann. Was ist die beste Einordnung?",
+    "explanation": "Regeln setzen einen verbindlichen Rahmen. Ethische Werte wie Respekt und Würde können darüber hinaus Orientierung für das Verhalten im Wettkampf geben.",
+    "difficulty": "medium",
+    "learningObjective": "Regelkonformität und weitergehende Fairnessüberlegungen unterscheiden.",
+    "hints": [
+      "Frage getrennt danach, ob etwas erlaubt ist und ob es respektvoll ist."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "Integrity at competitions",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Regelkonformität allein beantwortet nicht jede Fairnessfrage."
+        },
+        {
+          "id": "b",
+          "text": "Alles Erlaubte ist automatisch fair."
+        },
+        {
+          "id": "c",
+          "text": "Fair Play betrifft nur die Zuschauer."
+        },
+        {
+          "id": "d",
+          "text": "Fairness spielt nur bei Punktgleichstand eine Rolle."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:842f2c6d-6b1a-5d98-8851-e78b64cb28fe",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.fair-play.competition",
+    "competenceId": "sport-movement.fair-play.handle-dispute",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Nach einer strittigen Entscheidung wird ein Spieler laut und beleidigt den Schiedsrichter. Welche Reaktion ist am ehesten angemessen?",
+    "explanation": "Respekt und Würde gelten auch gegenüber Offiziellen. Strittige Entscheidungen sollten über die vorgesehenen sportlichen Verfahren geklärt werden.",
+    "difficulty": "medium",
+    "learningObjective": "Sachlichen Umgang mit strittigen Entscheidungen auswählen.",
+    "hints": [
+      "Eine Entscheidung kann kritisiert werden, ohne Personen herabzuwürdigen."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ruhig bleiben und die vorgesehenen Einspruchs- oder Gesprächswege nutzen."
+        },
+        {
+          "id": "b",
+          "text": "Den Schiedsrichter einschüchtern, bis er die Entscheidung ändert."
+        },
+        {
+          "id": "c",
+          "text": "Die Beleidigungen der Zuschauer verstärken."
+        },
+        {
+          "id": "d",
+          "text": "Die gegnerische Mannschaft für die Entscheidung verantwortlich machen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7558684b-59b7-53e7-8cda-997822c8e0d7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.fair-play.competition",
+    "competenceId": "sport-movement.fair-play.team-responsibility",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Mitspieler beleidigt wiederholt einen Gegner. Was ist eine sinnvolle Reaktion des Teams?",
+    "explanation": "Der DOSB-Ethik-Code betont Respekt und persönliche Würde als Grundlage des Miteinanders im Sport.",
+    "difficulty": "medium",
+    "learningObjective": "Mitverantwortung für ein respektvolles Teamumfeld erkennen.",
+    "hints": [
+      "Fairness ist nicht nur Sache der einzelnen Person, sondern prägt auch das Verhalten einer Mannschaft."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Verhalten klar zurückweisen und auf respektvollen Umgang bestehen."
+        },
+        {
+          "id": "b",
+          "text": "Schweigen, damit die Mannschaft keinen Nachteil hat."
+        },
+        {
+          "id": "c",
+          "text": "Die Beleidigungen als Motivation übernehmen."
+        },
+        {
+          "id": "d",
+          "text": "Den Gegner auffordern, die Beleidigungen zu ignorieren."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ae2db3a0-f527-584c-b96b-653f2425441d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.integrity.manipulation",
+    "competenceId": "sport-movement.integrity.identify-manipulation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Person bietet einem Sportler Geld dafür an, absichtlich schlechter zu spielen. Wie ist dieses Angebot einzuordnen?",
+    "explanation": "Das IOC führt die Manipulation von Wettbewerben als eigenes Integritätsrisiko. Das absichtliche Beeinflussen eines sportlichen Ergebnisses untergräbt einen fairen Wettbewerb.",
+    "difficulty": "easy",
+    "learningObjective": "Einen Versuch der Ergebnismanipulation erkennen.",
+    "hints": [
+      "Das Angebot zielt darauf, das sportliche Ergebnis absichtlich zu verfälschen."
+    ],
+    "sources": [
+      {
+        "label": "Integrity at competitions",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "Prevention of competition manipulation",
+        "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Als Versuch der Wettkampfmanipulation."
+        },
+        {
+          "id": "b",
+          "text": "Als normale taktische Absprache."
+        },
+        {
+          "id": "c",
+          "text": "Als zulässige Sponsoringvereinbarung."
+        },
+        {
+          "id": "d",
+          "text": "Als gewöhnliche Trainingshilfe."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0064ce6d-c3da-50ff-a67b-c514d303ec9c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.integrity.manipulation",
+    "competenceId": "sport-movement.integrity.report-approach",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Athlet erhält eine verdächtige Nachricht mit der Aufforderung, ein Spiel zu beeinflussen. Was sollte er tun?",
+    "explanation": "Das IOC nennt Meldepflichten bei verdächtigen Annäherungen und bietet für Angelegenheiten in seinem Zuständigkeitsbereich eine Integritäts-Hotline an. Der konkrete Meldeweg hängt von der Organisation ab.",
+    "difficulty": "medium",
+    "learningObjective": "Verdächtige Manipulationsversuche erkennen und einen zuständigen Meldeweg nutzen.",
+    "hints": [
+      "Nicht selbst verhandeln: sichere Dokumentation und zuständige Stelle sind entscheidend."
+    ],
+    "sources": [
+      {
+        "label": "Prevention of competition manipulation",
+        "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "Integrity at competitions",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Den Vorgang über einen zuständigen Meldeweg seiner Organisation melden."
+        },
+        {
+          "id": "b",
+          "text": "Die Nachricht löschen und niemandem davon erzählen."
+        },
+        {
+          "id": "c",
+          "text": "Auf eigene Faust Geld verlangen."
+        },
+        {
+          "id": "d",
+          "text": "Die Nachricht an andere Wettkampfteilnehmer weiterleiten, um sie zu testen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9b3e4d82-75b6-5b60-9ae7-9682478906e1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.integrity.manipulation",
+    "competenceId": "sport-movement.integrity.conflict-of-interest",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Funktionär entscheidet über die Vergabe eines Auftrags an ein Unternehmen, das seiner engen Familie gehört. Was ist hier besonders wichtig?",
+    "explanation": "Der IOC-Ethikbereich umfasst Regeln zu Interessenkonflikten. Transparenz und die Beachtung der einschlägigen Zuständigkeiten helfen, unzulässige Einflussnahmen zu vermeiden.",
+    "difficulty": "hard",
+    "learningObjective": "Einen möglichen Interessenkonflikt erkennen und angemessene Transparenz ableiten.",
+    "hints": [
+      "Die persönliche Verbindung kann die Unabhängigkeit einer Entscheidung infrage stellen."
+    ],
+    "sources": [
+      {
+        "label": "Integrity at competitions",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Den möglichen Interessenkonflikt offenlegen und die zuständigen Regeln beachten."
+        },
+        {
+          "id": "b",
+          "text": "Die Verbindung verschweigen, weil sie privat ist."
+        },
+        {
+          "id": "c",
+          "text": "Die Entscheidung allein treffen, damit es schneller geht."
+        },
+        {
+          "id": "d",
+          "text": "Die Vergabe ohne Dokumentation durchführen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:dec48f97-3af5-5da3-bc1b-270aca3008be",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.integrity.manipulation",
+    "competenceId": "sport-movement.integrity.doping-fairness",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum wird Doping im Sport auch als Problem der sportlichen Integrität behandelt?",
+    "explanation": "Das IOC führt den Kampf gegen Doping unter den Maßnahmen zum Schutz eines fairen Wettbewerbs und sauberer Athletinnen und Athleten.",
+    "difficulty": "medium",
+    "learningObjective": "Den Zusammenhang zwischen Doping und fairen Wettbewerbsbedingungen erklären.",
+    "hints": [
+      "Im Mittelpunkt steht die Verlässlichkeit und Fairness des Leistungsvergleichs."
+    ],
+    "sources": [
+      {
+        "label": "Integrity at competitions",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil es faire Wettbewerbsbedingungen und das Vertrauen in sportliche Ergebnisse gefährdet."
+        },
+        {
+          "id": "b",
+          "text": "Weil dadurch jede sportliche Leistung automatisch ungültig wird."
+        },
+        {
+          "id": "c",
+          "text": "Weil es ausschließlich ein Problem der Zuschauer ist."
+        },
+        {
+          "id": "d",
+          "text": "Weil es nur die Gestaltung von Sportkleidung betrifft."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:be8ac20d-571e-5975-bd0d-964cd76e2f0f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.respect.safe-sport",
+    "competenceId": "sport-movement.respect.recognize-harmful-conduct",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Trainer macht sich regelmäßig vor der Gruppe abwertend über die Herkunft eines Kindes lustig. Wie ist das zu bewerten?",
+    "explanation": "Der DOSB-Ethik-Code verlangt Toleranz, Respekt und die Achtung persönlicher Würde. Der Safe Sport Code nennt auch psychische Gewalt und diskriminierende Verhaltensweisen als relevante Schutzthemen.",
+    "difficulty": "medium",
+    "learningObjective": "Diskriminierendes Verhalten im Sportumfeld erkennen.",
+    "hints": [
+      "Die Wirkung und Herabwürdigung zählen, nicht allein die Behauptung, es sei ein Scherz gewesen."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "Der Safe Sport Code",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Das ist diskriminierendes und respektverletzendes Verhalten; es sollte angesprochen und zuständigen Stellen gemeldet werden."
+        },
+        {
+          "id": "b",
+          "text": "Das ist unproblematisch, solange es als Scherz gemeint ist."
+        },
+        {
+          "id": "c",
+          "text": "Das gehört grundsätzlich zur Motivation im Leistungssport."
+        },
+        {
+          "id": "d",
+          "text": "Das ist nur relevant, wenn ein Wettkampf verloren wird."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0e1008cc-3525-5c10-8196-2c77bf6bd422",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.respect.safe-sport",
+    "competenceId": "sport-movement.respect.distinguish-prevention-sanction",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage zum DOSB-Muster-Safe-Sport-Code ist richtig?",
+    "explanation": "Der DOSB stellt den Safe Sport Code als Muster-Regelwerk bereit. Sportorganisationen müssen ihn formal in ihren eigenen Strukturen verankern; er gilt nicht automatisch für alle Vereine.",
+    "difficulty": "hard",
+    "learningObjective": "Geltungsbereich und Einführungsbedarf des Muster-Safe-Sport-Codes verstehen.",
+    "hints": [
+      "Achte auf den Unterschied zwischen einer Musterregelung und einer automatisch geltenden Vorschrift."
+    ],
+    "sources": [
+      {
+        "label": "Der Safe Sport Code",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er bietet Sportorganisationen eine Vorlage, die sie an ihre eigenen Strukturen anpassen und verbindlich einführen müssen."
+        },
+        {
+          "id": "b",
+          "text": "Er gilt automatisch und unverändert für jeden Sportverein in Deutschland."
+        },
+        {
+          "id": "c",
+          "text": "Er ersetzt sämtliche Präventionsmaßnahmen."
+        },
+        {
+          "id": "d",
+          "text": "Er regelt ausschließlich Verstöße während eines Wettkampfs."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7e8c36f0-4bc4-5caa-8e20-e0ff5e57cd23",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.respect.safe-sport",
+    "competenceId": "sport-movement.respect.safe-sport-protection",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt das Verhältnis von Safe Sport Code und Schutzkonzepten korrekt?",
+    "explanation": "Der DOSB erläutert, dass der Safe Sport Code vor allem Verfahren und Sanktionen bei möglichen Verstößen regelt. Er ergänzt Schutzkonzepte, die auch Prävention und Intervention umfassen.",
+    "difficulty": "medium",
+    "learningObjective": "Prävention und Regelverfahren im Safe-Sport-Kontext unterscheiden.",
+    "hints": [
+      "Ein Regelwerk für den Umgang mit Fällen ist nicht dasselbe wie vorbeugende Schutzarbeit."
+    ],
+    "sources": [
+      {
+        "label": "Der Safe Sport Code",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Code ergänzt Schutzkonzepte; er ersetzt Prävention und weitere Schutzmaßnahmen nicht."
+        },
+        {
+          "id": "b",
+          "text": "Der Code macht Präventionsarbeit überflüssig."
+        },
+        {
+          "id": "c",
+          "text": "Ein Schutzkonzept ist nur nötig, wenn bereits ein Vorfall bekannt ist."
+        },
+        {
+          "id": "d",
+          "text": "Der Code betrifft ausschließlich bauliche Barrierefreiheit."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:aeca9809-aec6-5b7c-8339-a5313104a3c1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.respect.safe-sport",
+    "competenceId": "sport-movement.respect.report-contact",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Jugendlicher erlebt im Verein wiederholt grenzüberschreitendes Verhalten. Was ist ein sinnvoller erster Schritt?",
+    "explanation": "Der DOSB beschreibt, dass Sportorganisationen festlegen sollen, an wen Betroffene oder Zeuginnen und Zeugen sich wenden können. Externe Beratungsangebote können zusätzlich unterstützen.",
+    "difficulty": "medium",
+    "learningObjective": "Geeignete Anlaufstellen bei grenzüberschreitendem Verhalten benennen.",
+    "hints": [
+      "Nicht selbst ermitteln oder sanktionieren; nutze eine zuständige und vertrauenswürdige Stelle."
+    ],
+    "sources": [
+      {
+        "label": "Der Safe Sport Code",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "FAQs zum Safe Sport Code",
+        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine vertrauenswürdige Ansprechperson oder die benannte Meldestelle des Vereins/Verbands kontaktieren."
+        },
+        {
+          "id": "b",
+          "text": "Den Vorfall ausschließlich öffentlich in sozialen Medien schildern."
+        },
+        {
+          "id": "c",
+          "text": "Den Vorfall als normalen Teil des Sports hinnehmen."
+        },
+        {
+          "id": "d",
+          "text": "Allein eine Sanktion gegen die beschuldigte Person festlegen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7aa63798-fcd7-5967-a04e-a7b3e4dcb891",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.respect.safe-sport",
+    "competenceId": "sport-movement.respect.code-scope",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage über den Safe Sport Code ist sachlich korrekt?",
+    "explanation": "Der DOSB erläutert, dass der Safe Sport Code auch Verhaltensweisen unterhalb der strafrechtlichen Schwelle erfassen kann. Ob ein Verstoß vorliegt, muss im geregelten Verfahren geprüft werden.",
+    "difficulty": "hard",
+    "learningObjective": "Sportrechtliche Regelungen und strafrechtliche Schwellen unterscheiden.",
+    "hints": [
+      "Nicht jedes Fehlverhalten ist eine Straftat; zugleich ist nicht jedes Verhalten automatisch ein Code-Verstoß."
+    ],
+    "sources": [
+      {
+        "label": "Der Safe Sport Code",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "FAQs zum Safe Sport Code",
+        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er kann auch interpersonale Gewalt erfassen, die nicht zwingend eine Straftat darstellt."
+        },
+        {
+          "id": "b",
+          "text": "Er gilt nur dann, wenn bereits ein Strafurteil vorliegt."
+        },
+        {
+          "id": "c",
+          "text": "Er macht jede sportartspezifische Körperberührung automatisch zu einem Gewaltverstoß."
+        },
+        {
+          "id": "d",
+          "text": "Er ersetzt staatliches Strafrecht."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8a38eece-1066-5247-9551-720bdd37d5ce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.inclusion.access",
+    "competenceId": "sport-movement.inclusion.equal-participation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet Inklusion im Sport nach dem Verständnis des DOSB?",
+    "explanation": "Der DOSB definiert Inklusion als Anspruch, selbstbestimmte, gleichberechtigte und gleichwertige Teilnahme und Teilhabe im und durch Sport zu ermöglichen.",
+    "difficulty": "medium",
+    "learningObjective": "Das DOSB-Verständnis von Inklusion wiedergeben.",
+    "hints": [
+      "Die Definition umfasst Teilnahme und Teilhabe, nicht nur den Zugang zum Gebäude."
+    ],
+    "sources": [
+      {
+        "label": "Inklusion – gleichberechtigte Teilhabe von Menschen mit und ohne Behinderungen",
+        "url": "https://www.dosb.de/themen/mensch-und-sportverein/diversitaet-und-teilhabe/inklusion",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Selbstbestimmte, gleichberechtigte und gleichwertige Teilnahme und Teilhabe von Menschen mit und ohne Behinderungen ermöglichen."
+        },
+        {
+          "id": "b",
+          "text": "Alle Menschen müssen exakt dieselbe Aufgabe ohne Anpassung ausführen."
+        },
+        {
+          "id": "c",
+          "text": "Menschen mit Behinderungen nehmen nur an gesonderten Veranstaltungen teil."
+        },
+        {
+          "id": "d",
+          "text": "Inklusion bedeutet ausschließlich, dass eine Sportstätte eine Rampe besitzt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:79f38c10-8c67-5c19-b43a-379cbbfe812e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.inclusion.access",
+    "competenceId": "sport-movement.inclusion.crpd-sport-rights",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Verpflichtung beschreibt Artikel 30 der UN-Behindertenrechtskonvention für den Sport?",
+    "explanation": "Artikel 30 Absatz 5 fordert geeignete Maßnahmen, um gleichberechtigte Teilnahme an Sport- und Freizeitaktivitäten zu ermöglichen. Dazu zählen Mainstream-Angebote, behinderungsspezifische Angebote und der Zugang zu Sportstätten.",
+    "difficulty": "medium",
+    "learningObjective": "Den sportbezogenen Kern von Artikel 30 Absatz 5 erkennen.",
+    "hints": [
+      "Die Regelung umfasst sowohl gemeinsame als auch behinderungsspezifische Sportangebote."
+    ],
+    "sources": [
+      {
+        "label": "Article 30 – Participation in cultural life, recreation, leisure and sport",
+        "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-30-participation-in-cultural-life-recreation-leisure-and-sport.html",
+        "publisher": "Vereinte Nationen",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Staaten sollen geeignete Maßnahmen treffen, damit Menschen mit Behinderungen gleichberechtigt an Sport- und Freizeitaktivitäten teilnehmen können."
+        },
+        {
+          "id": "b",
+          "text": "Sportangebote für Menschen mit Behinderungen sollen grundsätzlich verboten werden."
+        },
+        {
+          "id": "c",
+          "text": "Nur Spitzensport ist ausdrücklich erfasst."
+        },
+        {
+          "id": "d",
+          "text": "Zugang zu Sportstätten ist ausdrücklich ausgeschlossen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:87a6385c-d3ac-53f6-b265-c4b7464938c7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.inclusion.access",
+    "competenceId": "sport-movement.inclusion.meaningful-role",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist bei einem inklusiven Teamangebot besonders wichtig?",
+    "explanation": "Special Olympics beschreibt Unified Sports als gemeinsames Sporttreiben von Menschen mit und ohne geistige Behinderung. Die Regeln sollen allen eine wichtige, sinnvolle und geschätzte Rolle im Team ermöglichen.",
+    "difficulty": "easy",
+    "learningObjective": "Sinnvolle Beteiligung in inklusiven Teamangeboten erkennen.",
+    "hints": [
+      "Es geht nicht nur um Anwesenheit, sondern um eine wertgeschätzte Rolle."
+    ],
+    "sources": [
+      {
+        "label": "Unified Sports – Gemeinsam stark",
+        "url": "https://specialolympics.de/berlin/mitmachen/fuer-unified-partnerinnen",
+        "publisher": "Special Olympics Deutschland in Berlin e.V.",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Alle Teammitglieder erhalten eine sinnvolle und geschätzte Rolle."
+        },
+        {
+          "id": "b",
+          "text": "Eine Person mit Behinderung ist nur dabei, um die Gruppe zu vergrößern."
+        },
+        {
+          "id": "c",
+          "text": "Nur die leistungsstärksten Mitglieder dürfen aktiv mitwirken."
+        },
+        {
+          "id": "d",
+          "text": "Die Regeln müssen jede Beteiligung einer Person ausschließen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d841ae64-a403-56e8-a0dc-e12afc85d6f2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.inclusion.classification",
+    "competenceId": "sport-movement.inclusion.classification-purpose",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wozu dient die Klassifizierung im Para-Sport?",
+    "explanation": "Das IPC beschreibt Klassifizierung als Rahmen für faire und aussagekräftige Wettkämpfe. Sie soll den Einfluss der Beeinträchtigung auf das Ergebnis minimieren.",
+    "difficulty": "medium",
+    "learningObjective": "Zweck der Para-Sport-Klassifizierung erklären.",
+    "hints": [
+      "Die Einteilung soll einen fairen Leistungsvergleich ermöglichen."
+    ],
+    "sources": [
+      {
+        "label": "Classification",
+        "url": "https://www.paralympic.org/classification",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie soll den Einfluss einer Beeinträchtigung auf das Wettkampfergebnis möglichst begrenzen, damit sportliche Faktoren stärker entscheiden."
+        },
+        {
+          "id": "b",
+          "text": "Sie ordnet Athletinnen und Athleten ausschließlich nach ihrer bisherigen Medaillenzahl."
+        },
+        {
+          "id": "c",
+          "text": "Sie ersetzt die Regeln der jeweiligen Sportart."
+        },
+        {
+          "id": "d",
+          "text": "Sie legt fest, welche Person am sympathischsten wirkt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8869d2ef-0885-5ff1-829b-9be38fb04a53",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.inclusion.classification",
+    "competenceId": "sport-movement.inclusion.classification-sport-specific",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist die Klassifizierung im Para-Sport sportartspezifisch?",
+    "explanation": "Das IPC erläutert, dass dieselbe Beeinträchtigung die für unterschiedliche Sportarten grundlegenden Aktivitäten verschieden beeinflussen kann. Deshalb sind Klassifizierungssysteme sportartspezifisch.",
+    "difficulty": "hard",
+    "learningObjective": "Die Sportartspezifik der Klassifizierung verstehen.",
+    "hints": [
+      "Vergleiche die Anforderungen beispielsweise beim Schwimmen und Rollstuhlbasketball."
+    ],
+    "sources": [
+      {
+        "label": "Classification",
+        "url": "https://www.paralympic.org/classification",
+        "publisher": "International Paralympic Committee",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil eine Beeinträchtigung die für verschiedene Sportarten wichtigen Aktivitäten unterschiedlich beeinflussen kann."
+        },
+        {
+          "id": "b",
+          "text": "Weil alle Sportarten dieselben Bewegungsanforderungen haben."
+        },
+        {
+          "id": "c",
+          "text": "Weil die Klassifizierung ausschließlich vom Alter abhängt."
+        },
+        {
+          "id": "d",
+          "text": "Weil Athletinnen und Athleten in jeder Sportart automatisch dieselbe Klasse erhalten."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:484bc43c-fc1e-52a1-88cc-dce761e249dc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.society.club",
+    "competenceId": "sport-movement.society.volunteering",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt die Rolle ehrenamtlichen Engagements im Sportverein am besten?",
+    "explanation": "Der organisierte Sport stützt sich in vielen Bereichen auf freiwilliges Engagement, etwa in Organisation, Betreuung und Vereinsführung.",
+    "difficulty": "easy",
+    "learningObjective": "Die Bedeutung freiwilligen Engagements für Vereinsangebote erkennen.",
+    "hints": [
+      "Denke an Aufgaben neben dem eigentlichen Sporttreiben."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Freiwillig Engagierte übernehmen wichtige Aufgaben, die Vereinsangebote und den Sportbetrieb ermöglichen."
+        },
+        {
+          "id": "b",
+          "text": "Ehrenamtliche dürfen grundsätzlich keine organisatorischen Aufgaben übernehmen."
+        },
+        {
+          "id": "c",
+          "text": "Sportvereine funktionieren nur durch bezahlte Profisportler."
+        },
+        {
+          "id": "d",
+          "text": "Ehrenamt ist ausschließlich auf das Zuschauen bei Wettkämpfen beschränkt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e69ee9f7-f5cb-56c5-abb4-877e7c541fdf",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.society.club",
+    "competenceId": "sport-movement.society.participation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Möglichkeit stärkt die Mitbestimmung junger Menschen im Sportverein?",
+    "explanation": "Der DOSB-Ethik-Code hebt Partizipation und verantwortliche Vereins- und Verbandsführung hervor. Konkrete Beteiligungsformen hängen von den Strukturen des Vereins ab.",
+    "difficulty": "medium",
+    "learningObjective": "Partizipation als Element verantwortlicher Vereinsführung erkennen.",
+    "hints": [
+      "Mitbestimmung bedeutet, dass Betroffene eine Stimme und echte Beteiligungsmöglichkeiten erhalten."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Jugendliche werden bei passenden Vereinsentscheidungen angehört und können sich in Jugendvertretungen einbringen."
+        },
+        {
+          "id": "b",
+          "text": "Entscheidungen werden grundsätzlich ohne Beteiligung der Jugendlichen getroffen."
+        },
+        {
+          "id": "c",
+          "text": "Jugendliche dürfen nur teilnehmen, aber keine Vorschläge machen."
+        },
+        {
+          "id": "d",
+          "text": "Mitbestimmung ist ausschließlich bei Profivereinen möglich."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:bc2d9f18-a322-5e86-8db8-ca7b073a25a0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.society.club",
+    "competenceId": "sport-movement.society.community",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Verein organisiert ein offenes Sportfest, bei dem Menschen verschiedener Altersgruppen und Hintergründe gemeinsam aktiv werden. Welche gesellschaftliche Funktion wird dadurch besonders sichtbar?",
+    "explanation": "Der DOSB-Ethik-Code beschreibt Vereine und Verbände als mögliche Orte gesellschaftlicher Verantwortung, Partizipation und Achtung der Menschenrechte. Daraus folgt kein Automatismus, aber ein Potenzial für Begegnung.",
+    "difficulty": "medium",
+    "learningObjective": "Eine mögliche soziale Funktion von Sportangeboten benennen, ohne ihre Wirkung zu übertreiben.",
+    "hints": [
+      "Achte auf die vorsichtige Formulierung: Sport kann Begegnung ermöglichen, garantiert sie aber nicht."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sport kann Begegnung und gemeinschaftliche Beteiligung ermöglichen."
+        },
+        {
+          "id": "b",
+          "text": "Sport führt automatisch dazu, dass alle gesellschaftlichen Konflikte verschwinden."
+        },
+        {
+          "id": "c",
+          "text": "Sportveranstaltungen dürfen nur Vereinsmitgliedern offenstehen."
+        },
+        {
+          "id": "d",
+          "text": "Gemeinschaft entsteht ausschließlich durch Wettbewerbsergebnisse."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:21b306bd-d845-5467-bf47-bac0c3eed8b5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.society.club",
+    "competenceId": "sport-movement.society.shared-governance",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Verein möchte seine Regeln zum respektvollen Umgang ändern. Welcher Weg passt am besten zu verantwortlicher Vereinsführung?",
+    "explanation": "Der DOSB-Ethik-Code nennt Transparenz, Integrität und Partizipation als Prinzipien guter Vereins- und Verbandsführung.",
+    "difficulty": "hard",
+    "learningObjective": "Transparenz und Beteiligung bei Vereinsentscheidungen anwenden.",
+    "hints": [
+      "Wichtige Regeln sollten nachvollziehbar und in den zuständigen Strukturen beschlossen werden."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die betroffenen Mitglieder und zuständigen Gremien transparent einbeziehen."
+        },
+        {
+          "id": "b",
+          "text": "Die Regeln ohne Information und Zuständigkeit spontan ändern."
+        },
+        {
+          "id": "c",
+          "text": "Die Entscheidung ausschließlich einem einzelnen Zuschauer überlassen."
+        },
+        {
+          "id": "d",
+          "text": "Die Regeln geheim halten, damit niemand widerspricht."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a612f83c-b8e4-559b-8bc3-2db0855f7395",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.audience.digital",
+    "competenceId": "sport-movement.audience.respectful-spectating",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Zuschauer beschimpft während eines Jugendspiels einzelne Kinder wegen eines Fehlers. Welche Reaktion ist angemessen?",
+    "explanation": "Der DOSB-Ethik-Code stellt Respekt und persönliche Würde als Grundlagen des Umgangs im Sport heraus. Diese Werte gelten auch für das Umfeld eines Wettkampfs.",
+    "difficulty": "easy",
+    "learningObjective": "Respektvolles Zuschauerverhalten in einer konkreten Situation beurteilen.",
+    "hints": [
+      "Kinder haben Anspruch auf einen respektvollen Umgang – auch bei Fehlern."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Respektvoll bleiben und die verantwortlichen Vereins- oder Veranstaltungsansprechpersonen informieren."
+        },
+        {
+          "id": "b",
+          "text": "Die Kinder noch lauter kritisieren, damit sie daraus lernen."
+        },
+        {
+          "id": "c",
+          "text": "Die Beschimpfungen filmen und zur Unterhaltung verbreiten."
+        },
+        {
+          "id": "d",
+          "text": "Andere Zuschauer zum Mitmachen auffordern."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ad47a8e6-f29c-5889-9b56-4100f821fc3b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport-movement.audience.digital",
+    "competenceId": "sport-movement.audience.digital-communication",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Nach einem Spiel veröffentlicht jemand beleidigende Kommentare über eine einzelne Spielerin in sozialen Medien. Welche Reaktion entspricht einem respektvollen Umgang?",
+    "explanation": "Der DOSB-Ethik-Code betont Respekt, Würde und Persönlichkeitsrechte. Diese Grundsätze sind auch für Kommunikation über Sportlerinnen und Sportler relevant.",
+    "difficulty": "medium",
+    "learningObjective": "Respektvolle digitale Kommunikation über Sportlerinnen und Sportler beurteilen.",
+    "hints": [
+      "Online-Kommunikation hebt die persönliche Würde nicht auf."
+    ],
+    "sources": [
+      {
+        "label": "DOSB Ethik-Code 2023",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Abwertung nicht weiterverbreiten und sachlich widersprechen oder melden."
+        },
+        {
+          "id": "b",
+          "text": "Die Kommentare teilen, um möglichst viele Reaktionen zu erhalten."
+        },
+        {
+          "id": "c",
+          "text": "Die Spielerin öffentlich mit weiteren persönlichen Angriffen konfrontieren."
+        },
+        {
+          "id": "d",
+          "text": "Beleidigungen sind online grundsätzlich folgenlos und deshalb akzeptabel."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  }
+]

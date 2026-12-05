@@ -1,0 +1,77 @@
+{
+  "batchId": "nexoria:batch:sport-movement:sport-history-international-movement-03",
+  "categoryId": "knowledge.sport-movement",
+  "topicIds": [
+    "sport-movement.sport-history.ancient-sport",
+    "sport-movement.sport-history.international-sport-charter",
+    "sport-movement.sport-history.modern-olympic-movement",
+    "sport-movement.sport-history.paralympic-movement",
+    "sport-movement.sport-history.sport-organisations"
+  ],
+  "competenceIds": [
+    "sport-movement.sport-history.connect-milestones",
+    "sport-movement.sport-history.distinguish-periods",
+    "sport-movement.sport-history.identify-organisations",
+    "sport-movement.sport-history.interpret-historical-context",
+    "sport-movement.sport-history.place-events-in-time"
+  ],
+  "targetCount": 25,
+  "taskIds": [
+    "nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e",
+    "nexoria:knowledge:546a94f5-237a-5b20-8fef-67a85f9b047a",
+    "nexoria:knowledge:d886a344-0564-5e85-aec2-3261ed369733",
+    "nexoria:knowledge:5edf66c5-077c-5c5b-aaca-914341bd97ab",
+    "nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513",
+    "nexoria:knowledge:8f226830-b735-58f2-a3a8-c76c43696231",
+    "nexoria:knowledge:fd497529-64fc-5627-be49-664cc28e214e",
+    "nexoria:knowledge:49cfec80-259d-54f7-baec-91f369c8e3b3",
+    "nexoria:knowledge:4c36afe8-3775-5f62-beef-322036e3176f",
+    "nexoria:knowledge:9bfb8896-a818-5c1b-8dcc-d35b1469deb0",
+    "nexoria:knowledge:968aff1e-74bc-57ba-b146-533217531e0f",
+    "nexoria:knowledge:f275675a-43cb-589e-af29-61852eb10049",
+    "nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279",
+    "nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b",
+    "nexoria:knowledge:ce400095-9237-503a-bf26-76fcbf9d1f1f",
+    "nexoria:knowledge:11e39378-fe07-580e-97ba-eeadb76583d7",
+    "nexoria:knowledge:be436d78-a355-5e38-a760-dd8988d79b78",
+    "nexoria:knowledge:97b3512a-a820-5070-9899-3a056026f5b1",
+    "nexoria:knowledge:5a608776-abe7-5be9-b9f3-4c1d3190a7b0",
+    "nexoria:knowledge:dbefb641-d77b-5442-bc52-97ff5c48a7d5",
+    "nexoria:knowledge:097ee7a4-2f41-5c69-9327-3e6ef2100198",
+    "nexoria:knowledge:af39f7e7-60ca-50f0-bbb4-44014081a717",
+    "nexoria:knowledge:c4a4b48b-bacd-5153-be2e-602f0eed7176",
+    "nexoria:knowledge:cfc78469-1ce7-577d-ab45-9ce9a2c43e0c",
+    "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37"
+  ],
+  "sourceIds": [
+    "source:ioc-olympic-movement-factsheet-2026",
+    "source:ioc-history-origin-games",
+    "source:ipc-paralympics-history",
+    "source:unesco-international-sport-charter-2015"
+  ],
+  "targetAudience": {
+    "ageMin": 8,
+    "ageMax": null
+  },
+  "difficultyPlan": {
+    "easy": 7,
+    "medium": 16,
+    "hard": 2,
+    "note": "Tatsächliche Verteilung der produzierten Aufgaben; Schwierigkeitskalibrierung bleibt menschlich zu prüfen."
+  },
+  "status": "draft",
+  "gates": {
+    "productionComplete": "completed",
+    "automatedValidation": "passed",
+    "editorialIndividualReview": "pending",
+    "packageReview": "pending",
+    "formalRelease": "not_released"
+  },
+  "metrics": {
+    "taskCount": 25,
+    "singleChoice": 21,
+    "matching": 4,
+    "sources": 4,
+    "claimMappings": 27
+  }
+}

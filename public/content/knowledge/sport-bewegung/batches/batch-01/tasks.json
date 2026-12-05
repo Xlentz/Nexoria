@@ -1,0 +1,1352 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c6e28701-f39a-542c-8594-3dd4b949b611",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Tätigkeit zählt eindeutig als körperliche Aktivität?",
+    "explanation": "Gehen ist eine Körperbewegung, die durch Skelettmuskeln erzeugt wird und Energie benötigt. Körperliche Aktivität umfasst auch Wege im Alltag.",
+    "difficulty": "easy",
+    "learningObjective": "Alltagsbewegung als körperliche Aktivität erkennen.",
+    "hints": [
+      "Denke an eine Bewegung, bei der du deinen Körper aktiv fortbewegst."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gehen zu Fuß"
+        },
+        {
+          "id": "b",
+          "text": "Ein Buch still lesen"
+        },
+        {
+          "id": "c",
+          "text": "Im Sitzen schlafen"
+        },
+        {
+          "id": "d",
+          "text": "Still auf einem Stuhl sitzen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e1e4130f-6c27-5f6c-ad65-f1c83161600a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt den Unterschied zwischen Sport und körperlicher Aktivität am besten?",
+    "explanation": "Körperliche Aktivität ist der weitere Begriff. Sie umfasst Sport, aber auch Bewegung im Alltag, bei der Arbeit oder auf Wegen.",
+    "difficulty": "easy",
+    "learningObjective": "Körperliche Aktivität als umfassenderen Begriff als Sport einordnen.",
+    "hints": [
+      "Überlege, ob Bewegung auch außerhalb eines Sportvereins stattfinden kann."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Körperliche Aktivität umfasst auch Alltagsbewegung."
+        },
+        {
+          "id": "b",
+          "text": "Körperliche Aktivität findet nur im Verein statt."
+        },
+        {
+          "id": "c",
+          "text": "Sport und körperliche Aktivität sind immer exakt dasselbe."
+        },
+        {
+          "id": "d",
+          "text": "Nur Wettkämpfe gelten als körperliche Aktivität."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6d023671-24b6-510b-bb21-cfde43890989",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was wird in der Sportwissenschaft mit „Motorik“ im Zusammenhang mit Bewegung bezeichnet?",
+    "explanation": "Motorik umfasst die Grundlagen und Ausführungen menschlicher Bewegung. Dazu gehören Fähigkeiten, die Bewegungen ermöglichen, und Fertigkeiten, die als konkrete Bewegungshandlungen sichtbar werden.",
+    "difficulty": "medium",
+    "learningObjective": "Motorik als Zusammenspiel von Voraussetzungen und ausgeführten Bewegungen verstehen.",
+    "hints": [
+      "Denke an das Können und an die tatsächlich ausgeführte Bewegung."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Nur die Muskelgröße eines Menschen"
+        },
+        {
+          "id": "b",
+          "text": "Grundlagen und Ausführung menschlicher Bewegungen"
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich die Regeln einer Sportart"
+        },
+        {
+          "id": "d",
+          "text": "Nur die Geschwindigkeit beim Laufen"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:480bbcbb-d7fe-5210-af08-ef67aa47d50d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Beispiele sind motorische Fähigkeiten und welche sind Bewegungsfertigkeiten?",
+    "explanation": "Motorische Fähigkeiten sind grundlegende Voraussetzungen wie Kraft oder Koordination. Fertigkeiten sind konkrete, sichtbare Bewegungshandlungen wie Werfen oder Dribbeln.",
+    "difficulty": "hard",
+    "learningObjective": "Motorische Fähigkeiten und beobachtbare Bewegungsfertigkeiten unterscheiden.",
+    "hints": [
+      "Frage dich: Ist es eine grundlegende Fähigkeit oder eine konkrete Bewegung?"
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Kraft und Koordination sind Fähigkeiten; Werfen und Dribbeln sind Fertigkeiten."
+        },
+        {
+          "id": "b",
+          "text": "Kraft und Werfen sind Fähigkeiten; Koordination und Dribbeln sind Fertigkeiten."
+        },
+        {
+          "id": "c",
+          "text": "Alle vier Beispiele sind motorische Fähigkeiten."
+        },
+        {
+          "id": "d",
+          "text": "Alle vier Beispiele sind Bewegungsfertigkeiten."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:49c4be34-a063-52a7-ad5e-56b2481f5b2d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Situation zeigt vor allem Ausdauer?",
+    "explanation": "Ausdauer zeigt sich darin, eine körperliche Belastung über längere Zeit aufrechterhalten zu können. Ein längerer Lauf ist dafür ein typisches Beispiel.",
+    "difficulty": "easy",
+    "learningObjective": "Ausdauer an einer länger andauernden Belastung erkennen.",
+    "hints": [
+      "Achte darauf, ob die Bewegung über längere Zeit fortgesetzt wird."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Über längere Zeit in gleichmäßigem Tempo laufen"
+        },
+        {
+          "id": "b",
+          "text": "Einmal einen Ball möglichst weit werfen"
+        },
+        {
+          "id": "c",
+          "text": "Ein einzelnes Startsignal schnell beantworten"
+        },
+        {
+          "id": "d",
+          "text": "Eine Körperposition kurz halten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d2ab6764-b5c5-54d7-8195-4b2fff8a4af4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Fähigkeit hilft besonders dabei, einen schweren Gegenstand kontrolliert anzuheben?",
+    "explanation": "Kraft beschreibt die Fähigkeit, Muskelkraft gegen einen Widerstand einzusetzen. Beim Anheben muss der Körper eine äußere Last bewegen.",
+    "difficulty": "easy",
+    "learningObjective": "Kraft anhand einer Bewegung gegen Widerstand erkennen.",
+    "hints": [
+      "Hier muss ein Widerstand überwunden werden."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Kraft"
+        },
+        {
+          "id": "b",
+          "text": "Beweglichkeit"
+        },
+        {
+          "id": "c",
+          "text": "Reaktionsfähigkeit"
+        },
+        {
+          "id": "d",
+          "text": "Ausdauer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:804ad69e-003a-5910-ae66-31632d590d91",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Fähigkeit steht im Vordergrund, wenn jemand eine kurze Strecke möglichst schnell zurücklegt?",
+    "explanation": "Bei einem kurzen Sprint steht die Schnelligkeit der Bewegung im Vordergrund. Reaktionsfähigkeit kann zusätzlich wichtig sein, ist aber nicht dasselbe wie die Laufgeschwindigkeit.",
+    "difficulty": "easy",
+    "learningObjective": "Schnelligkeit von anderen motorischen Fähigkeiten unterscheiden.",
+    "hints": [
+      "Es geht um das Tempo der ausgeführten Bewegung."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Schnelligkeit"
+        },
+        {
+          "id": "b",
+          "text": "Beweglichkeit"
+        },
+        {
+          "id": "c",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "d",
+          "text": "Gleichgewicht"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:42bbe2b5-f59e-5995-9dc4-b63ff052c398",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Person fängt einen unregelmäßig geworfenen Ball sicher und passt ihre Bewegung laufend an. Welche Fähigkeit ist besonders gefragt?",
+    "explanation": "Koordination hilft, Bewegungen passend zu steuern und mehrere Teilbewegungen aufeinander abzustimmen. Beim Fangen muss die Bewegung an Flugbahn und Zeitpunkt angepasst werden.",
+    "difficulty": "medium",
+    "learningObjective": "Koordination als Steuerung und Abstimmung von Bewegungen verstehen.",
+    "hints": [
+      "Die Bewegung muss an eine sich verändernde Situation angepasst werden."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Koordination"
+        },
+        {
+          "id": "b",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "c",
+          "text": "Kraft"
+        },
+        {
+          "id": "d",
+          "text": "Beweglichkeit"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:22f8c446-6d5d-5c44-a267-6c04aa2333fd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt Beweglichkeit im Zusammenhang mit dem Bewegungsapparat am besten?",
+    "explanation": "Beweglichkeit beschreibt, wie weit Gelenke und Körperabschnitte Bewegungen zulassen. Der mögliche Bewegungsumfang hängt unter anderem von den beteiligten Gelenkstrukturen und Geweben ab.",
+    "difficulty": "medium",
+    "learningObjective": "Beweglichkeit als möglichen Bewegungsumfang einordnen.",
+    "hints": [
+      "Denke daran, wie weit sich ein Gelenk beugen oder strecken lässt."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der mögliche Bewegungsumfang"
+        },
+        {
+          "id": "b",
+          "text": "Die Zahl der Knochen im Körper"
+        },
+        {
+          "id": "c",
+          "text": "Die Menge der Luft in der Lunge"
+        },
+        {
+          "id": "d",
+          "text": "Die Dauer eines Wettkampfs"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Fähigkeit hilft dabei, auf einem Bein stehen zu bleiben, ohne das Gleichgewicht zu verlieren?",
+    "explanation": "Gleichgewichtsfähigkeit unterstützt das Halten oder Wiederherstellen einer stabilen Körperposition. Im MoMo-Bericht wird Balancieren als Beispiel einer entsprechenden Testaufgabe genannt.",
+    "difficulty": "medium",
+    "learningObjective": "Gleichgewicht als Fähigkeit zur Stabilisierung des Körpers erkennen.",
+    "hints": [
+      "Es geht darum, eine stabile Körperposition zu halten."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gleichgewicht"
+        },
+        {
+          "id": "b",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "c",
+          "text": "Schnelligkeit"
+        },
+        {
+          "id": "d",
+          "text": "Kraft"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c4d40081-82a9-5243-b768-5e46570594f7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Läufer startet unmittelbar, sobald das Startsignal ertönt. Welche Fähigkeit beschreibt das schnelle Antworten auf das Signal?",
+    "explanation": "Reaktionsfähigkeit bezeichnet das schnelle Antworten auf einen Reiz. Sie unterscheidet sich von der Geschwindigkeit, mit der eine bereits begonnene Bewegung ausgeführt wird.",
+    "difficulty": "medium",
+    "learningObjective": "Reaktionsfähigkeit von Bewegungsschnelligkeit unterscheiden.",
+    "hints": [
+      "Entscheidend ist der Moment zwischen Signal und Bewegungsbeginn."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Reaktionsfähigkeit"
+        },
+        {
+          "id": "b",
+          "text": "Beweglichkeit"
+        },
+        {
+          "id": "c",
+          "text": "Ausdauer"
+        },
+        {
+          "id": "d",
+          "text": "Kraftausdauer"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:37238d71-9f72-5203-be86-cb245940d193",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Grundbewegung dem passenden Beispiel zu.",
+    "explanation": "Laufen, Springen und Werfen sind grundlegende motorische Fertigkeiten. Die Beispiele zeigen jeweils eine konkrete Bewegungshandlung.",
+    "difficulty": "easy",
+    "learningObjective": "Grundlegende Bewegungsfertigkeiten anhand von Beispielen erkennen.",
+    "hints": [
+      "Achte auf die ausgeführte Bewegung, nicht auf eine körperliche Voraussetzung."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Laufen"
+        },
+        {
+          "id": "b",
+          "text": "Springen"
+        },
+        {
+          "id": "c",
+          "text": "Werfen"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "Sich durch Schritte fortbewegen"
+        },
+        {
+          "id": "y",
+          "text": "Mit beiden Füßen vom Boden abheben"
+        },
+        {
+          "id": "z",
+          "text": "Einen Gegenstand mit der Hand fortbewegen"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        },
+        {
+          "leftId": "c",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e5e3a3cd-dc47-5f4f-ace2-d15f572cb361",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.motor-skills",
+    "competenceId": "sport.movement-body.motor-skills",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Tätigkeit ist ein Beispiel für eine komplexe sportmotorische Fertigkeit?",
+    "explanation": "Dribbeln verbindet die Ballkontrolle mit fortlaufender Bewegung und Anpassung an die Situation. Der MoMo-Bericht nennt Dribbeln als komplexe sportmotorische Fertigkeit.",
+    "difficulty": "medium",
+    "learningObjective": "Komplexe sportmotorische Fertigkeiten von Grundfertigkeiten unterscheiden.",
+    "hints": [
+      "Die Bewegung besteht aus mehreren abgestimmten Teilhandlungen."
+    ],
+    "sources": [
+      {
+        "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Dribbeln eines Balls während des Laufens"
+        },
+        {
+          "id": "b",
+          "text": "Ein einzelner Schritt beim Gehen"
+        },
+        {
+          "id": "c",
+          "text": "Einmaliges Aufstehen vom Stuhl"
+        },
+        {
+          "id": "d",
+          "text": "Stillstehen mit geschlossenen Augen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:676c583c-bbb1-564e-b5ef-9a993b036878",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe haben die meisten Skelettmuskeln bei einer bewussten Bewegung?",
+    "explanation": "Skelettmuskeln können sich zusammenziehen und dadurch Bewegungen ermöglichen. Viele von ihnen sind über Sehnen mit Knochen verbunden.",
+    "difficulty": "easy",
+    "learningObjective": "Die Rolle der Skelettmuskulatur bei willkürlicher Bewegung benennen.",
+    "hints": [
+      "Denke an die Muskeln, die du zum Bewegen von Armen und Beinen nutzt."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie erzeugen durch Zusammenziehen Kräfte für Bewegungen."
+        },
+        {
+          "id": "b",
+          "text": "Sie stellen die Luft für die Lunge her."
+        },
+        {
+          "id": "c",
+          "text": "Sie pumpen das Blut durch den Körper."
+        },
+        {
+          "id": "d",
+          "text": "Sie verbinden ausschließlich die Schädelknochen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne den Bestandteilen des Bewegungsapparats ihre grundlegende Aufgabe zu.",
+    "explanation": "Muskeln erzeugen durch Kontraktion Zugkräfte. Sehnen übertragen diese Kräfte auf Knochen. Knochen bilden ein stützendes Gerüst und dienen als Ansatz für Muskeln.",
+    "difficulty": "medium",
+    "learningObjective": "Muskel, Sehne und Knochen funktional unterscheiden.",
+    "hints": [
+      "Verfolge den Weg der Kraft vom Muskel bis zum Knochen."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Muskel"
+        },
+        {
+          "id": "b",
+          "text": "Sehne"
+        },
+        {
+          "id": "c",
+          "text": "Knochen"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "x",
+          "text": "Erzeugt durch Kontraktion Zugkraft"
+        },
+        {
+          "id": "y",
+          "text": "Überträgt die Kraft auf den Knochen"
+        },
+        {
+          "id": "z",
+          "text": "Dient als stützende Struktur und Ansatzpunkt"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "x"
+        },
+        {
+          "leftId": "b",
+          "rightId": "y"
+        },
+        {
+          "leftId": "c",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e9a7def6-32da-5871-ac0c-1b0cc31f0a34",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche wichtige Aufgabe hat das Skelett?",
+    "explanation": "Das Skelett stützt den Körper, schützt innere Organe und bildet zusammen mit Muskeln und Gelenken die Grundlage für Bewegung.",
+    "difficulty": "easy",
+    "learningObjective": "Stütz-, Schutz- und Bewegungsfunktion des Skeletts erkennen.",
+    "hints": [
+      "Denke an das Gerüst des Körpers und an den Schutz wichtiger Organe."
+    ],
+    "sources": [
+      {
+        "label": "7.1 Divisions of the Skeletal System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es stützt den Körper und schützt wichtige Organe."
+        },
+        {
+          "id": "b",
+          "text": "Es transportiert Sauerstoff aus der Lunge."
+        },
+        {
+          "id": "c",
+          "text": "Es steuert allein alle Bewegungen."
+        },
+        {
+          "id": "d",
+          "text": "Es verdaut die Nahrung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8917a550-aea5-55ef-b2c5-b2afed0e112b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage über Gelenke ist richtig?",
+    "explanation": "Ein Gelenk ist eine Verbindungsstelle zwischen benachbarten Knochen oder zwischen Knochen und Knorpel. Viele Gelenke ermöglichen Bewegungen; manche sind nur wenig oder gar nicht beweglich.",
+    "difficulty": "easy",
+    "learningObjective": "Gelenke als Verbindungen im Skelett verstehen.",
+    "hints": [
+      "Gelenke verbinden benachbarte Teile des Skeletts."
+    ],
+    "sources": [
+      {
+        "label": "9.1 Classification of Joints",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Gelenke verbinden benachbarte Knochen oder Knochen und Knorpel."
+        },
+        {
+          "id": "b",
+          "text": "Alle Gelenke sind völlig unbeweglich."
+        },
+        {
+          "id": "c",
+          "text": "Gelenke befinden sich nur in den Händen."
+        },
+        {
+          "id": "d",
+          "text": "Gelenke bestehen ausschließlich aus Muskeln."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6facc221-2481-5b5c-b0c3-f374b87bc9bc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was geschieht bei einer Muskelkontraktion, die einen Knochen bewegt?",
+    "explanation": "Bei der Kontraktion entwickeln Muskelfasern Spannung. Über das Bindegewebe und die Sehne wird diese Zugkraft auf den Knochen übertragen. Der Muskel drückt den Knochen dabei nicht aktiv weg.",
+    "difficulty": "medium",
+    "learningObjective": "Die Kraftübertragung bei einer Muskelkontraktion erklären.",
+    "hints": [
+      "Ein Muskel zieht über seine Sehne am Knochen."
+    ],
+    "sources": [
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Muskel erzeugt Spannung und zieht über die Sehne am Knochen."
+        },
+        {
+          "id": "b",
+          "text": "Der Muskel drückt den Knochen wie ein Kolben weg."
+        },
+        {
+          "id": "c",
+          "text": "Die Sehne pumpt Blut in den Knochen."
+        },
+        {
+          "id": "d",
+          "text": "Der Knochen verkürzt sich selbst und zieht den Muskel mit."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:aae25c60-cbfa-5c27-a8da-b6df24db2b35",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Hauptaufgabe hat das Herz im Kreislaufsystem?",
+    "explanation": "Das Herz wirkt als Pumpe. Seine Kontraktionen treiben Blut durch den Lungen- und Körperkreislauf.",
+    "difficulty": "medium",
+    "learningObjective": "Die Pumpfunktion des Herzens beschreiben.",
+    "hints": [
+      "Denke daran, welches Organ das Blut in Bewegung hält."
+    ],
+    "sources": [
+      {
+        "label": "19.1 Heart Anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es pumpt Blut durch den Körper und zur Lunge."
+        },
+        {
+          "id": "b",
+          "text": "Es tauscht Sauerstoff direkt mit der Außenluft aus."
+        },
+        {
+          "id": "c",
+          "text": "Es bewegt die Knochen durch Sehnen."
+        },
+        {
+          "id": "d",
+          "text": "Es speichert die gesamte Atemluft."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:53c0f9cd-d42b-5105-8401-de0350ac2aaa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was geschieht beim Gasaustausch in der Lunge?",
+    "explanation": "An den Lungenbläschen gelangt Sauerstoff aus der eingeatmeten Luft ins Blut. Gleichzeitig tritt Kohlendioxid aus dem Blut in die Luft über und kann ausgeatmet werden.",
+    "difficulty": "medium",
+    "learningObjective": "Sauerstoffaufnahme und Kohlendioxidabgabe beim Gasaustausch unterscheiden.",
+    "hints": [
+      "Zwei Gase bewegen sich in entgegengesetzte Richtungen zwischen Luft und Blut."
+    ],
+    "sources": [
+      {
+        "label": "22.4 Gas Exchange",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sauerstoff gelangt ins Blut, Kohlendioxid verlässt das Blut."
+        },
+        {
+          "id": "b",
+          "text": "Beide Gase werden vollständig im Herzen hergestellt."
+        },
+        {
+          "id": "c",
+          "text": "Kohlendioxid gelangt ins Blut und Sauerstoff wird ausgeatmet."
+        },
+        {
+          "id": "d",
+          "text": "In der Lunge findet kein Austausch von Gasen statt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.body-systems",
+    "competenceId": "sport.movement-body.body-systems",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die beteiligten Körpersysteme ihrer grundlegenden Funktion zu.",
+    "explanation": "Muskeln ermöglichen Bewegung, das Skelett stützt und schützt, das Herz pumpt Blut und die Lunge übernimmt den Gasaustausch. Bei Bewegung arbeiten diese Systeme zusammen.",
+    "difficulty": "hard",
+    "learningObjective": "Grundlegende Funktionen beteiligter Körpersysteme unterscheiden.",
+    "hints": [
+      "Jedes System erfüllt eine andere Aufgabe, die beim Bewegen zusammenwirkt."
+    ],
+    "sources": [
+      {
+        "label": "19.1 Heart Anatomy",
+        "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Skelettmuskulatur"
+        },
+        {
+          "id": "b",
+          "text": "Skelett"
+        },
+        {
+          "id": "c",
+          "text": "Herz"
+        },
+        {
+          "id": "d",
+          "text": "Lunge"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Erzeugt Bewegungskräfte"
+        },
+        {
+          "id": "x",
+          "text": "Stützt den Körper und schützt Organe"
+        },
+        {
+          "id": "y",
+          "text": "Pumpt Blut durch den Kreislauf"
+        },
+        {
+          "id": "z",
+          "text": "Tauscht Sauerstoff und Kohlendioxid aus"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        },
+        {
+          "leftId": "d",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f9af849e-b248-5a0b-a5e0-f64e718c1cfa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Alltagshandlung zählt ebenfalls als körperliche Aktivität?",
+    "explanation": "Radfahren zur Schule oder zur Arbeit ist körperliche Aktivität zur Fortbewegung. Die WHO zählt auch aktive Wege und Alltagsbewegung dazu.",
+    "difficulty": "easy",
+    "learningObjective": "Aktive Fortbewegung im Alltag als körperliche Aktivität erkennen.",
+    "hints": [
+      "Bewegung zählt nicht nur dann, wenn sie als Training geplant ist."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mit dem Fahrrad einen Weg zurücklegen"
+        },
+        {
+          "id": "b",
+          "text": "Im Bus sitzen und fahren"
+        },
+        {
+          "id": "c",
+          "text": "Auf dem Sofa liegen"
+        },
+        {
+          "id": "d",
+          "text": "Still am Schreibtisch sitzen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:dcfd3538-cc8f-5328-92f5-562e8b957da1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Beschreibung passt am besten zu sitzendem Verhalten (sedentary behaviour)?",
+    "explanation": "Die WHO beschreibt sitzendes Verhalten als waches Verhalten mit niedrigem Energieverbrauch, etwa beim Sitzen, Zurücklehnen oder Liegen. Entscheidend ist nicht nur, ob ein Bildschirm genutzt wird.",
+    "difficulty": "medium",
+    "learningObjective": "Sitzendes Verhalten anhand von Körperhaltung, Wachzustand und niedrigem Energieverbrauch einordnen.",
+    "hints": [
+      "Es geht um waches Sitzen oder Liegen mit wenig Energieverbrauch."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wach am Schreibtisch sitzen und lesen"
+        },
+        {
+          "id": "b",
+          "text": "Zügig zu Fuß gehen"
+        },
+        {
+          "id": "c",
+          "text": "Laufend einen Ball dribbeln"
+        },
+        {
+          "id": "d",
+          "text": "Tanzen mit fortlaufender Bewegung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:bede3938-ad70-5994-a63a-1263721d2278",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.movement-preparation",
+    "competenceId": "sport.movement-body.movement-preparation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist ein typisches Ziel des Aufwärmens vor einer intensiveren Bewegungseinheit?",
+    "explanation": "Ein Aufwärmen beginnt mit leichteren Bewegungen und steigert die Aktivität schrittweise. So wird der Körper auf die folgende Belastung vorbereitet. Es ist keine Garantie, dass Verletzungen verhindert werden.",
+    "difficulty": "medium",
+    "learningObjective": "Den Zweck eines allgemeinen Aufwärmens erklären.",
+    "hints": [
+      "Die Belastung wird nicht abrupt begonnen, sondern schrittweise gesteigert."
+    ],
+    "sources": [
+      {
+        "label": "How to warm up before exercising",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+        "publisher": "National Health Service (NHS)",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Den Körper schrittweise auf die folgende Belastung vorbereiten"
+        },
+        {
+          "id": "b",
+          "text": "Den Körper vor der Bewegung vollständig ruhigstellen"
+        },
+        {
+          "id": "c",
+          "text": "Eine intensive Belastung ohne Übergang beginnen"
+        },
+        {
+          "id": "d",
+          "text": "Die Atmung während der gesamten Einheit anhalten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f9bebfce-48eb-595c-a881-17151f6e8819",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.movement-preparation",
+    "competenceId": "sport.movement-body.movement-preparation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt ein Cool-down am besten?",
+    "explanation": "Ein Cool-down beendet eine Bewegungseinheit allmählich. Leichte Bewegungen und passende Dehnübungen können Teil davon sein; die Belastung wird nicht abrupt beendet.",
+    "difficulty": "medium",
+    "learningObjective": "Cool-down als allmählichen Abschluss einer Bewegungseinheit einordnen.",
+    "hints": [
+      "Das Gegenstück zum schrittweisen Aufwärmen ist ein schrittweiser Abschluss."
+    ],
+    "sources": [
+      {
+        "label": "How to stretch after exercising",
+        "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+        "publisher": "National Health Service (NHS)",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Belastung nach dem Training allmählich ausklingen lassen"
+        },
+        {
+          "id": "b",
+          "text": "Direkt nach dem Training eine neue Höchstbelastung beginnen"
+        },
+        {
+          "id": "c",
+          "text": "Nach dem Training jede Bewegung vermeiden, ohne Übergang"
+        },
+        {
+          "id": "d",
+          "text": "Das Aufwärmen vollständig ersetzen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  }
+]
