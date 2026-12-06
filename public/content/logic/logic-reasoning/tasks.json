@@ -369,5 +369,1063 @@
         "technical": false
       }
     }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:a2703463-4eda-4892-9e34-8e989189badf",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.statements",
+    "competenceId": "thinking.logic.statements.inference",
+    "contentType": "single-choice",
+    "title": "L09 – Die Musikprobe",
+    "prompt": "Alle Mitglieder des Chors können Noten lesen. Ella ist Mitglied des Chors. Welche Aussage folgt zwingend?",
+    "explanation": "Für alle Chormitglieder gilt, dass sie Noten lesen können. Ella gehört dazu. Also kann Ella Noten lesen.",
+    "difficulty": "easy",
+    "learningObjective": "Eine allgemeine Aussage auf einen konkreten Fall anwenden.",
+    "hints": [
+      "Achte darauf, was für jedes Chormitglied gilt.",
+      "Ella gehört ausdrücklich zum Chor."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l09-opt-a",
+          "text": "Ella kann keine Noten lesen."
+        },
+        {
+          "id": "l09-opt-b",
+          "text": "Ella kann Noten lesen."
+        },
+        {
+          "id": "l09-opt-c",
+          "text": "Alle, die Noten lesen, sind im Chor."
+        }
+      ],
+      "correctOptionIds": [
+        "l09-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:a7d6a602-d004-4af9-92b7-8abab0c22673",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.statements",
+    "competenceId": "thinking.logic.statements.inference",
+    "contentType": "short-answer",
+    "title": "L10 – Der rote Ball",
+    "prompt": "In einer Kiste liegen ausschließlich blaue und grüne Bälle. Ein Ball ist rot. Was kannst du sicher folgern?",
+    "explanation": "In der Kiste gibt es nur blaue und grüne Bälle. Ein roter Ball gehört daher nicht zu dieser Kiste.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Aussage durch Ausschluss prüfen.",
+    "hints": [
+      "Welche Farben sind in der Kiste erlaubt?",
+      "Rot gehört nicht zu den erlaubten Farben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Der rote Ball liegt nicht in der Kiste.",
+      "acceptedAnswers": [
+        "Der rote Ball liegt nicht in der Kiste."
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:6324ab45-74c4-4168-9398-d3d1b1b416fb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.statements",
+    "competenceId": "thinking.logic.statements.implication",
+    "contentType": "single-choice",
+    "title": "L11 – Licht und Alarm",
+    "prompt": "Eine Anlage funktioniert nach dieser Regel: Wenn der Alarm ausgelöst wird, leuchtet eine Lampe. Die Lampe leuchtet. Was lässt sich daraus sicher schließen?",
+    "explanation": "Die Regel sagt nur: Alarm bedeutet leuchtende Lampe. Sie sagt nicht, dass die Lampe ausschließlich bei Alarm leuchtet. Deshalb ist nicht sicher, ob der Alarm ausgelöst wurde.",
+    "difficulty": "hard",
+    "learningObjective": "Eine Wenn-dann-Aussage nicht unzulässig umkehren.",
+    "hints": [
+      "Die Regel beschreibt, was bei Alarm passiert.",
+      "Frage dich, ob die Lampe auch aus einem anderen Grund leuchten könnte."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l11-opt-a",
+          "text": "Der Alarm wurde sicher ausgelöst."
+        },
+        {
+          "id": "l11-opt-b",
+          "text": "Der Alarm wurde sicher nicht ausgelöst."
+        },
+        {
+          "id": "l11-opt-c",
+          "text": "Das lässt sich nicht sicher sagen."
+        }
+      ],
+      "correctOptionIds": [
+        "l11-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:4495e303-2d3d-463a-acfc-39481d7d4e13",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.statements",
+    "competenceId": "thinking.logic.statements.inference",
+    "contentType": "single-choice",
+    "title": "L12 – Eintritt nur mit Karte",
+    "prompt": "Für den Leseraum gilt: Nur Personen mit einer gültigen Karte dürfen hinein. Paul ist im Leseraum. Was muss stimmen?",
+    "explanation": "Wer im Leseraum sein darf, muss eine gültige Karte haben. Paul ist im Raum. Also hat Paul eine gültige Karte.",
+    "difficulty": "medium",
+    "learningObjective": "Eine notwendige Bedingung aus einer Regel ableiten.",
+    "hints": [
+      "„Nur mit Karte“ beschreibt eine notwendige Bedingung.",
+      "Paul ist bereits im Raum."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l12-opt-a",
+          "text": "Paul hat eine gültige Karte."
+        },
+        {
+          "id": "l12-opt-b",
+          "text": "Paul arbeitet dort."
+        },
+        {
+          "id": "l12-opt-c",
+          "text": "Paul hat andere hineingelassen."
+        }
+      ],
+      "correctOptionIds": [
+        "l12-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:00cd2b16-09a9-48c1-9a2a-07c0360e0565",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.deduction",
+    "competenceId": "thinking.logic.deduction.constraints",
+    "contentType": "short-answer",
+    "title": "L13 – Die geheime Zahl",
+    "prompt": "Eine Zahl ist größer als 2, kleiner als 6 und gerade. Welche Zahl ist es?",
+    "explanation": "Zwischen 2 und 6 liegen die ganzen Zahlen 3, 4 und 5. Davon ist nur 4 gerade.",
+    "difficulty": "easy",
+    "learningObjective": "Mehrere Bedingungen gleichzeitig anwenden.",
+    "hints": [
+      "Schreibe die ganzen Zahlen zwischen 2 und 6 auf.",
+      "Welche davon ist gerade?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "4",
+      "acceptedAnswers": [
+        "4"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:1d1071aa-82e6-49ea-8cff-655674f6c4be",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.deduction",
+    "competenceId": "thinking.logic.deduction.ordering",
+    "contentType": "short-answer",
+    "title": "L14 – Die Plätze im Zug",
+    "prompt": "Drei Kinder sitzen hintereinander. Lea sitzt vor Tom. Tom sitzt vor Nuri. Wer sitzt in der Mitte?",
+    "explanation": "Lea sitzt vor Tom und Tom vor Nuri. Die Reihenfolge ist Lea, Tom, Nuri. Tom sitzt in der Mitte.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Reihenfolge aus zwei Bedingungen ableiten.",
+    "hints": [
+      "Verbinde die beiden Hinweise zu einer Kette.",
+      "Wer steht zwischen Lea und Nuri?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Tom",
+      "acceptedAnswers": [
+        "Tom"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:13c559c2-e29f-40b4-b6b3-a8b2ee14cc53",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.assignment",
+    "competenceId": "thinking.logic.assignment.mapping",
+    "contentType": "short-answer",
+    "title": "L15 – Drei Farben",
+    "prompt": "Anna, Ben und Cem haben jeweils eine andere Karte: rot, blau oder gelb. Ben hat die blaue Karte. Anna hat nicht rot. Welche Karte hat Anna?",
+    "explanation": "Ben hat bereits Blau. Für Anna bleiben Rot oder Gelb. Rot ist ausgeschlossen. Anna hat Gelb.",
+    "difficulty": "easy",
+    "learningObjective": "Zuordnungen durch Ausschluss lösen.",
+    "hints": [
+      "Blau ist schon an Ben vergeben.",
+      "Welche der beiden übrigen Farben darf Anna nicht haben?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Gelb",
+      "acceptedAnswers": [
+        "Gelb"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:b2ffbe41-a141-4e6b-b1fc-081a5dd0d180",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.assignment",
+    "competenceId": "thinking.logic.assignment.mapping",
+    "contentType": "single-choice",
+    "title": "L16 – Die Haustiere",
+    "prompt": "Mia, Noah und Leon haben je ein anderes Haustier: Katze, Hund oder Fisch. Mia hat die Katze. Leon hat keinen Hund. Noah hat den Hund nicht. Welches Tier hat Leon?",
+    "explanation": "Mia hat die Katze. Noah hat keinen Hund und kann auch nicht die Katze haben, also hat Noah den Fisch. Für Leon bleibt der Hund – aber der Hinweis sagt, dass Leon keinen Hund hat. Die Angaben widersprechen sich; es gibt keine gültige Zuordnung.",
+    "difficulty": "hard",
+    "learningObjective": "Widersprüchliche Hinweise erkennen statt eine Lösung zu erzwingen.",
+    "hints": [
+      "Ordne zuerst Mias Katze zu.",
+      "Prüfe, welche Tiere für Noah und Leon übrig bleiben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l16-opt-a",
+          "text": "Den Hund."
+        },
+        {
+          "id": "l16-opt-b",
+          "text": "Den Fisch."
+        },
+        {
+          "id": "l16-opt-c",
+          "text": "Es gibt keine gültige Zuordnung."
+        }
+      ],
+      "correctOptionIds": [
+        "l16-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:a1a87052-6e02-4553-95fd-5830c188ee8f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.assignment",
+    "competenceId": "thinking.logic.assignment.mapping",
+    "contentType": "short-answer",
+    "title": "L17 – Die drei Getränke",
+    "prompt": "Lina, Emil und Sara trinken je ein anderes Getränk: Milch, Wasser oder Apfelsaft. Lina trinkt keinen Apfelsaft. Emil trinkt Milch. Sara trinkt kein Wasser. Was trinkt Lina?",
+    "explanation": "Emil hat Milch. Für Lina und Sara bleiben Wasser und Apfelsaft. Lina trinkt keinen Apfelsaft, also trinkt Lina Wasser. Sara bekommt Apfelsaft.",
+    "difficulty": "medium",
+    "learningObjective": "Drei eindeutige Zuordnungen schrittweise bestimmen.",
+    "hints": [
+      "Milch ist bereits Emil zugeordnet.",
+      "Für Lina bleiben Wasser und Apfelsaft."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Wasser",
+      "acceptedAnswers": [
+        "Wasser"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:07a3e752-d836-4143-83ef-f13e3bc73ba6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.assignment",
+    "competenceId": "thinking.logic.assignment.mapping",
+    "contentType": "short-answer",
+    "title": "L18 – Die Sitzordnung",
+    "prompt": "Mara, Oskar und Pia sitzen auf drei nummerierten Plätzen 1, 2 und 3. Oskar sitzt auf Platz 2. Mara sitzt nicht auf Platz 1. Auf welchem Platz sitzt Mara?",
+    "explanation": "Oskar sitzt auf Platz 2. Mara kann nicht auf Platz 1 sitzen. Daher bleibt für Mara nur Platz 3.",
+    "difficulty": "easy",
+    "learningObjective": "Eine feste Zuordnung und einen Ausschluss kombinieren.",
+    "hints": [
+      "Platz 2 ist bereits vergeben.",
+      "Platz 1 ist für Mara ausgeschlossen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:b03ba80b-7797-4924-bc71-b7fda1e9a3b1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.assignment",
+    "competenceId": "thinking.logic.assignment.mapping",
+    "contentType": "short-answer",
+    "title": "L19 – Wer hat welches Buch?",
+    "prompt": "Aylin, Ben und Clara besitzen je ein anderes Buch: Abenteuer, Tiere oder Weltraum. Ben hat das Tierbuch. Aylin hat weder das Tierbuch noch das Weltraumbuch. Welches Buch hat Clara?",
+    "explanation": "Ben hat das Tierbuch. Aylin kann weder Tier noch Weltraum haben und besitzt deshalb das Abenteuerbuch. Für Clara bleibt das Weltraumbuch.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrere Ausschlüsse zu einer vollständigen Zuordnung verbinden.",
+    "hints": [
+      "Ben hat bereits das Tierbuch.",
+      "Aylin muss das Abenteuerbuch haben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Weltraum",
+      "acceptedAnswers": [
+        "Weltraum"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:df42deb9-0399-4fdc-b054-5f314c4d7ae3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.truth-lies",
+    "competenceId": "thinking.logic.truth-lies.consistency",
+    "contentType": "single-choice",
+    "title": "L20 – Die drei Kisten",
+    "prompt": "Ein Schlüssel liegt in genau einer von drei Kisten: A, B oder C. Es stimmt genau eine Aussage: A sagt „Der Schlüssel liegt nicht in A.“ B sagt „Der Schlüssel liegt in A.“ C sagt „Der Schlüssel liegt nicht in B.“ In welcher Kiste liegt der Schlüssel?",
+    "explanation": "Liegt der Schlüssel in A, sind B und C wahr. Liegt er in C, sind A und C wahr. Nur bei Kiste B ist genau eine Aussage wahr: die von A.",
+    "difficulty": "hard",
+    "learningObjective": "Wahrheitsbedingungen für mehrere mögliche Fälle systematisch prüfen.",
+    "hints": [
+      "Prüfe die drei möglichen Kisten nacheinander.",
+      "Gesucht ist der Fall mit genau einer wahren Aussage."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l20-opt-a",
+          "text": "A"
+        },
+        {
+          "id": "l20-opt-b",
+          "text": "B"
+        },
+        {
+          "id": "l20-opt-c",
+          "text": "C"
+        }
+      ],
+      "correctOptionIds": [
+        "l20-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:3d66b203-3d66-45a9-ade4-6656330ecf83",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.truth-lies",
+    "competenceId": "thinking.logic.truth-lies.consistency",
+    "contentType": "single-choice",
+    "title": "L21 – Wer sagt die Wahrheit?",
+    "prompt": "Auf einer Insel sagen Ehrliche immer die Wahrheit und Schwindler lügen immer. Kim sagt: „Ich bin ein Schwindler.“ Kann Kim eine der beiden Personen sein?",
+    "explanation": "Wäre Kim ehrlich, wäre die Aussage „Ich bin ein Schwindler“ wahr – das widerspricht der Ehrlichkeit. Wäre Kim ein Schwindler, wäre die Aussage falsch – dann wäre Kim tatsächlich kein Schwindler. Beides führt zum Widerspruch. Kim kann unter diesen Regeln keine der beiden Rollen haben.",
+    "difficulty": "hard",
+    "learningObjective": "Selbstbezügliche Aussagen auf Widersprüche prüfen.",
+    "hints": [
+      "Prüfe zuerst: Was wäre, wenn Kim ehrlich ist?",
+      "Prüfe danach: Was wäre, wenn Kim lügt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l21-opt-a",
+          "text": "Ja, Kim ist ehrlich."
+        },
+        {
+          "id": "l21-opt-b",
+          "text": "Ja, Kim ist ein Schwindler."
+        },
+        {
+          "id": "l21-opt-c",
+          "text": "Nein, beides führt zum Widerspruch."
+        }
+      ],
+      "correctOptionIds": [
+        "l21-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:620e90d2-4b33-402c-b05f-40e33edbbf28",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.truth-lies",
+    "competenceId": "thinking.logic.truth-lies.consistency",
+    "contentType": "short-answer",
+    "title": "L22 – Der verschwundene Keks",
+    "prompt": "Genau eine Person hat den Keks genommen. Alex sagt: „Ben war es.“ Ben sagt: „Ich war es nicht.“ Es ist bekannt, dass genau eine dieser beiden Aussagen wahr ist. Wer hat den Keks genommen?",
+    "explanation": "Die Hinweise reichen nicht aus. Wenn Ben den Keks nahm, ist Alex’ Aussage wahr und Bens Aussage falsch. Wenn Alex den Keks nahm, ist Alex’ Aussage falsch und Bens Aussage wahr. In beiden Fällen ist genau eine Aussage wahr. Deshalb lässt sich nicht entscheiden, wer den Keks nahm.",
+    "difficulty": "medium",
+    "learningObjective": "Erkennen, wenn eine Bedingung mehrere mögliche Lösungen zulässt.",
+    "hints": [
+      "Prüfe den Fall, dass Ben den Keks genommen hat.",
+      "Prüfe danach den Fall, dass Alex den Keks genommen hat. Erfüllen beide die Bedingung?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Das lässt sich nicht eindeutig bestimmen.",
+      "acceptedAnswers": [
+        "Das lässt sich nicht eindeutig bestimmen."
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:57d72060-1460-4c38-aa44-50863a079d99",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.truth-lies",
+    "competenceId": "thinking.logic.truth-lies.consistency",
+    "contentType": "single-choice",
+    "title": "L23 – Zwei Hinweise zum Schatz",
+    "prompt": "Der Schatz liegt entweder im roten oder im blauen Raum. Lea sagt: „Der Schatz ist im roten Raum.“ Max sagt: „Der Schatz ist nicht im roten Raum.“ Genau eine Person sagt die Wahrheit. Was weißt du über den Schatz?",
+    "explanation": "Die Aussagen widersprechen sich direkt. Bei genau zwei Möglichkeiten ist eine Aussage wahr und die andere falsch – unabhängig davon, in welchem Raum der Schatz liegt. Die Hinweise reichen nicht aus, um den Raum zu bestimmen.",
+    "difficulty": "medium",
+    "learningObjective": "Erkennen, wenn Aussagen keine eindeutige Lösung liefern.",
+    "hints": [
+      "Die beiden Aussagen sind Gegenteile.",
+      "Prüfe, ob beide möglichen Räume die Bedingung erfüllen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l23-opt-a",
+          "text": "Er liegt im roten Raum."
+        },
+        {
+          "id": "l23-opt-b",
+          "text": "Er liegt im blauen Raum."
+        },
+        {
+          "id": "l23-opt-c",
+          "text": "Der Raum lässt sich nicht bestimmen."
+        }
+      ],
+      "correctOptionIds": [
+        "l23-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:88a2c46e-7f46-428b-812e-539a50e32a0f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.truth-lies",
+    "competenceId": "thinking.logic.truth-lies.consistency",
+    "contentType": "single-choice",
+    "title": "L24 – Die Aussage auf dem Zettel",
+    "prompt": "Auf einem Zettel steht: „Dieser Satz ist falsch.“ Welche Beschreibung trifft zu?",
+    "explanation": "Wenn der Satz wahr wäre, müsste er falsch sein. Wenn er falsch wäre, wäre seine Aussage über die eigene Falschheit wahr. Der Satz erzeugt einen Widerspruch und lässt sich nicht widerspruchsfrei als wahr oder falsch einordnen.",
+    "difficulty": "hard",
+    "learningObjective": "Ein logisches Paradoxon erkennen und begründen.",
+    "hints": [
+      "Nimm zunächst an, der Satz ist wahr.",
+      "Was folgt dann laut Satz?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l24-opt-a",
+          "text": "Der Satz ist eindeutig wahr."
+        },
+        {
+          "id": "l24-opt-b",
+          "text": "Der Satz ist eindeutig falsch."
+        },
+        {
+          "id": "l24-opt-c",
+          "text": "Der Satz führt zu einem Widerspruch."
+        }
+      ],
+      "correctOptionIds": [
+        "l24-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:49a20886-2ce6-422d-ae03-ad36aebabd6e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.detective",
+    "competenceId": "thinking.logic.detective.inference",
+    "contentType": "short-answer",
+    "title": "L25 – Die nassen Fußspuren",
+    "prompt": "Nach einer Regenpause sind im Flur nasse Fußspuren zu sehen. Nur drei Personen waren draußen: Jule, Karim und Lotte. Jule kam mit trockenen Schuhen herein. Karim trug Gummistiefel, die noch nass sind. Lotte war gar nicht draußen. Von wem können die Spuren stammen?",
+    "explanation": "Jule hatte trockene Schuhe und Lotte war nicht draußen. Karim war draußen und seine Stiefel sind nass. Die Spuren können daher von Karim stammen.",
+    "difficulty": "easy",
+    "learningObjective": "Hinweise zu Personen vergleichen und Unpassendes ausschließen.",
+    "hints": [
+      "Wer war nicht draußen?",
+      "Wessen Schuhe waren ausdrücklich trocken?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Karim",
+      "acceptedAnswers": [
+        "Karim"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:2b5ef89f-0405-4d42-8079-1f5b5e502d16",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.detective",
+    "competenceId": "thinking.logic.detective.inference",
+    "contentType": "single-choice",
+    "title": "L26 – Das offene Fenster",
+    "prompt": "Ein Ball liegt im Klassenzimmer. Das Fenster ist offen. Der Ball passt durch das Fenster. Niemand hat die Tür benutzt. Welche Erklärung ist mit allen Hinweisen vereinbar?",
+    "explanation": "Der Ball kann durch das offene Fenster ins Zimmer gelangt sein. Die Hinweise beweisen nicht, wer ihn geworfen hat, aber sie lassen diesen Weg als Erklärung zu.",
+    "difficulty": "medium",
+    "learningObjective": "Zwischen einer möglichen Erklärung und einem bewiesenen Täter unterscheiden.",
+    "hints": [
+      "Die Tür wurde laut Hinweis nicht benutzt.",
+      "Das Fenster ist offen und der Ball passt hindurch."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l26-opt-a",
+          "text": "Der Hausmeister hat ihn gebracht."
+        },
+        {
+          "id": "l26-opt-b",
+          "text": "Der Ball kann durch das Fenster gekommen sein."
+        },
+        {
+          "id": "l26-opt-c",
+          "text": "Ein Schüler muss die Tür geöffnet haben."
+        }
+      ],
+      "correctOptionIds": [
+        "l26-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:049b2a8c-c78c-4046-a88c-bf2c33a9c86b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.detective",
+    "competenceId": "thinking.logic.detective.inference",
+    "contentType": "single-choice",
+    "title": "L27 – Die verschwundene Kreide",
+    "prompt": "Die Kreide lag vor der Pause auf dem Lehrerpult. Nach der Pause liegt sie in der Schublade. Während der Pause waren drei Kinder im Raum. Nia sagt: „Ich habe die Kreide nicht bewegt.“ Omar sagt: „Nia hat sie in die Schublade gelegt.“ Pia sagt: „Omar war es nicht.“ Es gibt keine weiteren Hinweise. Was lässt sich sicher sagen?",
+    "explanation": "Die Aussagen allein reichen nicht aus, um zu bestimmen, wer die Kreide bewegt hat. Es ist möglich, dass einzelne Aussagen falsch sind; es gibt keine Regel, wer die Wahrheit sagt.",
+    "difficulty": "medium",
+    "learningObjective": "Fehlende Informationen erkennen und voreilige Schuldzuweisungen vermeiden.",
+    "hints": [
+      "Es gibt keine Information darüber, wer immer die Wahrheit sagt.",
+      "Mehrere Erklärungen können zu den Aussagen passen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l27-opt-a",
+          "text": "Nia war es."
+        },
+        {
+          "id": "l27-opt-b",
+          "text": "Omar war es."
+        },
+        {
+          "id": "l27-opt-c",
+          "text": "Die verantwortliche Person lässt sich nicht sicher bestimmen."
+        }
+      ],
+      "correctOptionIds": [
+        "l27-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:3c512c89-d2a1-409a-893b-24b3d2b24ccb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.detective",
+    "competenceId": "thinking.logic.detective.inference",
+    "contentType": "single-choice",
+    "title": "L28 – Der fehlende Schlüssel",
+    "prompt": "Der Schlüssel war am Morgen in der Schale. Mittags ist die Schale leer. Der Schlüssel kann nur von einer Person genommen worden sein. Ava war den ganzen Vormittag nicht im Haus. Ben war im Haus. Cem war im Haus. Welche Aussage ist sicher?",
+    "explanation": "Ava scheidet aus, weil sie nicht im Haus war. Ben und Cem waren beide im Haus. Ohne weitere Hinweise lässt sich nicht entscheiden, wer den Schlüssel nahm.",
+    "difficulty": "easy",
+    "learningObjective": "Zwischen Ausschluss und eindeutiger Identifikation unterscheiden.",
+    "hints": [
+      "Wer kann sicher ausgeschlossen werden?",
+      "Bleiben danach noch mehrere Personen übrig?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l28-opt-a",
+          "text": "Ava nahm den Schlüssel."
+        },
+        {
+          "id": "l28-opt-b",
+          "text": "Ben nahm den Schlüssel."
+        },
+        {
+          "id": "l28-opt-c",
+          "text": "Ben oder Cem kommen infrage."
+        }
+      ],
+      "correctOptionIds": [
+        "l28-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:fa770f9b-bff9-4ffd-99d7-5de316c76afe",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.detective",
+    "competenceId": "thinking.logic.detective.inference",
+    "contentType": "short-answer",
+    "title": "L29 – Die falsche Spur",
+    "prompt": "Im Garten wurde ein Drachen gefunden. Es gibt drei Hinweise: Der Drachen ist blau. Er gehört weder Mia noch Paul. Er gehört einem Kind aus der Gruppe mit genau drei Kindern: Mia, Paul und Sam. Wem gehört der Drachen?",
+    "explanation": "Mia und Paul sind ausgeschlossen. Aus der Dreiergruppe bleibt nur Sam.",
+    "difficulty": "easy",
+    "learningObjective": "Eine kleine Menge möglicher Personen systematisch eingrenzen.",
+    "hints": [
+      "Welche beiden Personen sind ausdrücklich ausgeschlossen?",
+      "Wer bleibt aus der Dreiergruppe übrig?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Sam",
+      "acceptedAnswers": [
+        "Sam"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:79b190fc-528b-42a1-b552-fa4b50b3d938",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.logic-reasoning",
+    "topicId": "thinking.logic.detective",
+    "competenceId": "thinking.logic.detective.inference",
+    "contentType": "single-choice",
+    "title": "L30 – Der verschwundene Apfel",
+    "prompt": "Ein Apfel lag in einer Schale. Später ist er weg. Drei Kinder machen Angaben: Lina: „Tom war in der Küche.“ Tom: „Ich habe den Apfel nicht genommen.“ Mira: „Lina war nicht in der Küche.“ Du weißt nur, dass genau eine der drei Aussagen falsch ist. Wer nahm den Apfel?",
+    "explanation": "Die Bedingung sagt nur, dass genau eine Aussage falsch ist. Sie legt nicht fest, dass die Person in der Küche den Apfel nahm. Außerdem gibt es keine Aussage, die eine Person als Täter identifiziert. Die Täterschaft ist nicht eindeutig bestimmbar.",
+    "difficulty": "hard",
+    "learningObjective": "Prüfen, ob die Hinweise die gesuchte Frage überhaupt logisch beantworten.",
+    "hints": [
+      "Die Aussagen betreffen Aufenthaltsorte und eine Verneinung.",
+      "Gibt es eine Aussage, die das Nehmen des Apfels direkt belegt?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "l30-opt-a",
+          "text": "Lina."
+        },
+        {
+          "id": "l30-opt-b",
+          "text": "Tom."
+        },
+        {
+          "id": "l30-opt-c",
+          "text": "Mira."
+        },
+        {
+          "id": "l30-opt-d",
+          "text": "Das lässt sich nicht eindeutig bestimmen."
+        }
+      ],
+      "correctOptionIds": [
+        "l30-opt-d"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
   }
 ]

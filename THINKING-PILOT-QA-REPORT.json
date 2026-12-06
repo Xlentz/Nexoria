@@ -1,44 +1,76 @@
 {
-  "appVersion": "0.9.6-rc.3",
-  "baseVersion": "0.9.6-rc.2",
+  "appVersion": "0.9.6-rc.4",
+  "baseVersion": "0.9.6-rc.3",
   "feature": "thinking.logic-reasoning",
-  "pilotTaskCount": 8,
+  "pilotTaskCount": 30,
+  "newTaskCount": 22,
+  "retainedTaskCount": 8,
+  "moduleDistribution": {
+    "thinking.logic.assignment": 6,
+    "thinking.logic.deduction": 6,
+    "thinking.logic.detective": 6,
+    "thinking.logic.statements": 6,
+    "thinking.logic.truth-lies": 6
+  },
   "statusDistribution": {
-    "draft": 8
+    "draft": 30
   },
   "contentTypeDistribution": {
-    "single-choice": 3,
-    "short-answer": 5
+    "single-choice": 15,
+    "short-answer": 15
   },
   "difficultyDistribution": {
-    "easy": 4,
-    "medium": 3,
-    "hard": 1
+    "easy": 12,
+    "medium": 11,
+    "hard": 7
   },
   "categoryRegistry": "PASS",
   "canonicalContentSchema": "PASS",
-  "contentValidation": "PASS",
-  "semanticPilotChecks": "PASS",
+  "contentValidation": {
+    "status": "PASS",
+    "records": 30,
+    "failed": 0
+  },
+  "semanticPilotChecks": {
+    "status": "PASS",
+    "checks": [
+      "five modules contain six tasks each",
+      "unique content IDs",
+      "unique option IDs",
+      "single-choice references resolve",
+      "short-answer expected values are accepted",
+      "three-box truth puzzle has one solution",
+      "cookie statements remain explicitly underdetermined",
+      "contradictory pet assignment is detected"
+    ]
+  },
   "pythonTests": {
-    "passed": 46,
+    "passed": 53,
     "failed": 0
   },
   "adaptiveNodeTests": {
     "passed": 18,
     "failed": 0
   },
-  "offlinePrecache": "PASS",
   "typescriptTypecheck": "BLOCKED",
-  "typecheckBlockReason": "React and Vite dependencies are not installed in the extracted environment; no node_modules directory was present.",
+  "typecheckBlockReason": "React, React DOM, Vite and their type declarations are absent because node_modules is not installed. The compiler output is therefore dominated by unresolved dependency and JSX type errors; it cannot establish whether the application source itself typechecks.",
   "productionBuild": "NOT_RUN",
   "browserRuntimeTest": "NOT_RUN",
   "iphoneTest": "NOT_RUN",
+  "offlineRuntimeTest": "NOT_RUN",
   "editorialApproval": false,
   "technicalApproval": false,
   "appDataStatus": "draft",
   "notes": [
-    "The existing repository Content Record 1.3 schema was reused; no competing schema was introduced.",
-    "The pilot remains draft because TypeScript/build and browser/iPhone verification are outstanding.",
-    "Age target 8–10 is documented in the pilot integration note and UI; the repository schema 1.3 does not define an ageRange field."
-  ]
+    "Existing Content Record 1.3 and runtime UI were reused.",
+    "Only single-choice and short-answer tasks were added because those are the content types currently handled by ThinkingPage.",
+    "No new UI, answer-engine, persistence, XP, or gamification logic was introduced.",
+    "Automated logic checks do not replace independent human editorial approval.",
+    "The RC3 user function confirmation applies to the earlier pilot, not to the full 30-task RC4 content set."
+  ],
+  "fullRepositoryContentValidation": {
+    "status": "PASS",
+    "records": 730,
+    "failed": 0
+  }
 }

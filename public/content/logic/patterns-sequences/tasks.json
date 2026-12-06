@@ -1,0 +1,1339 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:5616e81f-09cd-4dfe-a8c8-5dc49591db1b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.numbers",
+    "competenceId": "thinking.patterns.numbers.continue-rule",
+    "contentType": "single-choice",
+    "title": "M01 – Zahlenfolge in Zweierschritten",
+    "prompt": "Welche Zahl folgt? 2 – 4 – 6 – 8 – ?",
+    "explanation": "Die Zahlen werden jeweils um 2 größer. Nach 8 kommt 10.",
+    "difficulty": "easy",
+    "learningObjective": "Eine einfache Zahlenfolge durch Erkennen einer konstanten Schrittweite fortsetzen.",
+    "hints": [
+      "Vergleiche jeweils zwei benachbarte Zahlen.",
+      "Die Zahl wächst jedes Mal um denselben Betrag."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m01-opt-a",
+          "text": "9"
+        },
+        {
+          "id": "m01-opt-b",
+          "text": "10"
+        },
+        {
+          "id": "m01-opt-c",
+          "text": "11"
+        }
+      ],
+      "correctOptionIds": [
+        "m01-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:9c2fd59c-0bdd-465f-b8f4-11af163e8194",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.numbers",
+    "competenceId": "thinking.patterns.numbers.continue-rule",
+    "contentType": "short-answer",
+    "title": "M02 – Immer drei mehr",
+    "prompt": "Setze die Folge fort: 5 – 8 – 11 – 14 – ?",
+    "explanation": "Jede Zahl wächst um 3. Deshalb lautet die nächste Zahl 17.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Zahlenfolge mit gleichbleibendem Zuwachs fortsetzen.",
+    "hints": [
+      "Rechne den Abstand zwischen zwei Nachbarzahlen aus.",
+      "Übertrage diesen Abstand auf die letzte Zahl."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "17",
+      "acceptedAnswers": [
+        "17"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:dc278dfa-ee63-4584-8be6-9ba92d00306e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.numbers",
+    "competenceId": "thinking.patterns.numbers.continue-rule",
+    "contentType": "single-choice",
+    "title": "M03 – Rückwärts zählen",
+    "prompt": "Welche Zahl fehlt? 30 – 25 – 20 – 15 – ?",
+    "explanation": "Die Folge wird jeweils um 5 kleiner. Auf 15 folgt 10.",
+    "difficulty": "medium",
+    "learningObjective": "Eine absteigende Zahlenfolge mit konstanter Schrittweite erkennen.",
+    "hints": [
+      "Die Zahlen werden kleiner, nicht größer.",
+      "Wie viel wird jedes Mal abgezogen?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m03-opt-a",
+          "text": "5"
+        },
+        {
+          "id": "m03-opt-b",
+          "text": "10"
+        },
+        {
+          "id": "m03-opt-c",
+          "text": "12"
+        }
+      ],
+      "correctOptionIds": [
+        "m03-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:14c76df9-97ab-4e34-aafe-f95854bd97de",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.numbers",
+    "competenceId": "thinking.patterns.numbers.continue-rule",
+    "contentType": "short-answer",
+    "title": "M04 – Größere Sprünge",
+    "prompt": "Welche Zahl folgt nach dieser Regel? 3 – 7 – 13 – 21 – 31 – ?",
+    "explanation": "Die Schrittweite wächst von 4 über 6, 8 und 10 auf 12. Daher folgt 43.",
+    "difficulty": "hard",
+    "learningObjective": "Eine Folge mit systematisch wachsender Schrittweite analysieren.",
+    "hints": [
+      "Betrachte nicht nur die Zahlen, sondern auch ihre Abstände.",
+      "Welcher Abstand kommt nach +10?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "43",
+      "acceptedAnswers": [
+        "43"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:a1237fbf-f51f-4758-8d5a-6ed73d2ce784",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.letters",
+    "competenceId": "thinking.patterns.letters.alphabet-step",
+    "contentType": "single-choice",
+    "title": "M05 – Buchstaben in Einerschritten",
+    "prompt": "Welcher Buchstabe folgt? A – B – C – D – ?",
+    "explanation": "Die Buchstaben gehen im Alphabet Schritt für Schritt weiter. Auf D folgt E.",
+    "difficulty": "easy",
+    "learningObjective": "Eine einfache alphabetische Reihenfolge fortsetzen.",
+    "hints": [
+      "Gehe im Alphabet einen Platz weiter."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m05-opt-a",
+          "text": "E"
+        },
+        {
+          "id": "m05-opt-b",
+          "text": "F"
+        },
+        {
+          "id": "m05-opt-c",
+          "text": "G"
+        }
+      ],
+      "correctOptionIds": [
+        "m05-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:27270d5f-728f-4f76-8a77-f82fb2456241",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.letters",
+    "competenceId": "thinking.patterns.letters.alphabet-step",
+    "contentType": "short-answer",
+    "title": "M06 – Jeder zweite Buchstabe",
+    "prompt": "Setze fort: A – C – E – G – ?",
+    "explanation": "Die Folge springt immer um zwei Buchstabenplätze weiter: A, C, E, G, I.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Buchstabenfolge mit konstantem Abstand fortsetzen.",
+    "hints": [
+      "Zähle die Alphabetplätze, nicht nur die sichtbaren Buchstaben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "I",
+      "acceptedAnswers": [
+        "I"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:90dab4ad-b701-4e3f-b4db-4d73147af345",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.letters",
+    "competenceId": "thinking.patterns.letters.alphabet-step",
+    "contentType": "single-choice",
+    "title": "M07 – Rückwärts im Alphabet",
+    "prompt": "Welcher Buchstabe folgt? H – G – F – E – ?",
+    "explanation": "Die Folge geht im Alphabet rückwärts. Nach E kommt D.",
+    "difficulty": "medium",
+    "learningObjective": "Eine rückwärts laufende alphabetische Folge erkennen.",
+    "hints": [
+      "Die Buchstaben bewegen sich im Alphabet zurück."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m07-opt-a",
+          "text": "C"
+        },
+        {
+          "id": "m07-opt-b",
+          "text": "D"
+        },
+        {
+          "id": "m07-opt-c",
+          "text": "F"
+        }
+      ],
+      "correctOptionIds": [
+        "m07-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:3461c45c-deec-472a-a7d5-cf2cc54b14e0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.letters",
+    "competenceId": "thinking.patterns.letters.alphabet-step",
+    "contentType": "short-answer",
+    "title": "M08 – Buchstaben mit größerem Abstand",
+    "prompt": "Welcher Buchstabe folgt nach dieser Regel? B – E – H – K – ?",
+    "explanation": "Die Folge springt jeweils drei Alphabetplätze weiter: B, E, H, K, N.",
+    "difficulty": "hard",
+    "learningObjective": "Alphabetische Abstände bestimmen und übertragen.",
+    "hints": [
+      "Denke in Alphabetplätzen: K, L, M, N."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "N",
+      "acceptedAnswers": [
+        "N"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:9f2bfdcb-16bd-4bde-9850-575c754b845c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.symbols",
+    "competenceId": "thinking.patterns.symbols.repeat-and-change",
+    "contentType": "single-choice",
+    "title": "M09 – Symbole wiederholen sich",
+    "prompt": "Welches Symbol kommt als Nächstes? ○ – △ – ○ – △ – ○ – ?",
+    "explanation": "Die beiden Symbole wechseln sich immer ab: Kreis, Dreieck, Kreis, Dreieck. Danach kommt ein Dreieck.",
+    "difficulty": "easy",
+    "learningObjective": "Ein einfaches Wechselmuster erkennen und fortsetzen.",
+    "hints": [
+      "Beobachte, ob sich die Symbole abwechseln."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m09-opt-a",
+          "text": "○"
+        },
+        {
+          "id": "m09-opt-b",
+          "text": "△"
+        },
+        {
+          "id": "m09-opt-c",
+          "text": "□"
+        }
+      ],
+      "correctOptionIds": [
+        "m09-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:5f75bfea-2eb0-425a-a5fa-46a6de4b6cdd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.symbols",
+    "competenceId": "thinking.patterns.symbols.repeat-and-change",
+    "contentType": "single-choice",
+    "title": "M10 – Dreiergruppe",
+    "prompt": "Welche Form setzt die Reihe fort? □ – ○ – △ – □ – ○ – ?",
+    "explanation": "Die Dreiergruppe Quadrat, Kreis, Dreieck wiederholt sich. Nach Quadrat und Kreis folgt Dreieck.",
+    "difficulty": "easy",
+    "learningObjective": "Eine wiederkehrende Symbolgruppe erkennen.",
+    "hints": [
+      "Suche nach einer Gruppe, die sich wiederholt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m10-opt-a",
+          "text": "□"
+        },
+        {
+          "id": "m10-opt-b",
+          "text": "○"
+        },
+        {
+          "id": "m10-opt-c",
+          "text": "△"
+        }
+      ],
+      "correctOptionIds": [
+        "m10-opt-c"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:fe0c4e11-b720-419a-982c-c8cc9f4bf4cc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.symbols",
+    "competenceId": "thinking.patterns.symbols.repeat-and-change",
+    "contentType": "short-answer",
+    "title": "M11 – Zwei Symbole, ein Wechsel",
+    "prompt": "Setze fort: ★ – ★ – ○ – ★ – ★ – ○ – ? Welches Symbol kommt als Nächstes?",
+    "explanation": "Der Block ★ – ★ – ○ wiederholt sich. Deshalb beginnt der nächste Block mit einem Stern.",
+    "difficulty": "medium",
+    "learningObjective": "Wiederholte Symbolblöcke erkennen.",
+    "hints": [
+      "Achte auf die Anzahl jedes Symbols im wiederkehrenden Block."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "Stern",
+      "acceptedAnswers": [
+        "Stern",
+        "★"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:023d7dff-c419-4431-9652-bd2b7893b63d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.symbols",
+    "competenceId": "thinking.patterns.symbols.repeat-and-change",
+    "contentType": "single-choice",
+    "title": "M12 – Symbolfolge mit wachsender Gruppe",
+    "prompt": "Die Symbolreihenfolge lautet ○, △, □, ★. Welche Gruppe kommt als Nächstes? ○ | ○△ | ○△□ | ?",
+    "explanation": "Jede neue Gruppe enthält die bisherigen Symbole und ergänzt das nächste Symbol der Reihe. Die vierte Gruppe lautet ○△□★.",
+    "difficulty": "hard",
+    "learningObjective": "Eine aufbauende Symbolfolge mit kumulativer Ergänzung erkennen.",
+    "hints": [
+      "Jede Gruppe ist länger als die vorherige.",
+      "Das bisherige Muster bleibt erhalten und wird um ein Symbol ergänzt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m12-opt-a",
+          "text": "○△□"
+        },
+        {
+          "id": "m12-opt-b",
+          "text": "○△□★"
+        },
+        {
+          "id": "m12-opt-c",
+          "text": "△□★"
+        }
+      ],
+      "correctOptionIds": [
+        "m12-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:0fed14eb-eccc-4a11-be39-b4c7cb23b9b3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.geometry",
+    "competenceId": "thinking.patterns.geometry.shape-properties",
+    "contentType": "single-choice",
+    "title": "M13 – Formen nach Seiten",
+    "prompt": "Welche Form folgt? Dreieck – Quadrat – Fünfeck – ?",
+    "explanation": "Die Anzahl der Seiten steigt jeweils um eins: 3, 4, 5. Danach kommt eine Form mit 6 Seiten, ein Sechseck.",
+    "difficulty": "easy",
+    "learningObjective": "Ein geometrisches Muster anhand der Seitenanzahl fortsetzen.",
+    "hints": [
+      "Zähle die Seiten der Formen.",
+      "Die Anzahl steigt jedes Mal um eins."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m13-opt-a",
+          "text": "Sechseck"
+        },
+        {
+          "id": "m13-opt-b",
+          "text": "Kreis"
+        },
+        {
+          "id": "m13-opt-c",
+          "text": "Dreieck"
+        }
+      ],
+      "correctOptionIds": [
+        "m13-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:f3711a88-2b12-477e-8343-b54c5aa82038",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.geometry",
+    "competenceId": "thinking.patterns.geometry.shape-properties",
+    "contentType": "single-choice",
+    "title": "M14 – Klein und groß im Wechsel",
+    "prompt": "Welche Form folgt? kleiner Kreis – großer Kreis – kleiner Kreis – großer Kreis – ?",
+    "explanation": "Die Größe wechselt zwischen klein und groß. Nach groß folgt wieder klein.",
+    "difficulty": "easy",
+    "learningObjective": "Ein visuelles Wechselmuster anhand der Größe erkennen.",
+    "hints": [
+      "Achte nur auf die Größe, nicht auf die Form."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m14-opt-a",
+          "text": "großer Kreis"
+        },
+        {
+          "id": "m14-opt-b",
+          "text": "kleiner Kreis"
+        },
+        {
+          "id": "m14-opt-c",
+          "text": "kleines Quadrat"
+        }
+      ],
+      "correctOptionIds": [
+        "m14-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:822aa6f4-b40b-423a-89db-443a043dc789",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.geometry",
+    "competenceId": "thinking.patterns.geometry.shape-properties",
+    "contentType": "short-answer",
+    "title": "M15 – Drehung in Vierteldrehungen",
+    "prompt": "Ein Pfeil zeigt zuerst nach oben, dann nach rechts, dann nach unten. Wohin zeigt er nach der nächsten gleichen Drehung?",
+    "explanation": "Jede Drehung geht um 90 Grad im Uhrzeigersinn. Auf unten folgt links.",
+    "difficulty": "medium",
+    "learningObjective": "Eine wiederholte Drehbewegung gedanklich fortsetzen.",
+    "hints": [
+      "Stelle dir eine Kompassrose mit vier Richtungen vor."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "links",
+      "acceptedAnswers": [
+        "links",
+        "nach links"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:7689c86b-a71d-4f09-8ccd-9c385d6d7fb3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.geometry",
+    "competenceId": "thinking.patterns.geometry.shape-properties",
+    "contentType": "single-choice",
+    "title": "M16 – Form und Füllung",
+    "prompt": "Welche Form folgt? leeres Dreieck – gefülltes Quadrat – leeres Fünfeck – gefülltes Sechseck – ?",
+    "explanation": "Die Form erhält jeweils eine Seite mehr: Dreieck, Quadrat, Fünfeck, Sechseck, Siebeneck. Gleichzeitig wechselt die Füllung leer/gefüllt. Als Nächstes kommt ein leeres Siebeneck.",
+    "difficulty": "hard",
+    "learningObjective": "Zwei unabhängige Merkmale eines Musters gleichzeitig verfolgen.",
+    "hints": [
+      "Verfolge die Seitenzahl und die Füllung getrennt.",
+      "Die Seitenzahl steigt jeweils um eins; die Füllung wechselt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m16-opt-a",
+          "text": "gefülltes Siebeneck"
+        },
+        {
+          "id": "m16-opt-b",
+          "text": "leeres Siebeneck"
+        },
+        {
+          "id": "m16-opt-c",
+          "text": "leeres Sechseck"
+        }
+      ],
+      "correctOptionIds": [
+        "m16-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:2b419cdf-a0db-4b4e-808a-a094ea852285",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.regularity",
+    "competenceId": "thinking.patterns.regularity.identify-rule",
+    "contentType": "single-choice",
+    "title": "M17 – Wechselmuster erkennen",
+    "prompt": "Welche Folge folgt dem Muster „abwechselnd gerade und ungerade Zahl“?",
+    "explanation": "In der Folge 2, 5, 8 wechseln sich gerade und ungerade Zahlen nicht ab; in 4, 7, 10 wechseln sie ebenfalls nicht. 2, 5, 6, 9 wechselt gerade, ungerade, gerade, ungerade.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Folge nach einer ausdrücklich genannten Eigenschaft prüfen.",
+    "hints": [
+      "Gerade Zahlen sind durch 2 teilbar.",
+      "Prüfe die Eigenschaft jeder Zahl der Reihe nach."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m17-opt-a",
+          "text": "2 – 5 – 6 – 9"
+        },
+        {
+          "id": "m17-opt-b",
+          "text": "2 – 4 – 7 – 9"
+        },
+        {
+          "id": "m17-opt-c",
+          "text": "3 – 5 – 8 – 10"
+        }
+      ],
+      "correctOptionIds": [
+        "m17-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:22ee3a76-dfbb-45b3-8401-1f31426a7065",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.regularity",
+    "competenceId": "thinking.patterns.regularity.identify-rule",
+    "contentType": "short-answer",
+    "title": "M18 – Wiederholter Zweierblock",
+    "prompt": "Welche zwei Zahlen kommen als Nächstes? 1 – 4 – 1 – 4 – 1 – 4 – …",
+    "explanation": "Der Block 1 – 4 wiederholt sich ohne Änderung.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Folge in wiederkehrende Blöcke zerlegen.",
+    "hints": [
+      "Suche die kleinste Gruppe, die sich ständig wiederholt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "1,4",
+      "acceptedAnswers": [
+        "1,4",
+        "1, 4"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:b7b0f3fe-fe18-47d5-9e82-ba1e92dffe1a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.regularity",
+    "competenceId": "thinking.patterns.regularity.identify-rule",
+    "contentType": "single-choice",
+    "title": "M19 – Zwei Regeln im Wechsel",
+    "prompt": "Welche Zahl folgt? 2 – 5 – 4 – 7 – 6 – 9 – ?",
+    "explanation": "Die Schritte wechseln zwischen +3 und −1: 2→5 (+3), 5→4 (−1), 4→7 (+3), 7→6 (−1), 6→9 (+3). Danach folgt 8 (−1).",
+    "difficulty": "medium",
+    "learningObjective": "Eine Folge mit zwei abwechselnden Rechenschritten erkennen.",
+    "hints": [
+      "Berechne die Abstände.",
+      "Es gibt zwei Schritte, die sich abwechseln."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m19-opt-a",
+          "text": "8"
+        },
+        {
+          "id": "m19-opt-b",
+          "text": "10"
+        },
+        {
+          "id": "m19-opt-c",
+          "text": "12"
+        }
+      ],
+      "correctOptionIds": [
+        "m19-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:3484fa35-99c3-4ff0-bf58-b3e3dbf46702",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.regularity",
+    "competenceId": "thinking.patterns.regularity.identify-rule",
+    "contentType": "short-answer",
+    "title": "M20 – Muster in Paaren",
+    "prompt": "Setze die Folge fort: 1 – 2 – 2 – 4 – 3 – 6 – 4 – ?",
+    "explanation": "In jedem Paar ist die zweite Zahl doppelt so groß wie die erste. Das letzte Paar lautet 4 und 8.",
+    "difficulty": "hard",
+    "learningObjective": "Eine wiederkehrende Beziehung zwischen benachbarten Zahlenpaaren erkennen.",
+    "hints": [
+      "Betrachte jeweils zwei Zahlen zusammen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:240949ae-7671-436c-8ad7-5e2107a4d02c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.errors",
+    "competenceId": "thinking.patterns.errors.find-deviation",
+    "contentType": "single-choice",
+    "title": "M21 – Fehler in der Zahlenreihe",
+    "prompt": "Die Regel lautet: immer +2. In welcher Reihe steckt ein Fehler?",
+    "explanation": "Die Folge müsste 3 – 5 – 7 – 9 – 11 lauten. Die Zahl 10 ist falsch, denn nach 7 müsste 9 kommen.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Abweichung von einer vorgegebenen Zahlenregel erkennen.",
+    "hints": [
+      "Prüfe jeden Schritt einzeln.",
+      "Nur ein Schritt darf nicht +2 sein."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m21-opt-a",
+          "text": "3 – 5 – 7 – 10 – 11"
+        },
+        {
+          "id": "m21-opt-b",
+          "text": "2 – 4 – 6 – 8 – 10"
+        },
+        {
+          "id": "m21-opt-c",
+          "text": "1 – 3 – 5 – 7 – 9"
+        }
+      ],
+      "correctOptionIds": [
+        "m21-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:c00b94fe-1af2-424b-879b-a07e295559c1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.errors",
+    "competenceId": "thinking.patterns.errors.find-deviation",
+    "contentType": "short-answer",
+    "title": "M22 – Falsche Zahl finden",
+    "prompt": "Die Folge soll immer um 3 steigen: 4 – 7 – 10 – 14 – 16. Welche Zahl ist falsch?",
+    "explanation": "Nach 10 müsste 13 kommen. Deshalb ist 14 die fehlerhafte Zahl.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Abweichung von einer festgelegten Schrittweite bestimmen.",
+    "hints": [
+      "Gehe die Reihe Schritt für Schritt durch."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "14",
+      "acceptedAnswers": [
+        "14"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:ccdbcb39-72eb-42b7-a0df-4c88ab3390fd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.errors",
+    "competenceId": "thinking.patterns.errors.find-deviation",
+    "contentType": "single-choice",
+    "title": "M23 – Fehler im Symbolblock",
+    "prompt": "Der Block „Kreis – Dreieck – Quadrat“ soll immer wiederholt werden. Welche Reihe ist fehlerhaft?",
+    "explanation": "In der Reihe Kreis – Dreieck – Quadrat – Kreis – Quadrat – Kreis fehlt nach dem zweiten Kreis das Dreieck. An dieser Stelle steht fälschlich ein Quadrat.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Abweichung von einem vorgegebenen wiederkehrenden Symbolblock erkennen.",
+    "hints": [
+      "Schreibe den erwarteten Dreierblock mit.",
+      "Vergleiche das zweite Auftreten mit dem ersten."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m23-opt-a",
+          "text": "Kreis – Dreieck – Quadrat – Kreis – Quadrat – Kreis"
+        },
+        {
+          "id": "m23-opt-b",
+          "text": "Kreis – Dreieck – Quadrat – Kreis – Dreieck – Quadrat"
+        },
+        {
+          "id": "m23-opt-c",
+          "text": "Dreieck – Quadrat – Kreis – Dreieck – Quadrat – Kreis"
+        }
+      ],
+      "correctOptionIds": [
+        "m23-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:71c5f24a-b903-4b81-8234-e02dbda66933",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.errors",
+    "competenceId": "thinking.patterns.errors.find-deviation",
+    "contentType": "short-answer",
+    "title": "M24 – Falscher Buchstabe",
+    "prompt": "Die Folge springt immer zwei Buchstaben weiter: A – C – E – H – I. Welcher Buchstabe ist falsch?",
+    "explanation": "Die Folge müsste A, C, E, G, I lauten. Deshalb ist H falsch.",
+    "difficulty": "hard",
+    "learningObjective": "Eine Abweichung von einem alphabetischen Abstand lokalisieren.",
+    "hints": [
+      "Zähle ab E zwei Plätze weiter."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "H",
+      "acceptedAnswers": [
+        "H"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:13d733d4-cd96-4085-80b0-d86e8e397b9a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.complex",
+    "competenceId": "thinking.patterns.complex.interleaved-rules",
+    "contentType": "single-choice",
+    "title": "M25 – Zwei Zahlenfolgen verschachtelt",
+    "prompt": "Welche Zahl folgt? 1 – 10 – 2 – 20 – 3 – 30 – ?",
+    "explanation": "Zwei Folgen wechseln sich ab: 1, 2, 3, 4 und 10, 20, 30. Nach 30 kommt die nächste Zahl der ersten Folge: 4.",
+    "difficulty": "medium",
+    "learningObjective": "Zwei ineinander verschachtelte Zahlenfolgen getrennt verfolgen.",
+    "hints": [
+      "Betrachte jede zweite Zahl.",
+      "Es entstehen zwei eigene Folgen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m25-opt-a",
+          "text": "4"
+        },
+        {
+          "id": "m25-opt-b",
+          "text": "40"
+        },
+        {
+          "id": "m25-opt-c",
+          "text": "5"
+        }
+      ],
+      "correctOptionIds": [
+        "m25-opt-a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:e7e50902-8ef3-4d63-af88-8d4e0b539658",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.complex",
+    "competenceId": "thinking.patterns.complex.interleaved-rules",
+    "contentType": "short-answer",
+    "title": "M26 – Quadratzahlen erkennen",
+    "prompt": "Welche Zahl folgt? 1 – 4 – 9 – 16 – 25 – ?",
+    "explanation": "Die Zahlen sind Quadratzahlen: 1×1=1, 2×2=4, 3×3=9, 4×4=16 und 5×5=25. Danach folgt 6×6=36.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Folge aus aufeinanderfolgenden Quadratzahlen erkennen und fortsetzen.",
+    "hints": [
+      "Ordne jede Zahl einem Produkt mit zwei gleichen Faktoren zu.",
+      "Nach 5×5 kommt 6×6."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "36",
+      "acceptedAnswers": [
+        "36"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:38855feb-0e0f-4b50-b6b8-8f3d2e6123c4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.complex",
+    "competenceId": "thinking.patterns.complex.interleaved-rules",
+    "contentType": "single-choice",
+    "title": "M27 – Wachsende Multiplikatoren",
+    "prompt": "Welche Zahl folgt? 1 – 2 – 6 – 24 – 120 – ?",
+    "explanation": "Die Zahlen werden nacheinander mit 2, 3, 4, 5 und dann 6 multipliziert: 1×2=2, 2×3=6, 6×4=24, 24×5=120. Danach folgt 120×6=720.",
+    "difficulty": "hard",
+    "learningObjective": "Eine Folge mit systematisch wachsenden Multiplikatoren analysieren.",
+    "hints": [
+      "Vergleiche, womit jede Zahl multipliziert wird.",
+      "Die Multiplikatoren steigen jeweils um eins."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "m27-opt-a",
+          "text": "600"
+        },
+        {
+          "id": "m27-opt-b",
+          "text": "720"
+        },
+        {
+          "id": "m27-opt-c",
+          "text": "840"
+        }
+      ],
+      "correctOptionIds": [
+        "m27-opt-b"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:thinking:5130fcb1-d897-4770-a7e8-f21959f4384c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.complex",
+    "competenceId": "thinking.patterns.complex.interleaved-rules",
+    "contentType": "short-answer",
+    "title": "M28 – Drei Teilfolgen",
+    "prompt": "Welche Zahl folgt? 1 – 5 – 9 – 2 – 6 – 10 – 3 – 7 – ?",
+    "explanation": "Die dritte Teilfolge lautet 9, 10, 11. Daher folgt 11.",
+    "difficulty": "hard",
+    "learningObjective": "Drei ineinander verschachtelte Folgen erkennen und fortsetzen.",
+    "hints": [
+      "Untersuche die Positionen 1, 4, 7 und danach 3, 6, 9."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "11",
+      "acceptedAnswers": [
+        "11"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    }
+  }
+]

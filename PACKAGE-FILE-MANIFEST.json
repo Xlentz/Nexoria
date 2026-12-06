@@ -1,7 +1,7 @@
 {
-  "appVersion": "0.9.6-rc.2",
-  "baseVersion": "0.9.5",
-  "fileCount": 316,
+  "appVersion": "0.9.6-rc.5",
+  "baseVersion": "0.9.6-rc.4",
+  "fileCount": 327,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -110,8 +110,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 5007,
-      "sha256": "ac3de41d99f4cf6152d716e2f314189bc8e97fbf5fb855e16ecde45fc1f7d878"
+      "sizeBytes": 5717,
+      "sha256": "4ac3d886136c28ce7198614edc80e7fbeb36a7a7e4d5d4a9603f232c1f56a60a"
     },
     {
       "path": "REGRESSION-TESTS.txt",
@@ -194,6 +194,21 @@
       "sha256": "6195f6bda119143446ae4ba74662fc2be2b3d4149ca15b78361dbadfc0e3557f"
     },
     {
+      "path": "RELEASE-NOTES-V0.9.6-RC4.md",
+      "sizeBytes": 1005,
+      "sha256": "8987a5d899de5db13c674e8776749b5bc5e0c382f2ed1906b96e0ff8f7dad205"
+    },
+    {
+      "path": "RELEASE-NOTES-V0.9.6-RC5.md",
+      "sizeBytes": 1362,
+      "sha256": "c50ca5ce048746f2a9ae8796e6376e907e63201604994b3d61d76cd2a856d50c"
+    },
+    {
+      "path": "SHA256-MANIFEST.json",
+      "sizeBytes": 57711,
+      "sha256": "42767a25798f22b9dfe0a1e2168d9e7deec0790e9b697f5f06c68bdd3fe81463"
+    },
+    {
       "path": "SOURCE-REVIEW-CONTINUATION-2026-12-04.md",
       "sizeBytes": 666,
       "sha256": "88678f00dbd3d513aaf8a8cbd7a79ad48d6a38d7f13894e04dcd44c09eaa771c"
@@ -212,6 +227,11 @@
       "path": "SPORT-SCHEMA-VALIDATION.txt",
       "sizeBytes": 5815,
       "sha256": "2828803ebb22ec455f7648b818c7588ae22891b69730b52162abdcbe961278df"
+    },
+    {
+      "path": "THINKING-PILOT-QA-REPORT.json",
+      "sizeBytes": 2441,
+      "sha256": "ad348ca1b8117d4aa584d5f6c4c7eb43cfaf8a6b50124d03e7cdfcd246d97990"
     },
     {
       "path": "UPDATE-CONTENT-TECHNIK-DIGITALES.md",
@@ -454,6 +474,11 @@
       "sha256": "6c7026766d4c48117475fca60bcfd05b4c106b96565071063f05f779501ae73a"
     },
     {
+      "path": "docs/THINKING-PILOT-INTEGRATION.md",
+      "sizeBytes": 3955,
+      "sha256": "cbf80d26f1cccd5fe6ee11e8079e7180a906bc0f4f15fd7199afc855ca08b8c1"
+    },
+    {
       "path": "docs/archived-workflows/deploy-pages.yml.disabled",
       "sizeBytes": 2045,
       "sha256": "af1a2cbfaa86822ad221845726bd2ddbcb87b2f82fba5e3b76f7eb8ed29a3e42"
@@ -529,6 +554,16 @@
       "sha256": "8ef668eed524cc5c931975c026bfed04be6bd78cbba804bd69b67a8d8af069b4"
     },
     {
+      "path": "docs/thinking/MUSTER-UND-REIHEN-INTEGRATION-V0.1.md",
+      "sizeBytes": 3867,
+      "sha256": "cf13562281750816d80831315de727309546d9b527abf99bfb2eaa669f4c0ddb"
+    },
+    {
+      "path": "docs/thinking/MUSTER-UND-REIHEN-QA-REPORT-V0.1.json",
+      "sizeBytes": 1272,
+      "sha256": "9b79be8fa32649d0ac2d36f237e4e32a2ef342ed9610753e71645048bf74fd35"
+    },
+    {
       "path": "examples/example-single-choice.json",
       "sizeBytes": 1078,
       "sha256": "493f3046ef554ee93ba84df497018ea3a5223f63c7a894508f0e5edd52b4bf4f"
@@ -546,12 +581,12 @@
     {
       "path": "package-lock.json",
       "sizeBytes": 62175,
-      "sha256": "7310b3033c60e2172840ef3d8096b77915e1ab240bd7881c22ab4d675acd8264"
+      "sha256": "7e6d293ac1da8a1131fac2a6ccb2537b75fcfc8783cd113da6db8e595979fb96"
     },
     {
       "path": "package.json",
-      "sizeBytes": 1600,
-      "sha256": "72a631fbdc3414fc36ce4a6faaf98b3b677471086d1348e7a15e017be8824de3"
+      "sizeBytes": 1699,
+      "sha256": "f60c9708fffbe39cc77279d6f65eaf704787d450ab36cd4463e5dcd35107637c"
     },
     {
       "path": "public/.nojekyll",
@@ -1299,6 +1334,16 @@
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     },
     {
+      "path": "public/content/logic/logic-reasoning/tasks.json",
+      "sizeBytes": 49026,
+      "sha256": "3544d65e83c1ef0731504be5fce21f856e44a0a1c8cbb6ae66fcfd931808f709"
+    },
+    {
+      "path": "public/content/logic/patterns-sequences/tasks.json",
+      "sizeBytes": 40676,
+      "sha256": "d5b051d3e209e683e9fb1ddb8fcfe6495fa883b45f05a7e75cf78cac1c4f9c29"
+    },
+    {
       "path": "public/content/registry/category-registry.json",
       "sizeBytes": 1766,
       "sha256": "678dc617144e6056d2835dba6c633176250418ecdf3132049a86b53942f5d143"
@@ -1365,8 +1410,8 @@
     },
     {
       "path": "scripts/generate-sw.mjs",
-      "sizeBytes": 3114,
-      "sha256": "88f9308b65344a2a00ab86b4fcc991b46de5993e970ab83cb70b25b6601ab578"
+      "sizeBytes": 3213,
+      "sha256": "4fba0b7800743ee79bf24f86bbda5d14de5f2205632a45632f1b9b799659914a"
     },
     {
       "path": "scripts/quality_gate.py",
@@ -1445,8 +1490,8 @@
     },
     {
       "path": "src/features/logic/ThinkingPage.tsx",
-      "sizeBytes": 412,
-      "sha256": "2ce39360564364f16bb759ee03e5ab196ebea715497ace9f2b1e0cb2b2e60c19"
+      "sizeBytes": 14252,
+      "sha256": "7d2486db06737eaf48f9d1da1eb7904f6b917dcb1ba90fca9c9ece252e7b49f2"
     },
     {
       "path": "src/features/profile/ProfilePage.tsx",
@@ -1490,8 +1535,8 @@
     },
     {
       "path": "src/styles/app.css",
-      "sizeBytes": 40272,
-      "sha256": "e629e6aef00f1d3390acff83f23ada7ba7f3e83c9869d05f986dd9186a14f34c"
+      "sizeBytes": 41448,
+      "sha256": "40c14bce5c87567f35bd095f02f7b92f2a71c7ba4107caa456a66c005d682675"
     },
     {
       "path": "src/types.ts",
@@ -1529,6 +1574,11 @@
       "sha256": "b4a269ca30896c989a0996848177232dec91a44b5a49deb2a1a4d2f24cdc3038"
     },
     {
+      "path": "tests/test_patterns_integration.py",
+      "sizeBytes": 4669,
+      "sha256": "27fb5da9759453b9572ef2493ce39ab582dcd25c6605d8680dff6b2941c770fc"
+    },
+    {
       "path": "tests/test_quality_gate.py",
       "sizeBytes": 1808,
       "sha256": "14b49f41c43d129fd8b5c21e7476a6edbacd3a0d8f8bee5335c2a35d43aa7b8f"
@@ -1549,9 +1599,14 @@
       "sha256": "ca953c4a68c1fdcff2e0d46103dd869a4a2f6909b5de34f201b11ca644f20801"
     },
     {
+      "path": "tests/test_thinking_integration.py",
+      "sizeBytes": 5063,
+      "sha256": "b76b2046b54582916e39902204d7cee3dd59d94c7b12257498340c4f261ca80f"
+    },
+    {
       "path": "tests/test_validator.py",
-      "sizeBytes": 3497,
-      "sha256": "fab62aa6687ee73967e0fa3425bd67b0159b0ec23f49777edd051d1930d3112f"
+      "sizeBytes": 4842,
+      "sha256": "6afa5d37129216fb186cee85484cfa18c3bb86e87994575d087f338f4b3c5e1b"
     },
     {
       "path": "tsconfig.json",

@@ -31,7 +31,10 @@ type ShortAnswerTask = TaskBase & {
 };
 type ThinkingTask = SingleChoiceTask | ShortAnswerTask;
 
-const CONTENT_PATH = 'content/logic/logic-reasoning/tasks.json';
+const THINKING_CATEGORIES = [
+  { id: 'thinking.logic-reasoning', label: 'Logik & Schlussfolgern', description: 'Aussagen prüfen, Hinweise verknüpfen und zwingende Schlüsse ziehen.', path: 'content/logic/logic-reasoning/tasks.json' },
+  { id: 'thinking.patterns-sequences', label: 'Muster & Reihen', description: 'Regeln in Zahlen, Buchstaben, Symbolen und Formen entdecken.', path: 'content/logic/patterns-sequences/tasks.json' },
+] as const;
 
 function contentUrl(path: string) {
   const appBase = new URL(import.meta.env.BASE_URL, document.baseURI);
@@ -56,7 +59,9 @@ function difficultyLabel(value: DifficultyLevel) {
 
 export function ThinkingPage() {
   const [tasks, setTasks] = useState<ThinkingTask[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
+  const selectedCategory = THINKING_CATEGORIES.find((category) => category.id === selectedCategoryId) ?? null;
+  const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState('');
   const [started, setStarted] = useState(false);
   const [taskIndex, setTaskIndex] = useState(0);
@@ -70,8 +75,16 @@ export function ThinkingPage() {
   const [saving, setSaving] = useState(false);
 
   useEffect(() => {
+    if (!selectedCategory) {
+      setTasks([]);
+      setLoading(false);
+      setLoadError('');
+      return;
+    }
     let cancelled = false;
-    fetch(contentUrl(CONTENT_PATH), { cache: 'no-store' })
+    setLoading(true);
+    setLoadError('');
+    fetch(contentUrl(selectedCategory.path), { cache: 'no-store' })
       .then(async (response) => {
         if (!response.ok) throw new Error(`Denkaufgaben konnten nicht geladen werden (${response.status}).`);
         const data: unknown = await response.json();
@@ -79,7 +92,7 @@ export function ThinkingPage() {
         const valid = data.filter((item): item is ThinkingTask =>
           isRecord(item) &&
           item.domain === 'thinking' &&
-          item.categoryId === 'thinking.logic-reasoning' &&
+          item.categoryId === selectedCategory.id &&
           (item.status === 'draft' || item.status === 'reviewed') &&
           (item.contentType === 'single-choice' || item.contentType === 'short-answer') &&
           isRecord(item.payload) &&
@@ -101,7 +114,7 @@ export function ThinkingPage() {
         if (!cancelled) setLoading(false);
       });
     return () => { cancelled = true; };
-  }, []);
+  }, [selectedCategory]);
 
   const task = tasks[taskIndex];
   const shuffledOptions = useMemo(() => {
@@ -177,27 +190,44 @@ export function ThinkingPage() {
   return (
     <>
       <PageHeading page="denken" />
-      <div className="pilot-topline">
-        <span className="task-meta">PILOTBEREICH · LOGIK &amp; SCHLUSSFOLGERN</span>
-        <span className="pilot-status">TESTPILOT · 8 AUFGABEN</span>
-      </div>
+      {selectedCategory && <div className="pilot-topline">
+        <span className="task-meta">DENKBEREICH · {selectedCategory.label.toLocaleUpperCase('de-DE')}</span>
+        <span className="pilot-status">TESTPILOT · {tasks.length || '…'} AUFGABEN</span>
+      </div>}
 
       {loading && <section className="pilot-panel" aria-live="polite">Denkaufgaben werden geladen …</section>}
       {!loading && loadError && (
         <section className="pilot-panel" role="alert">
           <strong>Der Denk-Pilot ist derzeit nicht verfügbar.</strong>
           <p>{loadError}</p>
+          <button className="secondary-action" type="button" onClick={() => setSelectedCategoryId(null)}>Zurück zu den Denkbereichen</button>
         </section>
       )}
 
-      {!loading && !loadError && !started && !finished && (
+      {!loading && !loadError && !started && !finished && !selectedCategory && (
+        <section className="pilot-panel thinking-category-picker">
+          <div className="eyebrow">DENKWERKSTATT</div>
+          <h2>Wähle deinen Denkbereich</h2>
+          <p>Trainiere unterschiedliche Denkfähigkeiten. Weitere Bereiche werden schrittweise ergänzt.</p>
+          <div className="thinking-category-grid">
+            {THINKING_CATEGORIES.map((category) => (
+              <button className="thinking-category-card" type="button" key={category.id} onClick={() => { setSelectedCategoryId(category.id); setTaskIndex(0); setScore(0); setFinished(false); setStarted(false); }}>
+                <strong>{category.label}</strong><span>{category.description}</span><small>Bereich öffnen <span aria-hidden="true">→</span></small>
+              </button>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {!loading && !loadError && !started && !finished && selectedCategory && (
         <section className="pilot-panel">
-          <div className="eyebrow">DEIN ERSTER DENK-PILOT</div>
-          <h2>Logik &amp; Schlussfolgern</h2>
-          <p>Untersuche Aussagen, verknüpfe Hinweise und finde heraus, was sich zwingend daraus ableiten lässt.</p>
-          <div className="task-meta">8 Aufgaben <span>·</span> Junior-Pilot (Zielgruppe 8–10 Jahre) <span>·</span> Leicht bis anspruchsvoll</div>
+          <div className="eyebrow">DEIN DENK-PILOT</div>
+          <h2>{selectedCategory.label}</h2>
+          <p>{selectedCategory.description}</p>
+          <div className="task-meta">{tasks.length} Aufgaben <span>·</span> Leicht bis anspruchsvoll</div>
           <p className="field-hint">Nach jeder Antwort erhältst du eine Erklärung. Hinweise helfen dir weiter und werden als unterstützte Lösung erfasst.</p>
           <button className="primary-action" type="button" onClick={() => setStarted(true)}>Denk-Pilot starten</button>
+          <button className="secondary-action" type="button" onClick={() => setSelectedCategoryId(null)}>Zurück zu den Denkbereichen</button>
         </section>
       )}
 
@@ -205,7 +235,7 @@ export function ThinkingPage() {
         <section className="pilot-panel" aria-labelledby="thinking-task-title">
           <div className="pilot-progress-row">
             <div>
-              <div className="eyebrow">LOGIK &amp; SCHLUSSFOLGERN</div>
+              <div className="eyebrow">{selectedCategory?.label.toLocaleUpperCase('de-DE')}</div>
               <h2 id="thinking-task-title">{task.title ?? 'Denkaufgabe'}</h2>
             </div>
             <span className="task-meta">{taskIndex + 1} / {tasks.length}</span>
@@ -236,13 +266,13 @@ export function ThinkingPage() {
 
           {task.contentType === 'short-answer' && (
             <label className="task-input-label">
-              <span className="field-hint">Deine Antwort (ein Begriff oder Name)</span>
+              <span className="field-hint">Deine kurze Antwort (maximal zwei Wörter)</span>
               <input
                 className="task-answer-input"
                 type="text"
                 value={shortAnswer}
                 onChange={(event) => setShortAnswer(event.target.value)}
-                placeholder="Ein Begriff (1–2 Wörter) …"
+                placeholder="Deine Antwort …"
                 maxLength={80}
                 disabled={result !== null}
               />
@@ -281,9 +311,10 @@ export function ThinkingPage() {
           <div className="eyebrow">PILOT ABGESCHLOSSEN</div>
           <h2>Dein Denk-Ergebnis</h2>
           <p className="pilot-score">{score} <span>/ {tasks.length} richtig</span></p>
-          <p>Du hast dich durch acht Logikaufgaben gearbeitet. Entscheidend ist nicht nur das Ergebnis, sondern auch, wie du Hinweise nutzt und Schlussfolgerungen nachvollziehst.</p>
+          <p>Du hast den Bereich {selectedCategory?.label} abgeschlossen. Entscheidend ist nicht nur das Ergebnis, sondern auch, wie du Hinweise nutzt und Regeln nachvollziehst.</p>
           {storageWarning && <p role="status">{storageWarning}</p>}
           <button className="primary-action" type="button" onClick={resetSession}>Noch einmal spielen</button>
+          <button className="secondary-action" type="button" onClick={() => { resetSession(); setSelectedCategoryId(null); }}>Zurück zu den Denkbereichen</button>
         </section>
       )}
     </>

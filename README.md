@@ -1,10 +1,10 @@
-# NEXORIA V0.9.6-rc.2 – Sprache & Kommunikation integriert
+# NEXORIA V0.9.6-rc.5 – Zweiter Denkbereich integriert
 
 **Basis:** Nexoria V0.9.5 (React 18, TypeScript, Vite)  
-**Kandidat:** V0.9.6-rc.2  
+**Kandidat:** V0.9.6-rc.5  
 **Neue Wissenswelt:** Sprache & Kommunikation  
 **Content-Basis:** Sprache & Kommunikation V0.5.10, Schema 1.4  
-**Freigabestatus:** Integrationskandidat – Produktionsfreigabe ausstehend
+**Freigabestatus:** Testpilot – Produktionsfreigabe ausstehend
 
 Nexoria ist eine lokal im Browser laufende Lern- und Denkplattform. Profil und Lernhistorie werden lokal im Browser gespeichert. Es gibt keine Anmeldung, kein Backend und keine Cloud-Synchronisierung.
 
@@ -12,7 +12,7 @@ Nexoria ist eine lokal im Browser laufende Lern- und Denkplattform. Profil und L
 
 - **Start** – Einstieg und Überblick
 - **Wissen** – sieben Wissenswelten und ihre Aufgaben
-- **Denken** – Logik- und Denkaufgaben
+- **Denken** – Logik- und Musteraufgaben
 - **Lernen** – vorbereiteter Lernbereich
 - **Profil** – lokales Profil, Darstellungs- und Schwierigkeitspräferenzen sowie Lernfortschritt und Lernhistorie
 
@@ -48,6 +48,16 @@ Die App besitzt derzeit kein Altersprofil Junior/Senior/Experte. Die Altersprüf
 
 Die globale Präferenz **Leicht / Mittel / Schwer** priorisiert die Reihenfolge. Sie entfernt keine Aufgaben aus dem Pool. Bei Sprache & Kommunikation bleiben alle 100 Aufgaben verfügbar; die 41 Aufgaben mit mittlerer oder hoher Schwierigkeit bilden lediglich einen rechnerisch möglichen Challenge-Pool, keine separate Challenge-Oberfläche.
 
+### Denkbereiche – RC5
+
+| Denkbereich | Aufgaben | Status |
+|---|---:|---|
+| Logik & Schlussfolgern | 30 | Pilotbestand, `draft` |
+| Muster & Reihen | 28 | Neuer Testpilot, `draft` |
+| **Gesamt** | **58** | **Keine Produktionsfreigabe** |
+
+„Muster & Reihen“ umfasst sieben interne Unterthemen: Zahlenfolgen, Buchstabenfolgen, Symbolreihen, geometrische Muster, Regelmäßigkeiten erkennen, Fehler im Muster finden und komplexe Musterregeln. Die Aufgaben werden in der bestehenden Denkseite über eine Bereichsauswahl geöffnet. Antwortprüfung und Lernspeicherung verwenden die vorhandene Denk-Engine. Der neue Aufgabenbestand ist im Service-Worker-Precache-Generator berücksichtigt.
+
 ## Lokal starten
 
 Voraussetzungen: Node.js 20 oder neuer, npm und Python 3.12 oder neuer.
@@ -75,7 +85,7 @@ npm run build
 npm run preview
 ```
 
-`npm run build` führt den TypeScript-Check, den Vite-Produktionsbuild und die Generierung des Service Workers aus. `package.json` und `package-lock.json` führen dieselbe Version `0.9.6-rc.2`.
+`npm run build` führt den TypeScript-Check, den Vite-Produktionsbuild und die Generierung des Service Workers aus. `package.json` und `package-lock.json` führen dieselbe Version `0.9.6-rc.5`.
 
 Die GitHub-Actions-Validierung prüft alle sieben Wissenswelten, führt die Tests aus und erstellt einen Produktionsbuild. Sie deployt nicht.
 
@@ -84,9 +94,9 @@ Die GitHub-Actions-Validierung prüft alle sieben Wissenswelten, führt die Test
 Vor einer Produktionsfreigabe sind erforderlich:
 
 1. `npm ci`, TypeScript-Check und Vite-Build in einer Umgebung mit funktionierendem npm-Zugriff
-2. Browser-Smoke-Test der sieben Wissenswelten
+2. Browser-Smoke-Test der sieben Wissenswelten und beiden Denkbereiche
 3. iPhone/Safari-Test: Navigation, Aufgabenanzeige, Antwortprüfung und Fortschritt
-4. Offline-Test nach erstmaligem Laden einschließlich der 100 Sprachaufgaben
+4. Offline-Test nach erstmaligem Laden einschließlich der Wissens- und Denkaufgaben
 5. Persistenztest für Lernhistorie und globale Wiederholung
 6. Redaktionelle Freigabe der 100 Aufgaben; bis dahin bleiben alle Aufgaben `draft`
 

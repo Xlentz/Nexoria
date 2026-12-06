@@ -580,3 +580,13 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 /* V0.7.1: visible age and difficulty selection context */
 .selection-context { margin: 12px 0 8px; color: var(--faint); font-size: calc(11px * var(--font-scale)); line-height: 1.5; }
 .selection-context span { padding: 0 5px; }
+
+/* RC5 – Denkbereich-Auswahl */
+.thinking-category-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }
+.thinking-category-card { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; min-height: 150px; padding: 18px; border: 1px solid var(--line-strong); border-radius: 16px; color: var(--text); background: var(--bg-soft); text-align: left; cursor: pointer; transition: border-color .15s, background .15s, transform .15s; }
+.thinking-category-card:hover { border-color: var(--teal); background: rgba(36, 203, 208, .07); transform: translateY(-2px); }
+.thinking-category-card strong { font-family: Manrope, sans-serif; font-size: calc(16px * var(--font-scale)); }
+.thinking-category-card > span { color: var(--muted); font-size: calc(12px * var(--font-scale)); line-height: 1.5; }
+.thinking-category-card small { margin-top: auto; color: var(--teal); font-size: calc(10px * var(--font-scale)); font-weight: 800; }
+.thinking-category-picker > p { color: var(--muted); }
+@media (max-width: 540px) { .thinking-category-grid { grid-template-columns: 1fr; } .thinking-category-card { min-height: 125px; } }

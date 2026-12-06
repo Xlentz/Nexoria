@@ -106,8 +106,8 @@
   },
   {
     "path": "README.md",
-    "sizeBytes": 5007,
-    "sha256": "ac3de41d99f4cf6152d716e2f314189bc8e97fbf5fb855e16ecde45fc1f7d878"
+    "sizeBytes": 5000,
+    "sha256": "7c2d4a7af30bf2bb26c8fe53ccce51961e9d9acd68c6655bc54c6f3d5afceadf"
   },
   {
     "path": "REGRESSION-TESTS.txt",
@@ -190,6 +190,11 @@
     "sha256": "6195f6bda119143446ae4ba74662fc2be2b3d4149ca15b78361dbadfc0e3557f"
   },
   {
+    "path": "RELEASE-NOTES-V0.9.6-RC4.md",
+    "sizeBytes": 1005,
+    "sha256": "8987a5d899de5db13c674e8776749b5bc5e0c382f2ed1906b96e0ff8f7dad205"
+  },
+  {
     "path": "SOURCE-REVIEW-CONTINUATION-2026-12-04.md",
     "sizeBytes": 666,
     "sha256": "88678f00dbd3d513aaf8a8cbd7a79ad48d6a38d7f13894e04dcd44c09eaa771c"
@@ -208,6 +213,11 @@
     "path": "SPORT-SCHEMA-VALIDATION.txt",
     "sizeBytes": 5815,
     "sha256": "2828803ebb22ec455f7648b818c7588ae22891b69730b52162abdcbe961278df"
+  },
+  {
+    "path": "THINKING-PILOT-QA-REPORT.json",
+    "sizeBytes": 2441,
+    "sha256": "ad348ca1b8117d4aa584d5f6c4c7eb43cfaf8a6b50124d03e7cdfcd246d97990"
   },
   {
     "path": "UPDATE-CONTENT-TECHNIK-DIGITALES.md",
@@ -450,6 +460,11 @@
     "sha256": "6c7026766d4c48117475fca60bcfd05b4c106b96565071063f05f779501ae73a"
   },
   {
+    "path": "docs/THINKING-PILOT-INTEGRATION.md",
+    "sizeBytes": 3955,
+    "sha256": "cbf80d26f1cccd5fe6ee11e8079e7180a906bc0f4f15fd7199afc855ca08b8c1"
+  },
+  {
     "path": "docs/archived-workflows/deploy-pages.yml.disabled",
     "sizeBytes": 2045,
     "sha256": "af1a2cbfaa86822ad221845726bd2ddbcb87b2f82fba5e3b76f7eb8ed29a3e42"
@@ -542,12 +557,12 @@
   {
     "path": "package-lock.json",
     "sizeBytes": 62175,
-    "sha256": "7310b3033c60e2172840ef3d8096b77915e1ab240bd7881c22ab4d675acd8264"
+    "sha256": "3e7b99bdb2dc757afbfccfadb156c6613ba9dc71562d4748ea290d8b5850bd2b"
   },
   {
     "path": "package.json",
-    "sizeBytes": 1600,
-    "sha256": "72a631fbdc3414fc36ce4a6faaf98b3b677471086d1348e7a15e017be8824de3"
+    "sizeBytes": 1648,
+    "sha256": "c144a2884c31b39fe166f4cacdb287f98f5a2b4026e55af9b47d7065b2deee84"
   },
   {
     "path": "public/.nojekyll",
@@ -1295,6 +1310,11 @@
     "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
   },
   {
+    "path": "public/content/logic/logic-reasoning/tasks.json",
+    "sizeBytes": 49026,
+    "sha256": "3544d65e83c1ef0731504be5fce21f856e44a0a1c8cbb6ae66fcfd931808f709"
+  },
+  {
     "path": "public/content/registry/category-registry.json",
     "sizeBytes": 1766,
     "sha256": "678dc617144e6056d2835dba6c633176250418ecdf3132049a86b53942f5d143"
@@ -1361,8 +1381,8 @@
   },
   {
     "path": "scripts/generate-sw.mjs",
-    "sizeBytes": 3114,
-    "sha256": "88f9308b65344a2a00ab86b4fcc991b46de5993e970ab83cb70b25b6601ab578"
+    "sizeBytes": 3162,
+    "sha256": "2000f53da084916cd9a7ae89ced6edfdfc72afcc3a889ee35992bd195a841fdc"
   },
   {
     "path": "scripts/quality_gate.py",
@@ -1441,8 +1461,8 @@
   },
   {
     "path": "src/features/logic/ThinkingPage.tsx",
-    "sizeBytes": 412,
-    "sha256": "2ce39360564364f16bb759ee03e5ab196ebea715497ace9f2b1e0cb2b2e60c19"
+    "sizeBytes": 12147,
+    "sha256": "19bce5dd43e1f9cb7210070cc8722f91860dfddb303871f2d841920afd4d107e"
   },
   {
     "path": "src/features/profile/ProfilePage.tsx",
@@ -1545,9 +1565,14 @@
     "sha256": "ca953c4a68c1fdcff2e0d46103dd869a4a2f6909b5de34f201b11ca644f20801"
   },
   {
+    "path": "tests/test_thinking_integration.py",
+    "sizeBytes": 5063,
+    "sha256": "b76b2046b54582916e39902204d7cee3dd59d94c7b12257498340c4f261ca80f"
+  },
+  {
     "path": "tests/test_validator.py",
-    "sizeBytes": 3497,
-    "sha256": "fab62aa6687ee73967e0fa3425bd67b0159b0ec23f49777edd051d1930d3112f"
+    "sizeBytes": 4842,
+    "sha256": "6afa5d37129216fb186cee85484cfa18c3bb86e87994575d087f338f4b3c5e1b"
   },
   {
     "path": "tsconfig.json",

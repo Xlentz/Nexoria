@@ -62,7 +62,7 @@ class ContentTests(unittest.TestCase):
 
     def test_thinking_logic_pilot_records(self):
         records = load_json(BASE/"public/content/logic/logic-reasoning/tasks.json")
-        self.assertEqual(len(records), 8)
+        self.assertEqual(len(records), 30)
         self.assertEqual({record["domain"] for record in records}, {"thinking"})
         self.assertEqual({record["categoryId"] for record in records}, {"thinking.logic-reasoning"})
         self.assertEqual({record["status"] for record in records}, {"draft"})
