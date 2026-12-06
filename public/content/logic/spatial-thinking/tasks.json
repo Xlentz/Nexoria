@@ -1,0 +1,1498 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:4f4da384-634e-4602-8d80-cf2ce77440aa",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.rotation",
+    "competenceId": "thinking.spatial.rotation.quarter-turn",
+    "contentType": "single-choice",
+    "title": "R01 – Pfeil drehen",
+    "prompt": "Ein Pfeil zeigt nach oben: ↑. Du drehst ihn um 90° im Uhrzeigersinn. Wohin zeigt er danach?",
+    "explanation": "Eine Vierteldrehung im Uhrzeigersinn führt von oben nach rechts.",
+    "difficulty": "easy",
+    "learningObjective": "Eine einfache Vierteldrehung sicher bestimmen.",
+    "hints": [
+      "Stell dir vor, der Pfeil dreht sich nach rechts.",
+      "Eine Vierteldrehung sind 90 Grad."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s01-opt-a",
+          "text": "←"
+        },
+        {
+          "id": "s01-opt-b",
+          "text": "→"
+        },
+        {
+          "id": "s01-opt-c",
+          "text": "↓"
+        }
+      ],
+      "correctOptionIds": [
+        "s01-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:ed2f1bdb-9825-43d6-832c-8b80a16763c9",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.rotation",
+    "competenceId": "thinking.spatial.rotation.half-turn",
+    "contentType": "single-choice",
+    "title": "R02 – Gegenüberliegende Richtung",
+    "prompt": "Ein Pfeil zeigt nach Nordwesten (↖). Du drehst ihn um 180°. In welche Richtung zeigt er?",
+    "explanation": "Bei einer halben Drehung zeigt der Pfeil genau in die entgegengesetzte Richtung: Südosten.",
+    "difficulty": "easy",
+    "learningObjective": "Gegenrichtungen nach einer halben Drehung erkennen.",
+    "hints": [
+      "Eine Drehung um 180 Grad führt auf die genau gegenüberliegende Seite.",
+      "Stelle dir die acht Himmelsrichtungen als gleichmäßig verteilte Positionen auf einem Kreis vor."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s02-opt-a",
+          "text": "Nordosten"
+        },
+        {
+          "id": "s02-opt-b",
+          "text": "Südosten"
+        },
+        {
+          "id": "s02-opt-c",
+          "text": "Südwesten"
+        }
+      ],
+      "correctOptionIds": [
+        "s02-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:6fe66f4a-9ab1-4f79-aef8-c84c49bdd9fa",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.rotation",
+    "competenceId": "thinking.spatial.rotation.shape-turn",
+    "contentType": "single-choice",
+    "title": "R03 – Richtung nach der Drehung",
+    "prompt": "Ein Pfeil zeigt nach Nordwesten (↖). Du drehst ihn um 90° im Uhrzeigersinn. In welche Richtung zeigt er danach?",
+    "explanation": "Bei einer Vierteldrehung im Uhrzeigersinn wandert Nordwesten nach Nordosten.",
+    "difficulty": "medium",
+    "learningObjective": "Die Lage eines Bestandteils nach einer Vierteldrehung verfolgen.",
+    "hints": [
+      "Drehe zuerst den waagerechten Zweierarm.",
+      "Das Feld oberhalb des linken Feldes wandert nach rechts."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s03-opt-a",
+          "text": "Nordosten"
+        },
+        {
+          "id": "s03-opt-b",
+          "text": "Südwesten"
+        },
+        {
+          "id": "s03-opt-c",
+          "text": "Südosten"
+        }
+      ],
+      "correctOptionIds": [
+        "s03-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:2c2fc436-c37f-4bb6-a3c5-a1bcb03a6ed9",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.rotation",
+    "competenceId": "thinking.spatial.rotation.quarter-turn",
+    "contentType": "short-answer",
+    "title": "R04 – Dreimal rechts herum",
+    "prompt": "Du blickst nach Norden. Du drehst dich dreimal jeweils um 90° nach rechts. In welche Himmelsrichtung blickst du am Ende?",
+    "explanation": "Drei Rechtsdrehungen ergeben 270°: Norden → Osten → Süden → Westen.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrere aufeinanderfolgende Drehungen korrekt ausführen.",
+    "hints": [
+      "Führe jede Vierteldrehung einzeln aus und notiere den Zwischenstand.",
+      "Beginne bei Norden und wende dreimal dieselbe Rechtsdrehung an."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "Westen",
+      "acceptedAnswers": [
+        "Westen"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:5791853a-761f-4301-af11-e1df9c4c31d5",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.cubes-bodies",
+    "competenceId": "thinking.spatial.cubes-bodies.painted-cube",
+    "contentType": "single-choice",
+    "title": "W01 – Bemalter Würfel",
+    "prompt": "Ein großer Würfel wird außen vollständig rot angemalt und danach in 2 × 2 × 2 gleich große kleine Würfel zersägt. Wie viele kleine Würfel haben genau drei rote Seiten?",
+    "explanation": "Bei einem 2×2×2-Würfel liegt jeder kleine Würfel an einer Ecke. Jede Ecke hat drei Außenflächen. Es gibt acht Ecken.",
+    "difficulty": "medium",
+    "learningObjective": "Eckwürfel anhand sichtbarer Außenflächen erkennen.",
+    "hints": [
+      "Gesucht sind die kleinen Würfel an den Ecken.",
+      "Ein Würfel hat acht Ecken."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s05-opt-a",
+          "text": "4"
+        },
+        {
+          "id": "s05-opt-b",
+          "text": "6"
+        },
+        {
+          "id": "s05-opt-c",
+          "text": "8"
+        }
+      ],
+      "correctOptionIds": [
+        "s05-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:7dac866a-f861-48fb-9a9e-c087ecd43442",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.cubes-bodies",
+    "competenceId": "thinking.spatial.cubes-bodies.edge-cubes",
+    "contentType": "single-choice",
+    "title": "W02 – Würfelkanten",
+    "prompt": "Ein 3 × 3 × 3-Würfel ist außen vollständig angemalt und wird in 27 kleine Würfel geteilt. Wie viele kleine Würfel haben genau zwei angemalte Seiten?",
+    "explanation": "Auf jeder der zwölf Kanten liegt bei einem 3×3×3-Würfel genau ein Würfel zwischen den Eckwürfeln. Er hat zwei bemalte Seiten: 12 insgesamt.",
+    "difficulty": "hard",
+    "learningObjective": "Kantenwürfel eines zerlegten Würfels systematisch zählen.",
+    "hints": [
+      "Eckwürfel haben drei bemalte Seiten.",
+      "Zähle die Kantenstücke zwischen den Ecken: zwölf Kanten."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s06-opt-a",
+          "text": "8"
+        },
+        {
+          "id": "s06-opt-b",
+          "text": "12"
+        },
+        {
+          "id": "s06-opt-c",
+          "text": "18"
+        }
+      ],
+      "correctOptionIds": [
+        "s06-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:2b85af3b-f036-4aa4-b7dc-12e46699bf45",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.cubes-bodies",
+    "competenceId": "thinking.spatial.cubes-bodies.inner-cubes",
+    "contentType": "short-answer",
+    "title": "W03 – Versteckte Innenwürfel",
+    "prompt": "Ein 4 × 4 × 4-Würfel wird außen angemalt und anschließend in kleine Würfel geteilt. Wie viele kleine Würfel bleiben vollständig ohne Farbe?",
+    "explanation": "Nur die inneren Würfel bleiben unbemalt: 2 × 2 × 2 = 8.",
+    "difficulty": "hard",
+    "learningObjective": "Innenliegende Würfel in einem größeren Körper bestimmen.",
+    "hints": [
+      "Entferne gedanklich die äußere Schicht auf jeder Seite.",
+      "Innen bleibt ein 2×2×2-Würfel."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "8",
+      "acceptedAnswers": [
+        "8"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:b4d3b99c-56b1-47f5-ae83-219900dc76ab",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.cubes-bodies",
+    "competenceId": "thinking.spatial.cubes-bodies.one-face",
+    "contentType": "single-choice",
+    "title": "W04 – Genau eine bemalte Seite",
+    "prompt": "Ein 3 × 3 × 3-Würfel ist außen angemalt und wird in 27 kleine Würfel zerteilt. Wie viele kleine Würfel haben genau eine bemalte Seite?",
+    "explanation": "Auf jeder der sechs Seitenflächen bleibt nach Abzug der Kanten und Ecken genau ein mittlerer Würfel. Sechs Seiten ergeben sechs Würfel.",
+    "difficulty": "medium",
+    "learningObjective": "Flächenmitten von Kanten und Ecken unterscheiden.",
+    "hints": [
+      "Betrachte die Mitte jeder Außenfläche.",
+      "Ein 3×3-Raster hat genau ein mittleres Feld."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s08-opt-a",
+          "text": "6"
+        },
+        {
+          "id": "s08-opt-b",
+          "text": "8"
+        },
+        {
+          "id": "s08-opt-c",
+          "text": "12"
+        }
+      ],
+      "correctOptionIds": [
+        "s08-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:2b3b5bc1-9481-4ee9-972b-e92a2e3977a8",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.mirror",
+    "competenceId": "thinking.spatial.mirror.vertical-axis",
+    "contentType": "short-answer",
+    "title": "S01 – Spiegelpunkt",
+    "prompt": "Eine senkrechte Spiegelachse liegt bei x = 0. Der Punkt A liegt bei (3|2). Welche x-Koordinate hat sein Spiegelpunkt?",
+    "explanation": "Bei einer Spiegelung an x=0 wechselt das Vorzeichen der x-Koordinate; der Abstand zur Achse bleibt gleich.",
+    "difficulty": "easy",
+    "learningObjective": "Punkte an einer senkrechten Achse spiegeln.",
+    "hints": [
+      "Der Abstand zur Spiegelachse bleibt gleich.",
+      "Rechts wird links: +3 wird −3."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "-3",
+      "acceptedAnswers": [
+        "-3"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:5bcf2d62-a7f1-43db-8a5e-003ed0e3b99e",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.mirror",
+    "competenceId": "thinking.spatial.mirror.direction",
+    "contentType": "single-choice",
+    "title": "S02 – Pfeil im Spiegel",
+    "prompt": "Du hältst einen Spiegel senkrecht vor einen Pfeil, der nach links zeigt: ←. In welche Richtung zeigt das Spiegelbild?",
+    "explanation": "Eine senkrechte Spiegelung vertauscht links und rechts. Der Pfeil zeigt im Spiegel nach rechts.",
+    "difficulty": "easy",
+    "learningObjective": "Links-rechts-Umkehr bei senkrechter Spiegelung erkennen.",
+    "hints": [
+      "Links und rechts werden vertauscht.",
+      "Oben und unten bleiben gleich."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s10-opt-a",
+          "text": "←"
+        },
+        {
+          "id": "s10-opt-b",
+          "text": "→"
+        },
+        {
+          "id": "s10-opt-c",
+          "text": "↑"
+        }
+      ],
+      "correctOptionIds": [
+        "s10-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:c1288bec-6e0a-4935-8fbd-c315b79186ae",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.mirror",
+    "competenceId": "thinking.spatial.mirror.grid",
+    "contentType": "single-choice",
+    "title": "S03 – Spiegelreihe",
+    "prompt": "Eine Reihe aus vier Feldern lautet von links nach rechts: ● ○ ○ ●. Wie lautet die Reihe nach einer Spiegelung an einer senkrechten Achse?",
+    "explanation": "Die Folge ist bereits spiegelsymmetrisch. Beim Umkehren bleibt ● ○ ○ ● unverändert.",
+    "difficulty": "medium",
+    "learningObjective": "Spiegelsymmetrische Reihen erkennen.",
+    "hints": [
+      "Lies die vier Felder von rechts nach links.",
+      "Die beiden äußeren und die beiden inneren Felder sind gleich."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s11-opt-a",
+          "text": "● ○ ○ ●"
+        },
+        {
+          "id": "s11-opt-b",
+          "text": "○ ● ● ○"
+        },
+        {
+          "id": "s11-opt-c",
+          "text": "● ● ○ ○"
+        }
+      ],
+      "correctOptionIds": [
+        "s11-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:92730191-2508-4a14-8bfe-d14302dd137a",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.mirror",
+    "competenceId": "thinking.spatial.mirror.coordinate",
+    "contentType": "short-answer",
+    "title": "S04 – Spiegelkoordinate",
+    "prompt": "Eine waagerechte Spiegelachse liegt bei y = 0. Punkt B liegt bei (−2|5). Welche y-Koordinate hat das Spiegelbild?",
+    "explanation": "Bei Spiegelung an y=0 bleibt x gleich und y wechselt das Vorzeichen: aus 5 wird −5.",
+    "difficulty": "medium",
+    "learningObjective": "Koordinaten an einer waagerechten Achse spiegeln.",
+    "hints": [
+      "Die waagerechte Achse ist die x-Achse.",
+      "Die y-Koordinate wechselt ihr Vorzeichen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "-5",
+      "acceptedAnswers": [
+        "-5"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:09d03d1d-66d0-4b46-8ebf-a7050ac773de",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.perspective",
+    "competenceId": "thinking.spatial.perspective.front-view",
+    "contentType": "single-choice",
+    "title": "P01 – Blick von vorn",
+    "prompt": "Auf einem Tisch stehen zwei Türme nebeneinander. Der linke Turm besteht aus 3 Würfeln übereinander, der rechte aus 1 Würfel. Wie viele Würfel erkennst du bei einem Blick genau von vorn in der linken Turm-Spalte?",
+    "explanation": "Von vorn bleibt die Höhe jeder Spalte sichtbar. Die linke Spalte ist drei Würfel hoch.",
+    "difficulty": "easy",
+    "learningObjective": "Eine einfache Vorderansicht aus einer Beschreibung ableiten.",
+    "hints": [
+      "Betrachte nur den linken Turm.",
+      "Die Blickrichtung verändert seine Höhe nicht."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s13-opt-a",
+          "text": "1"
+        },
+        {
+          "id": "s13-opt-b",
+          "text": "2"
+        },
+        {
+          "id": "s13-opt-c",
+          "text": "3"
+        }
+      ],
+      "correctOptionIds": [
+        "s13-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:9f337b80-2b9c-4da0-a7e1-b2db80cb3c31",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.perspective",
+    "competenceId": "thinking.spatial.perspective.top-view",
+    "contentType": "single-choice",
+    "title": "P02 – Blick von oben",
+    "prompt": "Vier Würfel stehen auf dem Boden: zwei nebeneinander vorne und zwei nebeneinander direkt dahinter. Wie viele Felder siehst du von oben?",
+    "explanation": "Von oben ist jeder der vier Würfel durch seine obere Fläche vertreten. Es sind vier Felder sichtbar.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Draufsicht einer einfachen Anordnung bestimmen.",
+    "hints": [
+      "Jeder Würfel belegt von oben genau ein Feld.",
+      "Es stehen zwei Reihen mit je zwei Würfeln."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s14-opt-a",
+          "text": "2"
+        },
+        {
+          "id": "s14-opt-b",
+          "text": "4"
+        },
+        {
+          "id": "s14-opt-c",
+          "text": "6"
+        }
+      ],
+      "correctOptionIds": [
+        "s14-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:a4652154-ba94-4f81-a65e-b155950957ea",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.perspective",
+    "competenceId": "thinking.spatial.perspective.hidden",
+    "contentType": "short-answer",
+    "title": "P03 – Verdeckter Würfel",
+    "prompt": "Drei gleich große Würfel stehen in einer geraden Reihe hintereinander. Du blickst genau von vorn auf die Reihe. Wie viele Würfel kannst du direkt sehen?",
+    "explanation": "Der vorderste Würfel verdeckt die beiden dahinterliegenden vollständig. Sichtbar ist nur der vorderste Würfel.",
+    "difficulty": "medium",
+    "learningObjective": "Verdeckungen entlang einer Sichtlinie verstehen.",
+    "hints": [
+      "Die Würfel stehen exakt hintereinander.",
+      "Der erste Würfel verdeckt die anderen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:32e0eb3e-8738-43b3-ada7-88c747164d8d",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.perspective",
+    "competenceId": "thinking.spatial.perspective.side-view",
+    "contentType": "single-choice",
+    "title": "P04 – Seitenansicht",
+    "prompt": "Ein Turm aus 4 Würfeln steht direkt vor einem Turm aus 2 Würfeln. Beide stehen genau auf derselben Sichtlinie. Du blickst von vorn auf die Türme. Wie viele Türme erkennst du?",
+    "explanation": "Der vordere hohe Turm verdeckt den dahinterliegenden niedrigeren vollständig, wenn beide genau auf einer Sichtlinie stehen. Sichtbar ist ein Turm.",
+    "difficulty": "hard",
+    "learningObjective": "Sichtlinien und vollständige Verdeckung in einer Seitenansicht beurteilen.",
+    "hints": [
+      "Entscheidend ist die Blickrichtung, nicht der Abstand.",
+      "Der vordere Turm ist höher und verdeckt den hinteren."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s16-opt-a",
+          "text": "1"
+        },
+        {
+          "id": "s16-opt-b",
+          "text": "2"
+        },
+        {
+          "id": "s16-opt-c",
+          "text": "4"
+        }
+      ],
+      "correctOptionIds": [
+        "s16-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:ec1b5946-da94-4291-bab3-f09aad68e342",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.shadows",
+    "competenceId": "thinking.spatial.shadows.direction",
+    "contentType": "single-choice",
+    "title": "H01 – Schattenrichtung",
+    "prompt": "Eine Lampe leuchtet von links auf einen senkrechten Stab. In welche Richtung fällt der Schatten des Stabs auf eine waagerechte Fläche?",
+    "explanation": "Der Schatten fällt von der Lichtquelle weg, also nach rechts.",
+    "difficulty": "easy",
+    "learningObjective": "Schattenrichtung relativ zur Lichtquelle bestimmen.",
+    "hints": [
+      "Ein Schatten entsteht auf der Seite, die das Licht nicht direkt erreicht.",
+      "Unterscheide die Seite der Lichtquelle von der lichtabgewandten Seite."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s17-opt-a",
+          "text": "Nach links"
+        },
+        {
+          "id": "s17-opt-b",
+          "text": "Nach rechts"
+        },
+        {
+          "id": "s17-opt-c",
+          "text": "Nach oben"
+        }
+      ],
+      "correctOptionIds": [
+        "s17-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:85206611-9392-43c6-a6ff-fab0feb07442",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.shadows",
+    "competenceId": "thinking.spatial.shadows.opposite",
+    "contentType": "single-choice",
+    "title": "H02 – Licht von Nordosten",
+    "prompt": "Die Sonne steht gedanklich im Nordosten. In welche Himmelsrichtung zeigt der Schatten eines senkrechten Gegenstands?",
+    "explanation": "Der Schatten zeigt von der Lichtquelle weg in die entgegengesetzte Richtung: Südwesten.",
+    "difficulty": "medium",
+    "learningObjective": "Schattenrichtung als Gegenrichtung zur Lichtquelle ableiten.",
+    "hints": [
+      "Ordne die Lichtquelle auf einer gedachten Kompassrose ein.",
+      "Suche die Richtung, die auf der Kompassrose genau gegenüberliegt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s18-opt-a",
+          "text": "Nordwesten"
+        },
+        {
+          "id": "s18-opt-b",
+          "text": "Südwesten"
+        },
+        {
+          "id": "s18-opt-c",
+          "text": "Südosten"
+        }
+      ],
+      "correctOptionIds": [
+        "s18-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:8dbe0026-6e37-45ae-9986-a9d6d8e47130",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.shadows",
+    "competenceId": "thinking.spatial.shadows.height",
+    "contentType": "short-answer",
+    "title": "H03 – Längere Schatten",
+    "prompt": "Zwei gleich hohe Stäbe stehen auf derselben waagerechten Fläche. Das Licht kommt parallel aus derselben Richtung. Ist der Schatten des weiter entfernten Stabs allein wegen seiner Entfernung zur Lampe länger oder kürzer?",
+    "explanation": "Bei parallelem Licht und gleich hohen Stäben entstehen gleich lange Schatten. Die Entfernung zur Lampe ändert die Schattenlänge in diesem Modell nicht.",
+    "difficulty": "hard",
+    "learningObjective": "Ein vereinfachtes Schattenmodell korrekt anwenden.",
+    "hints": [
+      "Achte darauf, welche Eigenschaften bei beiden Stäben gleich sind.",
+      "Berücksichtige, dass die Lichtstrahlen im beschriebenen Modell parallel verlaufen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "gleich lang",
+      "acceptedAnswers": [
+        "gleich lang"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:dcc00344-3ed8-489d-8e5f-f53366521337",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.shadows",
+    "competenceId": "thinking.spatial.shadows.shape",
+    "contentType": "single-choice",
+    "title": "H04 – Form des Schattens",
+    "prompt": "Du hältst eine undurchsichtige Kugel vor eine kleine punktförmige Lampe. Welche Grundform hat ihr Schatten auf einer ebenen Wand, wenn die Kugel direkt zur Wand zeigt?",
+    "explanation": "Eine Kugel erzeugt bei dieser Ausrichtung einen kreisförmigen Schatten.",
+    "difficulty": "medium",
+    "learningObjective": "Den Umriss eines Körpers in einer einfachen Projektion erkennen.",
+    "hints": [
+      "Unterscheide die dreidimensionale Form des Gegenstands von der zweidimensionalen Fläche auf der Wand.",
+      "Betrachte den Umriss, den die Lichtquelle auf der Wand entstehen lässt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s20-opt-a",
+          "text": "Kreis"
+        },
+        {
+          "id": "s20-opt-b",
+          "text": "Dreieck"
+        },
+        {
+          "id": "s20-opt-c",
+          "text": "Rechteck"
+        }
+      ],
+      "correctOptionIds": [
+        "s20-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:dff20be1-0c73-4a16-adf1-3731d156b05e",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.arrangement",
+    "competenceId": "thinking.spatial.arrangement.grid",
+    "contentType": "single-choice",
+    "title": "A01 – Auf dem Raster",
+    "prompt": "Du startest auf Feld (2|2). Du gehst ein Feld nach Norden und danach zwei Felder nach Osten. Auf welchem Feld stehst du?",
+    "explanation": "Norden erhöht die zweite Koordinate von 2 auf 3. Zwei Schritte nach Osten erhöhen die erste Koordinate von 2 auf 4. Ergebnis: (4|3).",
+    "difficulty": "easy",
+    "learningObjective": "Bewegungen auf einem Koordinatenraster ausführen.",
+    "hints": [
+      "Norden verändert die zweite Zahl.",
+      "Osten verändert die erste Zahl."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s21-opt-a",
+          "text": "(4|3)"
+        },
+        {
+          "id": "s21-opt-b",
+          "text": "(3|4)"
+        },
+        {
+          "id": "s21-opt-c",
+          "text": "(4|1)"
+        }
+      ],
+      "correctOptionIds": [
+        "s21-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:d6edc705-7457-48d3-a0aa-3110e05c1dd2",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.arrangement",
+    "competenceId": "thinking.spatial.arrangement.neighbors",
+    "contentType": "short-answer",
+    "title": "A02 – Sitzordnung",
+    "prompt": "Vier Personen – Mia, Lea, Tom und Nils – sitzen auf vier Stühlen im Kreis. Von oben betrachtet sitzt Lea unmittelbar im Uhrzeigersinn neben Mia. Tom sitzt Mia genau gegenüber. Wer sitzt Lea genau gegenüber?",
+    "explanation": "Lea sitzt direkt im Uhrzeigersinn neben Mia. Tom sitzt Mia gegenüber. Damit bleibt der vierte Platz gegenüber von Lea für Nils.",
+    "difficulty": "medium",
+    "learningObjective": "Positionen in einer kreisförmigen Anordnung logisch bestimmen.",
+    "hints": [
+      "Zeichne vier Plätze als Quadrat und trage zuerst die beiden gegenüberliegenden Personen ein.",
+      "Setze Lea auf den Platz im Uhrzeigersinn neben Mia. Welcher Platz bleibt gegenüber von Lea?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "Nils",
+      "acceptedAnswers": [
+        "Nils"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:8ea70d8b-70ae-4a91-bf4b-de087e5018ef",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.arrangement",
+    "competenceId": "thinking.spatial.arrangement.relative",
+    "contentType": "single-choice",
+    "title": "A03 – Links und rechts",
+    "prompt": "Ein Buch liegt links von einer Tasse. Ein Schlüssel liegt rechts von der Tasse. In welcher Reihenfolge liegen die Gegenstände von links nach rechts?",
+    "explanation": "Das Buch liegt links von der Tasse, der Schlüssel rechts von ihr. Daher: Buch – Tasse – Schlüssel.",
+    "difficulty": "easy",
+    "learningObjective": "Relative Links-rechts-Beziehungen in eine Reihenfolge übertragen.",
+    "hints": [
+      "Die Tasse ist die Mitte.",
+      "Buch links, Schlüssel rechts."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s23-opt-a",
+          "text": "Buch – Tasse – Schlüssel"
+        },
+        {
+          "id": "s23-opt-b",
+          "text": "Tasse – Buch – Schlüssel"
+        },
+        {
+          "id": "s23-opt-c",
+          "text": "Schlüssel – Tasse – Buch"
+        }
+      ],
+      "correctOptionIds": [
+        "s23-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:db06d827-092d-4607-98fa-44a4975ad7cc",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.arrangement",
+    "competenceId": "thinking.spatial.arrangement.route",
+    "contentType": "single-choice",
+    "title": "A04 – Weg durch das Feld",
+    "prompt": "Du stehst auf Feld C2. Du gehst ein Feld nach Norden, dann zwei Felder nach Osten und ein Feld nach Süden. Wo stehst du am Ende?",
+    "explanation": "C2 → C3 → E3 → E2. Die Nord- und Südbewegung heben sich auf; zwei Schritte nach Osten bleiben.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrere Richtungsbewegungen zu einer Endposition zusammenfassen.",
+    "hints": [
+      "Nord und Süd heben sich auf.",
+      "Du gehst insgesamt zwei Felder nach Osten."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s24-opt-a",
+          "text": "E2"
+        },
+        {
+          "id": "s24-opt-b",
+          "text": "D2"
+        },
+        {
+          "id": "s24-opt-c",
+          "text": "E3"
+        }
+      ],
+      "correctOptionIds": [
+        "s24-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:eaf355fa-6f49-460d-a200-b139ab221446",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.puzzles",
+    "competenceId": "thinking.spatial.puzzles.perimeter",
+    "contentType": "single-choice",
+    "title": "Z01 – Rand eines Quadrats",
+    "prompt": "Ein Quadrat besteht aus 3 × 3 gleich großen kleinen Kästchen. Wie viele Kästchen liegen am äußeren Rand?",
+    "explanation": "Insgesamt sind 9 Kästchen vorhanden. Das innere mittlere Kästchen liegt nicht am Rand. 9−1 = 8.",
+    "difficulty": "easy",
+    "learningObjective": "Rand- und Innenfelder in einem Raster unterscheiden.",
+    "hints": [
+      "Nur das mittlere Kästchen liegt nicht am Rand.",
+      "Ziehe das eine Innenfeld von neun ab."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s25-opt-a",
+          "text": "8"
+        },
+        {
+          "id": "s25-opt-b",
+          "text": "6"
+        },
+        {
+          "id": "s25-opt-c",
+          "text": "9"
+        }
+      ],
+      "correctOptionIds": [
+        "s25-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:7d495ab5-de69-49c3-b189-c2021671d17c",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.puzzles",
+    "competenceId": "thinking.spatial.puzzles.tiles",
+    "contentType": "single-choice",
+    "title": "Z02 – Fehlendes Puzzleteil",
+    "prompt": "Ein 2 × 2-Quadrat wird aus vier gleich großen Teilen zusammengesetzt. Drei Felder sind bereits belegt: oben links, oben rechts und unten links. Welches Feld fehlt?",
+    "explanation": "Von vier Feldern ist nur das Feld unten rechts unbelegt.",
+    "difficulty": "easy",
+    "learningObjective": "Ein fehlendes Feld in einem einfachen Raster lokalisieren.",
+    "hints": [
+      "Ein 2×2-Raster hat vier Positionen.",
+      "Vergleiche die drei belegten Felder mit dem vierten."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s26-opt-a",
+          "text": "Oben links"
+        },
+        {
+          "id": "s26-opt-b",
+          "text": "Unten rechts"
+        },
+        {
+          "id": "s26-opt-c",
+          "text": "Unten links"
+        }
+      ],
+      "correctOptionIds": [
+        "s26-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:80a0634b-e8cb-4e64-829e-c5f3378e4caf",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.puzzles",
+    "competenceId": "thinking.spatial.puzzles.fold",
+    "contentType": "short-answer",
+    "title": "Z03 – Papier falten",
+    "prompt": "Ein quadratisches Blatt wird einmal genau in der Mitte von links nach rechts gefaltet. Wie viele Lagen liegen danach übereinander?",
+    "explanation": "Beim einmaligen Falten wird das Blatt in zwei gleich große Hälften gelegt. Es entstehen zwei Lagen.",
+    "difficulty": "easy",
+    "learningObjective": "Die Anzahl der Lagen nach einem Faltvorgang bestimmen.",
+    "hints": [
+      "Ein Faltvorgang verdoppelt die Lagenzahl von eins auf zwei.",
+      "Das Blatt liegt nun doppelt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:40948d35-a1cd-472f-874c-f626ed3306c5",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.spatial",
+    "topicId": "thinking.spatial.puzzles",
+    "competenceId": "thinking.spatial.puzzles.cube-net",
+    "contentType": "single-choice",
+    "title": "Z04 – Würfelnetz erkennen",
+    "prompt": "Welches der folgenden Netze kann zu einem Würfel gefaltet werden? A: vier Quadrate in einer Reihe, dazu je ein Quadrat oberhalb und unterhalb des zweiten Quadrats. B: sechs Quadrate in einer geraden Reihe. C: fünf Quadrate in einer Reihe, dazu ein Quadrat oberhalb des ersten.",
+    "explanation": "Netz A lässt sich zu einem Würfel falten: vier Seitenflächen bilden den Mantel; die beiden zusätzlichen Flächen schließen Ober- und Unterseite. B und C können nicht zu einem Würfel ohne Überlappung gefaltet werden.",
+    "difficulty": "hard",
+    "learningObjective": "Ein gültiges Würfelnetz anhand seiner Flächenanordnung erkennen.",
+    "hints": [
+      "Ein Würfel hat vier Seitenflächen im Mantel und zwei gegenüberliegende Flächen.",
+      "Vier Quadrate in einer Reihe können den Mantel bilden."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s28-opt-a",
+          "text": "Netz A"
+        },
+        {
+          "id": "s28-opt-b",
+          "text": "Netz B"
+        },
+        {
+          "id": "s28-opt-c",
+          "text": "Netz C"
+        }
+      ],
+      "correctOptionIds": [
+        "s28-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  }
+]

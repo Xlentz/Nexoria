@@ -1,32 +1,41 @@
-# Build- und Testhinweis – V0.9.5
+# Build- und Testhinweis – Nexoria V0.9.6-RC9
 
 ## Bereits ausgeführt
-- Offizieller Nexoria-Schema-Validator für alle sechs eingebundenen Wissenskategorien: PASS
-- Sport & Bewegung Quality Gate: PASS_WITH_EDITORIAL_REVIEW, 0 Blocker, 13 Hinweise
-- Python-Integrationstests: 24/24 bestanden
-- Adaptive-/Task-Selection-Node-Tests: 10/10 bestanden
+
+- Python-Integrationstests: 97/97 bestanden
+- Node-Tests: 21/21 bestanden
+- Content-Validierung: 842/842 Datensätze bestanden (700 Wissensaufgaben und 142 Denkaufgaben)
+- ZIP-Integritätsprüfung: bestanden
 
 ## Noch offen
-Der Produktionsbuild und TypeScript-Check konnten in dieser Umgebung nicht abgeschlossen werden: `npm ci` lief in das Ausführungszeitlimit; das resultierende `node_modules` war unvollständig. Deshalb wurde es nicht in das ZIP übernommen und `npm run typecheck` / `npm run build` sind ausdrücklich nicht als bestanden ausgewiesen.
+
+Die npm-Abhängigkeitsinstallation konnte in der Erstellungsumgebung nicht abgeschlossen werden (`npm ci` lief in das Ausführungszeitlimit). Das resultierende `node_modules` war unvollständig. Deshalb konnten TypeScript-Check und Vite-Produktionsbuild nicht erfolgreich nachgewiesen werden.
 
 ## Lokaler Build
+
 Im entpackten Projektverzeichnis ausführen:
 
 ```bash
 npm ci
-npm run typecheck
-npm test
+python -m pip install -r requirements-content.txt
 npm run validate:content
-npm run quality:sport
+npm test
+npm run typecheck
 npm run build
+npm run preview
 ```
 
-Danach `dist/` lokal über `npm run preview` testen. Für die App-Live-Prüfung insbesondere:
-1. Wissen öffnen und die Karte „Sport & Bewegung“ prüfen.
-2. 100 Aufgaben werden angezeigt.
-3. Single-Choice- und Matching-Aufgaben durchspielen.
-4. Ergebnis speichern, Seite neu laden und Lernfortschritt prüfen.
-5. Offline-Modus testen: Aufgaben-Datei muss aus dem Service-Worker-Cache verfügbar bleiben.
+`npm run build` führt TypeScript-Prüfung, Vite-Build und Service-Worker-Generierung aus.
+
+## App-Abnahme
+
+1. Alle sieben Wissenswelten öffnen und Stichproben bearbeiten.
+2. Alle fünf Denkbereiche öffnen und Aufgaben starten.
+3. Single-Choice und Freitextantworten prüfen.
+4. Hinweise und Erklärungen durchspielen.
+5. Lernstand speichern, Seite neu laden und Persistenz prüfen.
+6. Offline-Modus nach erfolgreichem Erstladen testen.
 
 ## Inhaltsstatus
-Alle 100 Sport-Aufgaben bleiben `draft`. Die App-Integration stellt sie zur vereinbarten Nutzerprüfung bereit; sie veröffentlicht oder redaktionell genehmigt keine Aufgabe.
+
+Die 142 Denkaufgaben sind im App-Pilot integriert, behalten aber den Status `draft`. Die Integration ist keine redaktionelle Freigabe. RC9 ist keine Produktionsfreigabe.

@@ -7,10 +7,13 @@ from validate_content import Draft202012Validator, FormatChecker, load_json, val
 class ContentTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.schema = load_json(BASE/"schemas/content.schema.json")
+        cls.schemas = {
+            "1.3": Draft202012Validator(load_json(BASE/"schemas/content.schema.json"), format_checker=FormatChecker()),
+            "1.4": Draft202012Validator(load_json(BASE/"schemas/content-1.4.schema.json"), format_checker=FormatChecker()),
+        }
         cls.registry = load_json(BASE/"public/content/registry/category-registry.json")
         cls.categories = {x["id"]:x for x in cls.registry["categories"]}
-        cls.validator = Draft202012Validator(cls.schema, format_checker=FormatChecker())
+        cls.validator = cls.schemas
         cls.example = load_json(BASE/"examples/example-single-choice.json")
     def clone(self):
         return json.loads(json.dumps(self.example))

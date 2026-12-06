@@ -28,6 +28,9 @@ const staticAssets = [
   './content/knowledge/sprache-kommunikation/tasks.json',
   './content/logic/logic-reasoning/tasks.json',
   './content/logic/patterns-sequences/tasks.json',
+  './content/logic/spatial-thinking/tasks.json',
+  './content/logic/strategy-planning/tasks.json',
+  './content/logic/brain-teasers/tasks.json',
   ...refs,
 ];
 const uniqueAssets = [...new Set(staticAssets)];

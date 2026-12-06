@@ -1,8 +1,8 @@
 [
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:5616e81f-09cd-4dfe-a8c8-5dc49591db1b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -41,7 +41,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -49,12 +49,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:9c2fd59c-0bdd-465f-b8f4-11af163e8194",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -84,7 +88,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -92,12 +96,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:dc278dfa-ee63-4584-8be6-9ba92d00306e",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -136,7 +144,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -144,12 +152,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:14c76df9-97ab-4e34-aafe-f95854bd97de",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -179,7 +191,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -187,12 +199,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:a1237fbf-f51f-4758-8d5a-6ed73d2ce784",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -230,7 +246,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -238,12 +254,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:27270d5f-728f-4f76-8a77-f82fb2456241",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -272,7 +292,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -280,12 +300,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:90dab4ad-b701-4e3f-b4db-4d73147af345",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -323,7 +347,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -331,12 +355,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:3461c45c-deec-472a-a7d5-cf2cc54b14e0",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -349,7 +377,8 @@
     "difficulty": "hard",
     "learningObjective": "Alphabetische Abstände bestimmen und übertragen.",
     "hints": [
-      "Denke in Alphabetplätzen: K, L, M, N."
+      "Ordne die Buchstaben ihren Positionen im Alphabet zu.",
+      "Vergleiche die Abstände von B zu E, E zu H und H zu K."
     ],
     "sources": [],
     "status": "draft",
@@ -365,7 +394,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -373,12 +402,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:9f2bfdcb-16bd-4bde-9850-575c754b845c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -416,7 +449,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -424,12 +457,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:5f75bfea-2eb0-425a-a5fa-46a6de4b6cdd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -467,7 +504,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -475,12 +512,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:fe0c4e11-b720-419a-982c-c8cc9f4bf4cc",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -510,7 +551,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -518,12 +559,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:023d7dff-c419-4431-9652-bd2b7893b63d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -562,7 +607,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -570,12 +615,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:0fed14eb-eccc-4a11-be39-b4c7cb23b9b3",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -614,7 +663,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -622,12 +671,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:f3711a88-2b12-477e-8343-b54c5aa82038",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -665,7 +718,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -673,12 +726,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:822aa6f4-b40b-423a-89db-443a043dc789",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -708,7 +765,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -716,12 +773,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:7689c86b-a71d-4f09-8ccd-9c385d6d7fb3",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -760,7 +821,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -768,12 +829,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b419cdf-a0db-4b4e-808a-a094ea852285",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -812,7 +877,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -820,12 +885,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:22ee3a76-dfbb-45b3-8401-1f31426a7065",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -855,7 +924,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -863,12 +932,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:b7b0f3fe-fe18-47d5-9e82-ba1e92dffe1a",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -907,7 +980,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -915,12 +988,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:3484fa35-99c3-4ff0-bf58-b3e3dbf46702",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -949,7 +1026,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -957,12 +1034,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:240949ae-7671-436c-8ad7-5e2107a4d02c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1001,7 +1082,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1009,12 +1090,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:c00b94fe-1af2-424b-879b-a07e295559c1",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1043,7 +1128,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1051,12 +1136,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:ccdbcb39-72eb-42b7-a0df-4c88ab3390fd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1064,8 +1153,8 @@
     "competenceId": "thinking.patterns.errors.find-deviation",
     "contentType": "single-choice",
     "title": "M23 – Fehler im Symbolblock",
-    "prompt": "Der Block „Kreis – Dreieck – Quadrat“ soll immer wiederholt werden. Welche Reihe ist fehlerhaft?",
-    "explanation": "In der Reihe Kreis – Dreieck – Quadrat – Kreis – Quadrat – Kreis fehlt nach dem zweiten Kreis das Dreieck. An dieser Stelle steht fälschlich ein Quadrat.",
+    "prompt": "Der Block „Kreis – Dreieck – Quadrat“ soll immer wiederholt werden. Die Reihe beginnt mit Kreis; jede Wiederholung startet wieder mit Kreis und wird nicht zyklisch verschoben. Welche der folgenden Reihen ist fehlerhaft?",
+    "explanation": "Der festgelegte Block lautet Kreis – Dreieck – Quadrat. In Reihe A steht nach dem zweiten Kreis ein Quadrat, obwohl dort wieder ein Dreieck folgen müsste. Reihe B wiederholt den Block zweimal korrekt. Reihe C wiederholt ihn dreimal korrekt. Deshalb ist nur Reihe A fehlerhaft.",
     "difficulty": "medium",
     "learningObjective": "Eine Abweichung von einem vorgegebenen wiederkehrenden Symbolblock erkennen.",
     "hints": [
@@ -1086,7 +1175,7 @@
         },
         {
           "id": "m23-opt-c",
-          "text": "Dreieck – Quadrat – Kreis – Dreieck – Quadrat – Kreis"
+          "text": "Kreis – Dreieck – Quadrat – Kreis – Dreieck – Quadrat – Kreis – Dreieck – Quadrat"
         }
       ],
       "correctOptionIds": [
@@ -1095,7 +1184,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1103,12 +1192,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:71c5f24a-b903-4b81-8234-e02dbda66933",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1137,7 +1230,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1145,12 +1238,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:13d733d4-cd96-4085-80b0-d86e8e397b9a",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1189,7 +1286,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1197,12 +1294,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:e7e50902-8ef3-4d63-af88-8d4e0b539658",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1232,7 +1333,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1240,12 +1341,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:38855feb-0e0f-4b50-b6b8-8f3d2e6123c4",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1284,7 +1389,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1292,12 +1397,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:5130fcb1-d897-4770-a7e8-f21959f4384c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.patterns-sequences",
@@ -1326,7 +1435,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denkbereich – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1334,6 +1443,10 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   }
 ]

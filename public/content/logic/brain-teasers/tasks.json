@@ -1,0 +1,1491 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:dca09f2a-e0cd-4d9d-98b8-ad333ffb1c95",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.mathematical",
+    "competenceId": "thinking.brainteasers.consecutive-numbers",
+    "contentType": "single-choice",
+    "title": "K01 – Die drei ungeraden Zahlen",
+    "prompt": "Drei aufeinanderfolgende ungerade Zahlen ergeben zusammen 45. Welche Zahl steht in der Mitte?",
+    "explanation": "Die mittlere Zahl ist der Durchschnitt: 45 ÷ 3 = 15. Die drei Zahlen sind 13, 15 und 17.",
+    "difficulty": "easy",
+    "learningObjective": "Aus einer Summe aufeinanderfolgender Zahlen die mittlere Zahl bestimmen.",
+    "hints": [
+      "Teile die Summe durch die Anzahl der Zahlen.",
+      "Bei drei aufeinanderfolgenden Zahlen liegt die mittlere genau im Durchschnitt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k01-opt-a",
+          "text": "13"
+        },
+        {
+          "id": "k01-opt-b",
+          "text": "15"
+        },
+        {
+          "id": "k01-opt-c",
+          "text": "17"
+        },
+        {
+          "id": "k01-opt-d",
+          "text": "19"
+        }
+      ],
+      "correctOptionIds": [
+        "k01-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:75dd3f30-711a-4e80-bd57-8652642170eb",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.mathematical",
+    "competenceId": "thinking.brainteasers.digit-equations",
+    "contentType": "short-answer",
+    "title": "K02 – Die zweistellige Zahl",
+    "prompt": "Eine zweistellige Zahl hat eine Quersumme von 11. Ihre Zehnerziffer ist um 3 größer als ihre Einerziffer. Welche Zahl ist es?",
+    "explanation": "Die Einerziffer ist 4 und die Zehnerziffer 7: 7 + 4 = 11 und 7 ist um 3 größer als 4. Die Zahl lautet 74.",
+    "difficulty": "medium",
+    "learningObjective": "Ziffernbeziehungen in eine eindeutige Zahl übersetzen.",
+    "hints": [
+      "Nenne die Einerziffer x. Die Zehnerziffer ist dann x + 3.",
+      "Beide Ziffern zusammen müssen 11 ergeben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "74",
+      "acceptedAnswers": [
+        "74"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:16929a5d-5647-4fa9-a56b-e8dda2cf14ff",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.mathematical",
+    "competenceId": "thinking.brainteasers.proportional-reasoning",
+    "contentType": "single-choice",
+    "title": "K03 – Der Apfelpreis",
+    "prompt": "Fünf gleich teure Äpfel kosten zusammen 10 Euro. Wie viel kosten drei Äpfel?",
+    "explanation": "Ein Apfel kostet 10 € ÷ 5 = 2 €. Drei Äpfel kosten 3 × 2 € = 6 €.",
+    "difficulty": "easy",
+    "learningObjective": "Einfache proportionale Preiszusammenhänge berechnen.",
+    "hints": [
+      "Berechne zuerst den Preis für einen Apfel.",
+      "Multipliziere diesen Einzelpreis mit drei."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k03-opt-a",
+          "text": "4 Euro"
+        },
+        {
+          "id": "k03-opt-b",
+          "text": "5 Euro"
+        },
+        {
+          "id": "k03-opt-c",
+          "text": "6 Euro"
+        },
+        {
+          "id": "k03-opt-d",
+          "text": "8 Euro"
+        }
+      ],
+      "correctOptionIds": [
+        "k03-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:a90d7a3b-4e42-45d8-9cef-a0fb1eb1b652",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.mathematical",
+    "competenceId": "thinking.brainteasers.digit-combinations",
+    "contentType": "short-answer",
+    "title": "K04 – Die größte gerade Zahl",
+    "prompt": "Bilde aus den Ziffern 2, 3 und 5 jeweils genau einmal die größtmögliche dreistellige gerade Zahl. Welche Zahl entsteht?",
+    "explanation": "Eine gerade Zahl muss auf 2 enden. Die übrigen Ziffern ordnest du möglichst groß an: 5 vor 3. So entsteht 532.",
+    "difficulty": "hard",
+    "learningObjective": "Ziffern unter einer Endziffernbedingung optimal anordnen.",
+    "hints": [
+      "Die letzte Ziffer muss gerade sein.",
+      "Ordne die beiden übrigen Ziffern danach absteigend an."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "532",
+      "acceptedAnswers": [
+        "532"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:d8df806f-7eed-4ca0-8f2c-f56489e3b67f",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.weighing-combinations",
+    "competenceId": "thinking.brainteasers.nine-object-balance",
+    "contentType": "single-choice",
+    "title": "K05 – Neun Kugeln",
+    "prompt": "Du hast neun äußerlich gleiche Kugeln. Eine Kugel ist schwerer als die anderen. Du darfst eine Balkenwaage höchstens zweimal benutzen. Wie viele Kugeln legst du beim ersten Wiegen auf jede Seite?",
+    "explanation": "Wiege zuerst drei Kugeln gegen drei. Sind die Waagschalen im Gleichgewicht, liegt die schwerere Kugel unter den drei nicht gewogenen Kugeln. Ist eine Seite schwerer, liegt sie unter den drei Kugeln auf dieser Seite. Nimm die verdächtigen drei Kugeln und wiege eine gegen eine: Ist eine Seite schwerer, ist diese Kugel gesucht. Bei Gleichgewicht ist die dritte, nicht gewogene Kugel die schwerere. Damit reichen genau zwei Wägungen.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Suchmenge durch geschicktes Wiegen in gleich große Gruppen teilen.",
+    "hints": [
+      "Eine Balkenwaage kann drei unterschiedliche Ergebnisse liefern: links schwerer, rechts schwerer oder Gleichgewicht.",
+      "Plane die erste Wägung so, dass jedes mögliche Ergebnis die Zahl der Kandidaten deutlich verkleinert."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k05-opt-a",
+          "text": "1 gegen 1"
+        },
+        {
+          "id": "k05-opt-b",
+          "text": "2 gegen 2"
+        },
+        {
+          "id": "k05-opt-c",
+          "text": "3 gegen 3"
+        },
+        {
+          "id": "k05-opt-d",
+          "text": "4 gegen 4"
+        }
+      ],
+      "correctOptionIds": [
+        "k05-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:319731be-ff5f-41c4-8f9c-4a1c1f1fe54f",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.weighing-combinations",
+    "competenceId": "thinking.brainteasers.eight-object-balance",
+    "contentType": "short-answer",
+    "title": "K06 – Acht Kugeln",
+    "prompt": "Unter acht Kugeln ist genau eine schwerer. Du wiegst zuerst drei Kugeln gegen drei. Die Waage bleibt im Gleichgewicht. Wie viele Kugeln kommen noch als schwerere Kugel infrage?",
+    "explanation": "Die sechs gewogenen Kugeln sind gleich schwer. Übrig bleiben genau zwei ungeprüfte Kugeln. Eine davon ist die schwerere.",
+    "difficulty": "easy",
+    "learningObjective": "Aus einem ausgeglichenen Wiegevorgang die verbleibenden Kandidaten bestimmen.",
+    "hints": [
+      "Welche Kugeln lagen überhaupt auf der Waage?",
+      "Zähle die nicht gewogenen Kugeln."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "2",
+      "acceptedAnswers": [
+        "2"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:d1e4bf9d-c3a8-4787-8a39-1b7425d8d57b",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.weighing-combinations",
+    "competenceId": "thinking.brainteasers.twenty-seven-object-balance",
+    "contentType": "single-choice",
+    "title": "K07 – Siebenundzwanzig Kugeln",
+    "prompt": "Unter 27 Kugeln ist genau eine schwerer. Du hast eine Balkenwaage und höchstens drei Wiegevorgänge. Wie viele Kugeln solltest du beim ersten Wiegen auf jede Seite legen?",
+    "explanation": "Wiege zuerst neun Kugeln gegen neun. Bei Gleichgewicht liegt die schwerere Kugel unter den neun nicht gewogenen Kugeln; andernfalls unter den neun Kugeln auf der schwereren Seite. Wiege aus dieser verdächtigen Neunergruppe drei gegen drei. Bei Gleichgewicht liegt sie unter den drei übrigen; andernfalls unter den drei Kugeln auf der schwereren Seite. Wiege zuletzt eine dieser drei Kugeln gegen eine andere. Ist eine Seite schwerer, ist diese Kugel gesucht. Bei Gleichgewicht ist die dritte Kugel die schwerere. So wird die Kugel in höchstens drei Wägungen eindeutig gefunden.",
+    "difficulty": "hard",
+    "learningObjective": "Eine Suchstrategie mit drei Wiegevorgängen systematisch in Drittel aufteilen.",
+    "hints": [
+      "Denke die drei möglichen Ergebnisse jeder Wägung als drei getrennte Fälle.",
+      "Die Kandidatengruppe muss nach jeder Wägung so klein sein, dass noch zwei weitere Wägungen genügen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k07-opt-a",
+          "text": "3 gegen 3"
+        },
+        {
+          "id": "k07-opt-b",
+          "text": "6 gegen 6"
+        },
+        {
+          "id": "k07-opt-c",
+          "text": "9 gegen 9"
+        },
+        {
+          "id": "k07-opt-d",
+          "text": "12 gegen 12"
+        }
+      ],
+      "correctOptionIds": [
+        "k07-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:e45ce0c4-4f10-404c-a199-0d990b138ddd",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.weighing-combinations",
+    "competenceId": "thinking.brainteasers.twelve-object-balance",
+    "contentType": "short-answer",
+    "title": "K08 – Zwölf Münzen",
+    "prompt": "Unter zwölf äußerlich gleichen Münzen ist genau eine schwerer. Du weißt sicher, dass sie schwerer und nicht leichter ist. Du hast höchstens drei Wägungen. Wie viele Münzen legst du beim ersten Wiegen auf jede Seite?",
+    "explanation": "Wiege zuerst vier Münzen gegen vier. Bei Gleichgewicht liegt die schwerere Münze unter den vier nicht gewogenen Münzen. Ist eine Seite schwerer, liegt sie unter den vier Münzen auf dieser Seite. Wiege aus der verdächtigen Vierergruppe zwei gegen zwei. Ist eine Seite schwerer, liegt die gesuchte Münze unter diesen beiden. Bei Gleichgewicht liegt sie unter den zwei nicht gewogenen Münzen dieser Gruppe. Wiege zuletzt eine der beiden verdächtigen Münzen gegen die andere. Die schwerere Münze ist die gesuchte. Da sicher bekannt ist, dass sie schwerer und nicht leichter ist, genügt diese Strategie in höchstens drei Wägungen.",
+    "difficulty": "easy",
+    "learningObjective": "Eine bekannte Abweichungsrichtung beim Wiegen nutzen und Kandidaten gruppieren.",
+    "hints": [
+      "Nutze die Information, dass die gesuchte Münze sicher schwerer und nicht leichter ist.",
+      "Teile die jeweils verdächtigen Münzen bei jeder Wägung möglichst gleichmäßig auf."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "4 gegen 4",
+      "acceptedAnswers": [
+        "4 gegen 4",
+        "4 zu 4"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:37139e79-fccf-4216-9e33-d3c0d7dc2d26",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.matchstick-puzzles",
+    "competenceId": "thinking.brainteasers.transfer-between-piles",
+    "contentType": "single-choice",
+    "title": "K09 – Drei Streichholzhaufen",
+    "prompt": "Auf dem Tisch liegen drei getrennte Haufen mit 1, 3 und 2 Streichhölzern. Du darfst genau ein Streichholz von einem Haufen zu einem anderen legen. Von welchem Haufen musst du es nehmen, damit anschließend alle drei Haufen gleich groß sind?",
+    "explanation": "Lege ein Streichholz vom Haufen mit drei auf den Haufen mit einem Streichholz. Danach enthalten alle drei Haufen jeweils zwei Streichhölzer.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Ein-Schritt-Veränderung durch Ausgleichen von Mengen erkennen.",
+    "hints": [
+      "Der Haufen mit drei Streichhölzern muss kleiner werden.",
+      "Der kleinste Haufen muss gleichzeitig um eins wachsen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k09-opt-a",
+          "text": "Vom Haufen mit 1"
+        },
+        {
+          "id": "k09-opt-b",
+          "text": "Vom Haufen mit 2"
+        },
+        {
+          "id": "k09-opt-c",
+          "text": "Vom Haufen mit 3"
+        }
+      ],
+      "correctOptionIds": [
+        "k09-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:d69e8244-956b-4e01-b3cb-64ba39c40968",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.matchstick-puzzles",
+    "competenceId": "thinking.brainteasers.four-pile-equalization",
+    "contentType": "short-answer",
+    "title": "K10 – Vier Streichholzhaufen",
+    "prompt": "Vier Haufen enthalten A = 2, B = 4, C = 3 und D = 3 Streichhölzer. Du darfst genau ein Streichholz umlegen. Von welchem Haufen zu welchem Haufen musst du es legen, damit alle Haufen gleich groß sind?",
+    "explanation": "Lege ein Streichholz von B nach A. Danach enthalten alle vier Haufen jeweils drei Streichhölzer.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Mengenverteilung durch einen gezielten Transfer ausgleichen.",
+    "hints": [
+      "Vergleiche die Anzahl in jedem Haufen mit der angestrebten gemeinsamen Menge.",
+      "Suche die beiden Haufen, deren Abweichungen sich mit genau einem Streichholz ausgleichen lassen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "B nach A",
+      "acceptedAnswers": [
+        "B nach A",
+        "von B nach A"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:2effa23a-d2a5-42ca-87f9-39267a0a7961",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.matchstick-puzzles",
+    "competenceId": "thinking.brainteasers.single-transfer-balance",
+    "contentType": "single-choice",
+    "title": "K11 – Die drei Haufen",
+    "prompt": "Drei Haufen enthalten 3, 5 und 4 Streichhölzer. Du darfst genau ein Streichholz zwischen zwei Haufen umlegen. Welche Bewegung macht alle drei Haufen gleich groß?",
+    "explanation": "Lege ein Streichholz vom Haufen mit fünf auf den Haufen mit drei. Danach enthalten alle drei Haufen vier Streichhölzer.",
+    "difficulty": "medium",
+    "learningObjective": "Eine ausgeglichene Zielverteilung durch einen Transfer herstellen.",
+    "hints": [
+      "Der mittlere Haufen hat bereits die Zielgröße.",
+      "Ein Haufen muss um eins wachsen und einer um eins schrumpfen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k11-opt-a",
+          "text": "Vom 3er- zum 5er-Haufen"
+        },
+        {
+          "id": "k11-opt-b",
+          "text": "Vom 5er- zum 3er-Haufen"
+        },
+        {
+          "id": "k11-opt-c",
+          "text": "Vom 4er- zum 3er-Haufen"
+        }
+      ],
+      "correctOptionIds": [
+        "k11-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:09d585ce-8eaf-486c-bb46-5b543ff82958",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.matchstick-puzzles",
+    "competenceId": "thinking.brainteasers.one-move-possibility",
+    "contentType": "short-answer",
+    "title": "K12 – Ist ein Zug genug?",
+    "prompt": "Vier Haufen enthalten 2, 4, 4 und 2 Streichhölzer. Du darfst genau ein Streichholz von einem Haufen zu einem anderen legen. Kannst du damit alle vier Haufen gleich groß machen? Antworte mit Ja oder Nein.",
+    "explanation": "Insgesamt sind es zwölf Streichhölzer, also müssten danach alle Haufen drei enthalten. Ein Zug verändert aber nur zwei Haufen um jeweils eins. Aus 2, 4, 4, 2 lässt sich nicht mit nur einem Zug die Verteilung 3, 3, 3, 3 herstellen.",
+    "difficulty": "medium",
+    "learningObjective": "Prüfen, ob eine gewünschte Gleichverteilung mit einem einzelnen Transfer erreichbar ist.",
+    "hints": [
+      "Wie viele Streichhölzer sind es insgesamt?",
+      "Ein Zug verändert nur zwei der vier Haufen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "Nein",
+      "acceptedAnswers": [
+        "Nein"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:8a2d4c11-957c-4a86-8794-4b82a279a4b3",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.everyday-problems",
+    "competenceId": "thinking.brainteasers.switch-and-bulb",
+    "contentType": "single-choice",
+    "title": "K13 – Die drei Lichtschalter",
+    "prompt": "Vor einem geschlossenen Raum sind drei Schalter. Genau einer schaltet eine klassische Glühlampe im Raum. Du darfst die Schalter beliebig bedienen, den Raum aber nur einmal betreten. Die Glühlampe wird im eingeschalteten Zustand warm. Du schaltest A einige Minuten ein, dann aus, und schaltest B ein. Im Raum ist die Lampe aus, aber warm. Welcher Schalter gehört zur Lampe?",
+    "explanation": "Die Lampe ist aus, aber warm. Sie muss zuvor mit Schalter A eingeschaltet gewesen sein. B wäre eingeschaltet und die Lampe würde leuchten; C hätte die Lampe kalt gelassen.",
+    "difficulty": "hard",
+    "learningObjective": "Mehrere Hinweise aus einem praktischen Versuch kombinieren.",
+    "hints": [
+      "Unterscheide zwischen leuchtend, warm aber aus und kalt.",
+      "Schalter B ist gerade eingeschaltet."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k13-opt-a",
+          "text": "Schalter A"
+        },
+        {
+          "id": "k13-opt-b",
+          "text": "Schalter B"
+        },
+        {
+          "id": "k13-opt-c",
+          "text": "Schalter C"
+        }
+      ],
+      "correctOptionIds": [
+        "k13-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:5e952c44-76b5-4ce7-85e8-b06ff3a2f4f2",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.everyday-problems",
+    "competenceId": "thinking.brainteasers.uneven-burning-ropes",
+    "contentType": "short-answer",
+    "title": "K14 – Zwei ungleichmäßige Seile",
+    "prompt": "Zwei Seile brauchen jeweils genau 60 Minuten, um vollständig abzubrennen. Sie brennen nicht gleichmäßig. Du hast ein Feuerzeug. Du zündest Seil 1 an beiden Enden und Seil 2 an einem Ende an. Sobald Seil 1 vollständig abgebrannt ist, zündest du auch das andere Ende von Seil 2 an. Wie viele Minuten sind seit dem ersten Anzünden vergangen, wenn Seil 2 vollständig abgebrannt ist?",
+    "explanation": "Seil 1 brennt durch das Anzünden an beiden Enden in 30 Minuten ab. Seil 2 hat dann noch 30 Minuten Brenndauer. Weil nun beide Enden brennen, braucht der Rest 15 Minuten. Insgesamt sind 30 + 15 = 45 Minuten vergangen.",
+    "difficulty": "medium",
+    "learningObjective": "Zeit durch parallele Vorgänge mit ungleichmäßiger Dauer bestimmen.",
+    "hints": [
+      "Das erste Seil brennt von beiden Enden.",
+      "Wenn beide Enden des zweiten Seils brennen, halbiert sich seine verbleibende Brenndauer."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "45 Minuten",
+      "acceptedAnswers": [
+        "45 Minuten",
+        "45 min",
+        "45"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:ef68d043-8334-4a34-8a82-1e2ef44c4d35",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.everyday-problems",
+    "competenceId": "thinking.brainteasers.river-crossing",
+    "contentType": "single-choice",
+    "title": "K15 – Die Überfahrt",
+    "prompt": "Ein Erwachsener und zwei Kinder müssen einen Fluss überqueren. Das Boot kann entweder den Erwachsenen allein oder beide Kinder zusammen tragen. Jeder kann das Boot steuern. Wie viele einfache Überfahrten sind mindestens nötig, bis alle auf der anderen Seite sind?",
+    "explanation": "Zuerst fahren beide Kinder hinüber (1). Ein Kind bringt das Boot zurück (2). Der Erwachsene fährt allein hinüber (3). Das andere Kind bringt das Boot zurück (4). Beide Kinder fahren gemeinsam hinüber (5).",
+    "difficulty": "medium",
+    "learningObjective": "Eine Transportaufgabe unter Kapazitätsbedingungen in Schritten planen.",
+    "hints": [
+      "Der Erwachsene kann nicht zusammen mit einem Kind fahren.",
+      "Das Boot muss nach der Fahrt des Erwachsenen wieder zu den Kindern zurück."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k15-opt-a",
+          "text": "3 Überfahrten"
+        },
+        {
+          "id": "k15-opt-b",
+          "text": "4 Überfahrten"
+        },
+        {
+          "id": "k15-opt-c",
+          "text": "5 Überfahrten"
+        },
+        {
+          "id": "k15-opt-d",
+          "text": "6 Überfahrten"
+        }
+      ],
+      "correctOptionIds": [
+        "k15-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:cadaa601-dac8-4ebc-a702-a3f625e0176d",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.everyday-problems",
+    "competenceId": "thinking.brainteasers.timetable-waiting",
+    "contentType": "short-answer",
+    "title": "K16 – Der nächste Bus",
+    "prompt": "Ein Bus fährt regelmäßig alle 20 Minuten. Die Abfahrten sind um 8:00 Uhr, 8:20 Uhr, 8:40 Uhr und so weiter. Du kommst um 8:07 Uhr an. Wie viele Minuten musst du höchstens bis zur nächsten Abfahrt warten?",
+    "explanation": "Die nächste Abfahrt nach 8:07 Uhr ist um 8:20 Uhr. Von 8:07 bis 8:20 vergehen 13 Minuten.",
+    "difficulty": "easy",
+    "learningObjective": "Zeitabstände in einem regelmäßigen Fahrplan berechnen.",
+    "hints": [
+      "Suche die erste Abfahrtszeit nach 8:07 Uhr.",
+      "Berechne den Abstand zwischen 8:07 und dieser Zeit."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "13 Minuten",
+      "acceptedAnswers": [
+        "13 Minuten",
+        "13 min",
+        "13"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:24629774-08f1-4ab5-894a-49674ad03d86",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.lateral-thinking",
+    "competenceId": "thinking.brainteasers.mislabeled-boxes",
+    "contentType": "single-choice",
+    "title": "K17 – Die falsch beschrifteten Kisten",
+    "prompt": "Drei geschlossene Kisten sind mit „Äpfel“, „Birnen“ und „Gemischt“ beschriftet. Jede Beschriftung ist falsch. Du darfst aus genau einer Kiste ein einziges Obststück ziehen, ohne hineinzusehen. Aus welcher Kiste musst du ziehen, um anschließend alle drei Kisten richtig zuordnen zu können?",
+    "explanation": "Ziehe aus der Kiste mit der Aufschrift „Gemischt“. Da jede Aufschrift falsch ist, kann diese Kiste nicht gemischt sein. Das gezogene Obst zeigt, ob sie nur Äpfel oder nur Birnen enthält. Danach lassen sich die beiden übrigen Kisten durch Ausschluss zuordnen.",
+    "difficulty": "hard",
+    "learningObjective": "Durch eine gezielte Probe unter einer Ausschlussbedingung alle Zuordnungen bestimmen.",
+    "hints": [
+      "Wähle die Kiste, deren falsche Beschriftung die meisten Möglichkeiten ausschließt.",
+      "Die Kiste mit der Aufschrift „Gemischt“ kann nicht gemischt sein."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k17-opt-a",
+          "text": "Aus „Äpfel“"
+        },
+        {
+          "id": "k17-opt-b",
+          "text": "Aus „Birnen“"
+        },
+        {
+          "id": "k17-opt-c",
+          "text": "Aus „Gemischt“"
+        }
+      ],
+      "correctOptionIds": [
+        "k17-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:bea0da4b-4634-45c6-b0cc-f925f3762a40",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.lateral-thinking",
+    "competenceId": "thinking.brainteasers.wording-trap",
+    "contentType": "short-answer",
+    "title": "K18 – Die entlaufenen Schafe",
+    "prompt": "Ein Schäfer hat 17 Schafe. Alle bis auf 9 laufen weg. Wie viele Schafe bleiben beim Schäfer?",
+    "explanation": "„Alle bis auf 9“ bedeutet, dass neun Schafe nicht weglaufen. Es bleiben also neun Schafe.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Formulierung genau lesen und die gemeinte Restmenge erkennen.",
+    "hints": [
+      "Achte auf die Wörter „alle bis auf“.",
+      "Gesucht sind die Tiere, die nicht weglaufen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "9",
+      "acceptedAnswers": [
+        "9"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:290b2964-08a2-46af-be2f-3a3cbbe64a80",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.lateral-thinking",
+    "competenceId": "thinking.brainteasers.race-position",
+    "contentType": "single-choice",
+    "title": "K19 – Das Überholmanöver",
+    "prompt": "Bei einem Lauf überholst du die Person, die gerade auf dem zweiten Platz liegt. Auf welchem Platz bist du unmittelbar danach?",
+    "explanation": "Du nimmst den Platz der überholten Person ein. Du bist danach Zweiter, nicht Erster.",
+    "difficulty": "medium",
+    "learningObjective": "Die Position nach einem Überholvorgang logisch bestimmen.",
+    "hints": [
+      "Du überholst nicht die Person auf dem ersten Platz.",
+      "Du nimmst den Platz der Person ein, an der du vorbeiläufst."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k19-opt-a",
+          "text": "Auf dem ersten Platz"
+        },
+        {
+          "id": "k19-opt-b",
+          "text": "Auf dem zweiten Platz"
+        },
+        {
+          "id": "k19-opt-c",
+          "text": "Auf dem dritten Platz"
+        }
+      ],
+      "correctOptionIds": [
+        "k19-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:7fd0ad6c-ee9c-42ec-98a9-c4fab84860b1",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.lateral-thinking",
+    "competenceId": "thinking.brainteasers.guaranteed-pair",
+    "contentType": "short-answer",
+    "title": "K20 – Die Socken im Dunkeln",
+    "prompt": "In einer Schublade liegen 10 schwarze und 10 blaue Socken. Es ist dunkel, und du kannst die Farben nicht erkennen. Wie viele Socken musst du mindestens herausnehmen, um sicher zwei Socken derselben Farbe zu haben?",
+    "explanation": "Bei zwei gezogenen Socken könnten eine schwarze und eine blaue dabei sein. Die dritte Socke muss entweder schwarz oder blau sein und bildet damit sicher ein gleichfarbiges Paar.",
+    "difficulty": "medium",
+    "learningObjective": "Mit dem Schubfachprinzip eine sichere Mindestanzahl bestimmen.",
+    "hints": [
+      "Überlege zuerst, was bei den ersten zwei Socken ungünstigstenfalls passieren kann.",
+      "Bei der dritten Socke gibt es nur noch zwei mögliche Farben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "3",
+      "acceptedAnswers": [
+        "3"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:5f9c5eb0-78aa-48fa-a7d1-9ba2071f868f",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.multi-step-puzzles",
+    "competenceId": "thinking.brainteasers.operation-chain",
+    "contentType": "single-choice",
+    "title": "K21 – Die Rechenkette",
+    "prompt": "Du startest mit der Zahl 4. Multipliziere sie mit 3, ziehe 5 ab und verdopple das Ergebnis. Welche Zahl erhältst du?",
+    "explanation": "4 × 3 = 12. Danach 12 − 5 = 7. Zum Schluss 7 × 2 = 14.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Folge mehrerer Rechenoperationen in der richtigen Reihenfolge ausführen.",
+    "hints": [
+      "Führe die Anweisungen genau in der angegebenen Reihenfolge aus.",
+      "Verdopple erst das Ergebnis nach dem Abziehen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k21-opt-a",
+          "text": "12"
+        },
+        {
+          "id": "k21-opt-b",
+          "text": "14"
+        },
+        {
+          "id": "k21-opt-c",
+          "text": "16"
+        },
+        {
+          "id": "k21-opt-d",
+          "text": "19"
+        }
+      ],
+      "correctOptionIds": [
+        "k21-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:47ef46e7-c69f-446f-a775-283d876ab6f3",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.multi-step-puzzles",
+    "competenceId": "thinking.brainteasers.nested-counting",
+    "contentType": "short-answer",
+    "title": "K22 – Die Murmeln in den Kisten",
+    "prompt": "Du hast 4 Kisten. In jeder Kiste liegen 3 Beutel. In jedem Beutel sind 5 Murmeln. Du verschenkst 7 Murmeln. Wie viele Murmeln bleiben übrig?",
+    "explanation": "Zuerst 4 × 3 = 12 Beutel. Darin liegen 12 × 5 = 60 Murmeln. Nach dem Verschenken bleiben 60 − 7 = 53 Murmeln.",
+    "difficulty": "medium",
+    "learningObjective": "Verschachtelte Mengen berechnen und anschließend eine Änderung berücksichtigen.",
+    "hints": [
+      "Berechne zuerst die Anzahl der Beutel insgesamt.",
+      "Ermittle danach die Murmelzahl und ziehe sieben ab."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "53",
+      "acceptedAnswers": [
+        "53"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:0d4d55e5-c1a0-4c00-b35d-d1112d549a95",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.multi-step-puzzles",
+    "competenceId": "thinking.brainteasers.digit-constraints",
+    "contentType": "single-choice",
+    "title": "K23 – Der dreistellige Zahlencode",
+    "prompt": "Ein dreistelliger Zahlencode hat eine Ziffernsumme von 16. Die Hunderterziffer ist um 2 größer als die Zehnerziffer. Die Einerziffer ist um 1 kleiner als die Zehnerziffer. Welcher Code passt?",
+    "explanation": "Ist die Zehnerziffer 5, dann ist die Hunderterziffer 7 und die Einerziffer 4. Die Summe ist 7 + 5 + 4 = 16. Der Code lautet 754.",
+    "difficulty": "hard",
+    "learningObjective": "Mehrere Ziffernbedingungen gleichzeitig erfüllen.",
+    "hints": [
+      "Setze die Zehnerziffer als Ausgangswert.",
+      "Die drei Ziffern müssen zusammen 16 ergeben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k23-opt-a",
+          "text": "745"
+        },
+        {
+          "id": "k23-opt-b",
+          "text": "754"
+        },
+        {
+          "id": "k23-opt-c",
+          "text": "645"
+        },
+        {
+          "id": "k23-opt-d",
+          "text": "764"
+        }
+      ],
+      "correctOptionIds": [
+        "k23-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:62736729-a26d-4400-8e62-fa1acc3e4d05",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.multi-step-puzzles",
+    "competenceId": "thinking.brainteasers.fractional-sequence",
+    "contentType": "short-answer",
+    "title": "K24 – Die Aufkleber",
+    "prompt": "Du hast 36 Aufkleber. Zuerst verschenkst du ein Drittel davon. Von den übrigen Aufklebern verschenkst du anschließend die Hälfte. Danach bekommst du 4 neue Aufkleber. Wie viele hast du jetzt?",
+    "explanation": "Ein Drittel von 36 sind 12. Es bleiben 24. Die Hälfte davon sind 12, die du ebenfalls verschenkst. Danach hast du 12 übrig. Mit den 4 neuen Aufklebern sind es 16.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrere aufeinanderfolgende Bruchteilschritte und eine abschließende Veränderung berechnen.",
+    "hints": [
+      "Berechne zuerst ein Drittel von 36 und ziehe es ab.",
+      "Die Hälfte bezieht sich auf den Rest, nicht auf die ursprünglichen 36."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "16",
+      "acceptedAnswers": [
+        "16"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:ee284e72-c302-4af0-b9c0-bff1516cf0da",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.surprise-riddles",
+    "competenceId": "thinking.brainteasers.calendar-logic",
+    "contentType": "single-choice",
+    "title": "K25 – Die Monate",
+    "prompt": "Wie viele Monate eines normalen Kalenderjahres haben mindestens 28 Tage?",
+    "explanation": "Alle zwölf Monate haben mindestens 28 Tage. Einige haben mehr, aber keiner hat weniger.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Frage auf ihre genaue Bedeutung statt auf eine vermutete Fangfrage prüfen.",
+    "hints": [
+      "Die Frage lautet „mindestens 28 Tage“, nicht „genau 28 Tage“.",
+      "Prüfe, ob auch Monate mit 30 oder 31 Tagen dazugehören."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k25-opt-a",
+          "text": "1"
+        },
+        {
+          "id": "k25-opt-b",
+          "text": "2"
+        },
+        {
+          "id": "k25-opt-c",
+          "text": "11"
+        },
+        {
+          "id": "k25-opt-d",
+          "text": "12"
+        }
+      ],
+      "correctOptionIds": [
+        "k25-opt-d"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:24d5bb98-98df-4947-a283-41c5b8fd2860",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.surprise-riddles",
+    "competenceId": "thinking.brainteasers.clock-angle",
+    "contentType": "short-answer",
+    "title": "K26 – Die Uhr um Viertel nach drei",
+    "prompt": "Eine analoge Uhr zeigt genau 3:15 Uhr. Wie groß ist der kleinere Winkel zwischen Stunden- und Minutenzeiger?",
+    "explanation": "Der Minutenzeiger steht bei 90°. Der Stundenzeiger ist in 15 Minuten ein Viertel des Weges von 3 nach 4 weitergewandert: 90° + 7,5° = 97,5°. Der kleinere Winkel beträgt 7,5°.",
+    "difficulty": "hard",
+    "learningObjective": "Die Bewegung beider Uhrzeiger berücksichtigen und den kleineren Winkel berechnen.",
+    "hints": [
+      "Der Stundenzeiger steht um 3:15 nicht mehr genau auf der 3.",
+      "Der Stundenzeiger bewegt sich in einer Stunde um 30 Grad."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "7,5 Grad",
+      "acceptedAnswers": [
+        "7,5 Grad",
+        "7,5°",
+        "7.5 Grad",
+        "7.5°"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:1c1f1c35-d641-49bd-ba80-a1d4bb60049e",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.surprise-riddles",
+    "competenceId": "thinking.brainteasers.tablet-timing",
+    "contentType": "single-choice",
+    "title": "K27 – Die drei Tabletten",
+    "prompt": "Du sollst drei Tabletten nehmen: die erste sofort, die zweite 30 Minuten später und die dritte weitere 30 Minuten danach. Wie viel Zeit vergeht vom Beginn bis zur Einnahme der dritten Tablette?",
+    "explanation": "Zwischen der ersten und zweiten Tablette liegen 30 Minuten und zwischen der zweiten und dritten weitere 30 Minuten. Insgesamt sind es 60 Minuten.",
+    "difficulty": "medium",
+    "learningObjective": "Zeitabstände zwischen mehreren Ereignissen korrekt addieren.",
+    "hints": [
+      "Die erste Tablette wird sofort genommen.",
+      "Es gibt zwei Zeitabstände von jeweils 30 Minuten."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "k27-opt-a",
+          "text": "30 Minuten"
+        },
+        {
+          "id": "k27-opt-b",
+          "text": "60 Minuten"
+        },
+        {
+          "id": "k27-opt-c",
+          "text": "90 Minuten"
+        },
+        {
+          "id": "k27-opt-d",
+          "text": "120 Minuten"
+        }
+      ],
+      "correctOptionIds": [
+        "k27-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:f57cc26c-5f74-4b34-ac5a-cfd1b6472ab1",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.surprise-riddles",
+    "competenceId": "thinking.brainteasers.family-relationships",
+    "contentType": "short-answer",
+    "title": "K28 – Zwei Väter und zwei Söhne",
+    "prompt": "Zwei Väter und zwei Söhne gehen gemeinsam angeln. Jede Person fängt einen Fisch. Insgesamt werden nur drei Fische gefangen. Wie viele Personen waren angeln?",
+    "explanation": "Es waren drei Personen: ein Großvater, sein Sohn und dessen Sohn. Der mittlere Mann ist zugleich Sohn und Vater. Daher gibt es zwei Väter und zwei Söhne, aber nur drei Personen.",
+    "difficulty": "medium",
+    "learningObjective": "Überlappende Rollen in einer Familienbeziehung erkennen.",
+    "hints": [
+      "Eine Person kann gleichzeitig Sohn und Vater sein.",
+      "Denke an drei Generationen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "3 Personen",
+      "acceptedAnswers": [
+        "3 Personen",
+        "drei Personen",
+        "3"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  }
+]

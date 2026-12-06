@@ -1,10 +1,12 @@
-TypeScript status: NOT VERIFIED – missing local dependencies.
+Nexoria V0.9.6 RC6
 
-The project has no node_modules directory in the ZIP or this working copy. A global tsc --noEmit invocation was attempted, but React and React type declarations are unavailable. The resulting TS2307/JSX intrinsic-element diagnostics are dependency-resolution fallout and cannot establish whether the app typechecks once npm ci has installed the declared packages.
+The production build was attempted via `npm run build`.
+The TypeScript step stopped before Vite because the workspace has no installed React / React DOM type packages and no Vite / @vitejs/plugin-react packages.
+Representative diagnostics:
+- TS2307: Cannot find module 'react' or its corresponding type declarations.
+- TS2307: Cannot find module 'react-dom/client' or its corresponding type declarations.
+- TS2307: Cannot find module 'vite' or its corresponding type declarations.
+- TS2307: Cannot find module '@vitejs/plugin-react' or its corresponding type declarations.
+- TS7026: JSX.IntrinsicElements missing because React JSX typings are unavailable.
 
-Vite is not installed locally. npm run build was therefore not claimed as passed.
-
-Next step on a machine/CI runner with registry access:
-  npm ci
-  npm run typecheck
-  npm run build
+This is an environment/dependency limitation. It is not evidence that the RC6 source passes or fails a complete TypeScript build. Vite production bundling and generated service-worker verification were not reached.

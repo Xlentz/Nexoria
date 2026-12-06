@@ -1,7 +1,7 @@
 {
-  "appVersion": "0.9.6-rc.5",
-  "baseVersion": "0.9.6-rc.4",
-  "fileCount": 327,
+  "appVersion": "0.9.6-rc.6",
+  "baseVersion": "0.9.6-rc.5",
+  "fileCount": 331,
   "files": [
     {
       "path": ".github/workflows/validate.yml",
@@ -110,8 +110,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 5717,
-      "sha256": "4ac3d886136c28ce7198614edc80e7fbeb36a7a7e4d5d4a9603f232c1f56a60a"
+      "sizeBytes": 5937,
+      "sha256": "8c75124080dbe467b80d7edff320abb972380f07558239e75b0b26701217a27b"
     },
     {
       "path": "REGRESSION-TESTS.txt",
@@ -204,9 +204,9 @@
       "sha256": "c50ca5ce048746f2a9ae8796e6376e907e63201604994b3d61d76cd2a856d50c"
     },
     {
-      "path": "SHA256-MANIFEST.json",
-      "sizeBytes": 57711,
-      "sha256": "42767a25798f22b9dfe0a1e2168d9e7deec0790e9b697f5f06c68bdd3fe81463"
+      "path": "RELEASE-NOTES-V0.9.6-RC6.md",
+      "sizeBytes": 1819,
+      "sha256": "c6d88c6f53421c57d5a4825fb529440669984756b3e904816632e2a3ccaf51c9"
     },
     {
       "path": "SOURCE-REVIEW-CONTINUATION-2026-12-04.md",
@@ -564,6 +564,16 @@
       "sha256": "9b79be8fa32649d0ac2d36f237e4e32a2ef342ed9610753e71645048bf74fd35"
     },
     {
+      "path": "docs/thinking/RAEUMLICHES-DENKEN-INTEGRATION-V0.1.md",
+      "sizeBytes": 2576,
+      "sha256": "a495e80054658582e40b5e349444522c233a3c21818116a2bb10220d91a21527"
+    },
+    {
+      "path": "docs/thinking/RAEUMLICHES-DENKEN-QA-REPORT-V0.1.json",
+      "sizeBytes": 1146,
+      "sha256": "e95b91e4d7b61a47925333313edc1aacf91ee183dc72383f518da38088403e50"
+    },
+    {
       "path": "examples/example-single-choice.json",
       "sizeBytes": 1078,
       "sha256": "493f3046ef554ee93ba84df497018ea3a5223f63c7a894508f0e5edd52b4bf4f"
@@ -581,12 +591,12 @@
     {
       "path": "package-lock.json",
       "sizeBytes": 62175,
-      "sha256": "7e6d293ac1da8a1131fac2a6ccb2537b75fcfc8783cd113da6db8e595979fb96"
+      "sha256": "7535bc64409e3c2d534dfa98b3fa2c19b1b4a217f8d63e596a038968eec1ad23"
     },
     {
       "path": "package.json",
       "sizeBytes": 1699,
-      "sha256": "f60c9708fffbe39cc77279d6f65eaf704787d450ab36cd4463e5dcd35107637c"
+      "sha256": "ddcafee3836315b7dce27af90c89307e44c90bbf34d8e34cf64e59cdf5cfff49"
     },
     {
       "path": "public/.nojekyll",
@@ -1344,6 +1354,11 @@
       "sha256": "d5b051d3e209e683e9fb1ddb8fcfe6495fa883b45f05a7e75cf78cac1c4f9c29"
     },
     {
+      "path": "public/content/logic/spatial-thinking/tasks.json",
+      "sizeBytes": 43401,
+      "sha256": "9bf4f6ea495b7aa670b733d1cc7c3f4df151582454734a2bf6532d61262a5624"
+    },
+    {
       "path": "public/content/registry/category-registry.json",
       "sizeBytes": 1766,
       "sha256": "678dc617144e6056d2835dba6c633176250418ecdf3132049a86b53942f5d143"
@@ -1410,8 +1425,8 @@
     },
     {
       "path": "scripts/generate-sw.mjs",
-      "sizeBytes": 3213,
-      "sha256": "4fba0b7800743ee79bf24f86bbda5d14de5f2205632a45632f1b9b799659914a"
+      "sizeBytes": 3262,
+      "sha256": "302a898949e4d9eb3851dd55b598b947c86ed814a2cd19c65219e824d716b78e"
     },
     {
       "path": "scripts/quality_gate.py",
@@ -1490,8 +1505,8 @@
     },
     {
       "path": "src/features/logic/ThinkingPage.tsx",
-      "sizeBytes": 14252,
-      "sha256": "7d2486db06737eaf48f9d1da1eb7904f6b917dcb1ba90fca9c9ece252e7b49f2"
+      "sizeBytes": 14452,
+      "sha256": "b53f5fde05a73032e36ff7e3223af76d4818c3aeb4615cff2a621abd9c4ef961"
     },
     {
       "path": "src/features/profile/ProfilePage.tsx",
@@ -1589,6 +1604,11 @@
       "sha256": "fe21a86b9abbacd5464ef9da055c0ce8cab782f1b38c00b0f1d00ec4035bb9a4"
     },
     {
+      "path": "tests/test_spatial_thinking_integration.py",
+      "sizeBytes": 3781,
+      "sha256": "0bb9bb6e3a7d1d3f98950130f134925da95b2e26203056390a2981b22ee44cb2"
+    },
+    {
       "path": "tests/test_sport_movement_integration.py",
       "sizeBytes": 2019,
       "sha256": "269ba77e50972a129d432d2da000f8688e802a629c118ed4c53857fb47f83485"
@@ -1630,8 +1650,8 @@
     },
     {
       "path": "verification/TYPECHECK-STATUS.txt",
-      "sizeBytes": 613,
-      "sha256": "00dcecd7a3651286a8e4a276401884d48e11b800a8c3f3faf9e61dc4c3e02e54"
+      "sizeBytes": 892,
+      "sha256": "2db69d0f1ea6e79ba4fbd536585c55e43dc161b1a22a1a383f83b2c26b064af7"
     },
     {
       "path": "vite.config.ts",

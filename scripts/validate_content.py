@@ -7,17 +7,27 @@ try:
 except ImportError:
     raise SystemExit("Fehlende Abhängigkeit: python -m pip install jsonschema")
 BASE = Path(__file__).resolve().parents[1]
-SCHEMA_PATH = BASE / "schemas/content.schema.json"
+SCHEMA_PATHS = {
+    "1.3": BASE / "schemas/content.schema.json",
+    "1.4": BASE / "schemas/content-1.4.schema.json",
+}
 REGISTRY_PATH = BASE / "public/content/registry/category-registry.json"
 
 def load_json(path):
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
-def validate_record(record, validator, categories):
+def validate_record(record, validators, categories):
     if not isinstance(record, dict):
         return ["Datensatz muss ein JSON-Objekt sein."]
+    schema_version = record.get("schemaVersion")
+    validator = validators.get(schema_version) if isinstance(validators, dict) else validators
+    if validator is None:
+        return [f"Nicht unterstützte schemaVersion: {schema_version!r}."]
     errors = sorted(validator.iter_errors(record), key=lambda e: list(map(str, e.absolute_path)))
     issues = [f"Schema {'.'.join(map(str, e.absolute_path)) or '<root>'}: {e.message}" for e in errors]
+    age_range = record.get("ageRange")
+    if age_range is not None and age_range.get("min", 0) > age_range.get("max", 0):
+        issues.append("ageRange.min darf nicht größer als ageRange.max sein.")
     domain, category_id = record.get("domain"), record.get("categoryId")
     category = categories.get(category_id)
     if category is None:
@@ -71,10 +81,12 @@ def validate_record(record, validator, categories):
 def main():
     if len(sys.argv) < 2:
         raise SystemExit("Aufruf: python scripts/validate_content.py <datei.json> [weitere.json ...]")
-    schema = load_json(SCHEMA_PATH)
+    validators = {
+        version: Draft202012Validator(load_json(path), format_checker=FormatChecker())
+        for version, path in SCHEMA_PATHS.items()
+    }
     registry = load_json(REGISTRY_PATH)
     categories = {x["id"]: x for x in registry["categories"]}
-    validator = Draft202012Validator(schema, format_checker=FormatChecker())
     seen, failed = {}, False
     for filename in sys.argv[1:]:
         try:
@@ -84,7 +96,7 @@ def main():
         records = data if isinstance(data, list) else [data]
         for index, record in enumerate(records):
             label = f"{filename}[{index}]" if isinstance(data, list) else filename
-            issues = validate_record(record, validator, categories)
+            issues = validate_record(record, validators, categories)
             cid = record.get("id") if isinstance(record, dict) else None
             if cid:
                 if cid in seen: issues.append(f"Doppelte Content-ID; zuerst gefunden in {seen[cid]}.")

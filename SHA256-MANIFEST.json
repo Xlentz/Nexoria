@@ -80,9 +80,19 @@
     "sha256": "110d4aa5319edb0d6e24c165f93e27e5e6fa6b562a0b2cf5516d5a9654e49b11"
   },
   {
+    "path": "PACKAGE-FILE-MANIFEST.json",
+    "sizeBytes": 62845,
+    "sha256": "c3e0270f427979ff6743a638e370832fb720afbc82e5cdf583e4ec6018b94276"
+  },
+  {
     "path": "PYTHON-TEST-REPORT.txt",
     "sizeBytes": 2674,
     "sha256": "8fe48c322a1c721aaf233416f449a12fe9648775a7ab5b8453e7448c9274d72d"
+  },
+  {
+    "path": "QA-REPORT-THINKING-STRATEGY-RC7.json",
+    "sizeBytes": 1789,
+    "sha256": "c14730faee9d6c35da969198a117e1a3b07dfde6e340cfd11a63a9aa1402fdb7"
   },
   {
     "path": "QA-REPORT-V0.7.1.md",
@@ -106,8 +116,8 @@
   },
   {
     "path": "README.md",
-    "sizeBytes": 5000,
-    "sha256": "7c2d4a7af30bf2bb26c8fe53ccce51961e9d9acd68c6655bc54c6f3d5afceadf"
+    "sizeBytes": 6187,
+    "sha256": "1219c5d11137aa656762f97b7c9dce38f4b45da0f37f72881ebf0c4107613a65"
   },
   {
     "path": "REGRESSION-TESTS.txt",
@@ -193,6 +203,21 @@
     "path": "RELEASE-NOTES-V0.9.6-RC4.md",
     "sizeBytes": 1005,
     "sha256": "8987a5d899de5db13c674e8776749b5bc5e0c382f2ed1906b96e0ff8f7dad205"
+  },
+  {
+    "path": "RELEASE-NOTES-V0.9.6-RC5.md",
+    "sizeBytes": 1362,
+    "sha256": "c50ca5ce048746f2a9ae8796e6376e907e63201604994b3d61d76cd2a856d50c"
+  },
+  {
+    "path": "RELEASE-NOTES-V0.9.6-RC6.md",
+    "sizeBytes": 1819,
+    "sha256": "c6d88c6f53421c57d5a4825fb529440669984756b3e904816632e2a3ccaf51c9"
+  },
+  {
+    "path": "RELEASE-NOTES-V0.9.6-RC7.md",
+    "sizeBytes": 1957,
+    "sha256": "5a14c4a16f4b91ce71b7d31c18f54764ce9dbc836772957fbd11765060a38664"
   },
   {
     "path": "SOURCE-REVIEW-CONTINUATION-2026-12-04.md",
@@ -465,6 +490,11 @@
     "sha256": "cbf80d26f1cccd5fe6ee11e8079e7180a906bc0f4f15fd7199afc855ca08b8c1"
   },
   {
+    "path": "docs/THINKING-STRATEGY-PLANNING-RC7.md",
+    "sizeBytes": 2513,
+    "sha256": "ee66adeab467294c373d68fac39954948b797cbd2a735b491a1b309fb4106eb0"
+  },
+  {
     "path": "docs/archived-workflows/deploy-pages.yml.disabled",
     "sizeBytes": 2045,
     "sha256": "af1a2cbfaa86822ad221845726bd2ddbcb87b2f82fba5e3b76f7eb8ed29a3e42"
@@ -540,6 +570,26 @@
     "sha256": "8ef668eed524cc5c931975c026bfed04be6bd78cbba804bd69b67a8d8af069b4"
   },
   {
+    "path": "docs/thinking/MUSTER-UND-REIHEN-INTEGRATION-V0.1.md",
+    "sizeBytes": 3867,
+    "sha256": "cf13562281750816d80831315de727309546d9b527abf99bfb2eaa669f4c0ddb"
+  },
+  {
+    "path": "docs/thinking/MUSTER-UND-REIHEN-QA-REPORT-V0.1.json",
+    "sizeBytes": 1272,
+    "sha256": "9b79be8fa32649d0ac2d36f237e4e32a2ef342ed9610753e71645048bf74fd35"
+  },
+  {
+    "path": "docs/thinking/RAEUMLICHES-DENKEN-INTEGRATION-V0.1.md",
+    "sizeBytes": 2576,
+    "sha256": "a495e80054658582e40b5e349444522c233a3c21818116a2bb10220d91a21527"
+  },
+  {
+    "path": "docs/thinking/RAEUMLICHES-DENKEN-QA-REPORT-V0.1.json",
+    "sizeBytes": 1146,
+    "sha256": "e95b91e4d7b61a47925333313edc1aacf91ee183dc72383f518da38088403e50"
+  },
+  {
     "path": "examples/example-single-choice.json",
     "sizeBytes": 1078,
     "sha256": "493f3046ef554ee93ba84df497018ea3a5223f63c7a894508f0e5edd52b4bf4f"
@@ -557,12 +607,12 @@
   {
     "path": "package-lock.json",
     "sizeBytes": 62175,
-    "sha256": "3e7b99bdb2dc757afbfccfadb156c6613ba9dc71562d4748ea290d8b5850bd2b"
+    "sha256": "3ed3328c5388b2e8293eba7c7f4832f6da4668e45c2ce26ce2b204b6e910a0ea"
   },
   {
     "path": "package.json",
-    "sizeBytes": 1648,
-    "sha256": "c144a2884c31b39fe166f4cacdb287f98f5a2b4026e55af9b47d7065b2deee84"
+    "sizeBytes": 1798,
+    "sha256": "6cc58078ec2925e164657ab3bfd52bba1826f38a1e0917b9806e9ebddbc922f3"
   },
   {
     "path": "public/.nojekyll",
@@ -1315,6 +1365,21 @@
     "sha256": "3544d65e83c1ef0731504be5fce21f856e44a0a1c8cbb6ae66fcfd931808f709"
   },
   {
+    "path": "public/content/logic/patterns-sequences/tasks.json",
+    "sizeBytes": 40676,
+    "sha256": "d5b051d3e209e683e9fb1ddb8fcfe6495fa883b45f05a7e75cf78cac1c4f9c29"
+  },
+  {
+    "path": "public/content/logic/spatial-thinking/tasks.json",
+    "sizeBytes": 43401,
+    "sha256": "9bf4f6ea495b7aa670b733d1cc7c3f4df151582454734a2bf6532d61262a5624"
+  },
+  {
+    "path": "public/content/logic/strategy-planning/tasks.json",
+    "sizeBytes": 44470,
+    "sha256": "80cfdde663ed94c483b0ee0f573e95a4ccebd94f9973e6a5e6a10f377dbb2811"
+  },
+  {
     "path": "public/content/registry/category-registry.json",
     "sizeBytes": 1766,
     "sha256": "678dc617144e6056d2835dba6c633176250418ecdf3132049a86b53942f5d143"
@@ -1381,8 +1446,8 @@
   },
   {
     "path": "scripts/generate-sw.mjs",
-    "sizeBytes": 3162,
-    "sha256": "2000f53da084916cd9a7ae89ced6edfdfc72afcc3a889ee35992bd195a841fdc"
+    "sizeBytes": 3312,
+    "sha256": "8bd34cb50e1bf819957439803e9c1c70392a21b16f6b2a56dbcedc5778d88008"
   },
   {
     "path": "scripts/quality_gate.py",
@@ -1461,8 +1526,8 @@
   },
   {
     "path": "src/features/logic/ThinkingPage.tsx",
-    "sizeBytes": 12147,
-    "sha256": "19bce5dd43e1f9cb7210070cc8722f91860dfddb303871f2d841920afd4d107e"
+    "sizeBytes": 14667,
+    "sha256": "af1493e2873b774608861e45e63132f15c4534073b8adc8b4872f04e9008e884"
   },
   {
     "path": "src/features/profile/ProfilePage.tsx",
@@ -1506,8 +1571,8 @@
   },
   {
     "path": "src/styles/app.css",
-    "sizeBytes": 40272,
-    "sha256": "e629e6aef00f1d3390acff83f23ada7ba7f3e83c9869d05f986dd9186a14f34c"
+    "sizeBytes": 41448,
+    "sha256": "40c14bce5c87567f35bd095f02f7b92f2a71c7ba4107caa456a66c005d682675"
   },
   {
     "path": "src/types.ts",
@@ -1545,6 +1610,11 @@
     "sha256": "b4a269ca30896c989a0996848177232dec91a44b5a49deb2a1a4d2f24cdc3038"
   },
   {
+    "path": "tests/test_patterns_integration.py",
+    "sizeBytes": 4669,
+    "sha256": "27fb5da9759453b9572ef2493ce39ab582dcd25c6605d8680dff6b2941c770fc"
+  },
+  {
     "path": "tests/test_quality_gate.py",
     "sizeBytes": 1808,
     "sha256": "14b49f41c43d129fd8b5c21e7476a6edbacd3a0d8f8bee5335c2a35d43aa7b8f"
@@ -1555,9 +1625,19 @@
     "sha256": "fe21a86b9abbacd5464ef9da055c0ce8cab782f1b38c00b0f1d00ec4035bb9a4"
   },
   {
+    "path": "tests/test_spatial_thinking_integration.py",
+    "sizeBytes": 3781,
+    "sha256": "0bb9bb6e3a7d1d3f98950130f134925da95b2e26203056390a2981b22ee44cb2"
+  },
+  {
     "path": "tests/test_sport_movement_integration.py",
     "sizeBytes": 2019,
     "sha256": "269ba77e50972a129d432d2da000f8688e802a629c118ed4c53857fb47f83485"
+  },
+  {
+    "path": "tests/test_strategy_planning_integration.py",
+    "sizeBytes": 4453,
+    "sha256": "7014361bf121b1a2fb6bc7ffe7c257e4b1e3643972df6e2a02dadcd19c022e67"
   },
   {
     "path": "tests/test_technology_digital_integration.py",
@@ -1596,8 +1676,8 @@
   },
   {
     "path": "verification/TYPECHECK-STATUS.txt",
-    "sizeBytes": 613,
-    "sha256": "00dcecd7a3651286a8e4a276401884d48e11b800a8c3f3faf9e61dc4c3e02e54"
+    "sizeBytes": 892,
+    "sha256": "2db69d0f1ea6e79ba4fbd536585c55e43dc161b1a22a1a383f83b2c26b064af7"
   },
   {
     "path": "vite.config.ts",

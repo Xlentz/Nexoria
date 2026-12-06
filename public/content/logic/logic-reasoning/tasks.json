@@ -1,8 +1,8 @@
 [
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:145c5cae-92bb-4f77-887f-d42d68b40342",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -41,7 +41,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -49,12 +49,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:120323ac-36e7-4c0d-94e9-9f203e156df0",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -84,7 +88,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -92,12 +96,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:2a984d43-d1d7-4ac8-8267-415e06aa13aa",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -127,7 +135,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -135,12 +143,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:c9a441d6-5457-4b66-81b6-2d69f5c8e619",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -179,7 +191,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -187,12 +199,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:39420222-056b-4048-9cdd-520349bac035",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -231,7 +247,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -239,12 +255,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:e8db1c85-7699-4f8b-baa9-4bfe80844e0d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -274,7 +294,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -282,12 +302,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:79bb32c0-2441-43c1-abc4-0f71d0d8b052",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -317,7 +341,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -325,12 +349,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:1a850af6-1522-4d6c-883e-eaa3a9226a60",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -343,8 +371,8 @@
     "difficulty": "hard",
     "learningObjective": "Mehrere Reihenfolge-Bedingungen gleichzeitig berücksichtigen und eine zwingende Position ableiten.",
     "hints": [
-      "Verbinde zuerst die Hinweise zu Alex und Chris.",
-      "Prüfe anschließend, wo Bea im Verhältnis zu Alex und Dana stehen muss."
+      "Ordne zunächst Alex und Chris relativ zueinander ein.",
+      "Nutze anschließend beide Bedingungen, die sich auf die Person vor Alex und die Person hinter dieser Person beziehen."
     ],
     "sources": [],
     "status": "draft",
@@ -360,7 +388,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -368,12 +396,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:a2703463-4eda-4892-9e34-8e989189badf",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -412,7 +444,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -420,12 +452,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:a7d6a602-d004-4af9-92b7-8abab0c22673",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -438,8 +474,8 @@
     "difficulty": "easy",
     "learningObjective": "Eine Aussage durch Ausschluss prüfen.",
     "hints": [
-      "Welche Farben sind in der Kiste erlaubt?",
-      "Rot gehört nicht zu den erlaubten Farben."
+      "Prüfe, welche Farben in der Kiste überhaupt vorkommen dürfen.",
+      "Vergleiche die beschriebene Kugel mit dieser vollständigen Farbliste."
     ],
     "sources": [],
     "status": "draft",
@@ -455,7 +491,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -463,12 +499,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:6324ab45-74c4-4168-9398-d3d1b1b416fb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -507,7 +547,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -515,12 +555,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:4495e303-2d3d-463a-acfc-39481d7d4e13",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -559,7 +603,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -567,12 +611,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:00cd2b16-09a9-48c1-9a2a-07c0360e0565",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -602,7 +650,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -610,12 +658,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:1d1071aa-82e6-49ea-8cff-655674f6c4be",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -645,7 +697,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -653,12 +705,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:13c559c2-e29f-40b4-b6b3-a8b2ee14cc53",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -688,7 +744,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -696,12 +752,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:b2ffbe41-a141-4e6b-b1fc-081a5dd0d180",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -740,7 +800,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -748,12 +808,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:a1a87052-6e02-4553-95fd-5830c188ee8f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -766,8 +830,8 @@
     "difficulty": "medium",
     "learningObjective": "Drei eindeutige Zuordnungen schrittweise bestimmen.",
     "hints": [
-      "Milch ist bereits Emil zugeordnet.",
-      "Für Lina bleiben Wasser und Apfelsaft."
+      "Emil hat bereits ein Getränk. Verteile die beiden übrigen Getränke auf Lina und Sara.",
+      "Wende nun die Einschränkungen für Lina und Sara gemeinsam an."
     ],
     "sources": [],
     "status": "draft",
@@ -783,7 +847,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -791,12 +855,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:07a3e752-d836-4143-83ef-f13e3bc73ba6",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -826,7 +894,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -834,12 +902,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:b03ba80b-7797-4924-bc71-b7fda1e9a3b1",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -869,7 +941,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -877,12 +949,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:df42deb9-0399-4fdc-b054-5f314c4d7ae3",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -921,7 +997,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -929,12 +1005,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:3d66b203-3d66-45a9-ade4-6656330ecf83",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -973,7 +1053,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -981,12 +1061,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:620e90d2-4b33-402c-b05f-40e33edbbf28",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -999,8 +1083,8 @@
     "difficulty": "medium",
     "learningObjective": "Erkennen, wenn eine Bedingung mehrere mögliche Lösungen zulässt.",
     "hints": [
-      "Prüfe den Fall, dass Ben den Keks genommen hat.",
-      "Prüfe danach den Fall, dass Alex den Keks genommen hat. Erfüllen beide die Bedingung?"
+      "Setze probeweise jede der beiden Personen als mögliche Täterin oder möglichen Täter ein.",
+      "Zähle in jedem Fall, wie viele Aussagen wahr sind, und vergleiche das Ergebnis mit der Bedingung."
     ],
     "sources": [],
     "status": "draft",
@@ -1016,7 +1100,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1024,12 +1108,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:57d72060-1460-4c38-aa44-50863a079d99",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1068,7 +1156,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1076,12 +1164,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:88a2c46e-7f46-428b-812e-539a50e32a0f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1120,7 +1212,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1128,12 +1220,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:49a20886-2ce6-422d-ae03-ad36aebabd6e",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1163,7 +1259,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1171,12 +1267,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b5ef89f-0405-4d42-8079-1f5b5e502d16",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1215,7 +1315,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1223,12 +1323,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:049b2a8c-c78c-4046-a88c-bf2c33a9c86b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1267,7 +1371,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1275,12 +1379,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:3c512c89-d2a1-409a-893b-24b3d2b24ccb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1288,8 +1396,8 @@
     "competenceId": "thinking.logic.detective.inference",
     "contentType": "single-choice",
     "title": "L28 – Der fehlende Schlüssel",
-    "prompt": "Der Schlüssel war am Morgen in der Schale. Mittags ist die Schale leer. Der Schlüssel kann nur von einer Person genommen worden sein. Ava war den ganzen Vormittag nicht im Haus. Ben war im Haus. Cem war im Haus. Welche Aussage ist sicher?",
-    "explanation": "Ava scheidet aus, weil sie nicht im Haus war. Ben und Cem waren beide im Haus. Ohne weitere Hinweise lässt sich nicht entscheiden, wer den Schlüssel nahm.",
+    "prompt": "Um 8 Uhr liegt der Schlüssel in der Schale. Um 12 Uhr ist die Schale leer. Zwischen 8 und 12 Uhr waren ausschließlich Ava, Ben und Cem im Haus. Ava war während des gesamten Zeitraums nachweislich nicht im Haus; Ben und Cem waren beide im Haus. Der Schlüssel wurde in diesem Zeitraum von genau einer dieser drei Personen genommen. Welche Aussage ist sicher?",
+    "explanation": "Ava scheidet aus, weil sie zwischen 8 und 12 Uhr nicht im Haus war. Ben und Cem waren beide dort. Ohne weitere Hinweise lässt sich nicht entscheiden, wer den Schlüssel genommen hat; sicher ist nur, dass Ben oder Cem infrage kommen.",
     "difficulty": "easy",
     "learningObjective": "Zwischen Ausschluss und eindeutiger Identifikation unterscheiden.",
     "hints": [
@@ -1319,7 +1427,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1327,12 +1435,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:fa770f9b-bff9-4ffd-99d7-5de316c76afe",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1362,7 +1474,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1370,12 +1482,16 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   },
   {
-    "schemaVersion": "1.3",
+    "schemaVersion": "1.4",
     "id": "nexoria:thinking:79b190fc-528b-42a1-b552-fa4b50b3d938",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1418,7 +1534,7 @@
     },
     "review": {
       "reviewedAt": "2026-12-06",
-      "reviewer": "Nexoria Denk-Pilot – redaktionelle Vorprüfung",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1426,6 +1542,10 @@
         "duplicates": true,
         "technical": false
       }
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
     }
   }
 ]

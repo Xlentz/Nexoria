@@ -47,14 +47,15 @@ class PatternsSequencesIntegrationTests(unittest.TestCase):
             self.assertEqual(len(task['payload']['correctOptionIds']), 1, task['title'])
             self.assertIn(task['payload']['correctOptionIds'][0], option_ids, task['title'])
 
-    def test_short_answers_follow_two_word_limit(self):
+    def test_short_answers_fit_the_ui_input_limit(self):
         for task in self.records:
             if task['contentType'] != 'short-answer':
                 continue
             payload = task['payload']
-            self.assertLessEqual(len(payload['expectedAnswer'].split()), 2, task['title'])
+            self.assertLessEqual(len(payload['expectedAnswer']), 120, task['title'])
             self.assertIn(payload['expectedAnswer'], payload['acceptedAnswers'], task['title'])
             self.assertEqual(payload['normalization'], ['trim','case-insensitive'])
+            self.assertNotIn('maximal zwei Wörter', self.page)
 
     def test_all_records_remain_draft_and_review_not_claiming_technical_release(self):
         for task in self.records:

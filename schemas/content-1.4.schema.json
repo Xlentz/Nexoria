@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://nexoria.invalid/schemas/content-1.4.schema.json",
+  "$id": "https://nexoria.invalid/schemas/content-1.3.schema.json",
   "title": "Nexoria Content Record 1.4",
-  "description": "Nexoria Content Record 1.4; competenceId is a typed reference to a reusable competence in the package-level approved competence registry.",
+  "description": "Nexoria Content Record 1.4; adds optional recommended ageRange while preserving existing stable competenceId values.",
   "type": "object",
   "required": [
     "schemaVersion",
@@ -201,8 +201,28 @@
     },
     "competenceId": {
       "type": "string",
-      "pattern": "^competence\\.[a-z0-9]+(?:-[a-z0-9]+)*\\.[a-z0-9]+(?:-[a-z0-9]+)*$",
-      "description": "Stable typed ID of one approved reusable competence; registry membership is checked by package-level semantic validation."
+      "pattern": "^[a-z][a-z0-9-]*(?:\\.[a-z0-9]+(?:-[a-z0-9]+)*)+$"
+    },
+    "ageRange": {
+      "type": "object",
+      "required": [
+        "min",
+        "max"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 99
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 8,
+          "maximum": 99
+        }
+      },
+      "description": "Recommended target age range in years; does not itself enforce access restrictions."
     }
   },
   "allOf": [
@@ -512,5 +532,5 @@
       }
     }
   },
-  "$comment": "JSON Schema validates the ID shape. Referential integrity against the exact package competence registry is enforced by the accompanying package validator."
+  "$comment": "Version 1.4 adds optional ageRange while preserving the existing stable categoryId and competenceId identifiers."
 }

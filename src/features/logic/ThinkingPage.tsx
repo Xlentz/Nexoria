@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { PageHeading } from '../shared';
 import type { DifficultyLevel } from '../../storage/learning';
 import { saveTaskResult } from '../../storage/learning';
+import { orderThinkingTasks } from '../../engine/thinkingTaskOrder';
 
 type Option = { id: string; text: string };
 type TaskBase = {
@@ -17,6 +18,7 @@ type TaskBase = {
   prompt: string;
   explanation: string;
   difficulty: DifficultyLevel;
+  ageRange: { min: number; max: number };
   learningObjective: string;
   hints: string[];
   status: 'draft' | 'reviewed' | 'published' | 'retired';
@@ -34,6 +36,9 @@ type ThinkingTask = SingleChoiceTask | ShortAnswerTask;
 const THINKING_CATEGORIES = [
   { id: 'thinking.logic-reasoning', label: 'Logik & Schlussfolgern', description: 'Aussagen prüfen, Hinweise verknüpfen und zwingende Schlüsse ziehen.', path: 'content/logic/logic-reasoning/tasks.json' },
   { id: 'thinking.patterns-sequences', label: 'Muster & Reihen', description: 'Regeln in Zahlen, Buchstaben, Symbolen und Formen entdecken.', path: 'content/logic/patterns-sequences/tasks.json' },
+  { id: 'thinking.spatial', label: 'Räumliches Denken', description: 'Formen drehen, Perspektiven wechseln und räumliche Beziehungen erkennen.', path: 'content/logic/spatial-thinking/tasks.json' },
+  { id: 'thinking.strategy-planning', label: 'Strategie & Planung', description: 'Vorausdenken, Wege planen, Ressourcen einsetzen und Entscheidungen abwägen.', path: 'content/logic/strategy-planning/tasks.json' },
+  { id: 'thinking.brain-teasers', label: 'Knobelaufgaben', description: 'Ungewöhnliche Probleme lösen, kombinieren und um die Ecke denken.', path: 'content/logic/brain-teasers/tasks.json' },
 ] as const;
 
 function contentUrl(path: string) {
@@ -100,12 +105,16 @@ export function ThinkingPage() {
           typeof item.topicId === 'string' &&
           typeof item.competenceId === 'string' &&
           typeof item.prompt === 'string' &&
-          typeof item.explanation === 'string'
+          typeof item.explanation === 'string' &&
+          isRecord(item.ageRange) &&
+          typeof item.ageRange.min === 'number' &&
+          typeof item.ageRange.max === 'number' &&
+          item.ageRange.min <= item.ageRange.max
         );
         if (valid.length !== data.length || valid.length === 0) {
           throw new Error('Die Pilotdatei enthält ungültige oder nicht freigegebene Denkaufgaben.');
         }
-        if (!cancelled) setTasks(valid);
+        if (!cancelled) setTasks(orderThinkingTasks(valid));
       })
       .catch((error: unknown) => {
         if (!cancelled) setLoadError(error instanceof Error ? error.message : 'Unbekannter Ladefehler.');
@@ -208,7 +217,7 @@ export function ThinkingPage() {
         <section className="pilot-panel thinking-category-picker">
           <div className="eyebrow">DENKWERKSTATT</div>
           <h2>Wähle deinen Denkbereich</h2>
-          <p>Trainiere unterschiedliche Denkfähigkeiten. Weitere Bereiche werden schrittweise ergänzt.</p>
+          <p>Trainiere unterschiedliche Denkfähigkeiten in fünf eigenständigen Bereichen.</p>
           <div className="thinking-category-grid">
             {THINKING_CATEGORIES.map((category) => (
               <button className="thinking-category-card" type="button" key={category.id} onClick={() => { setSelectedCategoryId(category.id); setTaskIndex(0); setScore(0); setFinished(false); setStarted(false); }}>
@@ -224,7 +233,7 @@ export function ThinkingPage() {
           <div className="eyebrow">DEIN DENK-PILOT</div>
           <h2>{selectedCategory.label}</h2>
           <p>{selectedCategory.description}</p>
-          <div className="task-meta">{tasks.length} Aufgaben <span>·</span> Leicht bis anspruchsvoll</div>
+          <div className="task-meta">{tasks.length} Aufgaben <span>·</span> Zielgruppe: Junior ({tasks[0]?.ageRange.min}–{tasks[0]?.ageRange.max} Jahre) <span>·</span> Leicht bis anspruchsvoll</div>
           <p className="field-hint">Nach jeder Antwort erhältst du eine Erklärung. Hinweise helfen dir weiter und werden als unterstützte Lösung erfasst.</p>
           <button className="primary-action" type="button" onClick={() => setStarted(true)}>Denk-Pilot starten</button>
           <button className="secondary-action" type="button" onClick={() => setSelectedCategoryId(null)}>Zurück zu den Denkbereichen</button>
@@ -266,14 +275,14 @@ export function ThinkingPage() {
 
           {task.contentType === 'short-answer' && (
             <label className="task-input-label">
-              <span className="field-hint">Deine kurze Antwort (maximal zwei Wörter)</span>
+              <span className="field-hint">Deine Antwort</span>
               <input
                 className="task-answer-input"
                 type="text"
                 value={shortAnswer}
                 onChange={(event) => setShortAnswer(event.target.value)}
                 placeholder="Deine Antwort …"
-                maxLength={80}
+                maxLength={120}
                 disabled={result !== null}
               />
             </label>

@@ -1,0 +1,1459 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:15a2c3be-b89e-4457-b8cc-bebe05db16d0",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.foresight",
+    "competenceId": "thinking.strategy.foresight.consequence",
+    "contentType": "short-answer",
+    "title": "S01 – Der sichere nächste Schritt",
+    "prompt": "Du hast 12 Murmeln. Du brauchst 8 für ein Spiel und möchtest danach noch 3 übrig haben. Wie viele Murmeln darfst du höchstens vorher verschenken?",
+    "explanation": "Nach dem Spiel sollen 3 bleiben. 12 − 8 − 3 = 1. Mehr als eine Murmel darfst du nicht verschenken.",
+    "difficulty": "easy",
+    "learningObjective": "Folgen mehrerer geplanter Schritte rückwärts berechnen.",
+    "hints": [
+      "Beginne beim gewünschten Endstand.",
+      "Ziehe zuerst den Bedarf des Spiels ab."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "1",
+      "acceptedAnswers": [
+        "1"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:d077b83d-dbd5-4be4-8db9-d1aa35b65a49",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.foresight",
+    "competenceId": "thinking.strategy.foresight.consequence",
+    "contentType": "single-choice",
+    "title": "S02 – Was muss zuerst gesichert werden?",
+    "prompt": "Ein Team will einen Papierdrachen steigen lassen. Es braucht einen fertigen Drachen, eine befestigte Schnur und Wind. Welche Handlung sollte vor dem Loslaufen zuerst erledigt sein?",
+    "explanation": "Ohne befestigte Schnur kann der Drachen nicht sicher gehalten werden. Sie muss am fertigen Drachen befestigt sein, bevor er gestartet wird.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Handlung mit notwendiger Vorbedingung erkennen.",
+    "hints": [
+      "Überlege, was beim Start unbedingt verbunden sein muss.",
+      "Der Drachen darf nicht ungesichert steigen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s02-opt-a",
+          "text": "Den Drachen steigen lassen"
+        },
+        {
+          "id": "s02-opt-b",
+          "text": "Die Schnur am Drachen befestigen"
+        },
+        {
+          "id": "s02-opt-c",
+          "text": "Dem Wind hinterherlaufen"
+        }
+      ],
+      "correctOptionIds": [
+        "s02-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:bae71631-8f8c-446c-8019-17e95ef234b9",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.foresight",
+    "competenceId": "thinking.strategy.foresight.consequence",
+    "contentType": "single-choice",
+    "title": "S03 – Zwei Schritte voraus",
+    "prompt": "Ein Spielstein steht auf Feld 2. In jedem Zug darf er 1 oder 2 Felder vorwärtsgehen. Das Zielfeld ist Feld 5. Welche Zugfolge erreicht das Ziel genau in zwei Zügen und beginnt mit dem längeren Zug?",
+    "explanation": "Von Feld 2 geht es zuerst zwei Felder auf Feld 4 und dann ein Feld auf Feld 5. Die Zugfolge ist 2 und 1.",
+    "difficulty": "medium",
+    "learningObjective": "Eine kurze Zugfolge unter Zielvorgabe planen.",
+    "hints": [
+      "Das Ziel liegt drei Felder entfernt.",
+      "Zerlege 3 in zwei erlaubte Zugweiten."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s03-opt-a",
+          "text": "1 und 1"
+        },
+        {
+          "id": "s03-opt-b",
+          "text": "2 und 1"
+        },
+        {
+          "id": "s03-opt-c",
+          "text": "2 und 2"
+        }
+      ],
+      "correctOptionIds": [
+        "s03-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:b6c913b0-d235-46f4-98f9-104dd228f860",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.foresight",
+    "competenceId": "thinking.strategy.foresight.consequence",
+    "contentType": "short-answer",
+    "title": "S04 – Restzeit einplanen",
+    "prompt": "Eine Bastelgruppe hat 25 Minuten. Aufräumen dauert 5 Minuten und Vorzeigen 4 Minuten. Wie viele Minuten bleiben höchstens zum Basteln?",
+    "explanation": "Für die beiden festen Schritte werden 5 + 4 = 9 Minuten benötigt. 25 − 9 = 16 Minuten bleiben zum Basteln.",
+    "difficulty": "medium",
+    "learningObjective": "Zeit für notwendige Folgeschritte einplanen.",
+    "hints": [
+      "Ziehe die festen Zeiten von der Gesamtzeit ab.",
+      "Addiere zuerst Aufräumen und Vorzeigen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "16",
+      "acceptedAnswers": [
+        "16",
+        "16 Minuten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:0f18162d-62d8-49b1-a904-7f9fb63b82ae",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.paths",
+    "competenceId": "thinking.strategy.paths.route-planning",
+    "contentType": "short-answer",
+    "title": "S05 – Kürzester Weg im Raster",
+    "prompt": "Du startest bei A1 und möchtest zu C3. Du darfst nur nach rechts oder nach oben gehen. Wie viele Schritte brauchst du mindestens?",
+    "explanation": "Von A1 nach C3 sind zwei Schritte nach rechts und zwei nach oben nötig: insgesamt vier.",
+    "difficulty": "easy",
+    "learningObjective": "Die minimale Schrittzahl in einem Raster bestimmen.",
+    "hints": [
+      "Zähle die Spalten- und Zeilenunterschiede.",
+      "Du brauchst zwei Schritte je Richtung."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "4",
+      "acceptedAnswers": [
+        "4",
+        "vier"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:bce302fb-6084-4da7-a25b-b62042c73df0",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.paths",
+    "competenceId": "thinking.strategy.paths.route-planning",
+    "contentType": "single-choice",
+    "title": "S06 – Hindernis umgehen",
+    "prompt": "Auf einem Raster liegt ein Hindernis auf B2. Du startest bei A2 und willst nach C2. Erlaubt sind nur Schritte nach rechts, links, oben oder unten. Welcher Weg ist ein kürzester Weg ohne das Hindernis?",
+    "explanation": "Der direkte Weg über B2 ist blockiert. Ein kürzester Umweg führt über A1, B1 und C1 nach C2 (oder entsprechend oberhalb). Das sind vier Schritte.",
+    "difficulty": "hard",
+    "learningObjective": "Einen kürzesten Umweg um ein Hindernis finden.",
+    "hints": [
+      "Der direkte Weg ist gesperrt.",
+      "Weiche eine Zeile nach oben oder unten aus."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s06-opt-a",
+          "text": "A2 → B2 → C2"
+        },
+        {
+          "id": "s06-opt-b",
+          "text": "A2 → A1 → B1 → C1 → C2"
+        },
+        {
+          "id": "s06-opt-c",
+          "text": "A2 → A1 → A2 → B2 → C2"
+        }
+      ],
+      "correctOptionIds": [
+        "s06-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:5f9fdba5-2ec4-4f0e-a47e-b936e23dae3b",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.paths",
+    "competenceId": "thinking.strategy.paths.route-planning",
+    "contentType": "single-choice",
+    "title": "S07 – Richtungsfolge",
+    "prompt": "Du startest auf einem Raster. Du gehst zwei Felder nach Osten und dann ein Feld nach Süden. In welcher Himmelsrichtung liegt dein Ziel von deinem Startpunkt aus?",
+    "explanation": "Zwei Schritte nach Osten und einer nach Süden ergeben eine Position südöstlich des Startpunkts.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Bewegungsfolge in eine relative Zielrichtung übersetzen.",
+    "hints": [
+      "Betrachte die Ost- und Südbewegung gemeinsam.",
+      "Du bist sowohl östlich als auch südlich."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s07-opt-a",
+          "text": "Nordosten"
+        },
+        {
+          "id": "s07-opt-b",
+          "text": "Südosten"
+        },
+        {
+          "id": "s07-opt-c",
+          "text": "Südwesten"
+        }
+      ],
+      "correctOptionIds": [
+        "s07-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:892d0c4c-0c8a-49ca-881d-54a06241486f",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.paths",
+    "competenceId": "thinking.strategy.paths.route-planning",
+    "contentType": "short-answer",
+    "title": "S08 – Weg mit Zwischenstopp",
+    "prompt": "Ein Weg führt von Start zu Ziel über einen Pflicht-Zwischenstopp. Start–Zwischenstopp sind 6 Minuten, Zwischenstopp–Ziel 9 Minuten. Du hast 20 Minuten. Wie viele Minuten Puffer bleiben?",
+    "explanation": "Der Weg dauert 6 + 9 = 15 Minuten. Von 20 Minuten bleiben 5 Minuten Puffer.",
+    "difficulty": "medium",
+    "learningObjective": "Wegabschnitte addieren und Zeitpuffer berechnen.",
+    "hints": [
+      "Addiere beide Wegabschnitte.",
+      "Ziehe die Gesamtzeit von 20 ab."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 Minuten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:dcd2873a-bbd5-4163-b018-bfd6dc96a0d1",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.sequence",
+    "competenceId": "thinking.strategy.sequence.dependencies",
+    "contentType": "single-choice",
+    "title": "S09 – Abhängigkeiten beachten",
+    "prompt": "Für ein Experiment musst du zuerst Wasser in ein Glas füllen, danach einen Gegenstand hineinlegen und zuletzt beobachten. Was muss unmittelbar vor dem Beobachten passieren?",
+    "explanation": "Der Gegenstand wird nach dem Einfüllen des Wassers hineingelegt. Erst danach wird beobachtet.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Reihenfolge aus festen Abhängigkeiten ableiten.",
+    "hints": [
+      "Beobachten ist der letzte Schritt.",
+      "Welche Handlung steht direkt davor?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s09-opt-a",
+          "text": "Wasser einfüllen"
+        },
+        {
+          "id": "s09-opt-b",
+          "text": "Gegenstand hineinlegen"
+        },
+        {
+          "id": "s09-opt-c",
+          "text": "Glas wegräumen"
+        }
+      ],
+      "correctOptionIds": [
+        "s09-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:8e6bc7dc-7a13-4780-8d96-e0e3d8a99009",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.sequence",
+    "competenceId": "thinking.strategy.sequence.dependencies",
+    "contentType": "short-answer",
+    "title": "S10 – Drei Aufgaben planen",
+    "prompt": "Du musst drei Aufgaben erledigen: A kann jederzeit beginnen. B darf erst nach A starten. C darf erst nach B starten. Welche Reihenfolge ist zwingend?",
+    "explanation": "B hängt von A ab und C hängt von B ab. Daher ist A vor B und B vor C zwingend.",
+    "difficulty": "easy",
+    "learningObjective": "Eine lineare Abhängigkeit korrekt ordnen.",
+    "hints": [
+      "Lies die Bedingungen als „muss vorher fertig sein“.",
+      "A vor B, B vor C."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "A-B-C",
+      "acceptedAnswers": [
+        "A-B-C",
+        "A, B, C",
+        "A B C"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:d1a70d44-acc5-443c-ba10-1df8e46311e5",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.sequence",
+    "competenceId": "thinking.strategy.sequence.dependencies",
+    "contentType": "short-answer",
+    "title": "S11 – Parallel oder nacheinander?",
+    "prompt": "Zwei Personen können unabhängig voneinander arbeiten. Person 1 sortiert Karten (6 Minuten), Person 2 stellt Stifte bereit (4 Minuten). Danach werden beide Ergebnisse gemeinsam gebraucht. Wie lange dauert es mindestens, wenn beide gleichzeitig beginnen?",
+    "explanation": "Die Aufgaben laufen parallel. Beide Ergebnisse liegen nach der längeren Aufgabe vor: nach 6 Minuten.",
+    "difficulty": "medium",
+    "learningObjective": "Parallele und abhängige Arbeitsschritte unterscheiden.",
+    "hints": [
+      "Nicht beide Zeiten addieren, wenn gleichzeitig gearbeitet wird.",
+      "Warte auf die längere der beiden Aufgaben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "6",
+      "acceptedAnswers": [
+        "6",
+        "6 Minuten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:04bb46a9-98b6-4ce8-84c0-218a6d65b1dc",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.sequence",
+    "competenceId": "thinking.strategy.sequence.dependencies",
+    "contentType": "short-answer",
+    "title": "S12 – Ablauf mit Wartezeit",
+    "prompt": "Ein Kuchen braucht 10 Minuten Vorbereitung, 20 Minuten Backzeit und 5 Minuten Abkühlzeit. Wie lange dauert es vom Beginn bis zum Ende, wenn die Schritte nacheinander erfolgen?",
+    "explanation": "Die Schritte erfolgen nacheinander: 10 + 20 + 5 = 35 Minuten.",
+    "difficulty": "easy",
+    "learningObjective": "Dauer aufeinanderfolgender Arbeitsschritte berechnen.",
+    "hints": [
+      "Hier laufen die Schritte nicht parallel.",
+      "Addiere alle drei Zeitangaben."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "35",
+      "acceptedAnswers": [
+        "35",
+        "35 Minuten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:4bc5abc3-1731-4cd5-8bf4-7d7768e35679",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.resources",
+    "competenceId": "thinking.strategy.resources.allocation",
+    "contentType": "short-answer",
+    "title": "S13 – Material gerecht verteilen",
+    "prompt": "Du hast 18 Bausteine. Für jedes von 3 Teams sollen gleich viele Bausteine bereitliegen. Wie viele bekommt jedes Team?",
+    "explanation": "18 Bausteine werden gleichmäßig auf 3 Teams verteilt: 18 ÷ 3 = 6.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Ressource gleichmäßig auf Gruppen verteilen.",
+    "hints": [
+      "Teile die Gesamtzahl durch die Zahl der Teams.",
+      "18 geteilt durch 3."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "6",
+      "acceptedAnswers": [
+        "6",
+        "6 Bausteine"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:324f45fe-3b29-4310-a4b3-24f3a59a0da7",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.resources",
+    "competenceId": "thinking.strategy.resources.allocation",
+    "contentType": "short-answer",
+    "title": "S14 – Budget einhalten",
+    "prompt": "Für ein Projekt stehen 30 Punkte zur Verfügung. Papier kostet 8 Punkte, Farben 11 Punkte und Kleber 6 Punkte. Wie viele Punkte bleiben?",
+    "explanation": "Die Ausgaben betragen 8 + 11 + 6 = 25. Es bleiben 30 − 25 = 5 Punkte.",
+    "difficulty": "medium",
+    "learningObjective": "Ein Budget nach mehreren Ausgaben berechnen.",
+    "hints": [
+      "Addiere zuerst alle Kosten.",
+      "Ziehe die Summe vom Budget ab."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 Punkte"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:ab37487c-5200-4243-b5fb-ea86f4fd6c5c",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.resources",
+    "competenceId": "thinking.strategy.resources.allocation",
+    "contentType": "single-choice",
+    "title": "S15 – Knappes Material",
+    "prompt": "Ein Team hat 14 Holzstäbe. Für ein kleines Modell braucht es 4 Stäbe, für ein großes 6 Stäbe. Es sollen genau zwei Modelle gebaut werden und möglichst viele Stäbe verwendet werden. Welche Kombination ist möglich und nutzt die meisten Stäbe?",
+    "explanation": "Zwei große Modelle benötigen 12 Stäbe. Ein großes und ein kleines benötigen 10, zwei kleine 8. 12 ist die größte mögliche Nutzung ohne das Materiallimit zu überschreiten.",
+    "difficulty": "hard",
+    "learningObjective": "Ressourcenverbrauch mehrerer Kombinationen vergleichen.",
+    "hints": [
+      "Prüfe die drei möglichen Kombinationen.",
+      "Keine Kombination darf mehr als 14 Stäbe brauchen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s15-opt-a",
+          "text": "Zwei kleine Modelle"
+        },
+        {
+          "id": "s15-opt-b",
+          "text": "Ein kleines und ein großes Modell"
+        },
+        {
+          "id": "s15-opt-c",
+          "text": "Zwei große Modelle"
+        }
+      ],
+      "correctOptionIds": [
+        "s15-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:5015a459-7329-4280-9e56-940dd49c8d68",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.resources",
+    "competenceId": "thinking.strategy.resources.allocation",
+    "contentType": "short-answer",
+    "title": "S16 – Vorrat für mehrere Runden",
+    "prompt": "Du hast 27 Spielmarken. In jeder Runde werden 5 Marken gebraucht. Wie viele vollständige Runden kannst du spielen und wie viele Marken bleiben übrig?",
+    "explanation": "Fünf Runden benötigen 25 Marken. Für eine sechste Runde reichen die 2 übrigen Marken nicht. Es bleiben 2 Marken.",
+    "difficulty": "medium",
+    "learningObjective": "Reichweite eines begrenzten Vorrats bestimmen.",
+    "hints": [
+      "Teile 27 durch 5.",
+      "Zähle nur vollständige Runden."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "5 Runden, 2 übrig",
+      "acceptedAnswers": [
+        "5 runden 2 übrig",
+        "5 runden und 2 übrig",
+        "5 und 2",
+        "5 Runden, 2 übrig"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:30140911-eb8a-4afb-af70-302d6cc04a50",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.decisions",
+    "competenceId": "thinking.strategy.decisions.goal-constraints",
+    "contentType": "single-choice",
+    "title": "S17 – Ziel vor Tempo",
+    "prompt": "Ein Team soll einen zerbrechlichen Gegenstand transportieren. Es gibt einen kurzen holprigen Weg und einen längeren glatten Weg. Was ist die sinnvollste Entscheidung, wenn unbeschädigte Ankunft das wichtigste Ziel ist?",
+    "explanation": "Das Ziel ist ein unbeschädigter Transport. Der glatte Weg verringert das Risiko und ist deshalb trotz längerer Strecke sinnvoller.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Entscheidung am ausdrücklich genannten Ziel ausrichten.",
+    "hints": [
+      "Das wichtigste Ziel ist nicht die kürzeste Zeit.",
+      "Welcher Weg schützt den Gegenstand besser?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s17-opt-a",
+          "text": "Den kurzen holprigen Weg wählen"
+        },
+        {
+          "id": "s17-opt-b",
+          "text": "Den längeren glatten Weg wählen"
+        },
+        {
+          "id": "s17-opt-c",
+          "text": "Den Gegenstand rollen lassen"
+        }
+      ],
+      "correctOptionIds": [
+        "s17-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:f9ed335d-a365-48fc-8b2b-28d7871099fc",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.decisions",
+    "competenceId": "thinking.strategy.decisions.goal-constraints",
+    "contentType": "single-choice",
+    "title": "S18 – Risiko abwägen",
+    "prompt": "Du hast einen sicheren Weg mit 8 Minuten Dauer und einen unsicheren Weg mit 5 Minuten Dauer. Du musst spätestens in 9 Minuten ankommen und darfst kein Risiko eingehen. Welchen Weg wählst du?",
+    "explanation": "Der sichere Weg dauert 8 Minuten und liegt innerhalb der verfügbaren 9 Minuten. Der schnellere Weg ist ausdrücklich unsicher und daher ausgeschlossen.",
+    "difficulty": "medium",
+    "learningObjective": "Zeitgrenze und Risikobedingung gemeinsam berücksichtigen.",
+    "hints": [
+      "Prüfe zuerst, welcher Weg sicher ist.",
+      "Passt seine Dauer in die 9 Minuten?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s18-opt-a",
+          "text": "Den sicheren Weg"
+        },
+        {
+          "id": "s18-opt-b",
+          "text": "Den unsicheren Weg"
+        },
+        {
+          "id": "s18-opt-c",
+          "text": "Keinen der Wege"
+        }
+      ],
+      "correctOptionIds": [
+        "s18-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:1a92e89c-0cd2-4a57-92e8-0fe91094852f",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.decisions",
+    "competenceId": "thinking.strategy.decisions.goal-constraints",
+    "contentType": "single-choice",
+    "title": "S19 – Wenn-dann-Entscheidung",
+    "prompt": "Bei einem Brettspiel erhältst du einen Bonus, wenn du ein Feld mit einem Stern erreichst. Du kannst entweder direkt auf ein normales Feld ziehen oder einen Umweg über das Sternfeld nehmen. Der Umweg kostet keinen zusätzlichen Zug. Was ist strategisch besser?",
+    "explanation": "Der Umweg kostet keinen zusätzlichen Zug und bringt den Bonus. Er bietet daher einen Vorteil ohne zusätzlichen Zugaufwand.",
+    "difficulty": "easy",
+    "learningObjective": "Eine kostenlose Zusatzchance in die Entscheidung einbeziehen.",
+    "hints": [
+      "Der Umweg hat hier keinen Zugnachteil.",
+      "Welche Option bringt zusätzlich den Bonus?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s19-opt-a",
+          "text": "Direkt auf das normale Feld ziehen"
+        },
+        {
+          "id": "s19-opt-b",
+          "text": "Über das Sternfeld ziehen"
+        },
+        {
+          "id": "s19-opt-c",
+          "text": "Einen Zug aussetzen"
+        }
+      ],
+      "correctOptionIds": [
+        "s19-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:c9f61f7e-83ba-4265-9426-f738e819df05",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.decisions",
+    "competenceId": "thinking.strategy.decisions.goal-constraints",
+    "contentType": "short-answer",
+    "title": "S20 – Zwei Ziele gleichzeitig",
+    "prompt": "Du hast 10 Minuten. Aufgabe A bringt 6 Punkte und dauert 6 Minuten. Aufgabe B bringt 5 Punkte und dauert 4 Minuten. Du darfst beide erledigen. Wie viele Punkte erreichst du insgesamt?",
+    "explanation": "Beide Aufgaben dauern zusammen 10 Minuten und passen genau in die verfügbare Zeit. Zusammen bringen sie 6 + 5 = 11 Punkte.",
+    "difficulty": "hard",
+    "learningObjective": "Mehrere kompatible Entscheidungen innerhalb eines Zeitlimits kombinieren.",
+    "hints": [
+      "Prüfe die Gesamtzeit beider Aufgaben.",
+      "Addiere danach die Punkte."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "11",
+      "acceptedAnswers": [
+        "11",
+        "11 Punkte"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:d085aa6f-c6b5-446d-aba0-b14c9bb91cbe",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.games",
+    "competenceId": "thinking.strategy.games.winning-strategy",
+    "contentType": "single-choice",
+    "title": "S21 – Zielzahl erreichen",
+    "prompt": "Du darfst abwechselnd 1 oder 2 Schritte auf einer Zahlenlinie vorwärtsgehen. Das Zielfeld ist Feld 4. Du beginnst auf Feld 1. Welcher erste Zug bringt dich auf das Feld direkt vor dem Zielfeld?",
+    "explanation": "Von Feld 1 aus bringt ein Zug mit zwei Schritten direkt auf Feld 3. Danach kann der nächste Zug abhängig von der Spielsituation geplant werden.",
+    "difficulty": "easy",
+    "learningObjective": "Erlaubte Zugweiten gezielt einsetzen.",
+    "hints": [
+      "Das Zielfeld des ersten Zuges soll Feld 3 sein.",
+      "Wie weit ist es von Feld 1 bis Feld 3?"
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s21-opt-a",
+          "text": "1 Schritt"
+        },
+        {
+          "id": "s21-opt-b",
+          "text": "2 Schritte"
+        },
+        {
+          "id": "s21-opt-c",
+          "text": "3 Schritte"
+        }
+      ],
+      "correctOptionIds": [
+        "s21-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:b19ecb9f-7b67-432d-ac1d-63d0b19a4de9",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.games",
+    "competenceId": "thinking.strategy.games.winning-strategy",
+    "contentType": "single-choice",
+    "title": "S22 – Letzte Marke",
+    "prompt": "Auf dem Tisch liegen 5 Marken. In einem Zug darfst du 1 oder 2 Marken nehmen. Du möchtest deinem Gegenüber danach genau 3 Marken lassen. Wie viele Marken musst du nehmen?",
+    "explanation": "Du nimmst 2 Marken. Dann bleiben genau 3 Marken liegen. Mit einem Zug von 1 Marke würden 4 bleiben.",
+    "difficulty": "hard",
+    "learningObjective": "Eine erlaubte Zugzahl passend zu einem gewünschten Spielzustand wählen.",
+    "hints": [
+      "Du möchtest 3 von 5 Marken übrig lassen.",
+      "Berechne 5 minus 3."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s22-opt-a",
+          "text": "1 Marke"
+        },
+        {
+          "id": "s22-opt-b",
+          "text": "2 Marken"
+        },
+        {
+          "id": "s22-opt-c",
+          "text": "3 Marken"
+        }
+      ],
+      "correctOptionIds": [
+        "s22-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:fbd54b86-8af6-4775-8f84-7ed882ec444f",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.games",
+    "competenceId": "thinking.strategy.games.winning-strategy",
+    "contentType": "single-choice",
+    "title": "S23 – Gegnerzug mitdenken",
+    "prompt": "In einem Spiel darf jede Person pro Zug 1 oder 2 Felder gehen. Du stehst auf Feld 2, das Zielfeld 5 gewinnt. Du bist am Zug. Welche Aussage ist richtig?",
+    "explanation": "Von Feld 2 aus kannst du mit einem Zug auf Feld 3 oder 4 kommen, aber nicht direkt auf Feld 5. Das Zielfeld kann in diesem Zug nicht erreicht werden.",
+    "difficulty": "medium",
+    "learningObjective": "Mögliche Züge und unmittelbare Gewinnbedingungen unterscheiden.",
+    "hints": [
+      "Prüfe die erlaubten Zugweiten.",
+      "Das Ziel liegt drei Felder entfernt."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s23-opt-a",
+          "text": "Du kannst sofort gewinnen."
+        },
+        {
+          "id": "s23-opt-b",
+          "text": "Du kannst Feld 3 oder 4 erreichen."
+        },
+        {
+          "id": "s23-opt-c",
+          "text": "Du musst zurück auf Feld 1."
+        }
+      ],
+      "correctOptionIds": [
+        "s23-opt-b"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:a84adaed-f5dd-4b6e-b59e-82a364cf8184",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.games",
+    "competenceId": "thinking.strategy.games.winning-strategy",
+    "contentType": "short-answer",
+    "title": "S24 – Regelmäßiger Wechsel",
+    "prompt": "Zwei Personen legen abwechselnd einen Stein auf ein freies Feld. Es gibt genau 7 freie Felder. Person A beginnt. Wer legt den siebten Stein?",
+    "explanation": "Bei 7 Zügen legt A die Steine 1, 3, 5 und 7. A legt daher den siebten Stein.",
+    "difficulty": "easy",
+    "learningObjective": "Abwechselnde Spielzüge über eine ungerade Zugzahl verfolgen.",
+    "hints": [
+      "A beginnt und ist bei jedem zweiten Zug wieder an der Reihe.",
+      "Zähle bis Zug 7."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "A",
+      "acceptedAnswers": [
+        "A"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:a682d579-364b-4d58-a63c-7d827daa10cc",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.optimization",
+    "competenceId": "thinking.strategy.optimization.minimum-maximum",
+    "contentType": "single-choice",
+    "title": "S25 – Meiste Punkte in der Zeit",
+    "prompt": "Du hast 12 Minuten. Aufgabe X bringt 4 Punkte und dauert 4 Minuten. Aufgabe Y bringt 5 Punkte und dauert 6 Minuten. Jede Aufgabe darf höchstens einmal erledigt werden. Welche Auswahl bringt die meisten Punkte?",
+    "explanation": "X und Y zusammen dauern 10 Minuten und bringen 9 Punkte. Nur X bringt 4, nur Y 5. Beide sind die beste Auswahl.",
+    "difficulty": "hard",
+    "learningObjective": "Eine Auswahl unter Zeit- und Häufigkeitsgrenzen optimieren.",
+    "hints": [
+      "Prüfe, ob beide Aufgaben zusammen in 12 Minuten passen.",
+      "Vergleiche die Punktzahlen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s25-opt-a",
+          "text": "Nur X"
+        },
+        {
+          "id": "s25-opt-b",
+          "text": "Nur Y"
+        },
+        {
+          "id": "s25-opt-c",
+          "text": "X und Y"
+        }
+      ],
+      "correctOptionIds": [
+        "s25-opt-c"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:6f9e1660-4abe-4617-910a-29ea7e870eea",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.optimization",
+    "competenceId": "thinking.strategy.optimization.minimum-maximum",
+    "contentType": "short-answer",
+    "title": "S26 – Kürzeste Gesamtzeit",
+    "prompt": "Drei Arbeitsschritte dauern 3, 7 und 4 Minuten. Sie müssen nacheinander erledigt werden. Wie lange dauert der gesamte Ablauf?",
+    "explanation": "Bei nacheinander auszuführenden Schritten werden die Zeiten addiert: 3 + 7 + 4 = 14 Minuten.",
+    "difficulty": "easy",
+    "learningObjective": "Die Gesamtdauer einer festen Schrittfolge berechnen.",
+    "hints": [
+      "Es gibt keine parallele Ausführung.",
+      "Addiere alle drei Zeiten."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "14",
+      "acceptedAnswers": [
+        "14",
+        "14 Minuten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:0d261f3a-30f9-4ff3-839d-97d7fdf2501a",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.optimization",
+    "competenceId": "thinking.strategy.optimization.minimum-maximum",
+    "contentType": "single-choice",
+    "title": "S27 – Maximale Auslastung",
+    "prompt": "Ein Transportwagen kann höchstens 20 kg tragen. Drei Kisten wiegen 8 kg, 7 kg und 6 kg. Welche Kombination nutzt die Traglast am besten, ohne sie zu überschreiten?",
+    "explanation": "8 + 7 = 15 kg, 8 + 6 = 14 kg, 7 + 6 = 13 kg und alle drei zusammen 21 kg. 15 kg ist die höchste mögliche Last unter 20 kg.",
+    "difficulty": "hard",
+    "learningObjective": "Kombinationen unter einer Kapazitätsgrenze vergleichen.",
+    "hints": [
+      "Alle drei Kisten zusammen sind zu schwer.",
+      "Vergleiche die drei Zweierkombinationen."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "options": [
+        {
+          "id": "s27-opt-a",
+          "text": "8 kg und 7 kg"
+        },
+        {
+          "id": "s27-opt-b",
+          "text": "8 kg und 6 kg"
+        },
+        {
+          "id": "s27-opt-c",
+          "text": "7 kg und 6 kg"
+        }
+      ],
+      "correctOptionIds": [
+        "s27-opt-a"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  },
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:2d3d6e48-76da-4148-8cfc-9b0f2a623732",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.strategy-planning",
+    "topicId": "thinking.strategy.optimization",
+    "competenceId": "thinking.strategy.optimization.minimum-maximum",
+    "contentType": "short-answer",
+    "title": "S28 – Wenigste Schritte",
+    "prompt": "Du musst 17 Karten in Stapel zu je 4 Karten sortieren. Wie viele Stapel brauchst du mindestens, damit alle Karten einsortiert sind?",
+    "explanation": "Vier volle Stapel enthalten 16 Karten. Eine Karte bleibt übrig und braucht einen fünften Stapel.",
+    "difficulty": "medium",
+    "learningObjective": "Die minimale Anzahl von Behältern bei begrenzter Kapazität bestimmen.",
+    "hints": [
+      "Vier Stapel reichen nur für 16 Karten.",
+      "Auch die übrige Karte braucht Platz."
+    ],
+    "sources": [],
+    "status": "draft",
+    "review": {
+      "reviewedAt": "2026-12-06",
+      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": false
+      }
+    },
+    "payload": {
+      "expectedAnswer": "5",
+      "acceptedAnswers": [
+        "5",
+        "5 Stapel"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  }
+]

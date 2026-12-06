@@ -1,22 +1,23 @@
-# NEXORIA V0.9.6-rc.5 – Zweiter Denkbereich integriert
+# NEXORIA V0.9.6-RC9
 
-**Basis:** Nexoria V0.9.5 (React 18, TypeScript, Vite)  
-**Kandidat:** V0.9.6-rc.5  
-**Neue Wissenswelt:** Sprache & Kommunikation  
-**Content-Basis:** Sprache & Kommunikation V0.5.10, Schema 1.4  
-**Freigabestatus:** Testpilot – Produktionsfreigabe ausstehend
+**Projektstatus:** integrierter Release Candidate / Testversion  
+**Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung  
+**Hosting-Ziel:** GitHub Pages  
+**Freigabe:** keine Produktionsfreigabe; technische Build- und Geräteabnahme noch offen
 
-Nexoria ist eine lokal im Browser laufende Lern- und Denkplattform. Profil und Lernhistorie werden lokal im Browser gespeichert. Es gibt keine Anmeldung, kein Backend und keine Cloud-Synchronisierung.
+Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
 
-## Produktbereiche
+## 1. App-Struktur
 
-- **Start** – Einstieg und Überblick
-- **Wissen** – sieben Wissenswelten und ihre Aufgaben
-- **Denken** – Logik- und Musteraufgaben
-- **Lernen** – vorbereiteter Lernbereich
-- **Profil** – lokales Profil, Darstellungs- und Schwierigkeitspräferenzen sowie Lernfortschritt und Lernhistorie
+Die Hauptnavigation enthält fünf Bereiche:
 
-## Sieben integrierte Wissenswelten
+1. **Start** – Einstieg und Dashboard
+2. **Wissen** – sieben Wissenswelten
+3. **Denken** – fünf Denkbereiche
+4. **Lernen** – Lernbereich
+5. **Profil** – lokales Profil, Einstellungen und Lernübersicht
+
+### Wissenswelten
 
 | Wissenswelt | Aufgaben |
 |---|---:|
@@ -26,58 +27,50 @@ Nexoria ist eine lokal im Browser laufende Lern- und Denkplattform. Profil und L
 | Wissenschaft & Weltall | 100 |
 | Technik & Digitales | 100 |
 | Sport & Bewegung | 100 |
-| **Sprache & Kommunikation** | **100** |
+| Sprache & Kommunikation | 100 |
+| **Gesamt** | **700** |
 
-Die neue Kategorie ist in der Wissenswelten-Auswahl genau einmal registriert. Die Aufgaben werden aus `public/content/knowledge/sprache-kommunikation/tasks.json` geladen. Die Kategorie erscheint außerdem im Profil-Lernstand, wird bei der globalen Wiederholung falsch beantworteter Aufgaben berücksichtigt und ist im Service-Worker-Precache für den Offline-Betrieb eingetragen.
+### Denkwerkstatt – RC9
 
-### Sprache & Kommunikation – Aufgabenbestand
+| Denkbereich | Aufgaben |
+|---|---:|
+| Logik & Schlussfolgern | 30 |
+| Muster & Reihen | 28 |
+| Räumliches Denken | 28 |
+| Strategie & Planung | 28 |
+| Knobelaufgaben | 28 |
+| **Gesamt** | **142** |
 
-- 100 Aufgaben, Schema 1.4
-- 100 Single-Choice-Aufgaben
-- 16 Themenbereiche
-- 66 referenzierte Kompetenzen
-- 82 Quellen im Quellenregister und 104 Claim-Mappings
-- Schwierigkeit: 59 leicht, 40 mittel, 1 schwer
-- Alle 100 Aufgaben behalten unverändert den Status `draft`.
+Alle 142 Denkaufgaben sind in die bestehende Denkseite eingebunden. Die App lädt die Aufgaben je Bereich aus den JSON-Dateien unter `public/content/logic/`, prüft die Datenstruktur, ordnet sie stabil von leicht nach schwer und unterstützt Single-Choice- sowie Freitextantworten. Hinweise, Erklärungen und das Speichern von Ergebnissen über die vorhandene lokale Lernpersistenz sind integriert.
 
-Die Aufgaben werden im Integrationskandidaten spielmechanisch geladen. `draft` ist dabei kein Zugriffsschutz und keine redaktionelle Freigabe. Die Inhalte sind für einen kontrollierten Pilotbetrieb vorgesehen. Bei einer öffentlichen statischen Veröffentlichung wären die JSON-Dateien öffentlich abrufbar.
+Die Denkaufgaben tragen den Status `draft` und die Pilot-Zielgruppe Junior (8–10 Jahre). Der Status ist keine redaktionelle Freigabe. Die aktuelle Denkseite lässt `draft`- und `reviewed`-Aufgaben im kontrollierten Testbetrieb zu. Vor einer öffentlichen Produktionsfreigabe ist eine redaktionelle Freigabe erforderlich. Die Altersangabe ist in RC9 Aufgabenmetadatum und Anzeige, kein nutzerbezogener Zugriffsschutz.
 
-### Alters- und Schwierigkeitslogik
+## 2. Technische Struktur
 
-Die App besitzt derzeit kein Altersprofil Junior/Senior/Experte. Die Altersprüfung V0.5.11 liegt deshalb als redaktionelle Referenz im Content-Ordner und wird nicht als Laufzeitfilter verwendet. Es werden keine Alterswerte in die Aufgaben hineingeschrieben und keine Schwierigkeitsstufen umetikettiert.
+- `src/` – React-/TypeScript-Anwendung, Navigation, Seiten, Engine und lokale Speicherung
+- `public/content/` – JSON-Inhalte und Kategorie-Registry
+- `schemas/` – Content-Schemas
+- `scripts/` – Content-Validierung, Qualitätsprüfungen und Service-Worker-Generator
+- `tests/` – Python- und Node-Tests
+- `.github/workflows/validate.yml` – CI-Prüfung bei Push, Pull Request und manuellem Start
 
-Die globale Präferenz **Leicht / Mittel / Schwer** priorisiert die Reihenfolge. Sie entfernt keine Aufgaben aus dem Pool. Bei Sprache & Kommunikation bleiben alle 100 Aufgaben verfügbar; die 41 Aufgaben mit mittlerer oder hoher Schwierigkeit bilden lediglich einen rechnerisch möglichen Challenge-Pool, keine separate Challenge-Oberfläche.
+Der Service-Worker-Generator nimmt die sieben Wissenswelten und fünf Denkaufgaben-Dateien in den Offline-Precache auf. Die Vite-Konfiguration verwendet relative Asset-Pfade (`base: './'`) für GitHub-Pages-Projektseiten.
 
-### Denkbereiche – RC5
+## 3. Lokal starten
 
-| Denkbereich | Aufgaben | Status |
-|---|---:|---|
-| Logik & Schlussfolgern | 30 | Pilotbestand, `draft` |
-| Muster & Reihen | 28 | Neuer Testpilot, `draft` |
-| **Gesamt** | **58** | **Keine Produktionsfreigabe** |
-
-„Muster & Reihen“ umfasst sieben interne Unterthemen: Zahlenfolgen, Buchstabenfolgen, Symbolreihen, geometrische Muster, Regelmäßigkeiten erkennen, Fehler im Muster finden und komplexe Musterregeln. Die Aufgaben werden in der bestehenden Denkseite über eine Bereichsauswahl geöffnet. Antwortprüfung und Lernspeicherung verwenden die vorhandene Denk-Engine. Der neue Aufgabenbestand ist im Service-Worker-Precache-Generator berücksichtigt.
-
-## Lokal starten
-
-Voraussetzungen: Node.js 20 oder neuer, npm und Python 3.12 oder neuer.
+Voraussetzungen: Node.js 22 (oder kompatible aktuelle LTS-Version), npm und Python 3.12.
 
 ```bash
 npm ci
+python -m pip install -r requirements-content.txt
 npm run dev
 ```
 
-Wissenswelten direkt öffnen:
+Vite zeigt anschließend die lokale Entwicklungsadresse an.
 
-```text
-http://localhost:5173/#wissen
-http://localhost:5173/?world=language-communication#wissen
-```
-
-## Qualitätsprüfungen und Build
+## 4. Prüfungen und Build
 
 ```bash
-python -m pip install -r requirements-content.txt
 npm run validate:content
 npm test
 npm run typecheck
@@ -85,25 +78,47 @@ npm run build
 npm run preview
 ```
 
-`npm run build` führt den TypeScript-Check, den Vite-Produktionsbuild und die Generierung des Service Workers aus. `package.json` und `package-lock.json` führen dieselbe Version `0.9.6-rc.5`.
+`npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-Die GitHub-Actions-Validierung prüft alle sieben Wissenswelten, führt die Tests aus und erstellt einen Produktionsbuild. Sie deployt nicht.
+### Zuletzt durchgeführte RC9-Prüfungen
 
-## Noch erforderliche Release-Prüfungen
+| Prüfung | Ergebnis |
+|---|---:|
+| Python-Tests | 97/97 bestanden |
+| Node-Tests | 21/21 bestanden |
+| Content-Validierung | 842/842 Datensätze bestanden |
+| TypeScript-Check | offen – lokale npm-Abhängigkeiten unvollständig |
+| Vite-Produktionsbuild | offen – wegen fehlgeschlagener Abhängigkeitsinstallation nicht ausgeführt |
+| iPhone-/Safari-/Offline-Abnahme | offen |
 
-Vor einer Produktionsfreigabe sind erforderlich:
+Die Abhängigkeitsinstallation (`npm ci`) konnte in der Erstellungsumgebung trotz Online-Versuch nicht abgeschlossen werden. Ein TypeScript-Fehler wurde daher nicht als Quellcodefehler diagnostiziert; die Prüfung war wegen fehlender Typ-Pakete nicht ausführbar. GitHub Actions führt die Installation und den vollständigen Build in einer frischen CI-Umgebung erneut aus.
 
-1. `npm ci`, TypeScript-Check und Vite-Build in einer Umgebung mit funktionierendem npm-Zugriff
-2. Browser-Smoke-Test der sieben Wissenswelten und beiden Denkbereiche
-3. iPhone/Safari-Test: Navigation, Aufgabenanzeige, Antwortprüfung und Fortschritt
-4. Offline-Test nach erstmaligem Laden einschließlich der Wissens- und Denkaufgaben
-5. Persistenztest für Lernhistorie und globale Wiederholung
-6. Redaktionelle Freigabe der 100 Aufgaben; bis dahin bleiben alle Aufgaben `draft`
+## 5. GitHub
 
-## Daten und Datenschutz
+Das Repository enthält eine Validierungs-Workflow-Datei. Sie prüft Inhalte, Tests, TypeScript und Produktionsbuild, **deployt aber nicht automatisch**.
 
-Profil- und Lerninformationen werden lokal im jeweiligen Browser gespeichert. Es gibt keine Konten- oder Cloud-Synchronisierung. Die statischen Aufgaben-JSON-Dateien enthalten keine privaten Nutzerdaten. Das Löschen der Browserdaten kann lokale Lernstände entfernen.
+Für GitHub Pages:
 
-## Hinweis zur ZIP-Nutzung
+1. Den Inhalt dieses Projektordners in das Repository hochladen (die Dateien direkt in den Repository-Root, nicht den übergeordneten ZIP-Ordner).
+2. Den Push auf `main` abwarten und den Workflow unter **Actions** prüfen.
+3. Erst nach erfolgreichem Build die GitHub-Pages-Bereitstellung konfigurieren bzw. ausführen.
+4. Bei einem Project-Repository muss die Pages-Quelle auf den Build-Ordner `dist/` zeigen. `base: './'` ist bereits gesetzt.
 
-Dieses ZIP ist der vollständige **Quellcode-Stand** der React/Vite-App. `index.html` ist der Vite-Einstieg und kann nicht als einzelne lokale HTML-Datei durch Doppelklick ausgeführt werden. Zum Starten ist `npm ci` und anschließend `npm run dev` erforderlich. Für eine statische Bereitstellung wird zuerst `npm run build` ausgeführt; das auszuliefernde Verzeichnis ist dann `dist/`. `nexoria-shell-preview.html` ist lediglich eine ältere, statische Hüllen-Vorschau und nicht die vollständige interaktive App.
+Eine automatische Veröffentlichung ist in RC9 bewusst nicht aktiviert. Der Kandidat ist noch nicht technisch und auf Endgeräten abgenommen.
+
+## 6. Vor einer Produktionsfreigabe
+
+- `npm ci`, TypeScript-Check und Vite-Build in GitHub Actions erfolgreich
+- Browser-Smoke-Test aller fünf Denkbereiche und sieben Wissenswelten
+- iPhone/Safari-Test: Navigation, Aufgabenladen, Antwortprüfung, Hinweise und Lernpersistenz
+- Offline-Test nach erstmaligem Laden, einschließlich Service Worker und aller Aufgaben-JSON-Dateien
+- Prüfung der 33 im RC8-Audit ermittelten Ähnlichkeitspaare auf mögliche inhaltliche Überschneidungen
+- Redaktionelle Freigabe der Denkaufgaben und der übrigen Inhalte gemäß jeweiligem Produktionsstatus
+
+## 7. Datenschutz und Grenzen
+
+Es gibt keine Anmeldung, kein Backend und keine Cloud-Synchronisierung. Profil- und Lerninformationen verbleiben lokal im Browser. Das Löschen von Browserdaten kann lokale Lernstände entfernen. Statische JSON-Inhalte sind bei einer öffentlichen Website öffentlich abrufbar; `draft` ist kein Zugriffsschutz.
+
+## 8. Wichtiger Hinweis
+
+Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.html` ist kein eigenständiges HTML-Programm und kann nicht durch Doppelklick als vollständige App gestartet werden. Zum lokalen Betrieb sind `npm ci` und `npm run dev` erforderlich. `nexoria-shell-preview.html` ist lediglich eine ältere statische Vorschau und nicht die maßgebliche Anwendung.
