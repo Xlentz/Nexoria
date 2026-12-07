@@ -1,9 +1,9 @@
-import { readdir, readFile, rm } from 'node:fs/promises';
+import { readdir, readFile, writeFile, rm } from 'node:fs/promises';
 import { join, resolve, relative } from 'node:path';
 
 /**
- * Remove editorial batch workspaces from the deployable content tree and fail
- * closed if any draft task would remain publicly addressable.
+ * Remove editorial workspaces and publish only explicitly published tasks.
+ * Source files stay untouched; this script operates on the dist deployment copy.
  *
  * Usage: node scripts/sanitize-deployment.mjs [content-directory]
  * Default: dist/content
@@ -61,12 +61,29 @@ async function removeEditorialArtifacts(directory) {
 }
 
 const removed = await removeEditorialArtifacts(contentRoot);
+
+// Only runtime content is allowed in the public build. Editorial reports,
+// source registers, claim mappings, manifests and working documents stay in Git.
+const filesBeforeAllowlist = await walk(contentRoot);
+let removedEditorialFiles = 0;
+for (const path of filesBeforeAllowlist) {
+  const relativePath = relative(contentRoot, path).replaceAll('\\', '/');
+  const isRuntimeTaskFile = relativePath.startsWith('knowledge/') || relativePath.startsWith('logic/');
+  const isTaskFile = isRuntimeTaskFile && relativePath.endsWith('/tasks.json');
+  const isRegistry = relativePath === 'registry/category-registry.json';
+  if (!isTaskFile && !isRegistry) {
+    await rm(path, { force: true });
+    removedEditorialFiles += 1;
+  }
+}
+
 const remainingBatchManifests = (await walk(contentRoot)).filter((path) => batchManifestName.test(path.split(/[\\/]/).at(-1)));
 if (remainingBatchManifests.length > 0) {
   throw new Error(`Deployment blockiert: ${remainingBatchManifests.length} Batch-Manifest(e) verbleiben.\n${remainingBatchManifests.map((path) => relative(contentRoot, path)).join('\n')}`);
 }
 const taskFiles = (await walk(contentRoot)).filter((path) => path.endsWith('tasks.json'));
-const draftRecords = [];
+let retainedPublishedRecords = 0;
+let removedUnpublishedRecords = 0;
 
 for (const path of taskFiles) {
   let records;
@@ -78,23 +95,33 @@ for (const path of taskFiles) {
   if (!Array.isArray(records)) {
     throw new Error(`Deployment-Content muss ein Array enthalten: ${relative(contentRoot, path)}`);
   }
-  records.forEach((record, index) => {
-    if (record && typeof record === 'object' && record.status === 'draft') {
-      draftRecords.push(`${relative(contentRoot, path)} [Index ${index}, ID ${record.id ?? 'ohne ID'}]`);
+
+  const published = [];
+  records.forEach((record) => {
+    if (record && typeof record === 'object' && record.status === 'published') {
+      published.push(record);
+      retainedPublishedRecords += 1;
+    } else {
+      removedUnpublishedRecords += 1;
     }
   });
+
+  // Rewrite only the deployment copy. Original public/content remains unchanged.
+  await writeFile(path, `${JSON.stringify(published, null, 2)}\n`, 'utf8');
 }
 
-if (draftRecords.length > 0) {
-  throw new Error(
-    `Deployment blockiert: ${draftRecords.length} Draft-Datensatz/-Datensätze verbleiben in öffentlichen tasks.json-Dateien.\n` +
-    draftRecords.slice(0, 20).join('\n') +
-    (draftRecords.length > 20 ? `\n… und ${draftRecords.length - 20} weitere.` : '')
-  );
+// Fail closed if any non-published task survived serialization or an unexpected file path.
+for (const path of taskFiles) {
+  const records = JSON.parse(await readFile(path, 'utf8'));
+  if (records.some((record) => !record || typeof record !== 'object' || record.status !== 'published')) {
+    throw new Error(`Deployment blockiert: Nicht freigegebene Datensätze verbleiben in ${relative(contentRoot, path)}.`);
+  }
 }
 
 console.log(
   `Deployment bereinigt: ${removed.directories} Batch-Verzeichnis(se) und ` +
-  `${removed.manifests} Batch-Manifest(e) entfernt; ${taskFiles.length} tasks.json-Datei(en) geprüft; ` +
-  `0 Batch-Manifeste und 0 Draft-Datensätze verbleiben.`
+  `${removed.manifests} Batch-Manifest(e) entfernt; ${removedEditorialFiles} redaktionelle Zusatzdatei(en) entfernt; ` +
+  `${taskFiles.length} tasks.json-Datei(en) geprüft; ` +
+  `${removedUnpublishedRecords} nicht freigegebene Datensätze entfernt; ` +
+  `${retainedPublishedRecords} veröffentlichte Datensätze verbleiben.`
 );

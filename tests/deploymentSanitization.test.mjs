@@ -17,23 +17,28 @@ function runSanitizer(content) {
   return spawnSync(process.execPath, [script.pathname, content], { encoding: 'utf8' });
 }
 
-test('removes editorial batches and allows a clean deployment', async (t) => {
+test('removes editorial batches and publishes only explicitly published tasks', async (t) => {
   const { root, content } = await makeFixture();
   t.after(() => rm(root, { recursive: true, force: true }));
   const publicTasks = join(content, 'knowledge', 'demo', 'tasks.json');
   const batchTasks = join(content, 'knowledge', 'demo', 'batches', 'batch-01', 'tasks.json');
   await mkdir(join(content, 'knowledge', 'demo', 'batches', 'batch-01'), { recursive: true });
-  await writeFile(publicTasks, JSON.stringify([{ id: 'demo-1', status: 'reviewed' }]));
+  await writeFile(publicTasks, JSON.stringify([
+    { id: 'published-1', status: 'published' },
+    { id: 'demo-1', status: 'reviewed' },
+    { id: 'retired-1', status: 'retired' },
+  ]));
   await writeFile(batchTasks, JSON.stringify([{ id: 'draft-1', status: 'draft' }]));
 
   const result = runSanitizer(content);
   assert.equal(result.status, 0, result.stderr || result.stdout);
   await assert.rejects(access(join(content, 'knowledge', 'demo', 'batches')));
-  assert.deepEqual(JSON.parse(await readFile(publicTasks, 'utf8')), [{ id: 'demo-1', status: 'reviewed' }]);
-  assert.match(result.stdout, /0 Draft-Datensätze/);
+  assert.deepEqual(JSON.parse(await readFile(publicTasks, 'utf8')), [{ id: 'published-1', status: 'published' }]);
+  assert.match(result.stdout, /2 nicht freigegebene Datensätze entfernt/);
+  assert.match(result.stdout, /1 veröffentlichte Datensätze verbleiben/);
 });
 
-test('fails closed when a draft remains outside a batch directory', async (t) => {
+test('strips draft tasks outside batch directories before deployment', async (t) => {
   const { root, content } = await makeFixture();
   t.after(() => rm(root, { recursive: true, force: true }));
   const publicTasks = join(content, 'logic', 'demo', 'tasks.json');
@@ -41,13 +46,13 @@ test('fails closed when a draft remains outside a batch directory', async (t) =>
   await writeFile(publicTasks, JSON.stringify([{ id: 'draft-2', status: 'draft' }]));
 
   const result = runSanitizer(content);
-  assert.notEqual(result.status, 0);
-  assert.match(result.stderr, /Deployment blockiert/);
-  assert.match(result.stderr, /draft-2/);
+  assert.equal(result.status, 0, result.stderr || result.stdout);
+  assert.deepEqual(JSON.parse(await readFile(publicTasks, 'utf8')), []);
+  assert.match(result.stdout, /1 nicht freigegebene Datensätze entfernt/);
 });
 
 
-test('removes standalone batch manifests recursively but preserves content manifests', async (t) => {
+test('removes standalone batch manifests and editorial sidecars while preserving runtime registry', async (t) => {
   const { root, content } = await makeFixture();
   t.after(() => rm(root, { recursive: true, force: true }));
   const category = join(content, 'knowledge', 'demo');
@@ -64,12 +69,23 @@ test('removes standalone batch manifests recursively but preserves content manif
   }
   const contentManifest = join(category, 'CONTENT-PACKAGE-MANIFEST-V1.json');
   await writeFile(contentManifest, JSON.stringify({ status: 'active' }));
-  await writeFile(join(category, 'tasks.json'), JSON.stringify([{ id: 'reviewed-1', status: 'reviewed' }]));
+  const sourceRegister = join(category, 'SOURCE-REGISTER.json');
+  await writeFile(sourceRegister, JSON.stringify({ internal: true }));
+  const registry = join(content, 'registry', 'category-registry.json');
+  await mkdir(join(content, 'registry'), { recursive: true });
+  await writeFile(registry, JSON.stringify({ categories: [] }));
+  await writeFile(join(category, 'tasks.json'), JSON.stringify([
+    { id: 'reviewed-1', status: 'reviewed' },
+    { id: 'published-1', status: 'published' },
+  ]));
 
   const result = runSanitizer(content);
   assert.equal(result.status, 0, result.stderr || result.stdout);
   for (const path of batchManifestPaths) await assert.rejects(access(path));
-  assert.deepEqual(JSON.parse(await readFile(contentManifest, 'utf8')), { status: 'active' });
+  await assert.rejects(access(contentManifest));
+  await assert.rejects(access(sourceRegister));
+  assert.deepEqual(JSON.parse(await readFile(registry, 'utf8')), { categories: [] });
   assert.match(result.stdout, /3 Batch-Manifest\(e\) entfernt/);
-  assert.match(result.stdout, /0 Batch-Manifeste/);
+  assert.match(result.stdout, /2 redaktionelle Zusatzdatei\(en\) entfernt/);
+  assert.deepEqual(JSON.parse(await readFile(join(category, 'tasks.json'), 'utf8')), [{ id: 'published-1', status: 'published' }]);
 });
