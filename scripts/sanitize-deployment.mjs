@@ -28,30 +28,43 @@ async function walk(directory) {
   return files;
 }
 
-async function removeBatchDirectories(directory) {
+const batchManifestName = /^BATCH(?:-[A-Z0-9_-]+)?-MANIFESTS?\.JSON$/i;
+
+async function removeEditorialArtifacts(directory) {
   let entries;
   try {
     entries = await readdir(directory, { withFileTypes: true });
   } catch (error) {
-    if (error.code === 'ENOENT') return 0;
+    if (error.code === 'ENOENT') return { directories: 0, manifests: 0 };
     throw error;
   }
 
-  let removed = 0;
+  let removedDirectories = 0;
+  let removedManifests = 0;
   for (const entry of entries) {
-    if (!entry.isDirectory()) continue;
     const path = join(directory, entry.name);
-    if (entry.name.toLowerCase() === 'batches') {
-      await rm(path, { recursive: true, force: true });
-      removed += 1;
-    } else {
-      removed += await removeBatchDirectories(path);
+    if (entry.isDirectory()) {
+      if (entry.name.toLowerCase() === 'batches') {
+        await rm(path, { recursive: true, force: true });
+        removedDirectories += 1;
+      } else {
+        const nested = await removeEditorialArtifacts(path);
+        removedDirectories += nested.directories;
+        removedManifests += nested.manifests;
+      }
+    } else if (entry.isFile() && batchManifestName.test(entry.name)) {
+      await rm(path, { force: true });
+      removedManifests += 1;
     }
   }
-  return removed;
+  return { directories: removedDirectories, manifests: removedManifests };
 }
 
-const removedBatchDirectories = await removeBatchDirectories(contentRoot);
+const removed = await removeEditorialArtifacts(contentRoot);
+const remainingBatchManifests = (await walk(contentRoot)).filter((path) => batchManifestName.test(path.split(/[\\/]/).at(-1)));
+if (remainingBatchManifests.length > 0) {
+  throw new Error(`Deployment blockiert: ${remainingBatchManifests.length} Batch-Manifest(e) verbleiben.\n${remainingBatchManifests.map((path) => relative(contentRoot, path)).join('\n')}`);
+}
 const taskFiles = (await walk(contentRoot)).filter((path) => path.endsWith('tasks.json'));
 const draftRecords = [];
 
@@ -81,6 +94,7 @@ if (draftRecords.length > 0) {
 }
 
 console.log(
-  `Deployment bereinigt: ${removedBatchDirectories} Batch-Verzeichnis(se) entfernt; ` +
-  `${taskFiles.length} tasks.json-Datei(en) geprüft; 0 Draft-Datensätze.`
+  `Deployment bereinigt: ${removed.directories} Batch-Verzeichnis(se) und ` +
+  `${removed.manifests} Batch-Manifest(e) entfernt; ${taskFiles.length} tasks.json-Datei(en) geprüft; ` +
+  `0 Batch-Manifeste und 0 Draft-Datensätze verbleiben.`
 );

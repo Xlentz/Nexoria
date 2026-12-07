@@ -19,6 +19,8 @@ The production build now runs these steps in order:
 The sanitizer operates only on the generated `dist/content` tree. It:
 
 - recursively removes directories named `batches`;
+- recursively removes standalone editorial manifest files matching `BATCH-MANIFEST.json`, `BATCH-MANIFESTS.json`, or `BATCH-<suffix>-MANIFEST.json` (case-insensitive);
+- verifies that no batch manifest remains in the deployment tree;
 - parses every remaining `tasks.json` file;
 - fails the build if a remaining task has `status: "draft"`;
 - fails on unreadable JSON or a non-array task package.
@@ -36,7 +38,7 @@ The test is part of `npm test`.
 
 ## Deployment requirement
 
-The GitHub Pages deployment job must publish the generated `dist/` directory after a successful `npm run build`. It must not publish `public/` directly or reuse an artifact generated before this control was added.
+The GitHub Pages deployment job must install Python validation dependencies, run `npm test`, and publish the generated `dist/` directory only after a successful `npm run build`. It must not publish `public/` directly or reuse an artifact generated before this control was added.
 
 ## Important release distinction
 

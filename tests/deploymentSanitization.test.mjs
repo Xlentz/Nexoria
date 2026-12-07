@@ -45,3 +45,31 @@ test('fails closed when a draft remains outside a batch directory', async (t) =>
   assert.match(result.stderr, /Deployment blockiert/);
   assert.match(result.stderr, /draft-2/);
 });
+
+
+test('removes standalone batch manifests recursively but preserves content manifests', async (t) => {
+  const { root, content } = await makeFixture();
+  t.after(() => rm(root, { recursive: true, force: true }));
+  const category = join(content, 'knowledge', 'demo');
+  const nested = join(category, 'editorial', 'history');
+  await mkdir(nested, { recursive: true });
+
+  const batchManifestPaths = [
+    join(category, 'BATCH-MANIFESTS.json'),
+    join(category, 'BATCH-02-MANIFEST.json'),
+    join(nested, 'BATCH-04-MANIFEST.json'),
+  ];
+  for (const path of batchManifestPaths) {
+    await writeFile(path, JSON.stringify({ status: 'draft', batchId: 'internal' }));
+  }
+  const contentManifest = join(category, 'CONTENT-PACKAGE-MANIFEST-V1.json');
+  await writeFile(contentManifest, JSON.stringify({ status: 'active' }));
+  await writeFile(join(category, 'tasks.json'), JSON.stringify([{ id: 'reviewed-1', status: 'reviewed' }]));
+
+  const result = runSanitizer(content);
+  assert.equal(result.status, 0, result.stderr || result.stdout);
+  for (const path of batchManifestPaths) await assert.rejects(access(path));
+  assert.deepEqual(JSON.parse(await readFile(contentManifest, 'utf8')), { status: 'active' });
+  assert.match(result.stdout, /3 Batch-Manifest\(e\) entfernt/);
+  assert.match(result.stdout, /0 Batch-Manifeste/);
+});
