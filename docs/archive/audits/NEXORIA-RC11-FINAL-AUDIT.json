@@ -1,0 +1,136 @@
+{
+  "projectVersion": "0.9.6-rc.11",
+  "auditDate": "2026-12-06",
+  "result": "integrated_test_candidate_not_release_ready",
+  "scope": {
+    "knowledgeWorlds": 7,
+    "thinkingAreas": 5,
+    "contentFiles": 12,
+    "tasks": 842,
+    "uniqueIds": 842,
+    "exactDuplicatePrompts": 0
+  },
+  "automatedTests": {
+    "python": {
+      "passed": 107,
+      "total": 107
+    },
+    "node": {
+      "passed": 24,
+      "total": 24
+    },
+    "contentValidation": {
+      "passed": 842,
+      "total": 842
+    }
+  },
+  "qualityGates": {
+    "worlds": {
+      "geschichte-welt": {
+        "tasks": 100,
+        "blockers": 0,
+        "warnings": 0,
+        "hintsPresent": 100
+      },
+      "natur-umwelt": {
+        "tasks": 100,
+        "blockers": 0,
+        "warnings": 0,
+        "hintsPresent": 100
+      },
+      "sport-bewegung": {
+        "tasks": 100,
+        "blockers": 0,
+        "warnings": 0,
+        "hintsPresent": 100
+      },
+      "sprache-kommunikation": {
+        "tasks": 100,
+        "blockers": 0,
+        "warnings": 1,
+        "hintsPresent": 100
+      },
+      "technik-digitales": {
+        "tasks": 100,
+        "blockers": 0,
+        "warnings": 0,
+        "hintsPresent": 100
+      },
+      "wissenschaft-welt": {
+        "tasks": 100,
+        "blockers": 0,
+        "warnings": 0,
+        "hintsPresent": 100
+      },
+      "zahlen-mathematik": {
+        "tasks": 100,
+        "blockers": 0,
+        "warnings": 0,
+        "hintsPresent": 100
+      }
+    },
+    "blockers": 0,
+    "warnings": 1,
+    "warningsAfterHeuristicCalibration": 1,
+    "remainingWarnings": [
+      [
+        "sprache-kommunikation",
+        "84:nexoria:knowledge:80d06781-f53b-5293-ac2c-11669e7774db: einzelne Antwortoption deutlich kürzer als die übrigen – Plausibilität redaktionell prüfen."
+      ]
+    ]
+  },
+  "natureEnvironment": {
+    "tasks": 100,
+    "tasksWithHints": 100,
+    "hintsAdded": 100,
+    "taskIdsPreserved": true,
+    "answerLeakCheck": "no exact full correct-option/expected-answer phrase found by automated check",
+    "editorialStatus": "hints are editorial drafts; tasks remain draft"
+  },
+  "contentStatus": {
+    "draft": 742,
+    "reviewed": 100
+  },
+  "contentEdits": {
+    "shortExplanationsExpanded": 4,
+    "imperativeMathPromptsPunctuated": 7,
+    "longMathPromptShortened": 1,
+    "optionSetsMadeMoreParallel": 2,
+    "languageCommunicationSourcePreserved": true,
+    "qualityGate": {
+      "beforeWarnings": 164,
+      "afterWarnings": 1,
+      "note": "The 140 short-option warnings were mostly false positives for valid single-word names, numbers, units and technical terms. The gate now flags only isolated short options in strongly length-imbalanced sets. Question prompts are checked for terminal punctuation rather than requiring a question mark; imperative math tasks are valid."
+    }
+  },
+  "thinking": {
+    "tasks": 142,
+    "difficulty": {
+      "easy": 54,
+      "medium": 56,
+      "hard": 32
+    },
+    "similarityPairsFromRC8": 33,
+    "exactPromptDuplicates": 0
+  },
+  "buildStatus": {
+    "npmCi": "not confirmed; prior registry DNS failure",
+    "typecheck": "open",
+    "viteBuild": "open",
+    "reason": "dependencies not available in the execution environment"
+  },
+  "manualAcceptance": {
+    "desktopBrowser": "open",
+    "iphoneSafari": "open",
+    "tablet": "open",
+    "offline": "open",
+    "wcag22AA": "open",
+    "screenReader": "open"
+  },
+  "releaseGate": {
+    "status": "blocked",
+    "publishedTasks": 0,
+    "reason": "Static content is public; no tasks have been approved and marked published."
+  },
+  "releaseDecision": "RC11 is for internal and controlled GitHub validation only; not a public production release."
+}

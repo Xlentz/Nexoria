@@ -1,0 +1,92 @@
+{
+  "batchId": "nexoria:batch:sport-movement:body-movement-01",
+  "categoryId": "knowledge.sport-movement",
+  "topicIds": [
+    "sport.movement-body.concepts",
+    "sport.movement-body.motor-skills",
+    "sport.movement-body.body-systems",
+    "sport.movement-body.movement-preparation"
+  ],
+  "competenceIds": [
+    "sport.movement-body.concepts",
+    "sport.movement-body.motor-skills",
+    "sport.movement-body.body-systems",
+    "sport.movement-body.movement-preparation"
+  ],
+  "targetCount": 25,
+  "taskIds": [
+    "nexoria:knowledge:c6e28701-f39a-542c-8594-3dd4b949b611",
+    "nexoria:knowledge:e1e4130f-6c27-5f6c-ad65-f1c83161600a",
+    "nexoria:knowledge:6d023671-24b6-510b-bb21-cfde43890989",
+    "nexoria:knowledge:480bbcbb-d7fe-5210-af08-ef67aa47d50d",
+    "nexoria:knowledge:49c4be34-a063-52a7-ad5e-56b2481f5b2d",
+    "nexoria:knowledge:d2ab6764-b5c5-54d7-8195-4b2fff8a4af4",
+    "nexoria:knowledge:804ad69e-003a-5910-ae66-31632d590d91",
+    "nexoria:knowledge:42bbe2b5-f59e-5995-9dc4-b63ff052c398",
+    "nexoria:knowledge:22f8c446-6d5d-5c44-a267-6c04aa2333fd",
+    "nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b",
+    "nexoria:knowledge:c4d40081-82a9-5243-b768-5e46570594f7",
+    "nexoria:knowledge:37238d71-9f72-5203-be86-cb245940d193",
+    "nexoria:knowledge:e5e3a3cd-dc47-5f4f-ace2-d15f572cb361",
+    "nexoria:knowledge:676c583c-bbb1-564e-b5ef-9a993b036878",
+    "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
+    "nexoria:knowledge:e9a7def6-32da-5871-ac0c-1b0cc31f0a34",
+    "nexoria:knowledge:8917a550-aea5-55ef-b2c5-b2afed0e112b",
+    "nexoria:knowledge:6facc221-2481-5b5c-b0c3-f374b87bc9bc",
+    "nexoria:knowledge:aae25c60-cbfa-5c27-a8da-b6df24db2b35",
+    "nexoria:knowledge:53c0f9cd-d42b-5105-8401-de0350ac2aaa",
+    "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+    "nexoria:knowledge:f9af849e-b248-5a0b-a5e0-f64e718c1cfa",
+    "nexoria:knowledge:dcfd3538-cc8f-5328-92f5-562e8b957da1",
+    "nexoria:knowledge:bede3938-ad70-5994-a63a-1263721d2278",
+    "nexoria:knowledge:f9bebfce-48eb-595c-a881-17151f6e8819"
+  ],
+  "sourceIds": [
+    "source:who-physical-activity",
+    "source:momo-motorik-modul",
+    "source:openstax-skeletal-system",
+    "source:openstax-joints",
+    "source:openstax-skeletal-muscle",
+    "source:openstax-heart",
+    "source:openstax-gas-exchange",
+    "source:nhs-warm-up",
+    "source:nhs-cool-down"
+  ],
+  "targetAudience": {
+    "ageMin": 8,
+    "ageMax": null
+  },
+  "difficultyPlan": {
+    "easy": 10,
+    "medium": 13,
+    "hard": 2,
+    "note": "Entspricht dem Konzeptplan; die Zuordnung ist eine didaktische Einschätzung und bleibt für die menschliche Prüfung offen."
+  },
+  "status": "draft",
+  "gates": {
+    "productionComplete": "passed",
+    "automatedValidation": "pending",
+    "editorialIndividualReview": "pending_human_review",
+    "packageReview": "pending",
+    "formalRelease": "not_released"
+  },
+  "metrics": {
+    "taskCount": 25,
+    "sourceCount": 9,
+    "claimMappingCount": 29,
+    "singleChoice": 21,
+    "matching": 4,
+    "shortAnswer": 0,
+    "ordering": 0,
+    "easy": 10,
+    "medium": 13,
+    "hard": 2
+  },
+  "contentTypeDistribution": {
+    "single-choice": 22,
+    "matching": 3,
+    "ordering": 0,
+    "short-answer": 0
+  },
+  "aggregateAuditCorrection": "A matching task with repeated right-side mappings was converted to a single-choice task to satisfy the app pilot 1:1 matching contract."
+}

@@ -1,0 +1,440 @@
+{
+  "batchId": "zahlen-mathematik-rc13-04",
+  "reviewDate": "2026-12-07",
+  "total": 25,
+  "reviewed": 25,
+  "retired": 0,
+  "draft": 0,
+  "published": 0,
+  "tasks": [
+    {
+      "contentId": "nexoria:knowledge:7734ed26-82be-4d5c-96f8-c7f230b0aa35",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 75,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:2d5b9f82-53d0-4598-bcbf-ee70824418a9",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 76,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:463d6a08-3b3f-4441-a066-b8f7c2715290",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 77,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:4534b8ac-0839-4c1a-ae36-39ee919fae93",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 78,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:2f469010-c1c2-48bd-90ff-404b39ebd9f2",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 79,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:773312d7-537e-4b02-b510-1df6b3673b07",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 80,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:f16328b8-6a9a-4327-950c-b8752e6c2242",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 81,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:4906aac2-87be-4ef4-85ba-bbe84f53d9bb",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 82,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:84a112f2-7d6a-4f7b-8333-894b2112928c",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 83,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:8657d9d6-f26b-43f9-9750-29fb693db385",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 84,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:24b76f3e-d9d2-45c1-b35e-25cfba849a4d",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 85,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:563c96dd-df89-457f-92b3-5e3b3b664d3e",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 86,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:286269e4-31c7-4ef2-a52d-670973ce51e1",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 87,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:e6530239-e32b-4e79-8e6e-992135367ffc",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 88,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:75deab38-84c5-4f41-a915-d26161808894",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 89,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:ec91bdf0-3e55-4146-8191-54b4ee5c643a",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 90,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:66f100d5-db61-48b0-8e52-7f2b96672b23",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 91,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "prompt"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:68cc8099-a783-4eae-bb76-4e3b9cddd467",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 92,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "prompt"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:3a5d5877-d289-4a39-9784-20018fa53ee5",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 93,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:5db1f560-828f-4e53-9309-863d48f0df6b",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 94,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:b2937fdb-14dc-48d6-8bda-f31ad130eb4f",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 95,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:f0c0e09d-e457-4c63-95ea-0a538c5ac8be",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 96,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:09d5cae3-7f73-4c4d-9524-626b2bbc38bd",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 97,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:cfee7b21-af66-4d6e-a031-09bf9573394d",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 98,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:4b004011-d3be-4ee3-af99-4c6dfdc01129",
+      "sourceFile": "public/content/knowledge/zahlen-mathematik/tasks.json",
+      "sourceIndex": 99,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    }
+  ]
+}

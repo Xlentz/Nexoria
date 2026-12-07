@@ -1,0 +1,57 @@
+{
+  "version": "0.5.11",
+  "status": "PROPOSED_NOT_PRODUCTION_APPROVED",
+  "principle": "recommendedAudience is not an upper-age exclusion; age suitability and task difficulty are separate dimensions.",
+  "profiles": {
+    "8-10": {
+      "minProfileAge": 8,
+      "maxProfileAge": 10,
+      "eligibleTaskMinAgeMax": 8,
+      "recommendedPoolCount": 47,
+      "challengePoolRule": "all eligible tasks; difficulty selection separate"
+    },
+    "11-14": {
+      "minProfileAge": 11,
+      "maxProfileAge": 14,
+      "eligibleTaskMinAgeMax": 11,
+      "eligiblePoolCount": 100,
+      "recommendedPoolCount": 53,
+      "challengePoolRule": "all eligible tasks; difficulty selection separate"
+    },
+    "15+": {
+      "minProfileAge": 15,
+      "maxProfileAge": null,
+      "eligibleTaskMinAgeMax": 15,
+      "eligiblePoolCount": 100,
+      "expertChallengePoolCount": 41,
+      "expertChallengeDifficulties": [
+        "medium",
+        "hard"
+      ],
+      "recommendedPoolCount": 0,
+      "challengePoolRule": "prefer medium/hard tasks; easy items may be optional warm-up"
+    }
+  },
+  "ageRecommendationCounts": {
+    "8+": 47,
+    "11+": 53,
+    "15+_exclusive": 0
+  },
+  "difficultyCounts": {
+    "easy": 59,
+    "medium": 40,
+    "hard": 1
+  },
+  "expertChallengeCounts": {
+    "medium_or_hard": 41,
+    "hard_only": 1
+  },
+  "constraints": [
+    "No task is relabeled as 15+-exclusive.",
+    "No difficulty value is changed.",
+    "No content text, answer, explanation, stable ID, competence ID, or topic ID is changed.",
+    "No task status is changed; all remain draft.",
+    "Age recommendations remain editorial and not empirically validated."
+  ],
+  "implementationNote": "Requires app/adapter change from exact ageRange equality to minimum-age eligibility plus a separate difficulty selection policy. Do not write ageRange=15+ onto tasks as a shortcut."
+}

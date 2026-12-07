@@ -1,0 +1,1355 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2b2db5fb-a057-543e-a0ba-46e4e40bfbbb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wozu verbindet man mehrere Geräte zu einem Computernetzwerk?",
+    "explanation": "Ein Netzwerk ermöglicht verbundenen Geräten, Daten auszutauschen und gemeinsame Dienste oder Ressourcen zu nutzen.",
+    "difficulty": "easy",
+    "learningObjective": "Den grundlegenden Zweck eines Computernetzwerks erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "How the Internet Works",
+        "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
+        "publisher": "Internet Society",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Damit Geräte Daten miteinander austauschen können"
+        },
+        {
+          "id": "b",
+          "text": "Damit alle Geräte denselben Bildschirm anzeigen müssen"
+        },
+        {
+          "id": "c",
+          "text": "Damit jedes Gerät ohne Strom funktioniert"
+        },
+        {
+          "id": "d",
+          "text": "Damit Dateien automatisch ausgedruckt werden"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.network-purpose"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3ee9b9ba-abf2-5ae4-bde7-f014a4b77349",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt ein lokales Netzwerk (LAN) am besten?",
+    "explanation": "Ein LAN verbindet Geräte in einem räumlich begrenzten Bereich, etwa in einer Wohnung, Schule oder einem Büro.",
+    "difficulty": "easy",
+    "learningObjective": "Ein LAN als Netzwerk in einem begrenzten Bereich einordnen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Netzwerk in einem begrenzten Bereich, zum Beispiel zu Hause oder in einer Schule"
+        },
+        {
+          "id": "b",
+          "text": "Das gesamte weltweite Internet"
+        },
+        {
+          "id": "c",
+          "text": "Ein einzelnes Computerprogramm"
+        },
+        {
+          "id": "d",
+          "text": "Eine Funkfrequenz für Radio"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.lan"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c1850fbe-b502-5ad5-bb5b-c8fad0d17410",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Verbindungsart ihrer Beschreibung zu.",
+    "explanation": "Bei einer kabelgebundenen Verbindung werden Daten über ein Netzwerkkabel übertragen. WLAN verbindet Geräte drahtlos per Funk.",
+    "difficulty": "easy",
+    "learningObjective": "Kabelgebundene und drahtlose Netzwerkverbindungen unterscheiden.",
+    "hints": [
+      "Ordne jeder Beschreibung die passende Funktion zu."
+    ],
+    "sources": [
+      {
+        "label": "WLAN – Überblick",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
+        "publisher": "Bundesnetzagentur",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "k",
+          "text": "Kabelgebundenes Netzwerk"
+        },
+        {
+          "id": "w",
+          "text": "WLAN"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "k2",
+          "text": "Datenübertragung über ein Netzwerkkabel"
+        },
+        {
+          "id": "w2",
+          "text": "Datenübertragung über Funk"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "k",
+          "rightId": "k2"
+        },
+        {
+          "leftId": "w",
+          "rightId": "w2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.network-media"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a7298c82-6521-5357-910c-0ef1023ef5d3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage über WLAN ist richtig?",
+    "explanation": "WLAN ist eine drahtlose lokale Netzwerktechnik. Ein WLAN kann Geräte lokal verbinden, auch wenn gerade keine Internetverbindung besteht.",
+    "difficulty": "medium",
+    "learningObjective": "WLAN als lokale Funkverbindung vom Internetzugang unterscheiden.",
+    "hints": [
+      "Trenne die lokale Verbindung zwischen Geräten vom Zugang zum weltweiten Internet."
+    ],
+    "sources": [
+      {
+        "label": "WLAN – Überblick",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
+        "publisher": "Bundesnetzagentur",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "WLAN verbindet Geräte drahtlos; ein Internetzugang ist eine zusätzliche Verbindung"
+        },
+        {
+          "id": "b",
+          "text": "WLAN und Internet bedeuten genau dasselbe"
+        },
+        {
+          "id": "c",
+          "text": "WLAN funktioniert ausschließlich mit einem Netzwerkkabel"
+        },
+        {
+          "id": "d",
+          "text": "Jedes WLAN ist automatisch weltweit erreichbar"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.wlan"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9004c024-204c-5117-98fe-31ab6552fcd4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe hat ein Router typischerweise?",
+    "explanation": "Ein Router verbindet unterschiedliche Netzwerke und leitet Datenpakete zwischen ihnen weiter. Im Heimnetz verbindet er häufig das lokale Netzwerk mit dem Netz des Internetanbieters.",
+    "difficulty": "medium",
+    "learningObjective": "Die grundlegende Weiterleitungsfunktion eines Routers erklären.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er leitet Daten zwischen verschiedenen Netzwerken weiter"
+        },
+        {
+          "id": "b",
+          "text": "Er zeigt ausschließlich Webseiten auf einem Bildschirm an"
+        },
+        {
+          "id": "c",
+          "text": "Er speichert dauerhaft alle Dateien eines Haushalts"
+        },
+        {
+          "id": "d",
+          "text": "Er wandelt jeden Text automatisch in Sprache um"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.router"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2dd567fc-6bfe-5fb9-bc7b-b0129e0c0cfd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür wird ein Netzwerk-Switch typischerweise eingesetzt?",
+    "explanation": "Ein Switch verbindet Geräte innerhalb eines Netzwerks, häufig eines LANs, und leitet Daten an das jeweils vorgesehene Gerät weiter.",
+    "difficulty": "medium",
+    "learningObjective": "Die Grundfunktion eines Switches im lokalen Netzwerk erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Was ist ein Netzwerk-Switch?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-network-switch/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er verbindet Geräte innerhalb eines lokalen Netzwerks"
+        },
+        {
+          "id": "b",
+          "text": "Er übersetzt Domainnamen in IP-Adressen"
+        },
+        {
+          "id": "c",
+          "text": "Er verwaltet weltweit sämtliche Internetverbindungen"
+        },
+        {
+          "id": "d",
+          "text": "Er ersetzt jedes Endgerät im Netzwerk"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.switch"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5bd1b9aa-cdac-574c-9c8c-59ec7b8fa347",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne Router und Switch ihrer typischen Grundaufgabe zu.",
+    "explanation": "Ein Router leitet Daten zwischen verschiedenen Netzwerken weiter. Ein Switch verbindet Geräte innerhalb eines Netzwerks. Kombigeräte können beide Funktionen enthalten.",
+    "difficulty": "hard",
+    "learningObjective": "Router und Switch anhand ihrer Grundfunktionen unterscheiden.",
+    "hints": [
+      "Achte darauf, ob Daten zwischen Netzwerken oder zwischen Geräten desselben Netzes vermittelt werden."
+    ],
+    "sources": [
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "r",
+          "text": "Router"
+        },
+        {
+          "id": "s",
+          "text": "Switch"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r2",
+          "text": "Leitet Daten zwischen unterschiedlichen Netzwerken weiter"
+        },
+        {
+          "id": "s2",
+          "text": "Verbindet Geräte innerhalb eines Netzwerks"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "r",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "s",
+          "rightId": "s2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.router-switch"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:721838a4-65ca-5db3-9624-4877ceff5d88",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt ein Modem im Zusammenhang mit dem Internetzugang am treffendsten?",
+    "explanation": "Ein Modem stellt die Verbindung zur Zugangstechnik des Anbieters her bzw. setzt deren Signale für die angeschlossenen Geräte um. Router- und Modemfunktionen können in einem Gerät kombiniert sein.",
+    "difficulty": "medium",
+    "learningObjective": "Die Rolle eines Modems von der Routerfunktion unterscheiden.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es stellt die Verbindung zur Zugangstechnik des Internetanbieters her; die Funktion kann mit einem Router kombiniert sein"
+        },
+        {
+          "id": "b",
+          "text": "Es verbindet ausschließlich Tastatur und Maus"
+        },
+        {
+          "id": "c",
+          "text": "Es ist ein anderes Wort für Domainname"
+        },
+        {
+          "id": "d",
+          "text": "Es speichert die Webseiten eines Nutzers dauerhaft"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.modem-access"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a2222b0f-d0e5-5a67-b2d1-4be360bbcc4b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche beiden grundlegenden Wege gibt es, Geräte mit einem lokalen Netzwerk zu verbinden?",
+    "explanation": "Geräte können über Netzwerkkabel oder drahtlos per Funk, beispielsweise WLAN, mit einem lokalen Netzwerk verbunden werden.",
+    "difficulty": "easy",
+    "learningObjective": "Kabel- und Funkverbindungen als grundlegende Netzwerkmedien benennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "WLAN – Überblick",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
+        "publisher": "Bundesnetzagentur",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Über Kabel oder Funk"
+        },
+        {
+          "id": "b",
+          "text": "Nur über Satellitenbilder"
+        },
+        {
+          "id": "c",
+          "text": "Nur über USB-Sticks"
+        },
+        {
+          "id": "d",
+          "text": "Über Papierdokumente oder Lautsprecher"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.networks",
+    "competenceId": "technology-digital.networks.network-media"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1791c59b-7c36-5ad4-bb2c-380ecc6f42c8",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist das Internet?",
+    "explanation": "Das Internet ist ein weltweiter Verbund vieler miteinander verbundener Netzwerke, die über gemeinsame technische Standards kommunizieren.",
+    "difficulty": "easy",
+    "learningObjective": "Das Internet als Netzwerk aus vielen Netzwerken beschreiben.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "How the Internet Works",
+        "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
+        "publisher": "Internet Society",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein weltweiter Verbund vieler miteinander verbundener Netzwerke"
+        },
+        {
+          "id": "b",
+          "text": "Ein einzelner Computer in einem Rechenzentrum"
+        },
+        {
+          "id": "c",
+          "text": "Ein bestimmtes soziales Netzwerk"
+        },
+        {
+          "id": "d",
+          "text": "Ein Programm zum Schreiben von Texten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.network-of-networks"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e85bc211-32af-5246-82da-fbd9997f081d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt die Struktur des Internets am besten?",
+    "explanation": "Das Internet besitzt keine einzelne zentrale Stelle, die alle verbundenen Netzwerke allein betreibt. Viele unabhängige Akteure und Netzwerke wirken zusammen.",
+    "difficulty": "hard",
+    "learningObjective": "Die verteilte Struktur des Internets verstehen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "How the Internet Works",
+        "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
+        "publisher": "Internet Society",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Viele unabhängige Netzwerke und Organisationen wirken zusammen; es gibt keinen einzelnen zentralen Betreiber des gesamten Internets"
+        },
+        {
+          "id": "b",
+          "text": "Ein einziger Zentralcomputer steuert jede Verbindung weltweit"
+        },
+        {
+          "id": "c",
+          "text": "Eine einzige Firma besitzt sämtliche Internetleitungen und Server"
+        },
+        {
+          "id": "d",
+          "text": "Jedes Land betreibt ein vollständig getrenntes Internet ohne Verbindungen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.network-of-networks"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4db43b39-6fbf-5f5d-b953-1333ce7c803b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was geschieht mit vielen Daten, wenn sie über das Internet übertragen werden?",
+    "explanation": "Bei paketvermittelter Kommunikation werden Daten in kleinere Einheiten, sogenannte Pakete, aufgeteilt und über Netzwerke weitergeleitet.",
+    "difficulty": "medium",
+    "learningObjective": "Datenpakete als grundlegendes Prinzip der Internetübertragung erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "How does the Internet work?",
+        "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Daten werden in kleinere Pakete aufgeteilt und übertragen"
+        },
+        {
+          "id": "b",
+          "text": "Die Daten werden immer als ein einziges riesiges Paket versendet"
+        },
+        {
+          "id": "c",
+          "text": "Die Daten werden ausschließlich als gedruckte Seiten übertragen"
+        },
+        {
+          "id": "d",
+          "text": "Die Daten werden vor jeder Übertragung in Bilder umgewandelt"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.packets"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:90f4ad8a-afc7-5ae1-8f9e-8f383871a3fc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist ein Netzwerkprotokoll?",
+    "explanation": "Ein Protokoll legt Regeln und Formate fest, nach denen Geräte Daten austauschen. Gemeinsame Standards ermöglichen die Zusammenarbeit unterschiedlicher Systeme.",
+    "difficulty": "medium",
+    "learningObjective": "Netzwerkprotokolle als gemeinsame Kommunikationsregeln verstehen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "How the Internet Works",
+        "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
+        "publisher": "Internet Society",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein vereinbartes Regelwerk für den Datenaustausch"
+        },
+        {
+          "id": "b",
+          "text": "Ein Gerät zum Ausdrucken von Webseiten"
+        },
+        {
+          "id": "c",
+          "text": "Ein bestimmter WLAN-Name"
+        },
+        {
+          "id": "d",
+          "text": "Ein Ordner zum Speichern von Fotos"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.protocols"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:000a7460-3669-56fe-8459-a3a14e4894a2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Funktion hat eine IP-Adresse in einem Netzwerk?",
+    "explanation": "Eine IP-Adresse ist eine numerische Adresse, die zur Zuordnung und Erreichbarkeit von Schnittstellen in IP-Netzen dient. Sie muss nicht dauerhaft gleich bleiben.",
+    "difficulty": "medium",
+    "learningObjective": "Die Funktion einer IP-Adresse als Netzwerkadresse einordnen.",
+    "hints": [
+      "Eine IP-Adresse ist eine technische Netzwerkadresse, keine dauerhafte Personenkennung."
+    ],
+    "sources": [
+      {
+        "label": "What is DNS?",
+        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie dient dazu, ein Ziel bzw. eine Netzwerkschnittstelle in einem IP-Netz zu adressieren"
+        },
+        {
+          "id": "b",
+          "text": "Sie ist der lesbare Name eines Textdokuments"
+        },
+        {
+          "id": "c",
+          "text": "Sie ist immer die dauerhafte Kennnummer einer Person"
+        },
+        {
+          "id": "d",
+          "text": "Sie gibt die Bildschirmgröße eines Geräts an"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.ip-address"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:268c5ddf-4bea-5585-b235-1ae22ae6a918",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wozu dient ein Domainname wie „example.com“?",
+    "explanation": "Ein Domainname ist ein für Menschen lesbarer Name, über den Internetdienste angesprochen werden können. DNS hilft dabei, den Namen einer passenden IP-Adresse zuzuordnen.",
+    "difficulty": "easy",
+    "learningObjective": "Domainnamen als lesbare Namen für Internetdienste erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "What is DNS?",
+        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Er bietet einen lesbaren Namen für einen Internetdienst oder eine Website"
+        },
+        {
+          "id": "b",
+          "text": "Er ist ein Netzwerkkabel"
+        },
+        {
+          "id": "c",
+          "text": "Er ist ein Gerät zum Verteilen von Strom"
+        },
+        {
+          "id": "d",
+          "text": "Er ist ein Dateiformat für Musik"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.domain-name"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b10342a1-06a0-5f2e-bc45-44ca5a9b5c39",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was macht das Domain Name System (DNS) typischerweise?",
+    "explanation": "DNS ordnet Domainnamen den passenden IP-Adressen zu. Es ist weder eine Suchmaschine noch der eigentliche Inhalt einer Webseite.",
+    "difficulty": "medium",
+    "learningObjective": "Die grundlegende Aufgabe von DNS erklären.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "What is DNS?",
+        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es übersetzt Domainnamen in passende IP-Adressen"
+        },
+        {
+          "id": "b",
+          "text": "Es durchsucht automatisch alle Webseiten nach Stichwörtern"
+        },
+        {
+          "id": "c",
+          "text": "Es überträgt den Bildschirm eines Computers auf einen Drucker"
+        },
+        {
+          "id": "d",
+          "text": "Es speichert alle E-Mails eines Nutzers"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.dns"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f9e987f7-a892-5eff-912b-354e8590e32c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne Domainname, DNS und IP-Adresse ihrer Funktion zu.",
+    "explanation": "Der Domainname ist der lesbare Name. DNS übernimmt die Namensauflösung. Die IP-Adresse ist die numerische Netzwerkadresse, zu der der Name aufgelöst wird.",
+    "difficulty": "medium",
+    "learningObjective": "Domainname, DNS und IP-Adresse funktional unterscheiden.",
+    "hints": [
+      "Ordne jeder Beschreibung die passende Funktion zu."
+    ],
+    "sources": [
+      {
+        "label": "What is DNS?",
+        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "d",
+          "text": "Domainname"
+        },
+        {
+          "id": "n",
+          "text": "DNS"
+        },
+        {
+          "id": "i",
+          "text": "IP-Adresse"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "d2",
+          "text": "Menschenlesbarer Name eines Internetdienstes"
+        },
+        {
+          "id": "n2",
+          "text": "Ordnet den Namen einer passenden Adresse zu"
+        },
+        {
+          "id": "i2",
+          "text": "Numerische Netzwerkadresse"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "d",
+          "rightId": "d2"
+        },
+        {
+          "leftId": "n",
+          "rightId": "n2"
+        },
+        {
+          "leftId": "i",
+          "rightId": "i2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.dns"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:73f6a9b2-06fa-5756-9c74-a8baf1ecb087",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne Client und Server in einer einfachen Anfrage-Situation zu.",
+    "explanation": "Ein Client fordert einen Dienst oder Inhalt an. Ein Server stellt den Dienst bereit und antwortet auf die Anfrage. Nicht jeder Internetdienst muss ausschließlich diesem Modell folgen.",
+    "difficulty": "medium",
+    "learningObjective": "Client und Server in einer typischen Anfrage-Antwort-Situation unterscheiden.",
+    "hints": [
+      "Ordne jeder Beschreibung die passende Funktion zu."
+    ],
+    "sources": [
+      {
+        "label": "How does the Internet work?",
+        "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "c",
+          "text": "Client"
+        },
+        {
+          "id": "s",
+          "text": "Server"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "c2",
+          "text": "Stellt eine Anfrage an einen Dienst"
+        },
+        {
+          "id": "s2",
+          "text": "Stellt einen Dienst bereit und beantwortet Anfragen"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "c",
+          "rightId": "c2"
+        },
+        {
+          "leftId": "s",
+          "rightId": "s2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.client-server"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8c05f7a1-2cd8-5f9e-8f91-bff666bbf739",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum sind offene Internetstandards wichtig?",
+    "explanation": "Offene Standards ermöglichen, dass Geräte, Dienste und Anwendungen unterschiedlicher Anbieter miteinander kommunizieren und zusammenarbeiten können.",
+    "difficulty": "medium",
+    "learningObjective": "Die Bedeutung offener Standards für die Zusammenarbeit unterschiedlicher Geräte und Dienste im Internet erklären.",
+    "hints": [
+      "Denke daran, dass Geräte und Dienste verschiedener Hersteller miteinander funktionieren sollen."
+    ],
+    "sources": [
+      {
+        "label": "Open Internet Standards",
+        "url": "https://www.internetsociety.org/our-work/how-the-internet-works/open-internet-standards/",
+        "publisher": "Internet Society",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Web ist ein Dienst, der das Internet nutzt; das Internet umfasst auch andere Dienste"
+        },
+        {
+          "id": "b",
+          "text": "Das Internet ist nur ein anderer Name für das Web"
+        },
+        {
+          "id": "c",
+          "text": "Das Web funktioniert grundsätzlich ohne Netzwerkverbindungen"
+        },
+        {
+          "id": "d",
+          "text": "E-Mail ist das gesamte Internet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.internet",
+    "competenceId": "technology-digital.internet.open-standards"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cbff47dc-b21e-5356-ba4c-cef0efbe6a7c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Kommunikationsform ist E-Mail typischerweise?",
+    "explanation": "E-Mail ist typischerweise asynchron: Eine Nachricht kann gesendet und später gelesen oder beantwortet werden. Sender und Empfänger müssen nicht gleichzeitig online sein.",
+    "difficulty": "easy",
+    "learningObjective": "E-Mail als typischerweise asynchrone Kommunikation erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Nachricht kann zeitversetzt gelesen und beantwortet werden"
+        },
+        {
+          "id": "b",
+          "text": "Sender und Empfänger müssen immer gleichzeitig sprechen"
+        },
+        {
+          "id": "c",
+          "text": "Eine E-Mail ist eine Live-Videokonferenz"
+        },
+        {
+          "id": "d",
+          "text": "E-Mail funktioniert nur innerhalb eines einzigen Raums"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.digital-communication",
+    "competenceId": "technology-digital.digital-communication.email"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:956e08d1-b4c0-5faa-a240-62844c02f810",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist Instant Messaging?",
+    "explanation": "Instant Messaging ermöglicht den Austausch digitaler Nachrichten über einen Kommunikationsdienst. Der Austausch kann zeitnah erfolgen, muss aber nicht immer in Echtzeit beantwortet werden.",
+    "difficulty": "easy",
+    "learningObjective": "Instant Messaging als digitale Nachrichtenkommunikation einordnen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der Austausch digitaler Nachrichten über einen Kommunikationsdienst"
+        },
+        {
+          "id": "b",
+          "text": "Das Verbinden eines Monitors mit einem Stromkabel"
+        },
+        {
+          "id": "c",
+          "text": "Das Umwandeln einer Domain in eine IP-Adresse"
+        },
+        {
+          "id": "d",
+          "text": "Das Speichern eines Betriebssystems im Arbeitsspeicher"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.digital-communication",
+    "competenceId": "technology-digital.digital-communication.messaging"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8c90d4a6-362d-5723-8de6-c66d18a600cb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Beschreibung passt am besten zu einer Videokonferenz?",
+    "explanation": "Bei einer Videokonferenz kommunizieren Teilnehmende üblicherweise gleichzeitig mit Bild und Ton. Sie ist daher eine synchrone Kommunikationsform.",
+    "difficulty": "easy",
+    "learningObjective": "Videotelefonie als typischerweise synchrone Kommunikation mit Bild und Ton erkennen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Teilnehmende kommunizieren gleichzeitig mit Bild und Ton"
+        },
+        {
+          "id": "b",
+          "text": "Eine Nachricht wird ohne Bild und Ton irgendwann später zugestellt"
+        },
+        {
+          "id": "c",
+          "text": "Eine Datei wird auf einer Festplatte umbenannt"
+        },
+        {
+          "id": "d",
+          "text": "Ein Router verbindet zwei lokale Netzwerke"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.digital-communication",
+    "competenceId": "technology-digital.digital-communication.video-calls"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f352f0ac-dd54-53e5-90eb-54c1a32f3154",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne jede Kommunikationsform ihrer typischen Nutzung zu.",
+    "explanation": "E-Mail wird häufig zeitversetzt genutzt. Chats ermöglichen Nachrichten in kurzer Folge, können aber auch zeitversetzt beantwortet werden. Videokonferenzen finden üblicherweise gleichzeitig statt.",
+    "difficulty": "medium",
+    "learningObjective": "E-Mail, Chat und Videokonferenz nach ihrer typischen Kommunikationsform unterscheiden.",
+    "hints": [
+      "Ordne jeder Beschreibung die passende Funktion zu."
+    ],
+    "sources": [
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "e",
+          "text": "E-Mail"
+        },
+        {
+          "id": "c",
+          "text": "Chat / Instant Messaging"
+        },
+        {
+          "id": "v",
+          "text": "Videokonferenz"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "e2",
+          "text": "Nachrichten können zeitversetzt gelesen und beantwortet werden"
+        },
+        {
+          "id": "c2",
+          "text": "Kurze digitale Nachrichten; Antwort zeitnah oder später möglich"
+        },
+        {
+          "id": "v2",
+          "text": "Teilnehmende kommunizieren üblicherweise gleichzeitig mit Bild und Ton"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "e",
+          "rightId": "e2"
+        },
+        {
+          "leftId": "c",
+          "rightId": "c2"
+        },
+        {
+          "leftId": "v",
+          "rightId": "v2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.digital-communication",
+    "competenceId": "technology-digital.digital-communication.communication-types"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:666c06d6-01d1-538b-b8a2-649866c2daa5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet Dateiübertragung über ein Netzwerk?",
+    "explanation": "Bei einer Dateiübertragung wird eine digitale Datei über eine Netzwerkverbindung von einem Gerät oder Dienst zu einem anderen gesendet oder von dort empfangen.",
+    "difficulty": "medium",
+    "learningObjective": "Dateiübertragung als Senden oder Empfangen digitaler Dateien verstehen.",
+    "hints": [
+      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+    ],
+    "sources": [
+      {
+        "label": "How does the Internet work?",
+        "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine digitale Datei wird über ein Netzwerk gesendet oder empfangen"
+        },
+        {
+          "id": "b",
+          "text": "Ein Bildschirm wird physisch an einen anderen Ort getragen"
+        },
+        {
+          "id": "c",
+          "text": "Ein Dateiname wird automatisch zu einer IP-Adresse"
+        },
+        {
+          "id": "d",
+          "text": "Ein Router wird in einen Ordner verschoben"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.digital-communication",
+    "competenceId": "technology-digital.digital-communication.file-transfer"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1daa796c-3edc-59b3-8b2e-5f8fb016b995",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Situation der typischen Kommunikationsform zu.",
+    "explanation": "Bei synchroner Kommunikation findet der Austausch gleichzeitig statt, etwa in einer Videokonferenz. Bei asynchroner Kommunikation können Nachrichten zeitversetzt gelesen und beantwortet werden, etwa bei E-Mail.",
+    "difficulty": "medium",
+    "learningObjective": "Synchrone und asynchrone Kommunikation anhand von Beispielen unterscheiden.",
+    "hints": [
+      "Ordne jeder Beschreibung die passende Funktion zu."
+    ],
+    "sources": [
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "s",
+          "text": "Zwei Personen sprechen gleichzeitig in einer Videokonferenz"
+        },
+        {
+          "id": "a",
+          "text": "Eine Person liest und beantwortet eine E-Mail erst am Abend"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "s2",
+          "text": "Synchron"
+        },
+        {
+          "id": "a2",
+          "text": "Asynchron"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "s",
+          "rightId": "s2"
+        },
+        {
+          "leftId": "a",
+          "rightId": "a2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.digital-communication",
+    "competenceId": "technology-digital.digital-communication.realtime-vs-asynchronous"
+  }
+]

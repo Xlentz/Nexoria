@@ -1,0 +1,441 @@
+{
+  "batchId": "sprache-kommunikation-rc13-02",
+  "reviewDate": "2026-12-07",
+  "total": 25,
+  "reviewed": 25,
+  "retired": 0,
+  "draft": 0,
+  "published": 0,
+  "tasks": [
+    {
+      "contentId": "nexoria:knowledge:04722b93-5a3b-53e6-8f5a-f1f5c4813a2c",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 25,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "payload",
+        "explanation"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:cead230c-5125-5fab-afa1-d2db31da190f",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 26,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:5e2e97be-d1a5-598a-a659-308d66341f4d",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 27,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:7fb4a882-31ec-5571-99e8-5f56a749ab00",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 28,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "prompt"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:d7ecb8d0-cf4d-5bf6-b0fd-a8f277a4827e",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 29,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:994a9cc1-dee7-5bfb-b02e-d588481ffc00",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 30,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:5a256dfe-fa10-5888-880e-dea31e17eaa9",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 31,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:e8a7997f-7ce9-5045-b091-f732a439a639",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 32,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:7200a136-b1d3-5e4f-bf1a-a27e35b57fe8",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 33,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:1d918e9b-d71b-5511-9dd8-c8f9cc310e5f",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 34,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:14ec0d66-38a0-5b7d-a61e-c521c0985146",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 35,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:79996060-8cb6-598c-b702-17c8db93f7e4",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 36,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:69791b3b-a269-53b4-99de-c82756e756f1",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 37,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:521feefb-ba1f-5246-bf4f-02c27f4a7140",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 38,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:95b07c93-bb54-5f09-b423-56727b247a1d",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 39,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:7e5b8121-f30a-5c05-ad24-661eb5a8dd01",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 40,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:a63059dd-7e1d-5b68-8d8a-fed1b161bbbe",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 41,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:9148d827-0398-513e-852d-ed632951010a",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 42,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:8df88292-003a-5f0a-90e1-6db454ea75d9",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 43,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:9a6ff38a-edbd-59ef-87e0-446c6fbdf9a2",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 44,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:43b04a35-d76d-5d1c-876c-b1cd9dcc1698",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 45,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:f082ffec-4eb9-543a-8190-6fefa5b2a912",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 46,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:62d926a8-60e4-5d84-a064-ebcaf740a9aa",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 47,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:c8475e0e-0ec7-56df-84b2-2a7689c2020b",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 48,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:c8756865-16af-5e80-bb8b-5413a7e637db",
+      "sourceFile": "public/content/knowledge/sprache-kommunikation/tasks.json",
+      "sourceIndex": 49,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    }
+  ]
+}

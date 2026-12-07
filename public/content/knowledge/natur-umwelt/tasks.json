@@ -1,0 +1,5796 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:101c9b4a-95fc-4006-a315-f66e0f28f8e2",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.classification",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche der folgenden Gruppen führt das Bundesamt für Naturschutz in seinen Artenportraits ausdrücklich als Artengruppe auf?",
+    "explanation": "Das Bundesamt für Naturschutz führt Amphibien als eigene Artengruppe in seinen Artenportraits auf.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Achte darauf, welche Tiergruppen in den Artenportraits des BfN als eigene Rubrik geführt werden."
+    ],
+    "sources": [
+      {
+        "label": "Artenportraits – Artengruppen",
+        "url": "https://www.bfn.de/artenportraits",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Amphibien"
+        },
+        {
+          "id": "b",
+          "text": "Warmblüter"
+        },
+        {
+          "id": "c",
+          "text": "Wirbeltiere"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cadb1624-8ab6-4a8c-9423-d18d24246311",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.classification",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Welche Tiergruppe hat als erwachsenes Tier typischerweise sechs Beine?",
+    "explanation": "Insekten besitzen drei Beinpaare, also sechs Beine. Spinnen haben acht Beine.",
+    "difficulty": "easy",
+    "learningObjective": "Tiergruppen anhand grundlegender Merkmale unterscheiden",
+    "hints": [
+      "Vergleiche die Anzahl der Beinpaare der genannten Tiergruppen."
+    ],
+    "sources": [
+      {
+        "label": "Was sind Insekten?",
+        "url": "https://www.bundesumweltministerium.de/faq/was-sind-insekten",
+        "checkedAt": "2026-12-07",
+        "publisher": "Bundesumweltministerium"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Insekten",
+      "acceptedAnswers": [
+        "Insekten"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:afc52e8d-46b3-4f04-b3c3-7c8511f5c767",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.structure",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Welcher Pflanzenteil nimmt Wasser und Nährsalze aus dem Boden auf?",
+    "explanation": "Pflanzen nehmen Wasser und darin gelöste Nährsalze mit ihren Wurzeln aus dem Boden auf.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Überlege, welcher Pflanzenteil mit dem Boden verbunden ist und Wasser aus ihm aufnehmen kann."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Pflanzenaufnahme und Fotosynthese",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-grosse-waldbewohner/hintergrund-energiekreislauf-106.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Wurzeln",
+      "acceptedAnswers": [
+        "Wurzel",
+        "Wurzeln"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6d65f702-3ccc-4d66-bf5d-f003661b70dd",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.classification",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie orientieren sich Fledermäuse bei der Jagd in der Dunkelheit?",
+    "explanation": "Fledermäuse senden Ultraschallrufe aus. Die Echos helfen ihnen, sich zu orientieren und Beuteinsekten zu finden.",
+    "difficulty": "medium",
+    "learningObjective": "Tiergruppen anhand grundlegender Merkmale unterscheiden",
+    "hints": [
+      "Fledermäuse nutzen zur Orientierung in der Dunkelheit eine Form der Echoortung."
+    ],
+    "sources": [
+      {
+        "label": "Heimische Fledermäuse – Echoortung",
+        "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/fledermaeuse",
+        "publisher": "Naturschutzbund Deutschland (NABU)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mit Ultraschallrufen und den zurückkehrenden Echos"
+        },
+        {
+          "id": "b",
+          "text": "Mit Lichtsignalen, die sie selbst erzeugen"
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich mit ihrem Geruchssinn"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8463b15d-3b70-4285-9582-1e63a3fc0e44",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.anatomy-adaptation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wozu dient das dicke Fell eines Eisbären vor allem?",
+    "explanation": "Das dichte Fell verringert Wärmeverluste in der kalten Umgebung.",
+    "difficulty": "easy",
+    "learningObjective": "Körpermerkmale und Anpassungen von Tieren erklären",
+    "hints": [
+      "Denke an die Herausforderung, in einer sehr kalten Umgebung Körperwärme zu bewahren."
+    ],
+    "sources": [
+      {
+        "label": "Eisbären im WWF-Artenlexikon",
+        "url": "https://www.wwf.de/themen-projekte/artenlexikon/eisbaer",
+        "checkedAt": "2026-12-07",
+        "publisher": "WWF Deutschland"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es hilft, Wärme zu speichern."
+        },
+        {
+          "id": "b",
+          "text": "Es macht ihn unter Wasser unsichtbar."
+        },
+        {
+          "id": "c",
+          "text": "Es ersetzt seine Nahrung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ca365029-5640-4e70-a866-bf3a8d1ff3a3",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.anatomy-adaptation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum haben Enten Schwimmhäute zwischen den Zehen?",
+    "explanation": "Die Schwimmhäute verbinden die Zehen zu einer größeren Fläche. Die Füße wirken dadurch wie Paddel und helfen der Ente, Wasser nach hinten zu drücken.",
+    "difficulty": "easy",
+    "learningObjective": "Körpermerkmale und Anpassungen von Tieren erklären",
+    "hints": [
+      "Überlege, wie Entenfüße beim Vorwärtsschieben des Körpers im Wasser helfen."
+    ],
+    "sources": [
+      {
+        "label": "Schwimmen wie ein Schmetterling – Schwimmhäute und paddelförmige Entenfüße",
+        "url": "https://landesregierung.hessen.de/wissen/fuer-kinder/infos-fuer-kinder/themen/schwimmen-wie-ein-schmetterling",
+        "publisher": "Hessische Landesregierung",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie vergrößern die Fläche zum Abstoßen im Wasser."
+        },
+        {
+          "id": "b",
+          "text": "Sie dienen zum Klettern an Bäumen."
+        },
+        {
+          "id": "c",
+          "text": "Sie halten die Federn trocken."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d8266e43-7c58-4835-b211-f1a1b60ad541",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.biodiversity.levels",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Ebene der biologischen Vielfalt beschreibt Unterschiede im Erbgut von Lebewesen derselben Art?",
+    "explanation": "Genetische Vielfalt meint Unterschiede im Erbgut innerhalb einer Art. Artenvielfalt beschreibt dagegen die Vielfalt verschiedener Arten.",
+    "difficulty": "medium",
+    "learningObjective": "Ebenen und Bedeutung biologischer Vielfalt erklären",
+    "hints": [
+      "Gesucht ist die Ebene der Vielfalt, die Unterschiede innerhalb derselben Art betrachtet."
+    ],
+    "sources": [
+      {
+        "label": "Begriffserläuterungen – genetische Vielfalt",
+        "url": "https://www.bfn.de/begriffserlaeuterungen",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Genetische Vielfalt"
+        },
+        {
+          "id": "b",
+          "text": "Artenvielfalt"
+        },
+        {
+          "id": "c",
+          "text": "Vielfalt der Lebensräume"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:439bec0c-ca4a-4d54-b27c-a18b42180aaf",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.feeding-behavior",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Was frisst ein Pflanzenfresser hauptsächlich?",
+    "explanation": "Pflanzenfresser ernähren sich überwiegend von Pflanzen oder Pflanzenteilen, zum Beispiel Gräsern, Blättern, Samen oder Früchten.",
+    "difficulty": "easy",
+    "learningObjective": "Ernährungsweisen und Nahrungsbeziehungen einordnen",
+    "hints": [
+      "Vergleiche, ob die Nahrung aus Blättern, Gräsern, Samen oder Früchten stammt oder aus anderen Tieren."
+    ],
+    "sources": [
+      {
+        "label": "Nahrungsaufnahme der Tiere – Pflanzenfresser",
+        "url": "https://lamap.physik.fu-berlin.de/dokumentation/wiss/biologie/weiter/nahrungsaufnahme.html",
+        "checkedAt": "2026-12-07",
+        "publisher": "Freie Universität Berlin – La main à la pâte"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Pflanzen",
+      "acceptedAnswers": [
+        "Pflanzen",
+        "pflanzliche Nahrung",
+        "Pflanzenteile",
+        "Gras",
+        "Blätter",
+        "Samen",
+        "Früchte"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ea3a8e21-b0c4-4544-82d3-4f5c5a2ba049",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.classification",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wovon ernähren sich die meisten heimischen Fledermausarten?",
+    "explanation": "Die meisten heimischen Fledermäuse fressen vor allem Insekten. Sie jagen häufig nachts und nutzen Echoortung, um ihre Beute zu finden.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Betrachte, welche Beute für die meisten heimischen Fledermausarten typisch ist."
+    ],
+    "sources": [
+      {
+        "label": "Heimische Fledermäuse – Nahrung",
+        "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/fledermaeuse",
+        "publisher": "Naturschutzbund Deutschland (NABU)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Vor allem von Insekten"
+        },
+        {
+          "id": "b",
+          "text": "Vor allem von Beeren und Nüssen"
+        },
+        {
+          "id": "c",
+          "text": "Vor allem von Fischen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4e6df835-fb3c-4e03-a2f3-471ab36eafaa",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecosystems.food-webs",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Welche Lebewesen stehen am Anfang einer Nahrungskette?",
+    "explanation": "Pflanzen sind Produzenten. Sie stellen mithilfe der Fotosynthese energiereiche Stoffe her und bilden damit häufig die Grundlage einer Nahrungskette.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Am Anfang einer Nahrungskette stehen Organismen, die energiereiche Stoffe selbst aufbauen."
+    ],
+    "sources": [
+      {
+        "label": "Die Nahrungskette im Wald – Pflanzen am Anfang",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/nahrungskette-im-wald-animation-100.html",
+        "publisher": "planet schule (SWR)",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "expectedAnswer": "Pflanzen",
+      "acceptedAnswers": [
+        "Pflanzen"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:35efb1ea-2e1f-4232-9778-b2663d613654",
+    "contentVersion": 5,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.classification",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Merkmal kennzeichnet Säugetiere?",
+    "explanation": "Säugetiere säugen ihre Jungen mit Milch. Fledermäuse gehören deshalb trotz ihrer Flugfähigkeit zu den Säugetieren.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Achte auf ein Merkmal der Säugetiere, das mit der Versorgung ihrer Jungtiere zusammenhängt."
+    ],
+    "sources": [
+      {
+        "label": "Fledermaustelefon und FAQs – Fledermäuse sind Säugetiere",
+        "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/fledermaeuse/nabu-fledermaustelefon-und-faqs",
+        "checkedAt": "2026-12-07",
+        "publisher": "NABU"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Weibchen ernähren ihre Jungen mit Milch"
+        },
+        {
+          "id": "b",
+          "text": "Alle Arten besitzen Federn"
+        },
+        {
+          "id": "c",
+          "text": "Die Jungtiere entwickeln sich grundsätzlich in Gewässern"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a41fef85-96c9-4527-b64a-58a1b2397fde",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.reproduction-development",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie heißt die Entwicklung eines Schmetterlings vom Ei über Raupe und Puppe zum erwachsenen Tier?",
+    "explanation": "Bei der Metamorphose verändert sich die Gestalt des Tieres während seiner Entwicklung deutlich.",
+    "difficulty": "easy",
+    "learningObjective": "Grundzüge tierischer Entwicklung beschreiben",
+    "hints": [
+      "Ordne die Entwicklungsstadien vom Ei bis zum erwachsenen Schmetterling einem biologischen Fachbegriff zu."
+    ],
+    "sources": [
+      {
+        "label": "Von der Raupe zum Schmetterling – Metamorphose",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-auf-feldern-und-wiesen/von-der-raupe-zum-schmetterling-film-100.html",
+        "publisher": "planet schule (SWR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "expectedAnswer": "Metamorphose",
+      "acceptedAnswers": [
+        "Metamorphose"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fa750c65-936c-43d0-ab82-f334d1e7dfde",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.habitats-distribution",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welcher Lebensraum passt typischerweise zum Maulwurf?",
+    "explanation": "Maulwürfe leben überwiegend unter der Erde und graben Gangsysteme im Boden.",
+    "difficulty": "easy",
+    "learningObjective": "Tiere passenden Lebensräumen zuordnen",
+    "hints": [
+      "Suche den Lebensraum, in dem ein Tier den größten Teil seines Lebens verbringt und seine Gänge anlegt."
+    ],
+    "sources": [
+      {
+        "label": "Aus dem Leben des Maulwurfs",
+        "url": "https://www.nabu.de/natur-und-artenwissen/saeugetiere/portraets-saeugetiere/beim-maulwurf-zu-besuch",
+        "checkedAt": "2026-12-07",
+        "publisher": "NABU"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Boden und unterirdische Gänge"
+        },
+        {
+          "id": "b",
+          "text": "Offene Meeresoberfläche"
+        },
+        {
+          "id": "c",
+          "text": "Baumkronen in großer Höhe"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d01b5ea7-f5d2-4123-a4b3-35a9090b06b0",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.habitats-distribution",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum sind Hecken für viele Vögel in Agrarlandschaften nützlich?",
+    "explanation": "Hecken strukturieren die Landschaft und können Nahrung, Schutz und Nistmöglichkeiten bereitstellen.",
+    "difficulty": "easy",
+    "learningObjective": "Tiere passenden Lebensräumen zuordnen",
+    "hints": [
+      "Denke daran, welche drei Bedürfnisse Vögel während Nahrungssuche, Schutz und Fortpflanzung haben."
+    ],
+    "sources": [
+      {
+        "label": "Hecken und Gebüsche in Agrarlandschaften",
+        "url": "https://www.landwirtschaft-artenvielfalt.de/die-massnahmen/das-naturschutzmodul/landschaftselemente/l-2-baumgepraegte-gehoelze/",
+        "publisher": "Landwirtschaft für Artenvielfalt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie bieten Nahrung, Deckung und Brutplätze."
+        },
+        {
+          "id": "b",
+          "text": "Sie verhindern jede Form von Wetter."
+        },
+        {
+          "id": "c",
+          "text": "Sie ersetzen alle Feuchtgebiete."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ad884e6f-4f6b-4646-a4ee-a8aec60615b0",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.species-knowledge",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Merkmal kennzeichnet Spinnen im Unterschied zu Insekten?",
+    "explanation": "Spinnen gehören zu den Spinnentieren und besitzen typischerweise vier Beinpaare.",
+    "difficulty": "easy",
+    "learningObjective": "Arten und ihre Merkmale erkennen",
+    "hints": [
+      "Vergleiche Spinnen und Insekten anhand der Zahl ihrer Beine, nicht anhand ihrer Größe."
+    ],
+    "sources": [
+      {
+        "label": "Spinnentiere – Leben auf acht Beinen",
+        "url": "https://www.nabu.de/natur-und-artenwissen/spinnentiere",
+        "checkedAt": "2026-12-07",
+        "publisher": "NABU"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Spinnen haben acht Beine."
+        },
+        {
+          "id": "b",
+          "text": "Spinnen haben sechs Beine."
+        },
+        {
+          "id": "c",
+          "text": "Spinnen besitzen immer Flügel."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1593b6cf-d661-4c73-b0da-5e8f11e2dc8b",
+    "contentVersion": 5,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.human-relations-welfare",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche drei Pflichten nennt § 2 Nr. 1 des Tierschutzgesetzes für die Tierhaltung?",
+    "explanation": "§ 2 des Tierschutzgesetzes verlangt eine angemessene Ernährung und Pflege sowie eine verhaltensgerechte Unterbringung, die den Bedürfnissen der Tierart entspricht.",
+    "difficulty": "easy",
+    "learningObjective": "Mensch-Tier-Beziehungen und Tierwohl beurteilen",
+    "hints": [
+      "Bei der Tierhaltung geht es um Versorgung, Pflege und eine Unterbringung, die zur jeweiligen Tierart passt."
+    ],
+    "sources": [
+      {
+        "label": "Tierschutzgesetz § 2 – Tierhaltung",
+        "url": "https://www.gesetze-im-internet.de/tierschg/__2.html",
+        "publisher": "Bundesministerium der Justiz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es muss angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden."
+        },
+        {
+          "id": "b",
+          "text": "Es muss unabhängig von seiner Art immer allein gehalten werden."
+        },
+        {
+          "id": "c",
+          "text": "Seine Bewegungsmöglichkeiten dürfen grundsätzlich vollständig eingeschränkt werden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:63273967-65d9-4d85-8095-c92a62aea4df",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecosystems.food-webs",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Lebewesen werden als Konsumenten erster Ordnung bezeichnet?",
+    "explanation": "Konsumenten erster Ordnung fressen Pflanzen und sind damit Erstverbraucher.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Konsumenten erster Ordnung ernähren sich direkt von der Gruppe, die am Anfang der Nahrungskette steht."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Tiere, die Pflanzen fressen"
+        },
+        {
+          "id": "b",
+          "text": "Pilze, die tote Reste zersetzen"
+        },
+        {
+          "id": "c",
+          "text": "Pflanzen, die Fotosynthese betreiben"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7492b040-000a-4c87-87ef-89f97471487f",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.structure",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie heißen die kleinen Öffnungen in Blättern, durch die unter anderem Kohlendioxid aufgenommen und Wasserdampf abgegeben wird?",
+    "explanation": "Spaltöffnungen (Stomata) ermöglichen den Gasaustausch. Über sie gelangt unter anderem Kohlendioxid ins Blatt; zugleich kann Wasserdampf entweichen.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Gesucht sind winzige regulierbare Öffnungen auf Blattoberflächen, die den Gasaustausch ermöglichen."
+    ],
+    "sources": [
+      {
+        "label": "Fotosynthese – Spaltöffnungen und Gasaustausch",
+        "url": "https://www.ardalpha.de/lernen/schulfernsehen/fotosynthese-energie-sonnenlicht100.html",
+        "publisher": "ARD alpha",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Spaltöffnungen",
+      "acceptedAnswers": [
+        "Spaltöffnungen",
+        "Stomata"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b992f5e9-71eb-4963-8f26-e3ec23cf7d61",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.photosynthesis-growth",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Energiequelle nutzen Pflanzen für die Fotosynthese?",
+    "explanation": "Pflanzen nutzen Sonnenenergie, um bei der Fotosynthese organische Stoffe aufzubauen.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Die Energie für diesen Vorgang stammt aus einer natürlichen Strahlungsquelle."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Pflanzenaufnahme und Fotosynthese",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-grosse-waldbewohner/hintergrund-energiekreislauf-106.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sonnenlicht"
+        },
+        {
+          "id": "b",
+          "text": "Schallwellen"
+        },
+        {
+          "id": "c",
+          "text": "Magnetismus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c027c025-b0ea-43a3-b525-4480bd860bd0",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.photosynthesis-growth",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was benötigen grüne Pflanzen für die Fotosynthese?",
+    "explanation": "Für die Fotosynthese nutzen Pflanzen Lichtenergie, Wasser und Kohlenstoffdioxid, um energiereiche Stoffe aufzubauen.",
+    "difficulty": "easy",
+    "learningObjective": "Wachstum und Stoffwechsel von Pflanzen beschreiben",
+    "hints": [
+      "Für den Aufbau energiereicher Stoffe brauchen Pflanzen eine Energiequelle und zwei Ausgangsstoffe."
+    ],
+    "sources": [
+      {
+        "label": "Natur und Technik: Fotosynthese",
+        "url": "https://www.ardalpha.de/lernen/schulfernsehen/fotosynthese-energie-sonnenlicht100.html",
+        "publisher": "ARD alpha",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Licht, Wasser und Kohlenstoffdioxid"
+        },
+        {
+          "id": "b",
+          "text": "Nur Sauerstoff und Zucker"
+        },
+        {
+          "id": "c",
+          "text": "Nur Erde und Dunkelheit"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1e767fab-cb1e-4f1a-bfe7-45fd8f8c092a",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.photosynthesis-growth",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Welches Gas wird bei der Fotosynthese in die Umgebung abgegeben?",
+    "explanation": "Bei der Fotosynthese entsteht Sauerstoff, der an die Umgebung abgegeben werden kann.",
+    "difficulty": "easy",
+    "learningObjective": "Wachstum und Stoffwechsel von Pflanzen beschreiben",
+    "hints": [
+      "Achte auf das Gas, das bei der Fotosynthese als Nebenprodukt entsteht und aus dem Blatt abgegeben werden kann."
+    ],
+    "sources": [
+      {
+        "label": "Natur und Technik: Fotosynthese",
+        "url": "https://www.ardalpha.de/lernen/schulfernsehen/fotosynthese-energie-sonnenlicht100.html",
+        "publisher": "ARD alpha",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Sauerstoff",
+      "acceptedAnswers": [
+        "Sauerstoff"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:210b4fd2-f306-4a32-ac85-687e93d0b823",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.photosynthesis-growth",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Stoffe nimmt eine Buche für Wachstum und Fotosynthese aus ihrer Umgebung auf?",
+    "explanation": "Die Buche nimmt Wasser und Nährsalze über die Wurzeln und Kohlendioxid über die Blattöffnungen auf.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Unterscheide zwischen Stoffen, die über die Wurzeln aufgenommen werden, und einem Gas aus der Luft."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Pflanzenaufnahme und Fotosynthese",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-grosse-waldbewohner/hintergrund-energiekreislauf-106.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wasser und Nährsalze aus dem Boden sowie Kohlendioxid aus der Luft"
+        },
+        {
+          "id": "b",
+          "text": "Nur Sauerstoff aus der Luft"
+        },
+        {
+          "id": "c",
+          "text": "Nur Zucker aus dem Boden"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:eacb051b-5322-4ecd-8022-c4b3f1b3e76e",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.photosynthesis-growth",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum werden Pflanzen am Anfang einer Nahrungskette als Produzenten bezeichnet?",
+    "explanation": "Pflanzen stellen durch Fotosynthese organische Stoffe her und bilden damit den Anfang vieler Nahrungsketten.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Produzenten stellen organische Stoffe selbst her, statt andere Lebewesen zu fressen."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie bauen mithilfe der Fotosynthese ihren Pflanzenkörper auf"
+        },
+        {
+          "id": "b",
+          "text": "Sie fressen andere Tiere"
+        },
+        {
+          "id": "c",
+          "text": "Sie zersetzen tote Tiere"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ed99e227-23ef-4b27-9df4-53e7239eadfd",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.identification",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zu welcher Pflanzengruppe zählt das Bundesamt für Naturschutz die Becherglocke?",
+    "explanation": "Das Bundesamt für Naturschutz führt die Becherglocke in der Gruppe der Farn- und Blütenpflanzen.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Ordne die Becherglocke anhand ihrer botanischen Einordnung ein; sie ist weder ein Nadelbaum noch ein Moos."
+    ],
+    "sources": [
+      {
+        "label": "Artenportrait Becherglocke – Artengruppierung",
+        "url": "https://www.bfn.de/artenportraits/adenophora-liliifolia",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Zu den Farn- und Blütenpflanzen"
+        },
+        {
+          "id": "b",
+          "text": "Zu den Nadelbäumen"
+        },
+        {
+          "id": "c",
+          "text": "Zu den Moosen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1a963177-eb48-4a04-a116-6d9f720bb235",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.forests",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Welche Waldschicht liegt direkt über dem Waldboden?",
+    "explanation": "Die Moosschicht liegt unmittelbar am Boden; darüber folgen weitere Vegetationsschichten.",
+    "difficulty": "easy",
+    "learningObjective": "Waldstrukturen und ökologische Funktionen erklären",
+    "hints": [
+      "Die Waldschichten werden vom Boden aus nach oben geordnet. Gesucht ist die unmittelbar angrenzende Schicht."
+    ],
+    "sources": [
+      {
+        "label": "Stockwerkbau im Wald – Moosschicht",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-gefiederte-waldbewohner/hintergrund-stockwerkbau-100.html",
+        "publisher": "planet schule (SWR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Moosschicht",
+      "acceptedAnswers": [
+        "Moosschicht"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f70306b6-6d19-4dad-878d-0bccbd1375f3",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.forests",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist Totholz im Wald ökologisch wertvoll?",
+    "explanation": "Totholz ist Lebensraum, Nahrungsquelle und Teil des Stoffkreislaufs, etwa für Pilze und holzbewohnende Insekten.",
+    "difficulty": "medium",
+    "learningObjective": "Waldstrukturen und ökologische Funktionen erklären",
+    "hints": [
+      "Totholz ist nicht nutzlos: Überlege, welche Organismen darin Nahrung und Lebensraum finden."
+    ],
+    "sources": [
+      {
+        "label": "Totholz lebt – Lebensraum und Nahrung für Organismen",
+        "url": "https://www.bund-naturschutz.de/wald/totholz",
+        "publisher": "BUND Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es bietet Lebensraum und Nahrung für viele Organismen."
+        },
+        {
+          "id": "b",
+          "text": "Es enthält grundsätzlich keine Lebewesen."
+        },
+        {
+          "id": "c",
+          "text": "Es verhindert die Bodenbildung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:74f12888-0fa4-47c2-9a97-fb2bc364cb5c",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.identification",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Baumgruppe ist überwiegend immergrün und behält ihre Nadeln meist mehrere Jahre?",
+    "explanation": "Viele Nadelbäume wie Fichten und Kiefern behalten ihre Nadeln mehrere Jahre. Eine wichtige Ausnahme ist die Lärche, die ihre Nadeln im Herbst abwirft.",
+    "difficulty": "medium",
+    "learningObjective": "Merkmale von Pflanzen anhand einer Sachquelle zuordnen",
+    "hints": [
+      "Vergleiche Bäume mit Nadeln mit Laubbäumen, die ihre Blätter im Jahresverlauf verlieren."
+    ],
+    "sources": [
+      {
+        "label": "Waldschäden – Nadeln gesunder Nadelbäume",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-mensch-und-wald/hintergrund-waldschaeden-100.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die meisten heimischen Nadelbäume, zum Beispiel Fichten und Kiefern"
+        },
+        {
+          "id": "b",
+          "text": "Alle heimischen Laubbäume"
+        },
+        {
+          "id": "c",
+          "text": "Einjährige Kräuter"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:15d7a43a-1db7-4ef8-8bb1-d8421597252d",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.forests",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Organismengruppe bildet in einer pflanzenbasierten Wald-Nahrungskette die Nahrungsgrundlage für Pflanzenfresser?",
+    "explanation": "Pflanzen sind Produzenten. Sie bauen durch Fotosynthese organische Stoffe auf und bilden damit die Nahrungsgrundlage vieler Pflanzenfresser.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Die gesuchte Gruppe stellt organische Nahrung mithilfe von Lichtenergie selbst her und steht am Anfang der Kette."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Pflanzen"
+        },
+        {
+          "id": "b",
+          "text": "Spitzenräuber"
+        },
+        {
+          "id": "c",
+          "text": "Destruenten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2e17f6d2-082b-4d80-97b2-ca4b245348c7",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.grasslands",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie kann häufige Mahd während der Blütezeit die Artenvielfalt einer Wiese beeinflussen?",
+    "explanation": "Mahdzeitpunkt und Häufigkeit beeinflussen Blütenangebot, Samenbildung und Lebenszyklen von Insekten.",
+    "difficulty": "medium",
+    "learningObjective": "Artenvielfalt und Pflege von Wiesen beurteilen",
+    "hints": [
+      "Mahd kann Pflanzen vor der Samenbildung entfernen und Insekten während ihrer Entwicklungszeit treffen."
+    ],
+    "sources": [
+      {
+        "label": "Dunkler Wiesenknopf-Ameisenbläuling – Mahd und Entwicklung",
+        "url": "https://www.bfn.de/artenportraits/maculinea-nausithous",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie kann Blütenangebot und Entwicklungsmöglichkeiten von Insekten verringern."
+        },
+        {
+          "id": "b",
+          "text": "Sie erhöht automatisch die Zahl aller Blütenpflanzen."
+        },
+        {
+          "id": "c",
+          "text": "Sie verhindert jede Konkurrenz zwischen Pflanzen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6d0b5cff-aeb9-4ff0-8426-e9df207c916d",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.wetlands",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist ein Moor?",
+    "explanation": "Moore sind nasse Lebensräume, in denen abgestorbene Pflanzenreste unter besonderen Bedingungen als Torf gespeichert werden können.",
+    "difficulty": "medium",
+    "learningObjective": "Besonderheiten von Feuchtlebensräumen erklären",
+    "hints": [
+      "Ein Moor ist durch einen besonderen Wasserhaushalt und die mögliche Ansammlung unvollständig zersetzter Pflanzenreste geprägt."
+    ],
+    "sources": [
+      {
+        "label": "Moore – Entstehung und Zustand",
+        "url": "https://www.bfn.de/entstehung-und-zustand",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein dauerhaft wassergesättigter Lebensraum, in dem Torf entstehen kann."
+        },
+        {
+          "id": "b",
+          "text": "Ein trockener Sandstrand ohne Pflanzen."
+        },
+        {
+          "id": "c",
+          "text": "Ein künstlicher See ohne Boden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5b43648e-a140-4343-a24b-0ede0b6d157f",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.wetlands",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum können entwässerte Moorböden zu Treibhausgasemissionen führen?",
+    "explanation": "Bei Entwässerung kommt Sauerstoff an Torf; der Abbau organischer Substanz kann gespeicherten Kohlenstoff als CO₂ freisetzen.",
+    "difficulty": "hard",
+    "learningObjective": "Besonderheiten von Feuchtlebensräumen erklären",
+    "hints": [
+      "Bei entwässertem Torfboden verändert sich der Kontakt mit Sauerstoff; denke an die Folgen für den Abbau organischer Substanz."
+    ],
+    "sources": [
+      {
+        "label": "Emissionen aus entwässerten Moorböden",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/klima/treibhausgas-emissionen-in-deutschland/emissionen-der-landnutzung-aenderung",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sauerstoff gelangt an Torf, dessen organische Substanz abgebaut werden kann."
+        },
+        {
+          "id": "b",
+          "text": "Entwässerung friert Torf dauerhaft ein."
+        },
+        {
+          "id": "c",
+          "text": "Torf besteht ausschließlich aus mineralischem Gestein."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9534da86-5eff-4106-ac12-7bb14ca20cc9",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.forests",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie nennt man die Gesamtheit vieler miteinander verbundener Nahrungsketten?",
+    "explanation": "Viele Nahrungsketten sind miteinander verbunden: Eine Art kann verschiedene Nahrungsquellen nutzen und selbst mehreren anderen Arten als Nahrung dienen. Dieses Geflecht aus Beziehungen nennt man Nahrungsnetz.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Wenn Nahrungsketten miteinander verbunden sind, entsteht ein übergeordnetes Gefüge."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Nahrungsnetz"
+        },
+        {
+          "id": "b",
+          "text": "Wasserkreislauf"
+        },
+        {
+          "id": "c",
+          "text": "Gesteinskreislauf"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d253bf19-47d1-4f8e-b693-b61899caa15b",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.habitats.extreme-environments",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum sind Pflanzen in Salzwiesen besonderen Bedingungen ausgesetzt?",
+    "explanation": "Salzwiesenpflanzen sind an Salzbelastung, Überflutung und wechselnde Sauerstoffverhältnisse angepasst.",
+    "difficulty": "hard",
+    "learningObjective": "Anpassungen von Pflanzen an besondere Lebensräume erkennen",
+    "hints": [
+      "Salzwiesen liegen in einem Bereich, in dem Pflanzen sowohl Salz als auch zeitweise Überflutung aushalten müssen."
+    ],
+    "sources": [
+      {
+        "label": "Pflanzen im Wattenmeer – Salz und Überflutung",
+        "url": "https://www.nationalpark-wattenmeer.de/wissen/pflanzen/",
+        "publisher": "Nationalpark Wattenmeer",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie müssen mit salzhaltigem Boden und zeitweiser Überflutung zurechtkommen."
+        },
+        {
+          "id": "b",
+          "text": "Sie wachsen ausschließlich in Süßwasser."
+        },
+        {
+          "id": "c",
+          "text": "Sie sind immer vor Überflutung geschützt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5eb53890-1d46-405d-ae10-0c27b0dfc1ef",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecosystems.components",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was gehört zu einem Ökosystem?",
+    "explanation": "Ein Ökosystem umfasst Lebensgemeinschaften und ihren Lebensraum mit unbelebten Umweltfaktoren.",
+    "difficulty": "easy",
+    "learningObjective": "Bestandteile und Eigenschaften von Ökosystemen unterscheiden",
+    "hints": [
+      "Ein Ökosystem umfasst nicht nur Lebewesen, sondern auch die Bedingungen ihres Lebensraums."
+    ],
+    "sources": [
+      {
+        "label": "Ökosystem – Definition",
+        "url": "https://www.umweltbundesamt.de/en/service/glossar/oekosystem",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Lebewesen und ihre unbelebte Umwelt"
+        },
+        {
+          "id": "b",
+          "text": "Nur alle Tiere eines Waldes"
+        },
+        {
+          "id": "c",
+          "text": "Nur das Wetter eines Ortes"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4ed069a6-ce1b-487c-b155-3fb894ff68e8",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecosystems.components",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist ein Biotop?",
+    "explanation": "Biotop bezeichnet den Lebensraum mit seinen abiotischen Bedingungen; die Lebensgemeinschaft wird Biozönose genannt.",
+    "difficulty": "medium",
+    "learningObjective": "Bestandteile und Eigenschaften von Ökosystemen unterscheiden",
+    "hints": [
+      "Ein Biotop bezeichnet den Lebensraum; die darin lebende Gemeinschaft ist ein anderer Fachbegriff."
+    ],
+    "sources": [
+      {
+        "label": "Biodiversitätsstrategie – Begriffsdefinition Biotop",
+        "url": "https://www.umweltbundesamt.de/sites/default/files/medien/1410/publikationen/texte_33_2012_glante_biodiversitaetsstrategie_abschlussbericht_neu.pdf",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Der räumlich abgrenzbare Lebensraum einer Lebensgemeinschaft."
+        },
+        {
+          "id": "b",
+          "text": "Ein einzelnes Tier einer Art."
+        },
+        {
+          "id": "c",
+          "text": "Eine Nahrungskette."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:bf18d476-c164-4d24-9ac6-f5513f82c530",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecosystems.food-webs",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe haben Destruenten in einem Ökosystem?",
+    "explanation": "Würmer, Insekten, Pilze und Bakterien bauen organische Reste ab; Nährstoffe können dadurch wieder von Pflanzen aufgenommen werden.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Destruenten bauen abgestorbenes organisches Material ab und machen gebundene Nährstoffe wieder verfügbar."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie zersetzen tote organische Reste und führen Nährstoffe in den Kreislauf zurück"
+        },
+        {
+          "id": "b",
+          "text": "Sie erzeugen Sonnenlicht"
+        },
+        {
+          "id": "c",
+          "text": "Sie verhindern jede Form von Zersetzung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:faf40897-98f6-40d6-baf1-2ddd193a856a",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecosystems.food-webs",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Organismengruppen zersetzen abgestorbene Pflanzen und Tiere und machen Nährstoffe wieder verfügbar?",
+    "explanation": "Würmer und viele Insekten zerkleinern abgestorbenes Material. Pilze und Bakterien bauen es weiter ab und führen Nährstoffe in den Stoffkreislauf zurück.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Suche nach Organismengruppen, die abgestorbene Reste zerkleinern oder weiter abbauen."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Nahrungskette im Teich – Konsumenten und Destruenten",
+        "url": "https://live-origin.planet-schule.de/schwerpunkt/lebensraeume-gewaesser/nahrungskette-im-teich-animation-100.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Würmer, Insekten, Pilze und Bakterien"
+        },
+        {
+          "id": "b",
+          "text": "Nur Greifvögel"
+        },
+        {
+          "id": "c",
+          "text": "Nur Blütenpflanzen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f8da97d6-13f7-477a-8e4c-669d6b8f7c52",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.biodiversity.levels",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche drei Ebenen der biologischen Vielfalt werden unterschieden?",
+    "explanation": "Biologische Vielfalt umfasst die Vielfalt der Ökosysteme, die Vielfalt der Arten und die genetische Vielfalt innerhalb einer Art.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Biodiversität wird in drei Ebenen betrachtet: Lebensräume, Arten und Unterschiede innerhalb einer Art."
+    ],
+    "sources": [
+      {
+        "label": "Biodiversität – drei Bereiche",
+        "url": "https://www.umweltbundesamt.de/service/glossar/biodiversitaet",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ökosystemvielfalt, Artenvielfalt und genetische Vielfalt"
+        },
+        {
+          "id": "b",
+          "text": "Nur die Zahl großer Säugetiere"
+        },
+        {
+          "id": "c",
+          "text": "Wetter, Klima und Jahreszeiten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fe6d24d8-79ea-424c-b4e5-acbf26f6d638",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.biodiversity.levels",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet genetische Vielfalt innerhalb einer Art?",
+    "explanation": "Genetische Vielfalt ist einer der drei Bereiche der Biodiversität und betrifft die Vielfalt innerhalb einer Art.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Hier geht es um Unterschiede im Erbgut von Individuen, die derselben Art angehören."
+    ],
+    "sources": [
+      {
+        "label": "Biodiversität – genetische Vielfalt",
+        "url": "https://www.umweltbundesamt.de/service/glossar/biodiversitaet",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Unterschiede im Erbgut zwischen Individuen derselben Art"
+        },
+        {
+          "id": "b",
+          "text": "Die Zahl verschiedener Lebensräume"
+        },
+        {
+          "id": "c",
+          "text": "Die Anzahl der Wolkenarten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c87fe609-5f7c-4d5b-9b38-99315789ed1e",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.biodiversity.levels",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Gebiet beherbergt viele unterschiedliche Lebensräume, Tier- und Pflanzenarten sowie genetische Varianten innerhalb einzelner Arten. Welche drei Ebenen der Biodiversität werden damit beschrieben?",
+    "explanation": "Biodiversität umfasst die Vielfalt der Ökosysteme, der Arten und die genetische Vielfalt innerhalb von Arten.",
+    "difficulty": "medium",
+    "learningObjective": "Ebenen und Bedeutung biologischer Vielfalt erklären",
+    "hints": [
+      "Ordne die drei beschriebenen Ebenen den Begriffen für Erbgut, Arten und Lebensräume zu."
+    ],
+    "sources": [
+      {
+        "label": "Begriffserläuterungen: Biologische Vielfalt",
+        "url": "https://www.bfn.de/begriffserlaeuterungen",
+        "checkedAt": "2026-12-07",
+        "publisher": "Bundesamt für Naturschutz"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Genetische Vielfalt, Artenvielfalt und Ökosystemvielfalt."
+        },
+        {
+          "id": "b",
+          "text": "Nur Pflanzen, Tiere und Pilze."
+        },
+        {
+          "id": "c",
+          "text": "Wetter, Klima und Boden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b610b765-c9ae-48df-8091-6e4b2c554941",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.biodiversity.levels",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist genetische Vielfalt innerhalb einer Population wichtig?",
+    "explanation": "Genetische Unterschiede können dazu beitragen, dass Populationen auf veränderte Umweltbedingungen unterschiedlich reagieren und sich anpassen können.",
+    "difficulty": "hard",
+    "learningObjective": "Ebenen und Bedeutung biologischer Vielfalt erklären",
+    "hints": [
+      "Unterschiede im Erbgut können dafür sorgen, dass Individuen auf Veränderungen nicht alle gleich reagieren."
+    ],
+    "sources": [
+      {
+        "label": "Klimafolgen – genetische Vielfalt und Anpassung",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/klimafolgen-anpassung/folgen-des-klimawandels/klimafolgen-deutschland/klimafolgen-handlungsfeld-biologische-vielfalt-0",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie kann die Fähigkeit einer Population erhöhen, auf Umweltveränderungen zu reagieren."
+        },
+        {
+          "id": "b",
+          "text": "Sie sorgt dafür, dass alle Individuen gleich sind."
+        },
+        {
+          "id": "c",
+          "text": "Sie verhindert Mutationen grundsätzlich."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7d2f6ed5-beb4-4660-936a-852acee36b85",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecology.interactions",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was kann zwischen zwei Arten entstehen, wenn sie dieselben begrenzten Ressourcen nutzen?",
+    "explanation": "Das BfN beschreibt Konkurrenz invasiver Arten mit einheimischen Arten um Lebensraum und Ressourcen.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Wenn zwei Arten dieselbe begrenzte Nahrung oder denselben Lebensraum benötigen, kann ein Nutzungskonflikt entstehen."
+    ],
+    "sources": [
+      {
+        "label": "Auswirkungen, Gefahren und Bedeutung invasiver Arten",
+        "url": "https://www.bfn.de/auswirkungen-gefahren-und-bedeutung",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Konkurrenz"
+        },
+        {
+          "id": "b",
+          "text": "Fotosynthese"
+        },
+        {
+          "id": "c",
+          "text": "Niederschlag"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:db7e75e1-3ea9-47f2-877c-7b13fcbd3434",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecology.interactions",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Worum können Arten miteinander konkurrieren?",
+    "explanation": "Das BfN nennt Lebensraum und Ressourcen als Gegenstand interspezifischer Konkurrenz.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Achte auf die Ressourcen, die mehrere Arten gleichzeitig zum Leben benötigen können."
+    ],
+    "sources": [
+      {
+        "label": "Auswirkungen, Gefahren und Bedeutung invasiver Arten",
+        "url": "https://www.bfn.de/auswirkungen-gefahren-und-bedeutung",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Um Lebensraum und Ressourcen"
+        },
+        {
+          "id": "b",
+          "text": "Um die Erdrotation"
+        },
+        {
+          "id": "c",
+          "text": "Um die Länge der Tageszeit"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:893adb70-9fa2-4366-bf3b-ec13f3e8c22e",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecology.populations",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Veränderung kann eine erhebliche Störung einer lokalen Population anzeigen?",
+    "explanation": "Das BfN beschreibt eine erhebliche Verschlechterung unter anderem bei signifikanter und nachhaltiger Verringerung von Populationsgröße oder Fortpflanzungserfolg.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Eine erhebliche Störung einer Population zeigt sich eher in einer länger anhaltenden Entwicklung als in einem einzelnen Wetterereignis."
+    ],
+    "sources": [
+      {
+        "label": "Artenschutz bei Eingriffen – lokale Population",
+        "url": "https://www.bfn.de/besonderer-artenschutz-bei-eingriffen",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine signifikante und nachhaltige Verringerung ihrer Größe oder ihres Fortpflanzungserfolgs"
+        },
+        {
+          "id": "b",
+          "text": "Eine einzelne kurzfristige Wetteränderung ohne Folgen"
+        },
+        {
+          "id": "c",
+          "text": "Eine Änderung der Tageslänge"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:be8f0890-fbbd-4ea1-96ec-f3251d1f3e46",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecology.disturbance-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum können invasive gebietsfremde Arten ein Ökosystem verändern?",
+    "explanation": "Das BfN nennt unter anderem Konkurrenz und Prädation als Wirkmechanismen gebietsfremder invasiver Arten.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Neue Arten können Beziehungen im Nahrungsnetz verändern, etwa durch Nutzung derselben Ressourcen oder durch Fraß."
+    ],
+    "sources": [
+      {
+        "label": "Auswirkungen, Gefahren und Bedeutung invasiver Arten",
+        "url": "https://www.bfn.de/auswirkungen-gefahren-und-bedeutung",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie können mit heimischen Arten konkurrieren oder sie als Fressfeinde gefährden"
+        },
+        {
+          "id": "b",
+          "text": "Sie stoppen automatisch alle Stoffkreisläufe"
+        },
+        {
+          "id": "c",
+          "text": "Sie verändern die Erdachse"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e1947ecb-3c4c-4ca8-aa59-dcb387e911dd",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.biodiversity.levels",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist eine vollständige Liste aller heute lebenden Arten derzeit nicht realisierbar?",
+    "explanation": "Das BfN erklärt, dass ein großer Teil der Arten wissenschaftlich noch nicht erfasst ist.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Die Artenforschung kann nur Arten vollständig berücksichtigen, die wissenschaftlich entdeckt und beschrieben wurden."
+    ],
+    "sources": [
+      {
+        "label": "Artenzahlen der Tiere, Pflanzen und Pilze",
+        "url": "https://www.bfn.de/daten-und-fakten/artenzahlen-der-tiere-pflanzen-und-pilze-deutschland-und-weltweit",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil ein großer Teil der Arten wissenschaftlich noch nicht erfasst ist"
+        },
+        {
+          "id": "b",
+          "text": "Weil es weltweit nur wenige Arten gibt"
+        },
+        {
+          "id": "c",
+          "text": "Weil Arten nicht voneinander unterschieden werden können"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4c1c4195-1d80-403b-8470-3042109e9ebf",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.biodiversity.levels",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Vielfalt beschreibt Biodiversität zusätzlich zur Arten- und Ökosystemvielfalt?",
+    "explanation": "Das Umweltbundesamt zählt die genetische Vielfalt innerhalb einer Art ausdrücklich zu den drei Bereichen der Biodiversität.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Gesucht ist die dritte Ebene der Biodiversität neben Arten und Ökosystemen."
+    ],
+    "sources": [
+      {
+        "label": "Glossar: Biodiversität",
+        "url": "https://www.umweltbundesamt.de/service/glossar/biodiversitaet",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Genetische Vielfalt innerhalb einer Art"
+        },
+        {
+          "id": "b",
+          "text": "Die Vielfalt von Wetterlagen"
+        },
+        {
+          "id": "c",
+          "text": "Die Vielfalt der Gesteinsfarben"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:de9ab268-2ccf-4a3f-8c36-92c66be81b0d",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.weather.elements",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt das Wetter?",
+    "explanation": "Wetter beschreibt den momentanen Zustand der Atmosphäre, etwa Temperatur, Wind und Niederschlag.",
+    "difficulty": "easy",
+    "learningObjective": "Wetterelemente erkennen und beschreiben",
+    "hints": [
+      "Wetter beschreibt einen kurzfristigen Zustand; Klima bezieht sich auf einen langen Zeitraum."
+    ],
+    "sources": [
+      {
+        "label": "Wetter – Glossar",
+        "url": "https://www.umweltbundesamt.de/service/glossar/wetter",
+        "publisher": "Umweltbundesamt (Definition nach DWD)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Den aktuellen Zustand der Atmosphäre an einem Ort."
+        },
+        {
+          "id": "b",
+          "text": "Den durchschnittlichen Zustand über viele Jahrzehnte."
+        },
+        {
+          "id": "c",
+          "text": "Die Gesteinsarten eines Gebirges."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:338cc408-e424-4fce-84bf-f400dd1387c7",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.weather.elements",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie heißt die meteorologische Messgröße, die angibt, wie stark die Luft auf eine Fläche drückt?",
+    "explanation": "Der Luftdruck beschreibt den Druck, den die Luft aufgrund ihres Gewichts auf eine Fläche ausübt. Er wird häufig in Hektopascal angegeben.",
+    "difficulty": "medium",
+    "learningObjective": "Wichtige meteorologische Messgrößen erkennen und benennen",
+    "hints": [
+      "Die gesuchte Messgröße beschreibt eine Kraftwirkung der Luft auf eine Fläche."
+    ],
+    "sources": [
+      {
+        "label": "Meteorologische Messgrößen – Messen, Berechnen, Interpretieren",
+        "url": "https://www.dwd.de/SharedDocs/broschueren/DE/presse/wettervorhersage_pdf.pdf?__blob=publicationFile&v=8",
+        "checkedAt": "2026-12-07",
+        "publisher": "Deutscher Wetterdienst"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Luftdruck",
+      "acceptedAnswers": [
+        "Luftdruck"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:05e8f8eb-3a13-4c72-a58f-99dc60b2de23",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.weather.clouds-precipitation-wind",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie nennt man den Vorgang, bei dem Wasserdampf zu flüssigen Wassertröpfchen wird?",
+    "explanation": "Bei der Kondensation geht Wasserdampf in flüssige Wassertröpfchen oder – bei ausreichend niedrigen Temperaturen – in Eiskristalle über. So können Wolken entstehen.",
+    "difficulty": "easy",
+    "learningObjective": "Wolkenbildung, Niederschlag und Wind erklären",
+    "hints": [
+      "Wenn Wasserdampf abkühlt, kann er in kleine flüssige oder feste Wasserteilchen übergehen."
+    ],
+    "sources": [
+      {
+        "label": "Wetter- und Klima-Lexikon",
+        "url": "https://www.dwd.de/DE/service/lexikon/lexikon_node.html",
+        "checkedAt": "2026-12-07",
+        "publisher": "Deutscher Wetterdienst"
+      },
+      {
+        "label": "Wolken und Nebel – Wassertröpfchen und Eiskristalle",
+        "url": "https://www.dwd.de/DE/fachnutzer/luftfahrt/download/produkte/regionale_flugklimatologie/regionale_flugklimatologie.pdf",
+        "publisher": "Deutscher Wetterdienst",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Kondensation"
+        },
+        {
+          "id": "b",
+          "text": "Verdunstung"
+        },
+        {
+          "id": "c",
+          "text": "Versickerung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:537e361c-33af-4f95-b7ec-2706139da6aa",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.weather.elements",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Wie nennt man den Zustand der Atmosphäre an einem bestimmten Ort zu einer bestimmten Zeit?",
+    "explanation": "Die richtige Antwort lautet: Wetter. Wetter beschreibt, wie die Atmosphäre an einem Ort zu einer bestimmten Zeit ist – zum Beispiel sonnig, windig, regnerisch oder bewölkt.",
+    "difficulty": "easy",
+    "learningObjective": "Wetter als kurzfristigen Zustand der Atmosphäre erkennen und benennen",
+    "hints": [
+      "Die Frage zielt auf den momentanen Zustand der Atmosphäre an einem Ort, nicht auf langjährige Mittelwerte."
+    ],
+    "sources": [
+      {
+        "label": "Glossar: Wetter",
+        "url": "https://www.umweltbundesamt.de/service/glossar/wetter",
+        "publisher": "Umweltbundesamt (Definition nach DWD)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Wetter",
+      "acceptedAnswers": [
+        "Wetter"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ea1bfcf1-9c04-4cdd-ac89-318320843d82",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.weather.elements",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welcher Messwert gehört zu den meteorologischen Elementen des Wetters?",
+    "explanation": "Luftdruck zählt zu den meteorologischen Elementen, die das Wetter charakterisieren.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Suche einen Messwert, der neben Temperatur, Wind und Niederschlag zur Beschreibung des Wetters dient."
+    ],
+    "sources": [
+      {
+        "label": "Glossar: Wetter",
+        "url": "https://www.umweltbundesamt.de/service/glossar/wetter",
+        "publisher": "Umweltbundesamt (Definition nach DWD)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Luftdruck"
+        },
+        {
+          "id": "b",
+          "text": "Blattfarbe"
+        },
+        {
+          "id": "c",
+          "text": "Bodenalter"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:06fad012-2678-4a93-bc63-3c41c2716821",
+    "contentVersion": 5,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.climate.zones",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Welche Länge hat eine klimatologische Normalperiode, die der Deutsche Wetterdienst üblicherweise zur Berechnung von Klimamitteln verwendet?",
+    "explanation": "Klimatologische Normalperioden umfassen 30 Jahre. Sie ermöglichen den Vergleich längerfristiger Klimaverhältnisse.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Eine klimatologische Normalperiode ist lang genug, um typische Schwankungen einzelner Jahre auszugleichen."
+    ],
+    "sources": [
+      {
+        "label": "Neue Referenzperiode – Klimanormalperioden des DWD",
+        "url": "https://www.dwd.de/DE/leistungen/besondereereignisse/verschiedenes/20210119_neue_referenzperiode.pdf?__blob=publicationFile&v=6",
+        "publisher": "Deutscher Wetterdienst",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "30 Jahre",
+      "acceptedAnswers": [
+        "30 Jahre",
+        "30"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a7357242-1488-46e5-876e-3738516463d8",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.weather.elements",
+    "contentType": "short-answer",
+    "title": null,
+    "prompt": "Welche Messgröße beschreibt, wie warm oder kalt die Luft ist?",
+    "explanation": "Die Lufttemperatur gibt an, wie warm oder kalt die Luft ist. Sie wird mit einem Thermometer gemessen.",
+    "difficulty": "medium",
+    "learningObjective": "Wetterelemente erkennen und beschreiben",
+    "hints": [
+      "Gesucht ist die Messgröße, die mit einem Thermometer erfasst wird."
+    ],
+    "sources": [
+      {
+        "label": "Wetter- und Klima-Lexikon",
+        "url": "https://www.dwd.de/DE/service/lexikon/lexikon_node.html",
+        "checkedAt": "2026-12-07",
+        "publisher": "Deutscher Wetterdienst"
+      },
+      {
+        "label": "Messen – Temperatur als meteorologische Messgröße",
+        "url": "https://www.dwd.de/SharedDocs/broschueren/DE/presse/wettervorhersage_pdf.pdf",
+        "publisher": "Deutscher Wetterdienst",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "expectedAnswer": "Lufttemperatur",
+      "acceptedAnswers": [
+        "Lufttemperatur"
+      ],
+      "normalization": [
+        "trim",
+        "case-insensitive",
+        "collapse-whitespace"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1ff50561-189d-4ad1-b571-8a381a077e4d",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.climate.impacts-adaptation",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum können häufigere Hitzewellen für Städte besonders belastend sein?",
+    "explanation": "Versiegelung und fehlende Verdunstung verringern die Kühlung; dicht bebaute Bereiche können Wärme speichern.",
+    "difficulty": "hard",
+    "learningObjective": "Folgen des Klimawandels und Anpassungsmöglichkeiten beurteilen",
+    "hints": [
+      "Städtische Wärmebelastung hängt unter anderem davon ab, wie viel Wasser verdunsten kann und welche Flächen Wärme speichern."
+    ],
+    "sources": [
+      {
+        "label": "Klimafolgen im Bauwesen – Stadtklima und Wärmeinseln",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/klimafolgen-anpassung/folgen-des-klimawandels/klimafolgen-deutschland/klimafolgen-handlungsfeld-bauwesen",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Versiegelte Flächen und geringe Verdunstung können die Wärmebelastung verstärken."
+        },
+        {
+          "id": "b",
+          "text": "Städte haben grundsätzlich keine Wärmequellen."
+        },
+        {
+          "id": "c",
+          "text": "Pflanzen geben nachts immer mehr Wärme ab als Beton."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d2ef8889-add2-4853-8467-1ea8b8c5f247",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.cycles.carbon-nitrogen",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum können die meisten Pflanzen den Stickstoff aus der Luft nicht direkt nutzen?",
+    "explanation": "Der Luftstickstoff (N₂) ist sehr reaktionsträge. Spezialisierte Bakterien können ihn in pflanzenverfügbare Stickstoffverbindungen wie Ammonium umwandeln. Pflanzen nehmen Stickstoff anschließend zum Beispiel als Ammonium oder Nitrat über die Wurzeln auf.",
+    "difficulty": "hard",
+    "learningObjective": "Die biologische Stickstofffixierung im Stickstoffkreislauf erklären",
+    "hints": [
+      "Pflanzen können den sehr stabilen Luftstickstoff nicht einfach wie andere gelöste Nährstoffe aufnehmen."
+    ],
+    "sources": [
+      {
+        "label": "Wie verändert der Mensch den natürlichen Stickstoffkreislauf?",
+        "url": "https://www.umweltbundesamt.de/umweltatlas/reaktiver-stickstoff/einfuehrung/gestatten-reaktiver-stickstoff/wie-veraendert-der-mensch-den-natuerlichen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Luftstickstoff sehr reaktionsträge ist und erst von spezialisierten Organismen umgewandelt werden muss."
+        },
+        {
+          "id": "b",
+          "text": "Weil Pflanzen Stickstoff ausschließlich über ihre Blätter aufnehmen können."
+        },
+        {
+          "id": "c",
+          "text": "Weil Stickstoff nur in Gesteinen vorkommt und nicht in der Luft."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d0b888b6-be9d-4ab1-b9c8-0a62e433e295",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.soil.formation-properties",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche vier grundlegenden Bestandteile werden bei einer vereinfachten Beschreibung der Bodenzusammensetzung unterschieden?",
+    "explanation": "Vereinfacht unterscheidet man mineralische Bestandteile, organische Substanz, Wasser und Luft. Wasser und Luft befinden sich in den Poren zwischen den festen Bodenbestandteilen. Boden enthält außerdem zahlreiche Lebewesen.",
+    "difficulty": "medium",
+    "learningObjective": "Bestandteile und Porenraum des Bodens beschreiben",
+    "hints": [
+      "Boden besteht aus festen Bestandteilen und den Stoffen beziehungsweise Medien in seinen Poren."
+    ],
+    "sources": [
+      {
+        "label": "Entwicklung des Bodens – Zusammensetzung aus mineralischen und organischen Bestandteilen, Wasser und Luft",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/entwicklung-des-bodens",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mineralische Bestandteile, organische Substanz, Wasser und Luft."
+        },
+        {
+          "id": "b",
+          "text": "Nur reiner Sand."
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich lebende Wurzeln."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:47fedf6c-59df-4943-844f-c3537d132da4",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.earth.landforms-geology",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie nennt man Gestein, das durch Abkühlung von Magma oder Lava entsteht?",
+    "explanation": "Beim Abkühlen und Erstarren von Magma oder Lava entstehen magmatische Gesteine.",
+    "difficulty": "easy",
+    "learningObjective": "Geologische Prozesse und Landschaftsformen erklären",
+    "hints": [
+      "Entscheidend ist, dass geschmolzenes Gesteinsmaterial abkühlt und fest wird."
+    ],
+    "sources": [
+      {
+        "label": "Magmatische Gesteine",
+        "url": "https://www.planet-schule.de/schwerpunkt/die-erde/erdaeusseres-gestein-aus-magma-100.html",
+        "checkedAt": "2026-12-07",
+        "publisher": "SWR – planet schule"
+      },
+      {
+        "label": "Gesteinskreislauf – magmatische Gesteine",
+        "url": "https://www.planet-schule.de/schwerpunkt/die-erde/erdaeusseres-geologie-kreislauf-der-gesteine-veraenderung-100.html",
+        "publisher": "SWR – planet schule",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Erstarrungsgestein"
+        },
+        {
+          "id": "b",
+          "text": "Torf"
+        },
+        {
+          "id": "c",
+          "text": "Humus"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7d3b9945-89a9-4645-b5f1-561284cb6620",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.earth.landforms-geology",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie entsteht Sedimentgestein typischerweise?",
+    "explanation": "Sedimente werden abgelagert, über lange Zeit verdichtet und durch Verkittung verfestigt.",
+    "difficulty": "hard",
+    "learningObjective": "Geologische Prozesse und Landschaftsformen erklären",
+    "hints": [
+      "Bei Sedimentgestein wird lockeres abgelagertes Material über lange Zeit zu festem Gestein."
+    ],
+    "sources": [
+      {
+        "label": "Entstehung von Sedimentgestein",
+        "url": "https://www.planet-schule.de/schwerpunkt/die-erde/erdaeusseres-geologie-wie-entsteht-sedimentgesteine-100.html",
+        "checkedAt": "2026-12-07",
+        "publisher": "SWR – planet schule"
+      },
+      {
+        "label": "Gesteinskreislauf – Sedimentgestein",
+        "url": "https://www.planet-schule.de/schwerpunkt/die-erde/erdaeusseres-geologie-kreislauf-der-gesteine-veraenderung-100.html",
+        "publisher": "SWR – planet schule",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Abgelagertes Material wird verdichtet und verfestigt."
+        },
+        {
+          "id": "b",
+          "text": "Lava kühlt unmittelbar an der Luft ab."
+        },
+        {
+          "id": "c",
+          "text": "Pflanzen nehmen es durch Fotosynthese auf."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:238aa240-0c9d-47d7-bd15-fef7741f4770",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.cycles.carbon-nitrogen",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche beiden Elemente können durch Zersetzung organischer Stoffe wieder für den Stoffkreislauf verfügbar werden?",
+    "explanation": "Bei der Zersetzung werden gebundene Nährstoffe wieder freigesetzt. Die Quelle nennt unter anderem Stickstoff und Phosphor.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Gesucht sind zwei wichtige Nährstoffe, die in organischer Substanz gebunden sein können."
+    ],
+    "sources": [
+      {
+        "label": "Die Nahrungskette im Teich – Destruenten und Nährstoffkreislauf",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-gewaesser/nahrungskette-im-teich-animation-100.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Phosphor und Stickstoff"
+        },
+        {
+          "id": "b",
+          "text": "Gold und Silber"
+        },
+        {
+          "id": "c",
+          "text": "Helium und Neon"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d9ca619d-2820-45fd-877f-b32e31d29f58",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.water.cycle-states",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was passiert bei der Kondensation?",
+    "explanation": "Bei der Kondensation kühlt Wasserdampf ab und geht in flüssige Tröpfchen über.",
+    "difficulty": "medium",
+    "learningObjective": "Wasserzustände und Wasserbewegungen erklären",
+    "hints": [
+      "Kondensation ist der Übergang von gasförmigem Wasser in eine andere Aggregatform."
+    ],
+    "sources": [
+      {
+        "label": "Wasser als Ressource",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/ressourcen-abfall/wasser-als-ressource",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      },
+      {
+        "label": "Wolkenbildung – Kondensation von Wasserdampf",
+        "url": "https://www.dwd.de/DE/service/lexikon/begriffe/W/Wolkenbildung_pdf.pdf?__blob=publicationFile&v=4",
+        "checkedAt": "2026-12-07",
+        "publisher": "Deutscher Wetterdienst"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wasserdampf wird zu flüssigen Wassertröpfchen."
+        },
+        {
+          "id": "b",
+          "text": "Eis wird direkt zu Wasserdampf."
+        },
+        {
+          "id": "c",
+          "text": "Flüssiges Wasser wird zu Eis."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a2a89f49-4b01-4f99-a0cf-07427dd3ba32",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.water.cycle-states",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist der Wasserkreislauf kein geschlossener Kreislauf an einem einzelnen Ort?",
+    "explanation": "Wasser zirkuliert global zwischen verschiedenen Speichern und wird durch Atmosphäre und Strömungen transportiert.",
+    "difficulty": "hard",
+    "learningObjective": "Wasserzustände und Wasserbewegungen erklären",
+    "hints": [
+      "Wasser bewegt sich zwischen mehreren natürlichen Speichern und wird über größere Entfernungen transportiert."
+    ],
+    "sources": [
+      {
+        "label": "Gewässertyp des Jahres 2022 – Grundwasser: Wasserkreislauf",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/gewaessertyp-des-jahres/gewaessertyp-des-jahres-2022-grundwasser",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wasser wird zwischen Atmosphäre, Land, Gewässern und Ozeanen transportiert."
+        },
+        {
+          "id": "b",
+          "text": "Wasser bleibt immer im selben See."
+        },
+        {
+          "id": "c",
+          "text": "Verdunstung findet nur im Meer statt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:30239cca-91a4-492f-94b4-26a9b7f787e9",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.water.inland-marine-groundwater",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wo befindet sich Grundwasser?",
+    "explanation": "Grundwasser füllt Poren und Klüfte im Untergrund unterhalb der Erdoberfläche.",
+    "difficulty": "easy",
+    "learningObjective": "Gewässer und Grundwasser einordnen",
+    "hints": [
+      "Grundwasser liegt unter der Erdoberfläche und nutzt natürliche Hohlräume im Untergrund."
+    ],
+    "sources": [
+      {
+        "label": "Wasser als Ressource",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/ressourcen-abfall/wasser-als-ressource",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      },
+      {
+        "label": "Wasserkreislauf und Grundwasserneubildung",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/gewaessertyp-des-jahres/gewaessertyp-des-jahres-2022-grundwasser",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      },
+      {
+        "label": "Grundwasser – Herkunft und Bedeutung für Trinkwasser",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/grundwasser",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "In Hohlräumen und Klüften unter der Erdoberfläche."
+        },
+        {
+          "id": "b",
+          "text": "Nur in Wolken."
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich in Flaschen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:76e850f6-475a-4c72-88ba-56734adaabcc",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.water.inland-marine-groundwater",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist Grundwasser für die Trinkwasserversorgung wichtig?",
+    "explanation": "Grundwasser ist eine wichtige Trinkwasserressource, muss aber geschützt und bei Nutzung aufbereitet werden.",
+    "difficulty": "medium",
+    "learningObjective": "Gewässer und Grundwasser einordnen",
+    "hints": [
+      "Viele Wasserversorger gewinnen Trinkwasser aus einem unterirdischen Wasserspeicher, der vor Verunreinigung geschützt werden muss."
+    ],
+    "sources": [
+      {
+        "label": "Wasser als Ressource",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/ressourcen-abfall/wasser-als-ressource",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      },
+      {
+        "label": "Grundwasser – Herkunft und Bedeutung für Trinkwasser",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/grundwasser",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Es ist in vielen Regionen eine bedeutende Quelle für Trinkwasser."
+        },
+        {
+          "id": "b",
+          "text": "Es besteht immer aus reinem Meerwasser."
+        },
+        {
+          "id": "c",
+          "text": "Es kann nicht durch Schadstoffe beeinflusst werden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4a944241-e5a5-4a00-881e-28646e84ce7e",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.soil.formation-properties",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist Humus?",
+    "explanation": "Humus entsteht aus abgestorbenen und umgewandelten organischen Resten und verbessert wichtige Bodeneigenschaften.",
+    "difficulty": "easy",
+    "learningObjective": "Bodenbestandteile und Bodenfunktionen erklären",
+    "hints": [
+      "Humus entsteht aus organischen Resten, die im Boden umgewandelt wurden."
+    ],
+    "sources": [
+      {
+        "label": "Bodenfunktionen",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      },
+      {
+        "label": "Entwicklung des Bodens – Humus und Bodenbestandteile",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/entwicklung-des-bodens",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Umgewandelte organische Substanz im Boden."
+        },
+        {
+          "id": "b",
+          "text": "Geschmolzenes Gestein."
+        },
+        {
+          "id": "c",
+          "text": "Reines Salzwasser."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:21e2dd4d-ba5e-40b6-8229-41acca4adc32",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.soil.formation-properties",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum kann ein humusreicher Boden Wasser besser speichern?",
+    "explanation": "Humus kann die Bodenstruktur verbessern und Wasser im Boden halten.",
+    "difficulty": "medium",
+    "learningObjective": "Bodenbestandteile und Bodenfunktionen erklären",
+    "hints": [
+      "Organische Substanz beeinflusst die Struktur des Bodens und seine Fähigkeit, Wasser zu halten."
+    ],
+    "sources": [
+      {
+        "label": "Humusstatus der Böden – Humus als Wasser- und Strukturspeicher",
+        "url": "https://www.umweltbundesamt.de/daten/flaeche-boden-land-oekosysteme/boden/humusstatus-der-boeden",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Organische Substanz trägt zur Bodenstruktur und Wasserspeicherung bei."
+        },
+        {
+          "id": "b",
+          "text": "Humus macht alle Bodenporen luftdicht."
+        },
+        {
+          "id": "c",
+          "text": "Humus verhindert jede Versickerung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1e44ca4a-c791-4855-b135-848934bd6744",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.soil.formation-properties",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum kann sandiger Boden Wasser meist schneller durchleiten als schluffreicher Boden?",
+    "explanation": "Die Porengröße und Porenverteilung beeinflussen Wassertransport und Speicherung. Sandige Böden leiten Wasser meist schneller weiter.",
+    "difficulty": "hard",
+    "learningObjective": "Bodenbestandteile und Bodenfunktionen erklären",
+    "hints": [
+      "Vergleiche die Porenräume grober und feiner Bodenbestandteile und deren Einfluss auf den Wasserfluss."
+    ],
+    "sources": [
+      {
+        "label": "Bodenfunktionen",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sand besitzt größere Poren, durch die Wasser schneller abfließen kann."
+        },
+        {
+          "id": "b",
+          "text": "Sand besteht ausschließlich aus organischer Substanz."
+        },
+        {
+          "id": "c",
+          "text": "Ton enthält keine Poren."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:88518da3-bae6-464a-804e-3bb689eb2a96",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.water.cycle-states",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Rolle haben Pflanzen am Anfang einer Nahrungskette?",
+    "explanation": "Pflanzen stellen durch Fotosynthese organische Stoffe her. Als Produzenten bilden sie die Grundlage vieler Nahrungsketten.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Pflanzen übernehmen in der Nahrungskette eine aufbauende Rolle, weil sie Lichtenergie nutzen."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Nahrungsketten, Produzenten und Destruenten",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie bauen mit Fotosynthese organische Stoffe auf"
+        },
+        {
+          "id": "b",
+          "text": "Sie zersetzen ausschließlich tote Tiere"
+        },
+        {
+          "id": "c",
+          "text": "Sie entziehen der Luft allen Sauerstoff"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:de539eb1-7578-45c1-a288-ab8ca4eea60f",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.cycles.carbon-nitrogen",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Rolle spielen Böden im Kohlenstoffkreislauf?",
+    "explanation": "Böden speichern organischen Kohlenstoff; Veränderungen der Nutzung und des Wasserhaushalts können Speicherung und Freisetzung beeinflussen.",
+    "difficulty": "hard",
+    "learningObjective": "Stoffkreisläufe und Kohlenstoffspeicherung erklären",
+    "hints": [
+      "Böden können Kohlenstoff aufnehmen und speichern; unter veränderten Bedingungen kann er wieder freigesetzt werden."
+    ],
+    "sources": [
+      {
+        "label": "Bodenfunktionen: Kohlenstoffspeicher",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie können organischen Kohlenstoff speichern und bei Abbauprozessen wieder freisetzen."
+        },
+        {
+          "id": "b",
+          "text": "Sie enthalten grundsätzlich keinen Kohlenstoff."
+        },
+        {
+          "id": "c",
+          "text": "Sie wandeln Kohlenstoff dauerhaft in Sauerstoff um."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:13229e92-497b-4679-8492-b7d2ea4871d6",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.earth.hazards-processes",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was kann Starkregen an einem ungeschützten Hang auslösen?",
+    "explanation": "Starker Oberflächenabfluss kann Bodenpartikel lösen und hangabwärts transportieren.",
+    "difficulty": "medium",
+    "learningObjective": "Natürliche Prozesse und Gefahren einordnen",
+    "hints": [
+      "Starker Regen kann Bodenmaterial lösen und mit dem oberflächlich abfließenden Wasser hangabwärts bewegen."
+    ],
+    "sources": [
+      {
+        "label": "Bodenerosion durch Wasser",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/bodenbelastungen/bodenerosion/bodenerosion-durch-wasser",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Bodenerosion durch abfließendes Wasser."
+        },
+        {
+          "id": "b",
+          "text": "Die sofortige Entstehung von Granit."
+        },
+        {
+          "id": "c",
+          "text": "Die vollständige Verdunstung des Bodens."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:80385647-08ab-4116-b5cf-17e6aea2b68a",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.earth.hazards-processes",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie kann die Versiegelung von Flächen das lokale Hochwasserrisiko erhöhen?",
+    "explanation": "Versiegelung hemmt die Versickerung und kann den schnellen Oberflächenabfluss und lokale Überflutungen verstärken.",
+    "difficulty": "hard",
+    "learningObjective": "Natürliche Prozesse und Gefahren einordnen",
+    "hints": [
+      "Wenn eine Fläche abgedeckt und undurchlässig wird, verändert sich das Verhältnis von Versickerung und Oberflächenabfluss."
+    ],
+    "sources": [
+      {
+        "label": "Bodenversiegelung – ökologische Auswirkungen",
+        "url": "https://www.umweltbundesamt.de/daten/umweltzustand-trends/flaeche-boden-land-oekosysteme/boden/bodenversiegelung",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weniger Regenwasser versickert; mehr Wasser fließt oberflächlich ab."
+        },
+        {
+          "id": "b",
+          "text": "Versiegelte Flächen speichern immer mehr Wasser im Boden."
+        },
+        {
+          "id": "c",
+          "text": "Versiegelung vergrößert die natürliche Bodenporosität."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3191a880-81c4-4fbb-8511-b38ac0411bad",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.waste.reduction-recycling",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was gehört typischerweise in die Biotonne, sofern die örtlichen Regeln es zulassen?",
+    "explanation": "Bioabfälle wie Obst- und Gemüsereste können getrennt gesammelt und verwertet werden. Welche Bioabfälle zugelassen sind, richtet sich nach den örtlichen Entsorgungsregeln.",
+    "difficulty": "easy",
+    "learningObjective": "Abfallvermeidung und Abfallverwertung beurteilen",
+    "hints": [
+      "Prüfe, welche organischen Küchenreste üblicherweise getrennt gesammelt werden und welche Gegenstände keinesfalls dazugehören."
+    ],
+    "sources": [
+      {
+        "label": "Mit richtiger Mülltrennung Ressourcen schonen und Umwelt schützen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Obst- und Gemüsereste"
+        },
+        {
+          "id": "b",
+          "text": "Batterien"
+        },
+        {
+          "id": "c",
+          "text": "Leere Glasflaschen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b7940b61-9958-4cda-8694-7574deafffe0",
+    "contentVersion": 5,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.conservation.protected-areas",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist die Vernetzung von Lebensräumen wichtig?",
+    "explanation": "Biotopverbund hilft, Lebensräume zu verbinden und ökologische Wechselbeziehungen zu ermöglichen.",
+    "difficulty": "medium",
+    "learningObjective": "Schutzgebiete und ihre Funktionen unterscheiden",
+    "hints": [
+      "Vernetzte Lebensräume erleichtern es Lebewesen, zwischen Teilgebieten zu wechseln und Populationen auszutauschen."
+    ],
+    "sources": [
+      {
+        "label": "Gebietsschutz und Vernetzung – Austausch zwischen Populationen",
+        "url": "https://www.umweltbundesamt.de/monitoring-zur-das/handlungsfelder/biologische-vielfalt/bd-r-3/indikator",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie kann Wanderung und Austausch zwischen Populationen ermöglichen."
+        },
+        {
+          "id": "b",
+          "text": "Sie verhindert jede Bewegung von Tieren."
+        },
+        {
+          "id": "c",
+          "text": "Sie macht Lebensräume voneinander unabhängig."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:de824f5c-bbd2-451e-9198-f14991301bff",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.conservation.protected-areas",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welches Ziel ist für Nationalparke in Deutschland besonders charakteristisch?",
+    "explanation": "Nationalparke schützen großräumige Naturbereiche. Auf einem großen Teil der Fläche sollen natürliche Prozesse möglichst ungestört ablaufen können. Andere Schutzgebietskategorien verfolgen teilweise andere Schwerpunkte; die konkreten Regeln hängen von der jeweiligen Ausweisung ab.",
+    "difficulty": "medium",
+    "learningObjective": "Schutzziele verschiedener Schutzgebietskategorien unterscheiden",
+    "hints": [
+      "Nationalparke sollen großräumige Naturprozesse schützen; unterscheide dieses Ziel von intensiver wirtschaftlicher Nutzung."
+    ],
+    "sources": [
+      {
+        "label": "Gebietsschutz und Vernetzung",
+        "url": "https://www.bundesumweltministerium.de/themen/naturschutz/ueberblick-naturschutz/gebietsschutz-und-vernetzung",
+        "publisher": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Was sind Nationalparke? – ungestörte Dynamik der Naturprozesse",
+        "url": "https://www.bundesumweltministerium.de/faq/was-sind-nationalparke-und-welche-bedeutung-haben-sie-fuer-den-naturschutz-in-deutschland",
+        "checkedAt": "2026-12-07",
+        "publisher": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Natürliche Prozesse sollen sich auf großen Flächen möglichst ungestört entwickeln können."
+        },
+        {
+          "id": "b",
+          "text": "Die Flächen sollen vorrangig für intensive Landwirtschaft genutzt werden."
+        },
+        {
+          "id": "c",
+          "text": "Jede menschliche Nutzung ist ausnahmslos auf der gesamten Fläche verboten."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6b08ecd0-9692-482e-95e0-6a4c072d7f20",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.resources.circular-economy",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet Wiederverwendung?",
+    "explanation": "Wiederverwendung verlängert die Nutzungsdauer eines Produkts und kann Abfall vermeiden.",
+    "difficulty": "easy",
+    "learningObjective": "Ressourcenschonung und Kreislaufwirtschaft erklären",
+    "hints": [
+      "Wiederverwendung bedeutet, dass ein Produkt weiter genutzt wird, ohne es zuerst stofflich zu zerlegen."
+    ],
+    "sources": [
+      {
+        "label": "Mit richtiger Mülltrennung Ressourcen schonen und Umwelt schützen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Kreislaufwirtschaftsgesetz § 3 – Definition Wiederverwendung",
+        "url": "https://www.gesetze-im-internet.de/krwg/__3.html",
+        "checkedAt": "2026-12-07",
+        "publisher": "Bundesministerium der Justiz"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein Gegenstand wird erneut genutzt, statt sofort weggeworfen zu werden."
+        },
+        {
+          "id": "b",
+          "text": "Ein Gegenstand wird verbrannt."
+        },
+        {
+          "id": "c",
+          "text": "Ein Gegenstand wird immer in kleine Teile zerschnitten."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f8fd23f6-fe31-48c7-9a7f-425258466924",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.resources.circular-economy",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist das Ziel der Kreislaufwirtschaft?",
+    "explanation": "Kreislaufwirtschaft hält Produkte und Materialien möglichst lange im Umlauf und verringert den Bedarf an Primärrohstoffen.",
+    "difficulty": "medium",
+    "learningObjective": "Ressourcenschonung und Kreislaufwirtschaft erklären",
+    "hints": [
+      "Kreislaufwirtschaft zielt darauf, Produkte und Rohstoffe möglichst lange nutzbar zu halten."
+    ],
+    "sources": [
+      {
+        "label": "Fragen und Antworten zur Kreislaufwirtschaft",
+        "url": "https://www.umweltbundesamt.de/themen/fragen-antworten-zur-kreislaufwirtschaft",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Materialien möglichst lange nutzen und Abfälle sowie Ressourcenverbrauch verringern."
+        },
+        {
+          "id": "b",
+          "text": "Alle Produkte nach einmaliger Nutzung entsorgen."
+        },
+        {
+          "id": "c",
+          "text": "Rohstoffe grundsätzlich nur einmal verwenden."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7cd52fba-03ee-44e2-b07d-ff5f1a1fb5be",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.waste.reduction-recycling",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum sollte Bioabfall möglichst frei von Plastik gesammelt werden?",
+    "explanation": "Kunststoffe zersetzen sich nicht wie organische Bioabfälle und können als Fremdstoffe im Kompost oder Gärprodukt verbleiben.",
+    "difficulty": "easy",
+    "learningObjective": "Abfallvermeidung und Abfallverwertung beurteilen",
+    "hints": [
+      "Bioabfälle sollen kompostiert oder vergoren werden; überlege, ob ein Fremdstoff aus Kunststoff dabei biologisch abgebaut wird."
+    ],
+    "sources": [
+      {
+        "label": "Bioabfall verwerten und Kompost für den eigenen Garten gewinnen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/bioabfall-verwerten-kompost-fuer-den-eigenen-garten",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Plastik kann die Qualität des Komposts beeinträchtigen."
+        },
+        {
+          "id": "b",
+          "text": "Plastik wird im Kompost vollständig zu Humus."
+        },
+        {
+          "id": "c",
+          "text": "Plastik liefert den Pflanzen notwendige Mineralstoffe."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:be1ffa5e-77ed-4b5b-b9cf-640ba6bff850",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.waste.reduction-recycling",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum gehören Trinkgläser normalerweise nicht in den Altglascontainer für Verpackungsglas?",
+    "explanation": "Trinkgläser und Behälterglas unterscheiden sich in ihrer Zusammensetzung und gehören in unterschiedliche Entsorgungswege.",
+    "difficulty": "medium",
+    "learningObjective": "Abfallvermeidung und Abfallverwertung beurteilen",
+    "hints": [
+      "Nicht jedes Glas hat dieselbe Zusammensetzung. Verpackungsglas und Trinkgläser müssen deshalb nicht denselben Entsorgungsweg haben."
+    ],
+    "sources": [
+      {
+        "label": "Altglas richtig trennen und entsorgen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/altglas-richtig-trennen-entsorgen",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie haben eine andere Glaszusammensetzung und können das Recycling stören."
+        },
+        {
+          "id": "b",
+          "text": "Sie bestehen immer aus Kunststoff."
+        },
+        {
+          "id": "c",
+          "text": "Sie lösen sich im Altglas vollständig auf."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:bc2c3c78-81a8-4cb5-b105-a0d0f4cbefbf",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.energy.environmental-impact",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum spart Energiesparen häufig auch Umweltbelastungen ein?",
+    "explanation": "Geringerer Energiebedarf kann Emissionen und Ressourcenbedarf der Energieversorgung reduzieren; die Wirkung hängt vom Energiesystem ab.",
+    "difficulty": "medium",
+    "learningObjective": "Energieverbrauch und Umweltwirkungen einordnen",
+    "hints": [
+      "Weniger Energieverbrauch kann die Menge an Energie verringern, die bereitgestellt und erzeugt werden muss."
+    ],
+    "sources": [
+      {
+        "label": "Energiesparen im Haushalt – weniger Energieverbrauch und CO₂-Ausstoß",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/energiesparen/energiesparen-im-haushalt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weniger Energiebedarf kann die erforderliche Energieerzeugung und deren Auswirkungen verringern."
+        },
+        {
+          "id": "b",
+          "text": "Energieverbrauch hat grundsätzlich keine Umweltwirkungen."
+        },
+        {
+          "id": "c",
+          "text": "Energiesparen erhöht immer den Rohstoffverbrauch."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:69b636b4-1c3e-45fe-9f52-db9e5017e695",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.pollution.pressures",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum können Nährstoffüberschüsse in Gewässern problematisch sein?",
+    "explanation": "Übermäßige Nährstoffeinträge können Eutrophierung fördern; beim Abbau der Biomasse kann Sauerstoff knapp werden.",
+    "difficulty": "hard",
+    "learningObjective": "Umweltbelastungen und ihre Folgen erklären",
+    "hints": [
+      "Ein Überangebot an Nährstoffen kann das Wachstum von Algen verstärken; problematisch wird häufig der anschließende Abbau."
+    ],
+    "sources": [
+      {
+        "label": "Eutrophierung: Nährstoffüberschuss, Algenwachstum und Sauerstoffmangel",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/gewaesser/meere/nutzung-belastungen/eutrophierung",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie können starkes Algenwachstum und Sauerstoffmangel begünstigen."
+        },
+        {
+          "id": "b",
+          "text": "Sie machen jedes Gewässer automatisch klarer."
+        },
+        {
+          "id": "c",
+          "text": "Sie verhindern die Zersetzung organischer Stoffe."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8db2607a-8495-4399-835b-809f0ab89cbb",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.sustainability.actions",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Maßnahme hilft vielen Wildbienen in Gärten?",
+    "explanation": "Viele Wildbienen profitieren von geeigneten Blütenpflanzen und artspezifischen Niststrukturen.",
+    "difficulty": "medium",
+    "learningObjective": "Praktische Maßnahmen zum Naturschutz beurteilen",
+    "hints": [
+      "Wildbienen brauchen sowohl passende Nahrungsquellen als auch geeignete Orte zur Fortpflanzung."
+    ],
+    "sources": [
+      {
+        "label": "Tierische Gartenbewohner – Wildbienen, Blütenangebot und Nistmöglichkeiten",
+        "url": "https://www.nabu.de/natur-und-artenwissen/lebensraeume/naturgarten/tierische-bewohner-im-garten",
+        "publisher": "NABU",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Einheimische Blühpflanzen und geeignete Nistmöglichkeiten bereitstellen."
+        },
+        {
+          "id": "b",
+          "text": "Alle Blüten regelmäßig entfernen."
+        },
+        {
+          "id": "c",
+          "text": "Jede offene Bodenstelle versiegeln."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1f7946f3-125a-4fdd-95fc-5af50571292e",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.conservation.everyday-practice",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist beim Beobachten wildlebender Tiere sinnvoll?",
+    "explanation": "Abstand schützt Tiere vor unnötiger Störung und vermeidet Stress.",
+    "difficulty": "easy",
+    "learningObjective": "Naturverträgliches Verhalten im Alltag anwenden",
+    "hints": [
+      "Bei der Tierbeobachtung sollte das Verhalten der Tiere möglichst wenig beeinflusst werden."
+    ],
+    "sources": [
+      {
+        "label": "Naturknigge – Abstand halten und Tiere nicht stören",
+        "url": "https://hessen.nabu.de/natur-erleben/naturknigge",
+        "publisher": "NABU Hessen",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Abstand halten und Tiere nicht stören."
+        },
+        {
+          "id": "b",
+          "text": "Nester anfassen und Jungtiere mitnehmen."
+        },
+        {
+          "id": "c",
+          "text": "Tiere für Fotos verfolgen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ca8ca297-54ad-432a-bcdf-c76f83a6ed28",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.waste.reduction-recycling",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist eine pauschale Empfehlung zur Entsorgung für ganz Deutschland manchmal ungenau?",
+    "explanation": "Kommunale Sammelsysteme und örtliche Hinweise können variieren; Aufgaben müssen den Geltungsbereich nennen.",
+    "difficulty": "medium",
+    "learningObjective": "Kommunale Zuständigkeiten und örtliche Entsorgungsregeln einordnen",
+    "hints": [
+      "Abfallregeln können von der örtlichen Organisation der Sammlung abhängen. Achte auf den Unterschied zwischen bundesweiten Grundsätzen und kommunalen Vorgaben."
+    ],
+    "sources": [
+      {
+        "label": "Mit richtiger Mülltrennung Ressourcen schonen und Umwelt schützen",
+        "url": "https://www.umweltbundesamt.de/umwelttipps-fuer-den-alltag/richtiger-muelltrennung-ressourcen-schonen-umwelt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Abfälle im Haushalt – kommunale Unterschiede",
+        "url": "https://www.umweltbundesamt.de/themen/abfaelle-im-haushalt",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Einzelne Entsorgungsregeln können kommunal unterschiedlich sein."
+        },
+        {
+          "id": "b",
+          "text": "Alle Kommunen verwenden zwingend dieselben Behälterregeln."
+        },
+        {
+          "id": "c",
+          "text": "Abfälle werden überall identisch behandelt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:09491b92-1c26-4a0f-8cfc-c7d9ebbb28bd",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.humans-nature",
+    "competenceId": "nature.humans.ecological-impact",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Form der Landnutzung prägt in Deutschland große Teile der offenen Kulturlandschaft?",
+    "explanation": "Landwirtschaft prägt weite Teile der deutschen Kulturlandschaft. Art und Intensität der Bewirtschaftung beeinflussen Lebensräume und Artenvielfalt.",
+    "difficulty": "medium",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Die offene Kulturlandschaft Deutschlands ist in vielen Regionen über lange Zeit durch menschliche Bewirtschaftung geprägt worden."
+    ],
+    "sources": [
+      {
+        "label": "Landwirtschaft – Nutzung und Prägung der Kulturlandschaft",
+        "url": "https://www.umweltbundesamt.de/themen/landwirtschaft/landwirtschaft-umweltfreundlich-gestalten",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Landwirtschaft"
+        },
+        {
+          "id": "b",
+          "text": "Dauerhafte Vergletscherung"
+        },
+        {
+          "id": "c",
+          "text": "Hochgebirgsvegetation"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:11ec9383-0477-41fd-81ec-934b25fc13d4",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.humans-nature",
+    "competenceId": "nature.humans.nutrition-environment",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie hängen Ernährungssysteme und Biodiversität zusammen?",
+    "explanation": "Landwirtschaftliche Nutzung kann Lebensräume verändern; Anbauweise, Vielfalt und Flächenmanagement beeinflussen die Biodiversität.",
+    "difficulty": "hard",
+    "learningObjective": "Zusammenhänge von Ernährung und Umwelt erklären",
+    "hints": [
+      "Betrachte, wie die Art der Lebensmittelproduktion Flächen, Lebensräume und die Vielfalt der dort lebenden Arten beeinflussen kann."
+    ],
+    "sources": [
+      {
+        "label": "Gefährdung der Biodiversität in Agrarlandschaften",
+        "url": "https://www.umweltbundesamt.de/themen/landwirtschaft/umweltbelastungen-der-landwirtschaft/gefaehrdung-der-biodiversitaet",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Anbauweisen und Landnutzung beeinflussen Lebensräume und Artenvielfalt."
+        },
+        {
+          "id": "b",
+          "text": "Lebensmittelproduktion hat keinerlei Auswirkungen auf Ökosysteme."
+        },
+        {
+          "id": "c",
+          "text": "Biodiversität wird ausschließlich durch Meeresströmungen bestimmt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e04ad5fb-f933-44d8-a4f8-f72ecf01a83a",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.humans-nature",
+    "competenceId": "nature.humans.ecological-impact",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Folge kann intensive landwirtschaftliche Nutzung für die Artenvielfalt haben?",
+    "explanation": "Das BfN nennt intensive landwirtschaftliche Nutzung als wichtige Ursache für Belastungen der Artenvielfalt und Landschaftsqualität.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Achte auf die Auswirkungen intensiver Bewirtschaftung auf Lebensräume und die darin vorkommenden Arten."
+    ],
+    "sources": [
+      {
+        "label": "Indikator Artenvielfalt und Landschaftsqualität",
+        "url": "https://www.umweltbundesamt.de/indikator-artenvielfalt-landschaftsqualitaet",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie kann die Artenvielfalt und Landschaftsqualität belasten"
+        },
+        {
+          "id": "b",
+          "text": "Sie vergrößert automatisch alle natürlichen Lebensräume"
+        },
+        {
+          "id": "c",
+          "text": "Sie hat grundsätzlich keine Auswirkungen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0c1fcc0e-d45a-47e8-b9b3-8c4b90d38430",
+    "contentVersion": 2,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.humans-nature",
+    "competenceId": "nature.humans.ecological-impact",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Auswirkung können Pflanzenschutzmittel über die behandelte Fläche hinaus haben?",
+    "explanation": "Das UBA beschreibt Auswirkungen auf ganze Nahrungsnetze und Lebensgemeinschaften, die über die direkt behandelten Agrarflächen hinausreichen können.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Pflanzenschutzmittel können über Abdrift, Nahrung und ökologische Wechselwirkungen auch Organismen außerhalb der Zielfläche betreffen."
+    ],
+    "sources": [
+      {
+        "label": "Pflanzenschutzmittel schaden der Biodiversität",
+        "url": "https://www.umweltbundesamt.de/themen/chemikalien/pflanzenschutzmittel/problematik-bei-zulassung-einsatz/pflanzenschutzmittel-schaden-der-biodiversitaet",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie können ganze Nahrungsnetze und Lebensgemeinschaften stören"
+        },
+        {
+          "id": "b",
+          "text": "Sie wirken ausschließlich auf einzelne Blätter und nie auf andere Arten"
+        },
+        {
+          "id": "c",
+          "text": "Sie verbessern stets die Lebensbedingungen aller Insekten"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a5aa8cda-512e-4a6b-9ea7-97214aa1d6a6",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.humans-nature",
+    "competenceId": "nature.humans.agriculture-food",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aufgabe haben Regenwürmer in vielen Böden?",
+    "explanation": "Regenwürmer graben Gänge und mischen organisches Material in den Boden ein.",
+    "difficulty": "easy",
+    "learningObjective": "Landwirtschaftliche Prozesse und Bodenfunktionen erklären",
+    "hints": [
+      "Regenwürmer bewegen sich durch den Boden und verändern dabei dessen Struktur."
+    ],
+    "sources": [
+      {
+        "label": "Bodenfunktionen",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      },
+      {
+        "label": "Der Regenwurm – Boden lockern, belüften und Nährstoffe umschichten",
+        "url": "https://www.nabu.de/natur-und-artenwissen/sonstige-tierarten/der-regenwurm",
+        "checkedAt": "2026-12-07",
+        "publisher": "NABU"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie lockern und durchmischen den Boden."
+        },
+        {
+          "id": "b",
+          "text": "Sie produzieren Sonnenlicht."
+        },
+        {
+          "id": "c",
+          "text": "Sie verwandeln Sand in Glas."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0d90317a-918b-4344-86cb-0925f3606953",
+    "contentVersion": 5,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.classification",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zu welcher Tiergruppe gehören Frösche und Kröten?",
+    "explanation": "Frösche und Kröten gehören zu den Amphibien. Viele heimische Arten nutzen Gewässer zur Fortpflanzung.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Frösche und Kröten durchlaufen typischerweise eine Entwicklung, die mit Wasser verbunden ist."
+    ],
+    "sources": [
+      {
+        "label": "Wissen über Amphibien und Reptilien – Frösche und Kröten",
+        "url": "https://www.nabu.de/natur-und-artenwissen/amphibien-und-reptilien/wissen-ueber-amphibien-und-reptilien",
+        "publisher": "NABU",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Amphibien"
+        },
+        {
+          "id": "b",
+          "text": "Reptilien"
+        },
+        {
+          "id": "c",
+          "text": "Fische"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b33b480f-f070-4302-9b56-aec2d7ce06c5",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.animals",
+    "competenceId": "nature.animals.reproduction-development",
+    "contentType": "ordering",
+    "title": null,
+    "prompt": "Ordne die Entwicklungsschritte eines Schmetterlings in die richtige Reihenfolge.",
+    "explanation": "Ein Schmetterling entwickelt sich über Ei, Raupe und Puppe zum erwachsenen Falter.",
+    "difficulty": "easy",
+    "learningObjective": "Entwicklungsstadien eines Schmetterlings in die richtige Reihenfolge bringen",
+    "hints": [
+      "Ordne die vier Entwicklungsstadien nach dem zeitlichen Ablauf vom Beginn bis zum ausgewachsenen Tier."
+    ],
+    "sources": [
+      {
+        "label": "Von der Raupe zum Falter – Arbeitsblatt zur Metamorphose",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-auf-feldern-und-wiesen/von-der-raupe-zum-schmetterling-unterricht-2-132.pdf",
+        "checkedAt": "2026-12-07",
+        "publisher": "SWR – planet schule"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "items": [
+        {
+          "id": "ei",
+          "text": "Ei"
+        },
+        {
+          "id": "raupe",
+          "text": "Raupe"
+        },
+        {
+          "id": "puppe",
+          "text": "Puppe"
+        },
+        {
+          "id": "falter",
+          "text": "Erwachsener Schmetterling"
+        }
+      ],
+      "correctOrderIds": [
+        "ei",
+        "raupe",
+        "puppe",
+        "falter"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fb4ab292-c76c-47eb-906d-1a792659bc1a",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.plants-habitats",
+    "competenceId": "nature.plants.structure",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Über welchen Pflanzenteil nimmt eine Buche Wasser aus dem Boden auf?",
+    "explanation": "Eine Buche nimmt Wasser und darin gelöste Nährsalze mit ihren Wurzeln aus dem Boden auf.",
+    "difficulty": "easy",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Pflanzen nehmen Wasser aus dem Boden über den Teil auf, der weit verzweigt im Boden wächst."
+    ],
+    "sources": [
+      {
+        "label": "Energiekreislauf im Wald – Pflanzenaufnahme und Fotosynthese",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-grosse-waldbewohner/hintergrund-energiekreislauf-106.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie nimmt Wasser über die Wurzeln aus dem Waldboden auf"
+        },
+        {
+          "id": "b",
+          "text": "Sie nimmt Wasser ausschließlich über Blüten auf"
+        },
+        {
+          "id": "c",
+          "text": "Sie gewinnt Wasser aus Sonnenlicht"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9b0b3ed3-900e-427e-9858-ec99abf6a237",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.climate-weather",
+    "competenceId": "nature.weather.clouds-precipitation-wind",
+    "contentType": "ordering",
+    "title": null,
+    "prompt": "Ordne die Schritte der Wolken- und Niederschlagsbildung in eine sinnvolle Reihenfolge.",
+    "explanation": "Wasser verdunstet, feuchte Luft kühlt ab, Wasserdampf kondensiert an kleinen Teilchen und Tropfen können wachsen und als Niederschlag fallen.",
+    "difficulty": "medium",
+    "learningObjective": "Die vereinfachte Abfolge von Verdunstung, Kondensation und Niederschlag ordnen",
+    "hints": [
+      "Ordne die Schritte vom Übergang flüssigen Wassers in die Luft bis zur Bildung und zum Fall von Niederschlag."
+    ],
+    "sources": [
+      {
+        "label": "Meteorologische Grundlagen und Wasserkreislauf",
+        "url": "https://www.dwd.de/SharedDocs/broschueren/DE/presse/wettervorhersage_pdf.pdf?__blob=publicationFile&v=8",
+        "checkedAt": "2026-12-07",
+        "publisher": "Deutscher Wetterdienst"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "items": [
+        {
+          "id": "verdunstung",
+          "text": "Wasser verdunstet."
+        },
+        {
+          "id": "abkuehlung",
+          "text": "Feuchte Luft steigt auf und kühlt ab."
+        },
+        {
+          "id": "kondensation",
+          "text": "Wasserdampf kondensiert zu Wassertröpfchen."
+        },
+        {
+          "id": "niederschlag",
+          "text": "Wassertropfen oder Eiskristalle fallen als Niederschlag."
+        }
+      ],
+      "correctOrderIds": [
+        "verdunstung",
+        "abkuehlung",
+        "kondensation",
+        "niederschlag"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:da056fa0-0a18-4865-a3b7-a5e2ae2c5167",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.soil.formation-properties",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne den vier Bodenfunktionen ihre jeweilige Wirkung zu.",
+    "explanation": "Böden speichern Wasser, filtern Stoffe, bieten Lebensraum und ermöglichen Pflanzenwachstum.",
+    "difficulty": "medium",
+    "learningObjective": "Bodenfunktionen und ihre Wirkungen zuordnen",
+    "hints": [
+      "Ordne jeder Bodenfunktion ihren Nutzen zu: Wasserhaushalt, Filterung, Lebensraum und Pflanzenwachstum."
+    ],
+    "sources": [
+      {
+        "label": "Bodenfunktionen – Wasserspeicher, Filter, Lebensraum und Pflanzenstandort",
+        "url": "https://www.umweltbundesamt.de/themen/boden-flaeche/kleine-bodenkunde/bodenfunktionen",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "speicher",
+          "text": "Wasserspeicher"
+        },
+        {
+          "id": "filter",
+          "text": "Filterfunktion"
+        },
+        {
+          "id": "lebensraum",
+          "text": "Lebensraum"
+        },
+        {
+          "id": "standort",
+          "text": "Pflanzenstandort"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "regen",
+          "text": "Hält Wasser zurück und gibt es verzögert ab."
+        },
+        {
+          "id": "stoffe",
+          "text": "Kann Stoffe binden oder zurückhalten."
+        },
+        {
+          "id": "organismen",
+          "text": "Bietet Lebensbedingungen für Bodenlebewesen."
+        },
+        {
+          "id": "wurzeln",
+          "text": "Versorgt Pflanzenwurzeln mit Wasser und Nährstoffen."
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "speicher",
+          "rightId": "regen"
+        },
+        {
+          "leftId": "filter",
+          "rightId": "stoffe"
+        },
+        {
+          "leftId": "lebensraum",
+          "rightId": "organismen"
+        },
+        {
+          "leftId": "standort",
+          "rightId": "wurzeln"
+        }
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fc925542-e2b7-4e81-9de7-9d391f6fc2b9",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.waste.reduction-recycling",
+    "contentType": "ordering",
+    "title": null,
+    "prompt": "Ordne die fünf Stufen der gesetzlichen Abfallhierarchie nach ihrer Priorität – von höchster zu niedrigster.",
+    "explanation": "Das Kreislaufwirtschaftsgesetz legt eine fünfstufige Rangfolge fest: Vermeidung, Vorbereitung zur Wiederverwendung, Recycling, sonstige Verwertung und Beseitigung.",
+    "difficulty": "medium",
+    "learningObjective": "Die fünf Stufen der gesetzlichen Abfallhierarchie ordnen",
+    "hints": [
+      "Die Abfallhierarchie ordnet Maßnahmen danach, wie weit oben sie Abfälle vermeiden oder verwerten."
+    ],
+    "sources": [
+      {
+        "label": "Abfallrecht – fünfstufige Abfallhierarchie",
+        "url": "https://www.umweltbundesamt.de/themen/abfall-ressourcen/abfallwirtschaft/abfallrecht",
+        "checkedAt": "2026-12-07",
+        "publisher": "Umweltbundesamt"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "items": [
+        {
+          "id": "avoid",
+          "text": "Abfall vermeiden"
+        },
+        {
+          "id": "reuse-prep",
+          "text": "Vorbereitung zur Wiederverwendung"
+        },
+        {
+          "id": "recycle",
+          "text": "Recycling"
+        },
+        {
+          "id": "other-recovery",
+          "text": "Sonstige Verwertung (z. B. energetisch)"
+        },
+        {
+          "id": "disposal",
+          "text": "Beseitigung"
+        }
+      ],
+      "correctOrderIds": [
+        "avoid",
+        "reuse-prep",
+        "recycle",
+        "other-recovery",
+        "disposal"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:77e0f170-9296-4b44-b410-7f4424eb35ba",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.environmental-protection",
+    "competenceId": "nature.conservation.protected-areas",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne jedem Schutzgebietstyp seinen typischen Schwerpunkt zu. Die konkreten Schutzregeln werden jeweils durch die Ausweisung und die geltenden Bestimmungen festgelegt.",
+    "explanation": "Die Zuordnungen beschreiben typische Schwerpunkte der Schutzgebietskategorien. Sie ersetzen nicht die konkrete Schutzgebietsverordnung; Ziele und zulässige Nutzungen können sich im Einzelfall unterscheiden.",
+    "difficulty": "medium",
+    "learningObjective": "Schutzziele wichtiger Schutzgebietskategorien unterscheiden",
+    "hints": [
+      "Unterscheide die Schutzgebietstypen nach ihrem typischen Schutzzweck; konkrete Regeln stehen in der jeweiligen Ausweisung."
+    ],
+    "sources": [
+      {
+        "label": "Bundesnaturschutzgesetz §§ 23–26 – Schutzgebietskategorien",
+        "url": "https://www.gesetze-im-internet.de/bnatschg_2009/BJNR254210009.html",
+        "checkedAt": "2026-12-07",
+        "publisher": "Bundesministerium der Justiz"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "nationalpark",
+          "text": "Nationalpark"
+        },
+        {
+          "id": "naturschutzgebiet",
+          "text": "Naturschutzgebiet"
+        },
+        {
+          "id": "biosphaere",
+          "text": "Biosphärenreservat"
+        },
+        {
+          "id": "landschaftsschutz",
+          "text": "Landschaftsschutzgebiet"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "naturdynamik",
+          "text": "Großräumiger Schutz natürlicher Prozesse und Landschaften."
+        },
+        {
+          "id": "artenlebensraum",
+          "text": "Schutz besonders wertvoller Natur und Lebensräume."
+        },
+        {
+          "id": "modellregion",
+          "text": "Verbindung von Schutz, nachhaltiger Entwicklung und Forschung."
+        },
+        {
+          "id": "landschaft",
+          "text": "Schutz des Landschaftsbildes und seiner Funktionen."
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "nationalpark",
+          "rightId": "naturdynamik"
+        },
+        {
+          "leftId": "naturschutzgebiet",
+          "rightId": "artenlebensraum"
+        },
+        {
+          "leftId": "biosphaere",
+          "rightId": "modellregion"
+        },
+        {
+          "leftId": "landschaftsschutz",
+          "rightId": "landschaft"
+        }
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:51a8eece-90ad-4147-8d69-5cf1bb0003bc",
+    "contentVersion": 4,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.earth-water-cycles",
+    "competenceId": "nature.water.cycle-states",
+    "contentType": "ordering",
+    "title": null,
+    "prompt": "Ordne die Stationen eines vereinfachten Weges von Regenwasser zum Grundwasser.",
+    "explanation": "Ein Teil des Niederschlags versickert im Boden, bewegt sich durch Poren und kann sich über einer weniger durchlässigen Schicht im Grundwasser sammeln.",
+    "difficulty": "medium",
+    "learningObjective": "Versickerung und Grundwasserneubildung in vereinfachten Schritten beschreiben",
+    "hints": [
+      "Verfolge den Weg des Niederschlags vom Auftreffen auf den Boden über die Bewegung im Untergrund bis zur Ansammlung im Grundwasser."
+    ],
+    "sources": [
+      {
+        "label": "Gewässertyp des Jahres 2022 – Grundwasser",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/gewaessertyp-des-jahres/gewaessertyp-des-jahres-2022-grundwasser",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Hochwasser – Entstehung und Einfluss des Menschen",
+        "url": "https://www.umweltbundesamt.de/themen/wasser/extremereignisse/hochwasser",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "items": [
+        {
+          "id": "regen",
+          "text": "Niederschlag trifft auf den Boden."
+        },
+        {
+          "id": "versickerung",
+          "text": "Wasser dringt in den Boden ein."
+        },
+        {
+          "id": "sickerwasser",
+          "text": "Wasser bewegt sich durch Bodenporen nach unten."
+        },
+        {
+          "id": "grundwasser",
+          "text": "Wasser erreicht den Grundwasserkörper."
+        }
+      ],
+      "correctOrderIds": [
+        "regen",
+        "versickerung",
+        "sickerwasser",
+        "grundwasser"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7c793cbe-8262-4202-9d4d-8a2d5472f55a",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.humans-nature",
+    "competenceId": "nature.humans.ecological-impact",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Faktoren können langfristig das Verhalten und die Fortpflanzung von Arten beeinflussen?",
+    "explanation": "Das UBA beschreibt, dass Klimawandel und veränderte Temperatur- und Niederschlagsverhältnisse die Entwicklung, das Verhalten und die Fortpflanzung von Arten beeinflussen.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Klimatische Veränderungen wirken auf Arten nicht nur über Mittelwerte, sondern auch über Niederschlag und Extremereignisse."
+    ],
+    "sources": [
+      {
+        "label": "Klimafolgen: Handlungsfeld Biologische Vielfalt",
+        "url": "https://www.umweltbundesamt.de/themen/klima-energie/klimafolgen-anpassung/folgen-des-klimawandels/klimafolgen-deutschland/klimafolgen-handlungsfeld-biologische-vielfalt-0",
+        "publisher": "Umweltbundesamt",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "reviewed",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Veränderte Temperatur- und Niederschlagsverhältnisse sowie Extremereignisse"
+        },
+        {
+          "id": "b",
+          "text": "Nur die Farbe des Himmels"
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich die Mondphase"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c1ff96aa-2356-45ef-a2e0-ef6403116a6a",
+    "contentVersion": 3,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.nature-environment",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecology.interactions",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche direkte Wirkung kann eine invasive Art auf einheimische Arten haben?",
+    "explanation": "Das BfN nennt die Verdrängung einheimischer Arten durch Konkurrenz um Lebensraum und Ressourcen als mögliche Wirkung invasiver Arten.",
+    "difficulty": "hard",
+    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "hints": [
+      "Invasive Arten können einheimische Arten verdrängen, wenn sie dieselben begrenzten Lebensgrundlagen beanspruchen."
+    ],
+    "sources": [
+      {
+        "label": "Auswirkungen, Gefahren und Bedeutung invasiver Arten",
+        "url": "https://www.bfn.de/auswirkungen-gefahren-und-bedeutung",
+        "publisher": "Bundesamt für Naturschutz",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "retired",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie kann sie durch Konkurrenz um Lebensraum und Ressourcen verdrängen"
+        },
+        {
+          "id": "b",
+          "text": "Sie verwandelt sie in eine andere Art"
+        },
+        {
+          "id": "c",
+          "text": "Sie macht alle Arten automatisch widerstandsfähiger"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
+  }
+]

@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: easy preference keeps every task and ranks selected difficulty first
+ok 1 - easy preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 2.723166
+  type: 'test'
+  ...
+# Subtest: medium preference keeps every task and ranks selected difficulty first
+ok 2 - medium preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 0.256269
+  type: 'test'
+  ...
+# Subtest: hard preference keeps every task and ranks selected difficulty first
+ok 3 - hard preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 5.251247
+  type: 'test'
+  ...
+# Subtest: unknown and legacy adaptive preferences safely map to medium
+ok 4 - unknown and legacy adaptive preferences safely map to medium
+  ---
+  duration_ms: 0.434141
+  type: 'test'
+  ...
+# Subtest: difficulty ranking never filters out a level
+ok 5 - difficulty ranking never filters out a level
+  ---
+  duration_ms: 0.20176
+  type: 'test'
+  ...
+# Subtest: Sprache & Kommunikation: 100 Single-Choice-Draft-Aufgaben sind spielmechanisch verfügbar
+ok 6 - Sprache & Kommunikation: 100 Single-Choice-Draft-Aufgaben sind spielmechanisch verfügbar
+  ---
+  duration_ms: 1.631425
+  type: 'test'
+  ...
+# Subtest: Wissenskatalog enthält sieben eindeutige Wissenswelten
+ok 7 - Wissenskatalog enthält sieben eindeutige Wissenswelten
+  ---
+  duration_ms: 0.449824
+  type: 'test'
+  ...
+# Subtest: Wissenswelt ist in der App genau einmal registriert
+ok 8 - Wissenswelt ist in der App genau einmal registriert
+  ---
+  duration_ms: 0.266367
+  type: 'test'
+  ...
+# Subtest: Offline-Precache enthält die Sprachaufgaben-Datei genau einmal
+ok 9 - Offline-Precache enthält die Sprachaufgaben-Datei genau einmal
+  ---
+  duration_ms: 0.313891
+  type: 'test'
+  ...
+# Subtest: easy-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 10 - easy-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 1.333414
+  type: 'test'
+  ...
+# Subtest: medium-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 11 - medium-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 0.414298
+  type: 'test'
+  ...
+# Subtest: hard-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 12 - hard-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 0.403876
+  type: 'test'
+  ...
+# Subtest: Lernpriorisierung erhält die vollständige 100-Aufgaben-Menge
+ok 13 - Lernpriorisierung erhält die vollständige 100-Aufgaben-Menge
+  ---
+  duration_ms: 0.41028
+  type: 'test'
+  ...
+# Subtest: unseen tasks are prioritized, but answered tasks remain in the pool
+ok 14 - unseen tasks are prioritized, but answered tasks remain in the pool
+  ---
+  duration_ms: 6.718549
+  type: 'test'
+  ...
+# Subtest: open failures precede previously answered tasks after all have been attempted
+ok 15 - open failures precede previously answered tasks after all have been attempted
+  ---
+  duration_ms: 5.204925
+  type: 'test'
+  ...
+# Subtest: a completed cycle keeps the full task pool available
+ok 16 - a completed cycle keeps the full task pool available
+  ---
+  duration_ms: 0.244214
+  type: 'test'
+  ...
+# Subtest: latest attempt determines whether a task is an open failure
+ok 17 - latest attempt determines whether a task is an open failure
+  ---
+  duration_ms: 0.785948
+  type: 'test'
+  ...
+# Subtest: 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+ok 18 - 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+  ---
+  duration_ms: 0.556013
+  type: 'test'
+  ...
+# Subtest: knowledge retry count excludes thinking failures and resolved knowledge tasks
+ok 19 - knowledge retry count excludes thinking failures and resolved knowledge tasks
+  ---
+  duration_ms: 0.483978
+  type: 'test'
+  ...
+# Subtest: knowledge retry count still recognizes legacy nature results without categoryId
+ok 20 - knowledge retry count still recognizes legacy nature results without categoryId
+  ---
+  duration_ms: 0.192368
+  type: 'test'
+  ...
+# Subtest: competence history filters by competenceId before selecting latest task results
+ok 21 - competence history filters by competenceId before selecting latest task results
+  ---
+  duration_ms: 0.148793
+  type: 'test'
+  ...
+# Subtest: thinking tasks are ordered easy, medium, hard
+ok 22 - thinking tasks are ordered easy, medium, hard
+  ---
+  duration_ms: 1.898828
+  type: 'test'
+  ...
+# Subtest: difficulty ordering preserves authored order within each level
+ok 23 - difficulty ordering preserves authored order within each level
+  ---
+  duration_ms: 0.236637
+  type: 'test'
+  ...
+# Subtest: ordering does not mutate the source array
+ok 24 - ordering does not mutate the source array
+  ---
+  duration_ms: 0.173955
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 486.319793

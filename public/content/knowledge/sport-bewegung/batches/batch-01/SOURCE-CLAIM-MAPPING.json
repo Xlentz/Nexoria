@@ -1,0 +1,402 @@
+{
+  "sources": [
+    {
+      "sourceId": "source:who-physical-activity",
+      "title": "Physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Definitionen und Beispiele körperlicher Aktivität sowie sedentäres Verhalten; keine individuellen Gesundheits- oder Trainingsratschläge.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:momo-motorik-modul",
+      "title": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+      "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+      "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+      "sourceType": "university",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2009",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Abschlussbericht 2009; geeignet für konzeptionelle Begriffe und Grundfertigkeiten, nicht für aktuelle Prävalenz- oder Trendzahlen. Unterschiedliche Systematisierungsansätze beachten.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-skeletal-system",
+      "title": "7.1 Divisions of the Skeletal System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch auf Englisch; nur grundlegende Funktionen altersgerecht vereinfachen.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-joints",
+      "title": "9.1 Classification of Joints",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch auf Englisch; beachten, dass nicht alle Gelenke frei beweglich sind.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-skeletal-muscle",
+      "title": "10.2 Skeletal Muscle",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch auf Englisch; nur grundlegende Kontraktion und Sehnen-Knochen-Kraftübertragung verwenden.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-heart",
+      "title": "19.1 Heart Anatomy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch; nur grundlegende Pumpfunktion verwenden, keine klinischen Zahlen oder Diagnosen.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-gas-exchange",
+      "title": "22.4 Gas Exchange",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch; nur grundlegenden Gasaustausch verwenden.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:nhs-warm-up",
+      "title": "How to warm up before exercising",
+      "publisher": "National Health Service (NHS)",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2026-06-24",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Allgemeine Gesundheitsinformation; keine Verletzungsvermeidung garantieren und keine individuellen Anweisungen ableiten.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:nhs-cool-down",
+      "title": "How to stretch after exercising",
+      "publisher": "National Health Service (NHS)",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2026-03-16",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Allgemeine Cool-down-Information; keine zwingende medizinische Maßnahme oder individuelle Trainingsanweisung ableiten.",
+      "availabilityStatus": "accessible"
+    }
+  ],
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:c6e28701-f39a-542c-8594-3dd4b949b611",
+      "claim": "Körperliche Aktivität umfasst jede durch Skelettmuskeln erzeugte Bewegung mit Energieverbrauch; Gehen zählt dazu.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“; Definition und Beispiele für walking/transport",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:e1e4130f-6c27-5f6c-ad65-f1c83161600a",
+      "claim": "WHO beschreibt körperliche Aktivität als alle Bewegungen, einschließlich Transport, Arbeit, Haushalt, Freizeit und Sport.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“; Aufzählung der Lebensbereiche",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:6d023671-24b6-510b-bb21-cfde43890989",
+      "claim": "Motorische Fähigkeiten stehen mit dem Zustandekommen von Bewegungshandlungen in Beziehung; Fertigkeiten sind sichtbare Vollzüge dieser Handlungen.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1877–1887)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:480bbcbb-d7fe-5210-af08-ef67aa47d50d",
+      "claim": "Der MoMo-Bericht unterscheidet motorische Fähigkeiten von sichtbaren Bewegungsvollzügen und nennt Laufen, Springen, Werfen sowie Dribbeln und Passen als Fertigkeiten.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1881–1887)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:49c4be34-a063-52a7-ad5e-56b2481f5b2d",
+      "claim": "Ausdauer ist eine zentrale motorische Fähigkeitskategorie; der Bericht führt Ausdauertests und längere Lauf-/Fahrradbelastungen auf.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Tab. 5, S. 48–50",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:d2ab6764-b5c5-54d7-8195-4b2fff8a4af4",
+      "claim": "Skelettmuskeln kontrahieren und erzeugen Zugkräfte, die Bewegung ermöglichen.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“; Kontraktion und Kraftübertragung",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:804ad69e-003a-5910-ae66-31632d590d91",
+      "claim": "Der MoMo-Bericht führt Schnelligkeit als eigene motorische Fähigkeitskategorie und unterscheidet unter anderem Aktions- und Reaktionsschnelligkeit.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3, S. 48–49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:42bbe2b5-f59e-5995-9dc4-b63ff052c398",
+      "claim": "Der MoMo-Bericht führt Koordination als zentrale motorische Fähigkeitskategorie und unterscheidet zeit- und präzisionsbezogene koordinative Anforderungen.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Erläuterung, S. 48–49",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:22f8c446-6d5d-5c44-a267-6c04aa2333fd",
+      "claim": "Der MoMo-Bericht führt Beweglichkeit als eigene Kategorie in der dargestellten Systematisierung auf und beschreibt sie gesondert in der Teststruktur.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Tab. 5, S. 48–50",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b",
+      "claim": "Der MoMo-Bericht ordnet Balancieren als Testaufgabe der motorischen Fähigkeiten zu.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Tabelle 5, S. 51 (PDF-Textzeilen 2047–2050)",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:c4d40081-82a9-5243-b768-5e46570594f7",
+      "claim": "Der MoMo-Bericht unterscheidet Reaktionsschnelligkeit von Aktionsschnelligkeit.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, Abb. 3 und Legende, S. 48–49",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die zugrunde liegende Fähigkeit bzw. das Beispiel; die kurze didaktische Arbeitsdefinition ist eine fachliche Operationalisierung und benötigt menschliche Endprüfung."
+    },
+    {
+      "taskId": "nexoria:knowledge:37238d71-9f72-5203-be86-cb245940d193",
+      "claim": "Der MoMo-Bericht nennt Laufen, Springen und Werfen als Grundfertigkeiten.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1881–1884)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:e5e3a3cd-dc47-5f4f-ace2-d15f572cb361",
+      "claim": "Dribbeln, Passen, Kraulen und Radfahren werden im MoMo-Bericht als komplexe sportmotorische Fertigkeiten aufgeführt.",
+      "sourceId": "source:momo-motorik-modul",
+      "locator": "MoMo-Abschlussbericht, Kapitel III, S. 47–48 (PDF-Textzeilen 1881–1885)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:676c583c-bbb1-564e-b5ef-9a993b036878",
+      "claim": "Skelettmuskeln kontrahieren und ermöglichen willkürliche Bewegung und Haltung.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Einleitung und Funktion",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
+      "claim": "Skelettmuskeln kontrahieren und erzeugen Zugkräfte; Sehnen übertragen die dabei entstehende Spannung auf Knochen.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Abschnitte zur Kontraktion und Sehnenverbindung; ergänzend 7.1 zum Skelett",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:e9a7def6-32da-5871-ac0c-1b0cc31f0a34",
+      "claim": "Das Skelett stützt den Körper, ermöglicht Muskelwirkung für Bewegung und schützt innere Organe.",
+      "sourceId": "source:openstax-skeletal-system",
+      "locator": "OpenStax, Abschnitt 7.1 „Divisions of the Skeletal System“, Absatz zu den primären Funktionen, Zeilen 31–33",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:8917a550-aea5-55ef-b2c5-b2afed0e112b",
+      "claim": "OpenStax definiert Gelenke als Stellen, an denen benachbarte Knochen oder Knochen und Knorpel zusammenkommen; der Bewegungsgrad variiert.",
+      "sourceId": "source:openstax-joints",
+      "locator": "OpenStax, Abschnitt 9.1 „Classification of Joints“, Einleitungsabsatz",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:6facc221-2481-5b5c-b0c3-f374b87bc9bc",
+      "claim": "OpenStax beschreibt, dass Spannung der kontrahierenden Muskelfasern über Bindegewebe und Sehne auf das Periost und den Knochen übertragen wird.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Passage zur Übertragung der Spannung über Sehnen (nach Abb. 10.3)",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:aae25c60-cbfa-5c27-a8da-b6df24db2b35",
+      "claim": "OpenStax beschreibt die Herzkammern als Pumpkammern, die Blut in den Lungen- bzw. Körperkreislauf befördern.",
+      "sourceId": "source:openstax-heart",
+      "locator": "OpenStax, Abschnitt 19.1 „Heart Anatomy“, Abschnitte „Chambers and Circulation through the Heart“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:53c0f9cd-d42b-5105-8401-de0350ac2aaa",
+      "claim": "OpenStax beschreibt den Gasaustausch an der respiratorischen Membran: Sauerstoff tritt ins Blut ein, Kohlendioxid verlässt das Blut.",
+      "sourceId": "source:openstax-gas-exchange",
+      "locator": "OpenStax, Abschnitt 22.4 „Gas Exchange“, Einleitung und Abschnitt „Gas Exchange“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "Die Skelettmuskulatur erzeugt durch Kontraktion Bewegungskräfte.",
+      "sourceId": "source:openstax-skeletal-muscle",
+      "locator": "OpenStax, Abschnitt 10.2 „Skeletal Muscle“, Einleitung: Kontraktion und Bewegung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Eine Teilbehauptung des Matching-Items; die weiteren Zuordnungen sind separat gemappt."
+    },
+    {
+      "taskId": "nexoria:knowledge:f9af849e-b248-5a0b-a5e0-f64e718c1cfa",
+      "claim": "WHO nennt Radfahren und Gehen zur Fortbewegung ausdrücklich als Beispiele körperlicher Aktivität.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“; Beispiele walking und cycling",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:dcfd3538-cc8f-5328-92f5-562e8b957da1",
+      "claim": "WHO definiert sedentäres Verhalten als waches Verhalten mit niedrigem Energieverbrauch, z. B. Sitzen, Zurücklehnen oder Liegen.",
+      "sourceId": "source:who-physical-activity",
+      "locator": "WHO-Faktenblatt, Abschnitt „Overview“, Absatz „Sedentary behaviour“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:bede3938-ad70-5994-a63a-1263721d2278",
+      "claim": "NHS empfiehlt ein Aufwärmen vor dem Training und zeigt eine schrittweise Abfolge leichter Bewegungen.",
+      "sourceId": "source:nhs-warm-up",
+      "locator": "NHS, „How to warm up before exercising“, Einleitung und Beispiele ab Zeilen 17–46",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:f9bebfce-48eb-595c-a881-17151f6e8819",
+      "claim": "NHS beschreibt Cool-down als Routine nach dem Training, die beim allmählichen Entspannen und Verlangsamen der Herzfrequenz helfen soll.",
+      "sourceId": "source:nhs-cool-down",
+      "locator": "NHS, „How to stretch after exercising“, Einleitung, Zeilen 14–18",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt die konkrete Aussage; altersgerechte Vereinfachung ohne Erweiterung des Quellenclaims."
+    },
+    {
+      "taskId": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
+      "claim": "Das Skelett stützt den Körper und bietet Strukturen, an denen Muskeln für Bewegungen wirken können.",
+      "sourceId": "source:openstax-skeletal-system",
+      "locator": "OpenStax, Abschnitt 7.1 „Divisions of the Skeletal System“, Absatz zu Stütz- und Bewegungsfunktion",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Zusätzliche Teilbehauptung des Matching-Items separat dem Abschnitt über die Skelettfunktion zugeordnet."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "Das Skelett stützt den Körper und schützt innere Organe.",
+      "sourceId": "source:openstax-skeletal-system",
+      "locator": "OpenStax, Abschnitt 7.1 „Divisions of the Skeletal System“, Absatz zu den primären Funktionen",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Separate Quellenzuordnung für eine Teilbehauptung des Matching-Items."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "Das Herz pumpt Blut in den Lungen- und Körperkreislauf.",
+      "sourceId": "source:openstax-heart",
+      "locator": "OpenStax, Abschnitt 19.1 „Heart Anatomy“, „Chambers and Circulation through the Heart“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Separate Quellenzuordnung für eine Teilbehauptung des Matching-Items."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
+      "claim": "In der Lunge gelangt Sauerstoff ins Blut und Kohlendioxid verlässt das Blut.",
+      "sourceId": "source:openstax-gas-exchange",
+      "locator": "OpenStax, Abschnitt 22.4 „Gas Exchange“, Einleitung und Abschnitt „Gas Exchange“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Separate Quellenzuordnung für eine Teilbehauptung des Matching-Items."
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "sources": [
+    {
+      "sourceId": "source:uow-understanding-operating-systems",
+      "title": "Understanding operating systems",
+      "publisher": "University of Wollongong",
+      "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
+      "sourceType": "university",
+      "topicIds": [
+        "technology-digital.operating-systems"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible",
+      "limitations": "Hochschulische Einführung. Allgemeine Definition und OS-Aufgaben verwenden; ältere UI- und Browserbeispiele vermeiden."
+    },
+    {
+      "sourceId": "source:microsoft-windows-find-files-apps",
+      "title": "Suchen von Dateien und Apps in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/find-your-files-and-apps-in-windows",
+      "sourceType": "specialist",
+      "topicIds": [
+        "technology-digital.operating-systems",
+        "technology-digital.files-folders"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible",
+      "limitations": "Belegt Windows 10/11-Suchfunktionen, nicht identische Bedienwege anderer Systeme."
+    },
+    {
+      "sourceId": "source:google-chromebook-basics",
+      "title": "Informationen zu Chromebooks",
+      "publisher": "Google Chromebook-Hilfe",
+      "url": "https://support.google.com/chromebook/answer/3265094?hl=de",
+      "sourceType": "specialist",
+      "topicIds": [
+        "technology-digital.operating-systems",
+        "technology-digital.applications",
+        "technology-digital.files-folders"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible",
+      "limitations": "Google-eigene Dokumentation; nur ChromeOS-/Chromebook-Aussagen belegen."
+    },
+    {
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "title": "Recommended Chromebook apps",
+      "publisher": "Google Chromebook-Hilfe",
+      "url": "https://support.google.com/chromebook/answer/1056325",
+      "sourceType": "specialist",
+      "topicIds": [
+        "technology-digital.applications"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible",
+      "limitations": "Belegt Beispielzuordnungen von Apps und Aufgaben, nicht einen vollständigen plattformneutralen Softwarekatalog."
+    },
+    {
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "title": "Topic C: Basic Operations of an Operating System",
+      "publisher": "OpenTextBC – Key Concepts of Computer Studies",
+      "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
+      "sourceType": "educational",
+      "topicIds": [
+        "technology-digital.operating-systems",
+        "technology-digital.applications",
+        "technology-digital.files-folders"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible",
+      "limitations": "Offenes Lehrmaterial; einige Bedienpfade sind Windows-10-spezifisch. Allgemeine Begriffe und OS-/Datei-/Ordnerdefinitionen verwenden."
+    },
+    {
+      "sourceId": "source:google-chromevox-screenreader",
+      "title": "Integrierten Screenreader von Chromebook verwenden",
+      "publisher": "Google Chrome-Hilfe",
+      "url": "https://support.google.com/chrome/answer/7031755?hl=de_ALL",
+      "sourceType": "specialist",
+      "topicIds": [
+        "technology-digital.operating-systems"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible_search_result",
+      "limitations": "Belegt ChromeVox auf ChromeOS als konkretes Screenreader-Beispiel, keine plattformübergreifende Verfügbarkeit."
+    },
+    {
+      "sourceId": "source:mdn-browser-glossary",
+      "title": "Browser – Glossary",
+      "publisher": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/de/docs/Glossary/Browser",
+      "sourceType": "educational",
+      "topicIds": [
+        "technology-digital.applications"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible_search_result",
+      "limitations": "MDN-Seite ist automatisch aus dem Englischen übersetzt; hier nur die klare Browserdefinition verwenden."
+    },
+    {
+      "sourceId": "source:microsoft-common-file-extensions",
+      "title": "Allgemeine Dateierweiterungen in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
+      "sourceType": "specialist",
+      "topicIds": [
+        "technology-digital.files-folders"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible_search_result",
+      "limitations": "Belegt Windows-Dateiendungen und warnt ausdrücklich, dass Umbenennen keine Formatkonvertierung ist; Windows-spezifischer Kontext."
+    }
+  ],
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:49221a44-93b5-5845-9407-d26c1fd8cbeb",
+      "claim": "Ein Betriebssystem vermittelt zwischen Nutzer und Hardware und kontrolliert die Ausführung von Programmen.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „What is an operating system?“; Zeilen 130–132",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1f82ca15-2eec-5b56-86e9-9fd289c4a85c",
+      "claim": "Windows, macOS und Linux werden als Betriebssysteme eingeordnet; Programme laufen auf einem Betriebssystem.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitte „What is an operating system?“ und „Types of operating systems“, Zeilen 130–146",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1518f6bc-a995-52d7-a9dc-0f68a8370c49",
+      "claim": "Das Betriebssystem ist Schnittstelle zwischen Nutzer und Hardware und koordiniert Software- und Hardwarezugriffe.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitte „What is an operating system?“ und „The operating system’s job“, Zeilen 132–141",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:97a1ee11-e955-5a83-8b76-6c6a0968c7b8",
+      "claim": "OpenTextBC nennt Windows, iOS, Android, macOS und Linux als Betriebssysteme; Google beschreibt ChromeOS als installiertes Betriebssystem auf Chromebooks.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Operating system“, Zeilen 151–154; Google Chromebook-Hilfe, Zeilen 23–26",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:88afad01-0a39-51cb-9fea-efa692c25b65",
+      "claim": "OS-Aufgaben umfassen file, memory und process management sowie input/output handling.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „The operating system’s job“, Zeilen 135–138",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:58447945-ec39-56dc-b9d3-0ac9f0158ef9",
+      "claim": "Mehrere Programme benötigen gleichzeitig CPU, Speicher und Storage; das Betriebssystem koordiniert ihre Versorgung.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „The operating system’s job“, Zeilen 137–138",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:b1234b17-1df3-59d6-bf88-bf4145f4fd91",
+      "claim": "UOW beschreibt unterschiedliche visuelle Betriebssystemoberflächen und ihre grafischen Elemente wie Symbole und Menüs.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 142–156",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:a709bf9a-8fe5-5436-9dd1-ea92e019d81d",
+      "claim": "Betriebssystemoberflächen unterscheiden sich visuell und organisieren Programme und Funktionen über grafische Elemente.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 145–156",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3ea8e3b7-3886-57a8-92d3-1605402786ef",
+      "claim": "UOW sagt ausdrücklich, dass Betriebssysteme visuell unterschiedlich erscheinen und Funktionen anders organisieren können.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 142–146",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:6b11c962-adb3-5e54-bf15-341fcb4369b6",
+      "claim": "Die UOW beschreibt Startmenü, Taskleiste, Dock und Dash als Zugänge zu Programmen, Dateien und Funktionen.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 145–156",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:6363215e-f8a6-51a0-819e-f5494d1fa2a2",
+      "claim": "ChromeVox ist ein integrierter Screenreader, der Bildschirmtext vorliest.",
+      "sourceId": "source:google-chromevox-screenreader",
+      "locator": "Google-Hilfe „Integrierten Screenreader von Chromebook verwenden“, Einleitung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:e08a58a2-1c38-5f43-8f79-daf788aedb13",
+      "claim": "Google ordnet Apps konkreten Aufgaben wie Dokumente erstellen, Tabellen erstellen und Fotos bearbeiten zu.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Zeilen 27–49 und 109–119",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:99759718-e7b4-53e0-a3da-f5b7c06f8e51",
+      "claim": "Google listet Docs zum Erstellen von Dokumenten, Sheets für Tabellen und Slides für Präsentationen.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Zeilen 36–49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:c3a68ad2-7cb3-5181-87e7-cb83ceef75ec",
+      "claim": "Google ordnet Sheets und Excel dem Erstellen von Tabellen zu.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Abschnitt „Create a spreadsheet“, Zeilen 41–44",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:670abd5b-835f-552c-8161-ccec69801b1b",
+      "claim": "Google ordnet Slides und PowerPoint dem Erstellen von Präsentationen zu.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Abschnitt „Create a presentation“, Zeilen 46–49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:7372313d-5079-5a8b-927d-a3ee17640449",
+      "claim": "Ein Webbrowser ist eine Anwendung, die Webseiten aus dem Web abruft und anzeigt.",
+      "sourceId": "source:mdn-browser-glossary",
+      "locator": "MDN Glossar, Eintrag „Browser“, Definition im Seitenanfang",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Definition durch MDN; Betriebssystem-Abgrenzung zusätzlich durch UOW OS-Definition gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:7b81f32b-7809-5dac-8949-2c7cf81c5046",
+      "claim": "Google listet Fotoeditoren unter Kreativitäts-Apps und Musik-/Videoangebote unter Entertainment-Apps.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Zeilen 71–89 und 109–140",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1c9013c6-f8ea-55e4-a996-64eb51a0f44b",
+      "claim": "Betriebssysteme führen mehrere Programme aus; Anwendungen erfüllen unterschiedliche Nutzeraufgaben.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Zeilen 132–138; Google App-Kategorien, Zeilen 36–49 und 109–119",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:7ee73412-3b45-50ce-99e8-8c8f1f3760aa",
+      "claim": "Google weist darauf hin, dass Android-App-Unterstützung vom Chromebook-Modell abhängt und die Verfügbarkeit im Play Store geprüft werden kann.",
+      "sourceId": "source:google-chromebook-basics",
+      "locator": "Google Chromebook-Hilfe, Abschnitt „Apps auf einem Chromebook verwenden“, Zeilen 42–58",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:ccc96ce4-1575-5ce1-8b1b-ea4e9a0e87eb",
+      "claim": "OpenTextBC definiert Dateien als Speichereinheiten mit Informationen und Ordner als virtuelle Organisationsräume.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Files and folders“, Zeilen 155–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf9d53d-a02c-541f-98be-57b8f3b33aed",
+      "claim": "Ordner dienen dazu, Dateien zu speichern und zu organisieren; Unterordner bilden eine hierarchische Struktur.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Files and folders“, Zeilen 155–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:c846346f-0439-50c4-ac84-623ae5ab72b1",
+      "claim": "OpenTextBC beschreibt Dateinamen als eindeutige Namen zur Identifikation von Dateien.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Files and folders“, Zeilen 161–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:772f5bee-2d03-5ec3-812f-5fed07d0028b",
+      "claim": "Microsoft dokumentiert die Suche nach Dokumentnamen oder Schlüsselwörtern über Taskleiste und Explorer.",
+      "sourceId": "source:microsoft-windows-find-files-apps",
+      "locator": "Microsoft Support, Abschnitt „Dateisuche“, Zeilen 124–140",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:bd784dd0-adac-5948-b204-76090809da17",
+      "claim": "OpenTextBC behandelt die grundlegenden Dateioperationen einschließlich Kopieren, Verschieben, Löschen und Umbenennen.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Inhaltsübersicht, Zeilen 101–104; Abschnitt „Files and folders“, Zeilen 155–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:55e31713-c38c-5819-bed2-547ed06113f0",
+      "claim": "Die Dateiendung gibt einen Hinweis auf den Dateityp; durch bloßes Umbenennen wird der Dateiinhalt nicht in ein anderes Format konvertiert.",
+      "sourceId": "source:microsoft-common-file-extensions",
+      "locator": "Microsoft Support, Einleitung und Abschnitt „Allgemeine Dateinamenerweiterungen“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Stützung: Microsoft beschreibt die Erweiterung als Kennzeichen des Dateityps und erklärt, dass Umbenennen keine Formatkonvertierung bewirkt."
+    }
+  ]
+}

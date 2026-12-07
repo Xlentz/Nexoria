@@ -1,0 +1,913 @@
+{
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:1b4a09bc-474d-56c6-bba1-6ee0d5cfdf32",
+      "claim": "Hardware besteht aus physischen Computerbestandteilen; Programme sind Software.",
+      "sourceId": "source:harvard-cs50-computers-work",
+      "locator": "PDF-Seite 1, Abschnitt „Hardware“ (Zeilen 28–35); Abgrenzung zu Software: Zeilen 13–15",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:de71719d-c90e-5420-9138-2b01de3eea5f",
+      "claim": "Die vier Grundfunktionen werden ausdrücklich als input, storage, processing und output beschrieben.",
+      "sourceId": "source:intel-education-intro-computers",
+      "locator": "Abschnitt „Lesson 2: Four Components of Computer Processing“, insbesondere Zeilen 25–32",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:e00a6bf8-4cdd-5a27-b96e-97e3c718fcb2",
+      "claim": "Eine Tastatur dient der Eingabe von Text, Zahlen und Befehlen.",
+      "sourceId": "source:ibm-computer-hardware",
+      "locator": "Abschnitt „External computer hardware“, Zeile 44",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:01cca6ae-608e-566f-b4ee-316083380edd",
+      "claim": "Ein Mikrofon nimmt Sprache als Eingabe auf.",
+      "sourceId": "source:intel-education-intro-computers",
+      "locator": "Abschnitt „Lesson 3: How Computers Get Input“, Zeile 42; ergänzend IBM Abschnitt „Audio devices“, Zeile 49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:02ff6fd9-4068-5154-ad85-e1129d732dad",
+      "claim": "Ein Monitor gibt computererzeugte Bilder visuell aus.",
+      "sourceId": "source:harvard-cs50-computers-work",
+      "locator": "PDF-Seite 1, Abschnitt „Hardware“, Zeilen 30–33",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:4136ee48-6f88-5867-b3df-446186bace1b",
+      "claim": "Touchscreens werden als Eingabegeräte genannt; als Bildschirm liefern sie visuelle Ausgabe (IBM Zeilen 10 und 42).",
+      "sourceId": "source:ibm-computer-hardware",
+      "locator": "Abschnitt „What is computer hardware?“, Zeile 10; Eingabe/Ausgabe-Einordnung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:0810f98e-788e-52a0-a3cc-03f338b82d59",
+      "claim": "Die CPU führt Anweisungen aus und bearbeitet Daten bzw. Berechnungen.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt „Computer Hardware - CPU, RAM, and persistent storage“, Zeilen 67–76; ergänzend S02 Zeilen 34–35",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:2f851413-513d-5742-bb27-51d0cd302b24",
+      "claim": "CPU verarbeitet Anweisungen; RAM speichert vorübergehend Code und Daten.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt CPU, Zeilen 67–76; Abschnitt RAM, Zeilen 95–109",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:d7797abe-7f56-5834-9bd6-fb68ce857e29",
+      "claim": "Stanford hält ausdrücklich fest, dass vier Kerne nicht viermal so schnell wie ein Kern bedeuten.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt „Aside: CPU Cores“, Zeilen 77–84",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:5a681cec-811b-53ac-98dc-6924f0e7841b",
+      "claim": "RAM hält aktuell verwendete Daten und Programme vorübergehend bereit.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt RAM, Zeilen 95–109; ergänzend S02 Zeilen 37–40",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:6a8b09db-7b32-5842-97b6-d98e8ccc603b",
+      "claim": "RAM verliert seinen gespeicherten Zustand, wenn die Stromversorgung ausfällt.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt RAM, Zeilen 105–109",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:ef053338-71f3-5bfe-85c7-ba004630fbae",
+      "claim": "Aktiv bearbeitete Bilddaten werden laut Stanford vorübergehend im RAM gehalten.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt RAM, Zeilen 99–109 und Beispiele Zeilen 110–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:40351df2-4c58-559a-9288-64d378c02008",
+      "claim": "Persistenter Speicher bewahrt Daten auch ohne Stromversorgung.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt „Persistent Storage“, Zeilen 120–128; ergänzend S02 Zeilen 39–43",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:cef32fa4-2b34-5a66-98f5-9d12478d1e8d",
+      "claim": "Eine HDD speichert Bytes als magnetisches Muster auf einer rotierenden Platte.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt „Persistent Storage: Hard Drive, Flash Drive“, Zeilen 120–127",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:5aa2783d-0d4d-5472-812f-533e1acddd31",
+      "claim": "SSDs verwenden nichtflüchtigen Flash-Speicher ohne bewegliche Platten.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "Abschnitt „Persistent Storage, Newer Technology: Flash“, Zeilen 130–138; ergänzend S04 Zeile 34",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:2aa23c2b-e551-55d7-859e-6efa8d6e9188",
+      "claim": "Die Quellen unterscheiden magnetische rotierende Platten der HDD von Flash-Speicher der SSD.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "HDD: Zeilen 120–127; Flash/SSD: Zeilen 130–138",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:a8ec6a16-d544-51b8-91f6-56f993d76218",
+      "claim": "Die Systemplatine verbindet CPU, Speicher, Laufwerke und weitere Hardwarekomponenten.",
+      "sourceId": "source:ibm-computer-hardware",
+      "locator": "Abschnitt „Internal computer hardware“, Zeile 31",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:7021213b-79c7-5f49-99de-7ad0187c88eb",
+      "claim": "Die GPU verarbeitet bzw. rendert Bilder, Videos und 3D-Grafik.",
+      "sourceId": "source:ibm-computer-hardware",
+      "locator": "Abschnitt „Internal computer hardware“, Zeile 35; ergänzend S01 Zeilen 90–94",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:3b7ad9ca-fbec-553b-b20b-90f181808914",
+      "claim": "CPU führt allgemeine Instruktionen aus; GPU ist für Grafikverarbeitung spezialisiert.",
+      "sourceId": "source:stanford-cs101-hardware",
+      "locator": "CPU: Zeilen 67–76; GPU: Zeilen 90–94; ergänzend S04 Zeile 35",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:f27af4be-26be-5f1e-9131-480e800f6b16",
+      "claim": "Das PSU wandelt elektrische Energie aus der Steckdose in für Komponenten nutzbare Energie um.",
+      "sourceId": "source:ibm-computer-hardware",
+      "locator": "Abschnitt „Internal computer hardware“, Zeile 36",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:8209fc20-ac84-5fe6-ba37-a4b532b20beb",
+      "claim": "Kühlsysteme verhindern, dass Hardware während des Betriebs überhitzt.",
+      "sourceId": "source:ibm-computer-hardware",
+      "locator": "Abschnitt „Internal computer hardware“, Zeile 37",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:e9dcbe86-6590-595a-89a1-6fe25b7d26c0",
+      "claim": "Peripheriegeräte werden über physische Ports wie HDMI und USB angeschlossen.",
+      "sourceId": "source:harvard-cs50-computers-work",
+      "locator": "PDF-Seite 1, Abschnitt „Hardware“, Zeilen 44–49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:4c6fcb0e-7e74-5d6a-bdc4-d7759441c997",
+      "claim": "IBM beschreibt Drucker, Scanner, Audioausgabegeräte und Webcams mit diesen Funktionen.",
+      "sourceId": "source:ibm-computer-hardware",
+      "locator": "Abschnitt „External computer hardware“, Zeilen 47–52",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:e331eba8-00fa-55f5-bff2-85111aa20236",
+      "claim": "Eingabegeräte liefern Informationen, der Computer verarbeitet diese, Ausgabegeräte geben Ergebnisse aus.",
+      "sourceId": "source:intel-education-intro-computers",
+      "locator": "Abschnitt „Lesson 3: How Computers Get Input“, Zeile 42; Abschnitt „Lesson 6: How Computers Deliver Information“, Zeile 66; Grundmodell: Zeilen 25–32",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Fundstelle im Quelleninhalt geöffnet und mit der konkreten Aufgabenbehauptung abgeglichen. Der Beleg trägt die formulierte Grundsatzaussage; keine darüber hinausgehenden Leistungs- oder Versionsannahmen."
+    },
+    {
+      "taskId": "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
+      "claim": "USB ist eine Schnittstelle zum Anschließen von Peripheriegeräten und unterstützt Datenkommunikation.",
+      "sourceId": "source:ieee-usb-overview",
+      "locator": "Abschnitt „What Is Universal Serial Bus?“; USB als standardisierte Schnittstelle für Peripheriegeräte und Datenkommunikation",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Ergänzende Fachquelle ergänzt, da das ursprüngliche Mapping die USB-Funktion nicht ausreichend präzise belegte."
+    },
+    {
+      "taskId": "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
+      "claim": "HDMI ist eine Audio-/Video-Schnittstelle, die typischerweise zur Verbindung von Quelle und Display verwendet wird.",
+      "sourceId": "source:hdmi-licensing-overview",
+      "locator": "Abschnitt „HDMI Technology“; HDMI als digitale Video- und Audio-Schnittstelle zur Verbindung von Displays und AV-Geräten",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Offizielle HDMI-Quelle ergänzt. Aufgabenformulierung bleibt bewusst allgemein und vermeidet versionsabhängige Details."
+    },
+    {
+      "taskId": "nexoria:knowledge:2b2db5fb-a057-543e-a0ba-46e4e40bfbbb",
+      "claim": "Ein Netzwerk verbindet Geräte bzw. Netzwerke für Kommunikation und Datenaustausch.",
+      "sourceId": "source:internet-society-how-internet-works",
+      "locator": "Internet Society, „The Internet is a global network of networks“; Einleitung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:3ee9b9ba-abf2-5ae4-bde7-f014a4b77349",
+      "claim": "Ein LAN ist eine Gruppe verbundener Geräte in einem begrenzten geografischen Bereich.",
+      "sourceId": "source:cloudflare-router",
+      "locator": "Cloudflare, „Was ist ein Router?“, Abschnitt „Was ist ein Router?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:c1850fbe-b502-5ad5-bb5b-c8fad0d17410",
+      "claim": "WLAN ermöglicht die drahtlose Vernetzung von Geräten und kann Netzwerkkabel ersetzen.",
+      "sourceId": "source:bundesnetzagentur-wlan",
+      "locator": "Bundesnetzagentur, FAQ „WLAN – Im Überblick“; erster Absatz",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:a7298c82-6521-5357-910c-0ef1023ef5d3",
+      "claim": "WLAN ist eine funkbasierte Netzstruktur zur Vernetzung elektronischer Geräte.",
+      "sourceId": "source:bundesnetzagentur-wlan",
+      "locator": "Bundesnetzagentur, FAQ „WLAN – Im Überblick“; erster Absatz",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:9004c024-204c-5117-98fe-31ab6552fcd4",
+      "claim": "Ein Router verbindet zwei oder mehr IP-Netze und leitet Datenpakete an ihre Zieladressen weiter.",
+      "sourceId": "source:cloudflare-router",
+      "locator": "Cloudflare, „Was ist ein Router?“, Abschnitte „Was ist ein Router?“ und „Wie funktioniert ein Router?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:2dd567fc-6bfe-5fb9-bc7b-b0129e0c0cfd",
+      "claim": "Ein Switch verbindet Geräte innerhalb eines Netzwerks und leitet Daten zwischen diesen Geräten weiter.",
+      "sourceId": "source:cloudflare-switch",
+      "locator": "Cloudflare, „Was ist ein Netzwerk-Switch?“, Abschnitt „Was ist ein Netzwerk-Switch?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:5bd1b9aa-cdac-574c-9c8c-59ec7b8fa347",
+      "claim": "Router leiten zwischen Netzwerken weiter; Switches verbinden Geräte innerhalb eines Netzwerks.",
+      "sourceId": "source:cloudflare-router",
+      "locator": "Cloudflare, „Was ist ein Router?“, Abschnitt Router; „Was ist ein Netzwerk-Switch?“, Abschnitte Switch und Router-Vergleich",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:721838a4-65ca-5db3-9624-4877ceff5d88",
+      "claim": "Modem und Router haben unterschiedliche Funktionen, können aber in einem Gerät kombiniert sein.",
+      "sourceId": "source:cloudflare-router",
+      "locator": "Cloudflare, „Was ist ein Router?“, Abschnitt „Was ist der Unterschied zwischen einem Router und einem Modem?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:a2222b0f-d0e5-5a67-b2d1-4be360bbcc4b",
+      "claim": "WLAN ersetzt Netzwerkkabel durch drahtlose Funkverbindungen; Kabelverbindungen sind die alternative Grundform.",
+      "sourceId": "source:bundesnetzagentur-wlan",
+      "locator": "Bundesnetzagentur, FAQ „WLAN – Im Überblick“; erster Absatz",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:1791c59b-7c36-5ad4-bb2c-380ecc6f42c8",
+      "claim": "Das Internet besteht aus zehntausenden miteinander verbundenen Netzwerken unterschiedlicher Betreiber.",
+      "sourceId": "source:internet-society-how-internet-works",
+      "locator": "Internet Society, „The Internet is a global network of networks“; Einleitung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:e85bc211-32af-5246-82da-fbd9997f081d",
+      "claim": "Das Internet besteht aus unabhängig betriebenen Netzwerken; dezentrale Eigentums- und Kontrollstrukturen prägen es.",
+      "sourceId": "source:internet-society-how-internet-works",
+      "locator": "Internet Society, „How It Works“; Abschnitt „Who’s in charge of the Internet?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:4db43b39-6fbf-5f5d-b953-1333ce7c803b",
+      "claim": "Internetkommunikation nutzt Datenpakete, die von Routern anhand ihres Ziels weitergeleitet werden.",
+      "sourceId": "source:cloudflare-internet-packets",
+      "locator": "Cloudflare, „How does the Internet work?“; Abschnitt zu Routern und Datenpaketen",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:90f4ad8a-afc7-5ae1-8f9e-8f383871a3fc",
+      "claim": "Offene Internetstandards ermöglichen es unterschiedlichen Netzwerken und Geräten, miteinander zu kommunizieren.",
+      "sourceId": "source:internet-society-how-internet-works",
+      "locator": "Internet Society, „The Internet is a global network of networks“; Absatz zu offenen Standards",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:000a7460-3669-56fe-8459-a3a14e4894a2",
+      "claim": "DNS übersetzt Domainnamen in numerische IP-Adressen, die Computer zur Adressierung verwenden.",
+      "sourceId": "source:cloudflare-dns",
+      "locator": "Cloudflare, „What is DNS?“, Abschnitt „What is DNS?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:268c5ddf-4bea-5585-b235-1ae22ae6a918",
+      "claim": "Domainnamen sind menschenlesbare Namen, die DNS zu IP-Adressen auflöst.",
+      "sourceId": "source:cloudflare-dns",
+      "locator": "Cloudflare, „What is DNS?“, Einleitung und Abschnitt „What is DNS?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:b10342a1-06a0-5f2e-bc45-44ca5a9b5c39",
+      "claim": "DNS übersetzt menschenlesbare Domainnamen in numerische IP-Adressen.",
+      "sourceId": "source:cloudflare-dns",
+      "locator": "Cloudflare, „What is DNS?“, Abschnitt „What is DNS?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:f9e987f7-a892-5eff-912b-354e8590e32c",
+      "claim": "Domainnamen sind lesbar, DNS löst sie in IP-Adressen auf, die numerische Netzwerkadressen darstellen.",
+      "sourceId": "source:cloudflare-dns",
+      "locator": "Cloudflare, „What is DNS?“, Abschnitt „What is DNS?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:73f6a9b2-06fa-5756-9c74-a8baf1ecb087",
+      "claim": "Das Client-Server-Modell beschreibt die Rollen von anfragendem Client und bereitstellendem Server.",
+      "sourceId": "source:cloudflare-internet-packets",
+      "locator": "Cloudflare, „How does the Internet work?“; Abschnitte zu Webservern und bereitgestellten Inhalten",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:8c05f7a1-2cd8-5f9e-8f91-bff666bbf739",
+      "claim": "Offene, nicht proprietäre Internetstandards ermöglichen Geräten, Diensten und Anwendungen die Zusammenarbeit über unterschiedliche Netze hinweg.",
+      "sourceId": "source:internet-society-open-standards",
+      "locator": "Internet Society, „Open Internet Standards“, Einleitung: offene Standards als Voraussetzung dafür, dass Geräte, Dienste und Anwendungen zusammenarbeiten.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die neue Aufgabe ersetzt die inhaltliche Dublette zur bestehenden Frage „Unterschied zwischen Internet und World Wide Web“."
+    },
+    {
+      "taskId": "nexoria:knowledge:cbff47dc-b21e-5356-ba4c-cef0efbe6a7c",
+      "claim": "Eurostat führt das Senden und Empfangen von E-Mails als eigene Form der Online-Kommunikation auf; zeitversetzte Nutzung ist die typische Kommunikationsform.",
+      "sourceId": "source:eurostat-digitalisation-2026",
+      "locator": "Eurostat, „Digitalisation in Europe – 2026“, Abschnitt „Online activities“; E-Mail-Kommunikation",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:956e08d1-b4c0-5faa-a240-62844c02f810",
+      "claim": "Eurostat benennt Instant Messaging als verbreitete Form der Online-Kommunikation.",
+      "sourceId": "source:eurostat-digitalisation-2026",
+      "locator": "Eurostat, „Digitalisation in Europe – 2026“, Abschnitt „Online activities“; Instant Messaging",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:8c90d4a6-362d-5723-8de6-c66d18a600cb",
+      "claim": "Eurostat führt Telefon- und Videoanrufe über das Internet als Kommunikationsaktivität auf.",
+      "sourceId": "source:eurostat-digitalisation-2026",
+      "locator": "Eurostat, „Digitalisation in Europe – 2026“, Abschnitt „Online activities“; phone or video calls",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:f352f0ac-dd54-53e5-90eb-54c1a32f3154",
+      "claim": "E-Mail, Instant Messaging sowie Telefon- und Videoanrufe werden als unterschiedliche Online-Kommunikationsformen erfasst.",
+      "sourceId": "source:eurostat-digitalisation-2026",
+      "locator": "Eurostat, „Digitalisation in Europe – 2026“, Abschnitt „Online activities“; E-Mail, instant messaging, phone/video calls",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:666c06d6-01d1-538b-b8a2-649866c2daa5",
+      "claim": "Netzwerke übertragen digitale Daten zwischen verbundenen Geräten und Diensten; Daten werden dabei paketweise weitergeleitet.",
+      "sourceId": "source:cloudflare-internet-packets",
+      "locator": "Cloudflare, „How does the Internet work?“; Abschnitte zu Datenpaketen und Weiterleitung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:1daa796c-3edc-59b3-8b2e-5f8fb016b995",
+      "claim": "Eurostat unterscheidet E-Mail, Instant Messaging und Telefon-/Videoanrufe als verschiedene Kommunikationsformen; die zeitliche Einordnung folgt ihrer typischen Nutzung.",
+      "sourceId": "source:eurostat-digitalisation-2026",
+      "locator": "Eurostat, „Digitalisation in Europe – 2026“, Abschnitt „Online activities“; E-Mail und Videoanrufe",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die angegebene Fundstelle stützt den eng formulierten Claim; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:49221a44-93b5-5845-9407-d26c1fd8cbeb",
+      "claim": "Ein Betriebssystem vermittelt zwischen Nutzer und Hardware und kontrolliert die Ausführung von Programmen.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „What is an operating system?“; Zeilen 130–132",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1f82ca15-2eec-5b56-86e9-9fd289c4a85c",
+      "claim": "Windows, macOS und Linux werden als Betriebssysteme eingeordnet; Programme laufen auf einem Betriebssystem.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitte „What is an operating system?“ und „Types of operating systems“, Zeilen 130–146",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1518f6bc-a995-52d7-a9dc-0f68a8370c49",
+      "claim": "Das Betriebssystem ist Schnittstelle zwischen Nutzer und Hardware und koordiniert Software- und Hardwarezugriffe.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitte „What is an operating system?“ und „The operating system’s job“, Zeilen 132–141",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:97a1ee11-e955-5a83-8b76-6c6a0968c7b8",
+      "claim": "OpenTextBC nennt Windows, iOS, Android, macOS und Linux als Betriebssysteme; Google beschreibt ChromeOS als installiertes Betriebssystem auf Chromebooks.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Operating system“, Zeilen 151–154; Google Chromebook-Hilfe, Zeilen 23–26",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:88afad01-0a39-51cb-9fea-efa692c25b65",
+      "claim": "OS-Aufgaben umfassen file, memory und process management sowie input/output handling.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „The operating system’s job“, Zeilen 135–138",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:58447945-ec39-56dc-b9d3-0ac9f0158ef9",
+      "claim": "Mehrere Programme benötigen gleichzeitig CPU, Speicher und Storage; das Betriebssystem koordiniert ihre Versorgung.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „The operating system’s job“, Zeilen 137–138",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:b1234b17-1df3-59d6-bf88-bf4145f4fd91",
+      "claim": "UOW beschreibt unterschiedliche visuelle Betriebssystemoberflächen und ihre grafischen Elemente wie Symbole und Menüs.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 142–156",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:a709bf9a-8fe5-5436-9dd1-ea92e019d81d",
+      "claim": "Betriebssystemoberflächen unterscheiden sich visuell und organisieren Programme und Funktionen über grafische Elemente.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 145–156",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3ea8e3b7-3886-57a8-92d3-1605402786ef",
+      "claim": "UOW sagt ausdrücklich, dass Betriebssysteme visuell unterschiedlich erscheinen und Funktionen anders organisieren können.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 142–146",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:6b11c962-adb3-5e54-bf15-341fcb4369b6",
+      "claim": "Die UOW beschreibt Startmenü, Taskleiste, Dock und Dash als Zugänge zu Programmen, Dateien und Funktionen.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Abschnitt „Types of operating systems“, Zeilen 145–156",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:6363215e-f8a6-51a0-819e-f5494d1fa2a2",
+      "claim": "ChromeVox ist ein integrierter Screenreader, der Bildschirmtext vorliest.",
+      "sourceId": "source:google-chromevox-screenreader",
+      "locator": "Google-Hilfe „Integrierten Screenreader von Chromebook verwenden“, Einleitung",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:e08a58a2-1c38-5f43-8f79-daf788aedb13",
+      "claim": "Google ordnet Apps konkreten Aufgaben wie Dokumente erstellen, Tabellen erstellen und Fotos bearbeiten zu.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Zeilen 27–49 und 109–119",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:99759718-e7b4-53e0-a3da-f5b7c06f8e51",
+      "claim": "Google listet Docs zum Erstellen von Dokumenten, Sheets für Tabellen und Slides für Präsentationen.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Zeilen 36–49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:c3a68ad2-7cb3-5181-87e7-cb83ceef75ec",
+      "claim": "Google ordnet Sheets und Excel dem Erstellen von Tabellen zu.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Abschnitt „Create a spreadsheet“, Zeilen 41–44",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:670abd5b-835f-552c-8161-ccec69801b1b",
+      "claim": "Google ordnet Slides und PowerPoint dem Erstellen von Präsentationen zu.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Abschnitt „Create a presentation“, Zeilen 46–49",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:7372313d-5079-5a8b-927d-a3ee17640449",
+      "claim": "Ein Webbrowser ist eine Anwendung, die Webseiten aus dem Web abruft und anzeigt.",
+      "sourceId": "source:mdn-browser-glossary",
+      "locator": "MDN Glossar, Eintrag „Browser“, Definition im Seitenanfang",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Definition durch MDN; Betriebssystem-Abgrenzung zusätzlich durch UOW OS-Definition gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:7b81f32b-7809-5dac-8949-2c7cf81c5046",
+      "claim": "Google listet Fotoeditoren unter Kreativitäts-Apps und Musik-/Videoangebote unter Entertainment-Apps.",
+      "sourceId": "source:google-recommended-chromebook-apps",
+      "locator": "Google „Recommended Chromebook apps“, Zeilen 71–89 und 109–140",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1c9013c6-f8ea-55e4-a996-64eb51a0f44b",
+      "claim": "Betriebssysteme führen mehrere Programme aus; Anwendungen erfüllen unterschiedliche Nutzeraufgaben.",
+      "sourceId": "source:uow-understanding-operating-systems",
+      "locator": "UOW, Zeilen 132–138; Google App-Kategorien, Zeilen 36–49 und 109–119",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:7ee73412-3b45-50ce-99e8-8c8f1f3760aa",
+      "claim": "Google weist darauf hin, dass Android-App-Unterstützung vom Chromebook-Modell abhängt und die Verfügbarkeit im Play Store geprüft werden kann.",
+      "sourceId": "source:google-chromebook-basics",
+      "locator": "Google Chromebook-Hilfe, Abschnitt „Apps auf einem Chromebook verwenden“, Zeilen 42–58",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:ccc96ce4-1575-5ce1-8b1b-ea4e9a0e87eb",
+      "claim": "OpenTextBC definiert Dateien als Speichereinheiten mit Informationen und Ordner als virtuelle Organisationsräume.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Files and folders“, Zeilen 155–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:6bf9d53d-a02c-541f-98be-57b8f3b33aed",
+      "claim": "Ordner dienen dazu, Dateien zu speichern und zu organisieren; Unterordner bilden eine hierarchische Struktur.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Files and folders“, Zeilen 155–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:c846346f-0439-50c4-ac84-623ae5ab72b1",
+      "claim": "OpenTextBC beschreibt Dateinamen als eindeutige Namen zur Identifikation von Dateien.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Abschnitt „Files and folders“, Zeilen 161–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:772f5bee-2d03-5ec3-812f-5fed07d0028b",
+      "claim": "Microsoft dokumentiert die Suche nach Dokumentnamen oder Schlüsselwörtern über Taskleiste und Explorer.",
+      "sourceId": "source:microsoft-windows-find-files-apps",
+      "locator": "Microsoft Support, Abschnitt „Dateisuche“, Zeilen 124–140",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:bd784dd0-adac-5948-b204-76090809da17",
+      "claim": "OpenTextBC behandelt die grundlegenden Dateioperationen einschließlich Kopieren, Verschieben, Löschen und Umbenennen.",
+      "sourceId": "source:open-textbook-operating-system-basics",
+      "locator": "OpenTextBC, Inhaltsübersicht, Zeilen 101–104; Abschnitt „Files and folders“, Zeilen 155–163",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Claim wird von der angegebenen Fundstelle gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:55e31713-c38c-5819-bed2-547ed06113f0",
+      "claim": "Die Dateiendung gibt einen Hinweis auf den Dateityp; durch bloßes Umbenennen wird der Dateiinhalt nicht in ein anderes Format konvertiert.",
+      "sourceId": "source:microsoft-common-file-extensions",
+      "locator": "Microsoft Support, Einleitung und Abschnitt „Allgemeine Dateinamenerweiterungen“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Stützung: Microsoft beschreibt die Erweiterung als Kennzeichen des Dateityps und erklärt, dass Umbenennen keine Formatkonvertierung bewirkt."
+    },
+    {
+      "taskId": "nexoria:knowledge:ffe1fd65-5f16-5d0f-b999-7d8b9f460224",
+      "claim": "Pseudocode drückt Algorithmen in einer strukturierten, menschenlesbaren Form aus, ohne eine konkrete Programmiersprache vorauszusetzen.",
+      "sourceId": "source:harvard-cs50-pseudocode",
+      "locator": "CS50 „Pseudocode“, Abschnitt „Overview“ und „Elements of Pseudocode“; algorithmische Abläufe können ohne konkrete Programmiersprache beschrieben werden.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Ersetzt eine semantische Dublette zur bestehenden Kategorie-4-Frage „Was ist ein Algorithmus?“."
+    },
+    {
+      "taskId": "nexoria:knowledge:dd5b6b15-b0aa-547e-bc9d-664ea6244365",
+      "claim": "Algorithmen benötigen präzise und nachvollziehbare Anweisungen.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Abschnitt „1 Introduction“ – klare, kleine und präzise Schritte.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:b15a1744-9566-52e8-b7e8-770a79a416dd",
+      "claim": "Sequenz bezeichnet die Ausführung von Anweisungen in einer Reihenfolge.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Abschnitt „2 Sequence“ und Zusammenfassung – sequence, one instruction per line.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:80406e2f-8fa5-590b-9157-8c18b09581b5",
+      "claim": "Variablen und Zuweisungen speichern und aktualisieren Daten.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Zusammenfassung – variables and assignment to store and update data.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:5bc4ec14-504d-520c-a350-73c0a37005f6",
+      "claim": "Zuweisungen können den in einer Variablen gespeicherten Wert aktualisieren.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Zusammenfassung – variables and assignment to store and update data.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:a10974d2-43a1-511f-b8cf-d21ce01cd4dc",
+      "claim": "Einfache Datentypen umfassen Zahlen, Zeichenketten und Wahrheitswerte.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Data and processes in computing“, Abschnitt „2 Forms of data“ – Unterabschnitte Numbers, Characters und Truth values.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:b1da25c2-e1cb-51f7-96d2-90d772f9cea1",
+      "claim": "Der Einführungskurs behandelt Eingaben und Ausgaben als grundlegende Programmbausteine.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Zusammenfassung – input from keyboard und output to screen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:dfc61f30-88ec-577d-9471-c6da1410c738",
+      "claim": "Selection/if-else wählt abhängig von Bedingungen unterschiedliche Anweisungen.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Abschnitt „3 Selection“ und Zusammenfassung – selection (if-else).",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:7649372c-95aa-5151-8925-1cf0fa01c072",
+      "claim": "Eine Auswahlstruktur führt abhängig vom Ergebnis einer Bedingung einen Anweisungszweig aus.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Abschnitt „3 Selection“ – if/else-Auswahl.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:4bb0b32c-02d9-52fa-ad85-e08ecaffaa57",
+      "claim": "Iteration/Schleifen führen Anweisungen wiederholt aus.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Abschnitt „4 Iteration“ und Zusammenfassung – for- und while-loops.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:9d1577de-1942-5fee-b92e-c048cef88b42",
+      "claim": "Der Kurs führt for- und while-Schleifen als Iterationsformen ein.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Abschnitte „4 Iteration“ und „6 Iteration (part 2)“; Zusammenfassung – for and while loops.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:23130bec-b036-5cf1-a003-012540561072",
+      "claim": "Funktionen sind ein grundlegender Programmbaustein; der Kurs behandelt Funktionen ausdrücklich.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Abschnitt „5 Functions“ und Zusammenfassung – functions.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:17f96ac3-2324-5fc3-b64c-37f42fdae947",
+      "claim": "Der OpenLearn-Kurs behandelt Funktionen und Eingabefunktionen; Parameter werden als Eingabewerte im Aufgabenbeispiel verwendet.",
+      "sourceId": "source:openlearn-algorithmic-design-glossary",
+      "locator": "OpenLearn Glossary, Eintrag „parameters“ – Variable, die innerhalb der Funktionsdefinition in Klammern aufgeführt wird.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle definiert Parameter ausdrücklich im Programmierkontext; die Aufgabenfrage verwendet einen einzelnen übergebenen Wert als Beispiel."
+    },
+    {
+      "taskId": "nexoria:knowledge:6d59316b-a906-5c50-bb26-bb58e725517d",
+      "claim": "Programmiersprachen haben festgelegte Syntax und Grammatik; Fehler wie falsche Schreibweise oder fehlende Zeichen können Fehler auslösen.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Zusammenfassung – syntax and grammar are more constrained than natural language.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:f3adf87a-a687-5981-b89f-a8eb5ebb601a",
+      "claim": "OpenLearn betont das Testen und Korrigieren von Fehlern im Programmierprozess.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Zusammenfassung – testing thoroughly und Fehler durch Syntax-/Datentypfehler.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:c4058352-43a2-5d12-9edc-659f8e1b8b92",
+      "claim": "OpenLearn empfiehlt gründliches Testen; aus einzelnen erfolgreichen Tests folgt kein vollständiger Fehlerfreiheitsbeweis.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Zusammenfassung – testing thoroughly; Schlussfolgerung zur begrenzten Reichweite einzelner Tests.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:2a3d7894-2044-5dde-b044-7a5a1decbf8a",
+      "claim": "Wahrheitswerte sind eine grundlegende Datenform; die Operatorbedeutungen werden hier als elementare Aussagenlogik operationalisiert.",
+      "sourceId": "source:bbc-boolean-logic",
+      "locator": "PDF-Seite 21, Abschnitt „CONCEPT: BOOLEAN LOGIC“ – Definitionen von AND, OR und NOT; Seite 22 ergänzt Anwendungsbeispiele.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle definiert AND, OR und NOT ausdrücklich. Aufgabenanwendung auf die konkrete Alltagssituation ist direkt daraus abgeleitet; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:fdc0e673-fb21-5248-88f2-4aac3c7e6047",
+      "claim": "Wahrheitswerte können als wahr oder falsch modelliert und in logischen Aussagen kombiniert werden.",
+      "sourceId": "source:bbc-boolean-logic",
+      "locator": "PDF-Seite 21, Abschnitt „CONCEPT: BOOLEAN LOGIC“ – Definitionen von AND, OR und NOT; Seite 22 ergänzt Anwendungsbeispiele.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle definiert AND, OR und NOT ausdrücklich. Aufgabenanwendung auf die konkrete Alltagssituation ist direkt daraus abgeleitet; redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:1f76cf93-af88-5020-a9d3-10171eb7558b",
+      "claim": "Listen werden als Datenstruktur bzw. collection of values behandelt.",
+      "sourceId": "source:openlearn-simple-coding",
+      "locator": "OpenLearn „Simple coding“, Zusammenfassung – data structures (lists); Abschnitt „4 Iteration“ – Verarbeitung einer Liste.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:41d1b72c-6c38-5c17-b0e7-d700e118aa3d",
+      "claim": "OpenLearn beschreibt präzise, kleine Schritte als Grundlage algorithmischen Problemlösens; Zerlegung wird im Konzept als computational-thinking-Prinzip geführt.",
+      "sourceId": "source:computing-at-school-decomposition",
+      "locator": "PDF-Seite 8, Abschnitt „Decomposition“ – komplexe Probleme in Teile zerlegen; Teile separat bearbeiten und später integrieren.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle beschreibt Decomposition ausdrücklich und enthält ein anschauliches Beispiel."
+    },
+    {
+      "taskId": "nexoria:knowledge:b6650e52-3d84-51a7-b39e-43fd1122b100",
+      "claim": "Binärziffern sind die Symbole 0 und 1, mit denen digitale Informationen dargestellt werden.",
+      "sourceId": "source:teachcomputing-representations-ks3",
+      "locator": "Teach Computing „Representations – from clay to silicon“, Einleitung und Lesson 3 „Binary digits“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:46ce144b-9a0b-543c-8489-53dbd3394049",
+      "claim": "Ein Byte umfasst definitionsgemäß acht Bits.",
+      "sourceId": "source:nist-csrc-byte",
+      "locator": "NIST CSRC Glossary, Eintrag „Byte“ – Definition „A sequence of eight bits“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "NIST definiert Byte ausdrücklich als Folge von acht Bits."
+    },
+    {
+      "taskId": "nexoria:knowledge:d206ad5e-d853-5faf-9ff5-124fb14839f6",
+      "claim": "Das Binärsystem ist ein Stellenwertsystem mit den Ziffern 0 und 1; Teach Computing behandelt Zahlensysteme und Umrechnung zwischen Basen.",
+      "sourceId": "source:teachcomputing-data-representations-ks4",
+      "locator": "Teach Computing „Data representations“, Abschnitt Number bases; Lernziele zu binären Zahlensystemen und Umrechnung.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:91489928-fd7b-5431-9bdd-da5f7f2b9a58",
+      "claim": "Digitale Systeme repräsentieren Text und Bilder mithilfe codierter Daten; die curriculare Einheit führt beide Darstellungsformen explizit auf.",
+      "sourceId": "source:teachcomputing-data-representations-ks4",
+      "locator": "Teach Computing „Data representations“, Lessons „Representing text“ und „Representing bitmap images“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    },
+    {
+      "taskId": "nexoria:knowledge:1bcc66cc-0aff-53e4-83e0-219e29f5a0ee",
+      "claim": "Die Lehrressource behandelt lossy und lossless compression als unterschiedliche Verfahren der Datenrepräsentation.",
+      "sourceId": "source:teachcomputing-data-representations-ks4",
+      "locator": "Teach Computing „Data representations“, Lesson 15 „Lossy and lossless compression“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkte Themenfundstelle geprüft; bei als partial markierten Zuordnungen stützt die Quelle das Grundkonzept, die konkrete Aufgabenanwendung ist didaktische Operationalisierung. Unabhängige redaktionelle Einzelprüfung bleibt offen."
+    }
+  ]
+}

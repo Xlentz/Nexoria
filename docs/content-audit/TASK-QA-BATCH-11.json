@@ -1,0 +1,438 @@
+{
+  "batchId": "sport-bewegung-rc13-03",
+  "reviewDate": "2026-12-07",
+  "total": 25,
+  "reviewed": 20,
+  "retired": 5,
+  "draft": 0,
+  "published": 0,
+  "tasks": [
+    {
+      "contentId": "nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 50,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:546a94f5-237a-5b20-8fef-67a85f9b047a",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 51,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:d886a344-0564-5e85-aec2-3261ed369733",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 52,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: die Zuordnung von Olympia zur Antike ist bereits in Aufgabe 51 und die IOC-Gründung 1894 in Aufgabe 55 abgedeckt.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:5edf66c5-077c-5c5b-aaca-914341bd97ab",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 53,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 54,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:8f226830-b735-58f2-a3a8-c76c43696231",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 55,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:fd497529-64fc-5627-be49-664cc28e214e",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 56,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:49cfec80-259d-54f7-baec-91f369c8e3b3",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 57,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:4c36afe8-3775-5f62-beef-322036e3176f",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 58,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:9bfb8896-a818-5c1b-8dcc-d35b1469deb0",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 59,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: die Rolle internationaler Sportfachverbände ist bereits in der umfassenden Zuordnungsaufgabe 59 enthalten.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:968aff1e-74bc-57ba-b146-533217531e0f",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 60,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: die Rolle nationaler Olympischer Komitees ist bereits in der umfassenden Zuordnungsaufgabe 59 enthalten.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:f275675a-43cb-589e-af29-61852eb10049",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 61,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: die Rolle des Organisationskomitees ist bereits in der umfassenden Zuordnungsaufgabe 59 enthalten.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 62,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 63,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:ce400095-9237-503a-bf26-76fcbf9d1f1f",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 64,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:11e39378-fe07-580e-97ba-eeadb76583d7",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 65,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:be436d78-a355-5e38-a760-dd8988d79b78",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 66,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:97b3512a-a820-5070-9899-3a056026f5b1",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 67,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: die drei historischen Meilensteine 1948, 1960 und 1989 werden bereits einzeln in den Aufgaben 64, 66 und 67 geprüft.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:5a608776-abe7-5be9-b9f3-4c1d3190a7b0",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 68,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:dbefb641-d77b-5442-bc52-97ff5c48a7d5",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 69,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:097ee7a4-2f41-5c69-9327-3e6ef2100198",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 70,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:af39f7e7-60ca-50f0-bbb4-44014081a717",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 71,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:c4a4b48b-bacd-5153-be2e-602f0eed7176",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 72,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:cfc78469-1ce7-577d-ab45-9ce9a2c43e0c",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 73,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+      "sourceFile": "public/content/knowledge/sport-bewegung/tasks.json",
+      "sourceIndex": 74,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    }
+  ]
+}

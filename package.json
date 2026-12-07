@@ -1,0 +1,31 @@
+{
+  "name": "nexoria",
+  "private": true,
+  "version": "0.9.6-rc.13",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build && node scripts/sanitize-deployment.mjs && node scripts/generate-sw.mjs",
+    "preview": "vite preview",
+    "validate:content": "python scripts/validate_content.py public/content/knowledge/natur-umwelt/tasks.json public/content/knowledge/zahlen-mathematik/tasks.json public/content/knowledge/geschichte-welt/tasks.json public/content/knowledge/wissenschaft-welt/tasks.json public/content/knowledge/technik-digitales/tasks.json public/content/knowledge/sport-bewegung/tasks.json public/content/knowledge/sprache-kommunikation/tasks.json public/content/logic/logic-reasoning/tasks.json public/content/logic/patterns-sequences/tasks.json public/content/logic/spatial-thinking/tasks.json public/content/logic/strategy-planning/tasks.json public/content/logic/brain-teasers/tasks.json",
+    "test:content": "python -m unittest discover -s tests -p \"test_*.py\" -v",
+    "test:adaptive": "node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs tests/languageCommunicationIntegration.test.mjs tests/thinkingTaskOrder.test.mjs tests/deploymentSanitization.test.mjs",
+    "test": "npm run test:content && npm run test:adaptive",
+    "quality:math": "python scripts/quality_gate.py public/content/knowledge/zahlen-mathematik/tasks.json",
+    "sync:technology-digital": "node scripts/sync-technology-digital.mjs",
+    "quality:sport": "python scripts/quality_gate.py public/content/knowledge/sport-bewegung/tasks.json public/content/knowledge/sport-bewegung/CATEGORY-QA-REPORT.json",
+    "release:gate": "python scripts/release_gate.py"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0"
+  }
+}

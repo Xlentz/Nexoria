@@ -1,0 +1,1376 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:86c558f1-c2af-517d-ba24-30bf04ecaba4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.activity-basics",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Formulierung ist ein konkretes Trainingsziel statt einer allgemeinen Absicht?",
+    "explanation": "Ein konkretes Trainingsziel beschreibt eine erkennbare, überprüfbare Veränderung oder Leistung. „Fitter werden“ bleibt ungenau; ein klarer Bezug zu einer Strecke und Zeit ist messbarer. Ziele müssen dennoch realistisch und individuell passend sein.",
+    "difficulty": "easy",
+    "learningObjective": "Ein konkretes Trainingsziel von einer unbestimmten Absicht unterscheiden.",
+    "hints": [
+      "Ein konkretes Ziel beschreibt, woran man die angestrebte Veränderung erkennen kann."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "In sechs Wochen eine festgelegte Laufstrecke ohne Pause bewältigen."
+        },
+        {
+          "id": "b",
+          "text": "Irgendwie sportlicher werden."
+        },
+        {
+          "id": "c",
+          "text": "Ab und zu vielleicht trainieren."
+        },
+        {
+          "id": "d",
+          "text": "Immer besser sein als alle anderen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:cf404907-df63-5a60-866a-7e31da1f4dce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Trainingsform zielt besonders darauf, eine Belastung über längere Zeit aufrechterhalten zu können?",
+    "explanation": "Ausdauertraining zielt darauf, eine körperliche Belastung über längere Zeit aufrechtzuerhalten. Beispiele sind längeres Laufen, Radfahren oder Schwimmen.",
+    "difficulty": "easy",
+    "learningObjective": "Das Ziel von Ausdauertraining benennen.",
+    "hints": [
+      "Gesucht ist die Fähigkeit, nicht schnell zu ermüden."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ausdauertraining"
+        },
+        {
+          "id": "b",
+          "text": "Reines Beweglichkeitstraining"
+        },
+        {
+          "id": "c",
+          "text": "Techniktraining für einen einzelnen Wurf"
+        },
+        {
+          "id": "d",
+          "text": "Entspannung ohne körperliche Belastung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1078b187-33d8-56c2-a6f8-ee1e10bb3db9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage beschreibt Krafttraining am besten?",
+    "explanation": "Krafttraining beansprucht die Muskulatur gegen einen Widerstand. Der Widerstand kann beispielsweise durch Gewichte, Geräte oder das eigene Körpergewicht entstehen.",
+    "difficulty": "easy",
+    "learningObjective": "Das grundlegende Merkmal von Krafttraining erkennen.",
+    "hints": [
+      "Überlege, was Muskeln bei Liegestützen oder beim Heben eines Gewichts überwinden müssen."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Muskeln arbeiten gegen einen Widerstand."
+        },
+        {
+          "id": "b",
+          "text": "Man bewegt sich ausschließlich möglichst lange ohne Pause."
+        },
+        {
+          "id": "c",
+          "text": "Man trainiert nur die Beweglichkeit der Gelenke."
+        },
+        {
+          "id": "d",
+          "text": "Man übt ausschließlich Atemtechniken."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:83e90b86-9894-507a-b8f6-7fc68e28bae5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.classify-activity",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage zur Beweglichkeit ist am treffendsten?",
+    "explanation": "Beweglichkeit beschreibt, wie weit Gelenke bzw. Körperbereiche Bewegungen ausführen können. Beweglichkeitstraining soll den nutzbaren Bewegungsumfang erhalten oder verbessern.",
+    "difficulty": "easy",
+    "learningObjective": "Beweglichkeit als körperliche Fitnesskomponente beschreiben.",
+    "hints": [
+      "Denke an die Frage, wie weit eine Bewegung ausgeführt werden kann."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie beschreibt den möglichen Bewegungsumfang."
+        },
+        {
+          "id": "b",
+          "text": "Sie beschreibt ausschließlich die Geschwindigkeit beim Sprint."
+        },
+        {
+          "id": "c",
+          "text": "Sie ist dasselbe wie Ausdauer."
+        },
+        {
+          "id": "d",
+          "text": "Sie bedeutet, möglichst viel Gewicht zu heben."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3ebf04c4-837e-59b8-8dee-6ae1048a79ed",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.endurance-strength",
+    "competenceId": "sport.training-fitness.classify-activity",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet „aerob“ bei einer körperlichen Belastung?",
+    "explanation": "„Aerob“ bezeichnet die Energiegewinnung unter Beteiligung von Sauerstoff. Bei vielen länger andauernden Belastungen spielt die aerobe Energiebereitstellung eine wichtige Rolle. Die Energiesysteme arbeiten im Körper nicht strikt getrennt.",
+    "difficulty": "easy",
+    "learningObjective": "Den Begriff aerob im Trainingskontext erklären.",
+    "hints": [
+      "Das Wort bezieht sich auf die Rolle von Sauerstoff."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Energiegewinnung erfolgt unter Beteiligung von Sauerstoff."
+        },
+        {
+          "id": "b",
+          "text": "Die Bewegung findet ausschließlich im Wasser statt."
+        },
+        {
+          "id": "c",
+          "text": "Die Muskeln arbeiten dabei grundsätzlich ohne Energie."
+        },
+        {
+          "id": "d",
+          "text": "Die Belastung dauert immer genau eine Minute."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f9b98b9c-2f48-5b73-8494-fb171bc237a5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.classify-activity",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die drei Belastungssituationen nach dem Talk-Test ihrer Intensität zu.",
+    "explanation": "Bei moderater Intensität kann eine Person normalerweise sprechen, aber nicht singen. Bei hoher Intensität sind meist nur wenige Wörter möglich, bevor man Luft holen muss. Das ist eine Faustregel; die tatsächliche Belastung hängt auch von der Person ab.",
+    "difficulty": "easy",
+    "learningObjective": "Moderate und hohe Belastungsintensität anhand des Talk-Tests unterscheiden.",
+    "hints": [
+      "Frage dich, wie leicht während der Bewegung noch gesprochen werden kann."
+    ],
+    "sources": [
+      {
+        "label": "Measuring Physical Activity Intensity",
+        "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+        "publisher": "Centers for Disease Control and Prevention",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Zügiges Gehen: Sprechen ist möglich, Singen nicht."
+        },
+        {
+          "id": "b",
+          "text": "Sehr anstrengendes Laufen: nur wenige Wörter am Stück möglich."
+        },
+        {
+          "id": "c",
+          "text": "Ruhiges Sitzen ohne Anstrengung."
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Moderate Intensität"
+        },
+        {
+          "id": "x",
+          "text": "Hohe Intensität"
+        },
+        {
+          "id": "y",
+          "text": "Keine nennenswerte körperliche Belastung"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5064e23e-1a2f-5122-9b7b-69114ede6cc3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Trainingsmerkmale ihrer Bedeutung zu.",
+    "explanation": "Die FITT-Merkmale beschreiben vier Aspekte einer Trainingsbelastung: Häufigkeit, Intensität, Zeit bzw. Dauer und Art der Aktivität. Sie helfen, ein Training zu beschreiben, sind aber allein noch kein individueller Trainingsplan.",
+    "difficulty": "medium",
+    "learningObjective": "Frequenz, Intensität, Zeit und Trainingsart auseinanderhalten.",
+    "hints": [
+      "Die vier Merkmale beantworten unterschiedliche Fragen zu einer Trainingseinheit."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "Wie oft wird trainiert?"
+        },
+        {
+          "id": "b",
+          "text": "Wie anstrengend ist die Belastung?"
+        },
+        {
+          "id": "c",
+          "text": "Wie lange dauert die Einheit?"
+        },
+        {
+          "id": "d",
+          "text": "Welche Aktivität wird ausgeführt?"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Häufigkeit"
+        },
+        {
+          "id": "x",
+          "text": "Intensität"
+        },
+        {
+          "id": "y",
+          "text": "Dauer"
+        },
+        {
+          "id": "z",
+          "text": "Art der Aktivität"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        },
+        {
+          "leftId": "d",
+          "rightId": "z"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:236a4818-fa32-5e9a-a775-59602c172d66",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zwei Personen absolvieren dieselbe Trainingseinheit. Warum kann sie sich für beide unterschiedlich anstrengend anfühlen?",
+    "explanation": "Menschen unterscheiden sich unter anderem in ihrer bisherigen Fitness, Erfahrung und Tagesform. Deshalb kann dieselbe äußere Belastung für verschiedene Personen unterschiedlich anstrengend sein.",
+    "difficulty": "medium",
+    "learningObjective": "Individuelle Unterschiede bei Belastungsempfinden erkennen.",
+    "hints": [
+      "Die äußere Aufgabe ist gleich, aber die Personen bringen unterschiedliche Voraussetzungen mit."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Fitness und Tagesform unterschiedlich sein können."
+        },
+        {
+          "id": "b",
+          "text": "Weil eine Trainingseinheit für alle Menschen exakt gleich anstrengend ist."
+        },
+        {
+          "id": "c",
+          "text": "Weil die Körpergröße allein die Anstrengung vollständig bestimmt."
+        },
+        {
+          "id": "d",
+          "text": "Weil Training nur bei Wettkämpfen anstrengend ist."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1affa2db-1085-55f6-9c2b-a7b77d335199",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Zwei Personen gehen mit gleicher Geschwindigkeit. Warum kann sich diese Bewegung für sie unterschiedlich intensiv anfühlen?",
+    "explanation": "Die äußere Belastung kann gleich sein, während die relative Belastung unterschiedlich ausfällt. Eine Person mit geringerer Ausdauer kann dieselbe Geschwindigkeit als anstrengender empfinden. Relative Intensität berücksichtigt also die individuelle Reaktion, nicht nur die äußere Leistung.",
+    "difficulty": "hard",
+    "learningObjective": "Äußere Belastung und individuell empfundene relative Intensität unterscheiden.",
+    "hints": [
+      "Vergleiche die gleiche äußere Aktivität mit den unterschiedlichen körperlichen Voraussetzungen."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil die relative Intensität von den individuellen Voraussetzungen und der körperlichen Reaktion abhängt."
+        },
+        {
+          "id": "b",
+          "text": "Weil gleiche Geschwindigkeit für jeden Menschen dieselbe relative Anstrengung bedeutet."
+        },
+        {
+          "id": "c",
+          "text": "Weil die Intensität ausschließlich von der Kleidung abhängt."
+        },
+        {
+          "id": "d",
+          "text": "Weil die äußere Geschwindigkeit bei beiden Personen tatsächlich unterschiedlich sein muss."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8086d8fa-89c1-50a2-92c6-eecffa623b85",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt progressive Belastungssteigerung im Training?",
+    "explanation": "Progressive Belastungssteigerung bedeutet, die Trainingsanforderung schrittweise zu erhöhen, wenn die bisherige Belastung gut bewältigt wird. Eine sprunghafte Erhöhung ist damit nicht gemeint.",
+    "difficulty": "medium",
+    "learningObjective": "Das Prinzip der schrittweisen Belastungssteigerung erklären.",
+    "hints": [
+      "Entscheidend ist eine allmähliche, nicht abrupte Veränderung."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Belastung wird schrittweise und passend erhöht."
+        },
+        {
+          "id": "b",
+          "text": "Jede Trainingseinheit muss anstrengender sein als die vorherige."
+        },
+        {
+          "id": "c",
+          "text": "Die Belastung wird ohne Rücksicht auf Erholung plötzlich vervielfacht."
+        },
+        {
+          "id": "d",
+          "text": "Man trainiert dauerhaft mit exakt derselben Belastung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c00d49fe-8b00-5f31-8866-26e590b3ced3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum führt eine einzelne Trainingseinheit normalerweise noch nicht zu einer dauerhaften deutlichen Leistungssteigerung?",
+    "explanation": "Trainingsanpassungen entwickeln sich durch wiederholte, passende Belastungsreize und ausreichende Erholung über einen längeren Zeitraum. Eine einzelne Einheit kann kurzfristige Ermüdung verursachen, ist aber für sich allein kein verlässlicher Nachweis einer dauerhaften Anpassung.",
+    "difficulty": "medium",
+    "learningObjective": "Den zeitlichen Charakter von Trainingsanpassung verstehen.",
+    "hints": [
+      "Denke an einen längerfristigen Prozess statt an einen einzelnen Moment."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Anpassungen durch wiederholte Reize und Erholung entstehen."
+        },
+        {
+          "id": "b",
+          "text": "Weil der Körper sich nach jeder einzelnen Einheit vollständig und dauerhaft verändert."
+        },
+        {
+          "id": "c",
+          "text": "Weil Training keine körperlichen Anpassungen auslösen kann."
+        },
+        {
+          "id": "d",
+          "text": "Weil nur Wettkämpfe den Körper anpassen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3ec601b9-6994-56d1-b879-37d20bf7ccce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was meint das Reversibilitätsprinzip im Training?",
+    "explanation": "Das Reversibilitätsprinzip beschreibt, dass bestimmte durch Training erworbene Anpassungen bei längerer deutlicher Verringerung oder Unterbrechung des Trainings wieder zurückgehen können. Das geschieht nicht bei allen Fähigkeiten gleich schnell.",
+    "difficulty": "hard",
+    "learningObjective": "Reversibilität als Trainingsprinzip einordnen.",
+    "hints": [
+      "Es geht darum, was mit erworbenen Anpassungen geschieht, wenn Trainingsreize längere Zeit ausbleiben."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Trainingsanpassungen können bei längerer Trainingspause teilweise zurückgehen."
+        },
+        {
+          "id": "b",
+          "text": "Jede Trainingsanpassung bleibt lebenslang unverändert bestehen."
+        },
+        {
+          "id": "c",
+          "text": "Eine Trainingspause verbessert automatisch jede sportliche Fähigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Das Prinzip bedeutet, dass Training immer rückwärts ausgeführt wird."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:06ecf180-caf4-56fd-a519-1e46d905a7fb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum gehört Erholung zu einem sinnvollen Trainingsprozess?",
+    "explanation": "Training setzt einen Belastungsreiz und kann zunächst ermüden. Erholung ermöglicht dem Körper, sich von dieser Belastung zu erholen und Anpassungsprozesse zu unterstützen. Belastung und Erholung müssen deshalb zusammen betrachtet werden.",
+    "difficulty": "easy",
+    "learningObjective": "Die Funktion von Erholung im Trainingsprozess erklären.",
+    "hints": [
+      "Training beansprucht den Körper; was braucht er danach?"
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil der Körper Zeit braucht, um sich von Belastungen zu erholen."
+        },
+        {
+          "id": "b",
+          "text": "Weil Pausen jede Trainingsanpassung verhindern."
+        },
+        {
+          "id": "c",
+          "text": "Weil Erholung nur für Profisportler wichtig ist."
+        },
+        {
+          "id": "d",
+          "text": "Weil man während einer Pause automatisch fitter wird."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:3b273fae-e5ff-58d1-bd99-cef4181b5f0c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Aussage unterscheidet Belastungsreiz und Erholung richtig?",
+    "explanation": "Eine Trainingseinheit stellt einen Belastungsreiz dar. Schlaf und trainingsfreie Zeit sind Beispiele für Erholungsphasen. Beide gehören zu einer sinnvollen Trainingsgestaltung.",
+    "difficulty": "easy",
+    "learningObjective": "Belastungsreiz und Erholung anhand von Beispielen unterscheiden.",
+    "hints": [
+      "Unterscheide zwischen einer Aktivität, die beansprucht, und einer Phase, die Erholung ermöglicht."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine fordernde Laufeinheit ist ein Belastungsreiz; Schlaf und Pausen dienen der Erholung."
+        },
+        {
+          "id": "b",
+          "text": "Schlaf ist ein Belastungsreiz; eine Laufeinheit ist Erholung."
+        },
+        {
+          "id": "c",
+          "text": "Laufen und Schlafen sind beide ausschließlich Belastungsreize."
+        },
+        {
+          "id": "d",
+          "text": "Pausen sind Belastungsreize und Training ist immer Erholung."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:e012cca0-f52a-5e5e-bc4e-92f7e5823977",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum ist ausreichender Schlaf für die Regeneration wichtig?",
+    "explanation": "Schlaf ist ein wesentlicher Teil der Erholung. Er unterstützt allgemeine körperliche und geistige Regenerationsprozesse. Er ersetzt aber weder eine passende Trainingsgestaltung noch eine medizinische Behandlung bei Beschwerden.",
+    "difficulty": "easy",
+    "learningObjective": "Schlaf als Bestandteil allgemeiner Erholung einordnen.",
+    "hints": [
+      "Denke daran, dass Erholung nicht nur während einer Trainingspause am Tag stattfindet."
+    ],
+    "sources": [
+      {
+        "label": "Sleep and the athlete: narrative review and 2021 expert consensus recommendations",
+        "url": "https://bjsm.bmj.com/content/55/7/356",
+        "publisher": "British Journal of Sports Medicine",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Schlaf ist ein wichtiger Bestandteil der Erholung des Körpers."
+        },
+        {
+          "id": "b",
+          "text": "Schlaf macht jede Trainingsbelastung sofort wirkungslos."
+        },
+        {
+          "id": "c",
+          "text": "Schlaf ist nur vor Wettkämpfen wichtig."
+        },
+        {
+          "id": "d",
+          "text": "Schlaf kann jede Verletzung selbstständig heilen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:44c5048f-d493-5076-a726-4ae7bab81ef9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Warum sollte die Erholungszeit zur vorausgegangenen Trainingsbelastung passen?",
+    "explanation": "Eine anstrengende oder umfangreiche Einheit beansprucht den Körper anders als eine leichte Einheit. Trainingsplanung muss deshalb Belastung und Erholung aufeinander abstimmen. Eine einzige feste Pausenlänge für alle Situationen lässt sich daraus nicht ableiten.",
+    "difficulty": "medium",
+    "learningObjective": "Den Zusammenhang zwischen Trainingsbelastung und notwendiger Erholung erklären.",
+    "hints": [
+      "Eine kurze leichte Einheit und eine sehr anstrengende Einheit stellen nicht dieselbe Beanspruchung dar."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Belastung und Erholungsbedarf zusammen betrachtet werden müssen."
+        },
+        {
+          "id": "b",
+          "text": "Weil jede Trainingseinheit unabhängig von ihrer Anstrengung dieselbe Erholung verlangt."
+        },
+        {
+          "id": "c",
+          "text": "Weil Erholung nur nach Wettkämpfen notwendig ist."
+        },
+        {
+          "id": "d",
+          "text": "Weil Pausen den Trainingseffekt grundsätzlich verhindern."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a9b79a60-647b-54af-9fa4-9896a4579011",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.recovery",
+    "competenceId": "sport.training-fitness.reason-about-recovery",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist eine sinnvolle Reaktion, wenn man sich ungewöhnlich erschöpft fühlt und die gewohnte Belastung deutlich schwerer fällt?",
+    "explanation": "Ungewöhnliche Erschöpfung ist ein Grund, die Belastung nicht einfach weiter zu steigern. Eine Pause oder geringere Belastung kann sinnvoll sein. Bei anhaltenden Beschwerden oder gesundheitlichen Symptomen sollte fachkundiger Rat eingeholt werden; aus einem einzelnen Zeichen lässt sich keine Diagnose ableiten.",
+    "difficulty": "medium",
+    "learningObjective": "Überlastung nicht mit notwendigem Trainingsfortschritt verwechseln.",
+    "hints": [
+      "Ein Trainingsreiz soll fordern, aber ungewöhnliche Beschwerden sind kein Wettbewerb."
+    ],
+    "sources": [
+      {
+        "label": "The molecular athlete: exercise physiology from mechanisms to medals",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+        "publisher": "Physiological Reviews",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Belastung nicht weiter steigern und auf Erholung achten."
+        },
+        {
+          "id": "b",
+          "text": "Die Belastung sofort verdoppeln, um den Körper abzuhärten."
+        },
+        {
+          "id": "c",
+          "text": "Warnsignale grundsätzlich ignorieren."
+        },
+        {
+          "id": "d",
+          "text": "Ohne Pause bis zur völligen Erschöpfung weitertrainieren."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:8e3692c1-696b-5c6d-94fe-5c88be6df871",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.adaptation",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was kann passieren, wenn eine Trainingsbelastung über lange Zeit unverändert bleibt, obwohl der Körper sich daran angepasst hat?",
+    "explanation": "Wenn sich der Körper an eine Belastung angepasst hat, kann der Trainingsreiz für weitere Fortschritte zu gering werden. In der Trainingslehre wird ein solcher Stillstand häufig als Plateau bezeichnet. Eine Veränderung muss dabei passend und schrittweise erfolgen.",
+    "difficulty": "medium",
+    "learningObjective": "Ein mögliches Trainingsplateau als Folge gleichbleibender Belastung erkennen.",
+    "hints": [
+      "Überlege, ob ein unveränderter Reiz nach längerer Anpassung noch denselben Effekt hat."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weitere Fortschritte können ausbleiben, weil der Reiz nicht mehr ausreichend herausfordert."
+        },
+        {
+          "id": "b",
+          "text": "Die Leistung steigt zwangsläufig unbegrenzt weiter."
+        },
+        {
+          "id": "c",
+          "text": "Der Körper verliert sofort jede erworbene Fähigkeit."
+        },
+        {
+          "id": "d",
+          "text": "Jede Trainingseinheit wird automatisch gefährlich."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:54759199-da4c-5256-831b-6780b7072b7b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.public-health-guidelines",
+    "competenceId": "sport.training-fitness.interpret-guidelines",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche durchschnittliche tägliche Bewegungszeit empfiehlt die WHO für Kinder und Jugendliche von 5 bis 17 Jahren?",
+    "explanation": "Die WHO empfiehlt Kindern und Jugendlichen von 5 bis 17 Jahren im Durchschnitt mindestens 60 Minuten pro Tag Bewegung mit moderater bis hoher Intensität über die Woche betrachtet. Es handelt sich um einen Durchschnittswert, nicht um eine starre Grenze für jeden einzelnen Tag.",
+    "difficulty": "medium",
+    "learningObjective": "Die WHO-Bewegungsempfehlung für 5- bis 17-Jährige korrekt wiedergeben.",
+    "hints": [
+      "Achte auf die Altersgruppe und darauf, dass der Wert als Tagesdurchschnitt angegeben ist."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Mindestens durchschnittlich 60 Minuten pro Tag."
+        },
+        {
+          "id": "b",
+          "text": "Genau 20 Minuten pro Woche."
+        },
+        {
+          "id": "c",
+          "text": "Mindestens 300 Minuten an jedem einzelnen Tag."
+        },
+        {
+          "id": "d",
+          "text": "Nur an drei Tagen im Monat."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:0f54a600-86e0-572b-996c-d98c6e64287d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.public-health-guidelines",
+    "competenceId": "sport.training-fitness.interpret-guidelines",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Empfehlung nennt die WHO für Erwachsene von 18 bis 64 Jahren als wöchentlichen Richtwert für Ausdaueraktivität?",
+    "explanation": "Für Erwachsene von 18 bis 64 Jahren nennt die WHO mindestens 150 bis 300 Minuten moderate oder 75 bis 150 Minuten intensive aerobe Aktivität pro Woche – oder eine entsprechende Kombination. Das ist eine allgemeine Gesundheitsempfehlung, kein individueller Trainingsplan.",
+    "difficulty": "medium",
+    "learningObjective": "Die WHO-Empfehlung für Erwachsene nach Intensität und Wochenumfang unterscheiden.",
+    "hints": [
+      "Es gibt zwei alternative Wochenbereiche: einen für moderate und einen für intensive Aktivität."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "150–300 Minuten moderat oder 75–150 Minuten intensiv pro Woche."
+        },
+        {
+          "id": "b",
+          "text": "60 Minuten moderat an jedem Tag ohne Ausnahme."
+        },
+        {
+          "id": "c",
+          "text": "150 Minuten intensive Aktivität an jedem Tag."
+        },
+        {
+          "id": "d",
+          "text": "30 Minuten Bewegung pro Monat."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:74505bb3-4464-5c21-bc4a-73252f48a4aa",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.public-health-guidelines",
+    "competenceId": "sport.training-fitness.interpret-guidelines",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie häufig sollen Kinder und Jugendliche laut WHO muskel- und knochenstärkende Aktivitäten einbauen?",
+    "explanation": "Die WHO empfiehlt für Kinder und Jugendliche von 5 bis 17 Jahren, kräftige aerobe Aktivitäten sowie muskel- und knochenstärkende Aktivitäten an mindestens drei Tagen pro Woche einzubauen.",
+    "difficulty": "medium",
+    "learningObjective": "Die ergänzende WHO-Empfehlung zur Muskel- und Knochenstärkung bei jungen Menschen erkennen.",
+    "hints": [
+      "Die Empfehlung nennt eine Mindesthäufigkeit pro Woche."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "An mindestens drei Tagen pro Woche."
+        },
+        {
+          "id": "b",
+          "text": "Nur einmal im Monat."
+        },
+        {
+          "id": "c",
+          "text": "An jedem Tag zwingend mehrere Stunden."
+        },
+        {
+          "id": "d",
+          "text": "Ausschließlich in den Schulferien."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1f2cf9a7-c56c-5470-be82-39c5cc48a989",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.activity-basics",
+    "competenceId": "sport.training-fitness.recognize-principles",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Kann eine Person regelmäßig Sport treiben und trotzdem viel Zeit mit sitzendem Verhalten verbringen?",
+    "explanation": "Ja. Körperliche Aktivität und sitzendes Verhalten beschreiben unterschiedliche Aspekte des Tages. Eine Person kann beispielsweise regelmäßig trainieren und außerhalb dieser Zeiten dennoch lange sitzen. Deshalb ist es sinnvoll, sowohl aktiv zu sein als auch langes Sitzen zu begrenzen.",
+    "difficulty": "medium",
+    "learningObjective": "Körperliche Aktivität und sitzendes Verhalten als voneinander unterscheidbare Verhaltensdimensionen verstehen.",
+    "hints": [
+      "Betrachte den gesamten Tag und nicht nur die Sporteinheit."
+    ],
+    "sources": [
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ja. Regelmäßiger Sport schließt lange Sitzzeiten nicht automatisch aus."
+        },
+        {
+          "id": "b",
+          "text": "Nein. Wer Sport treibt, sitzt niemals längere Zeit."
+        },
+        {
+          "id": "c",
+          "text": "Nein. Sitzendes Verhalten gibt es nur bei Menschen ohne Sporterfahrung."
+        },
+        {
+          "id": "d",
+          "text": "Ja, aber nur bei Leistungssportlerinnen und Leistungssportlern."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:47f46e10-05f7-5a74-af00-ba694877edce",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Angaben in einem Trainingstagebuch helfen am ehesten, die Belastung verschiedener Einheiten zu vergleichen?",
+    "explanation": "Häufigkeit, Dauer und Intensität beschreiben wichtige Merkmale einer Trainingsbelastung. Werden sie nachvollziehbar festgehalten, lassen sich Einheiten über die Zeit besser vergleichen. Ein einzelner Messwert erklärt die Belastung jedoch nicht vollständig.",
+    "difficulty": "medium",
+    "learningObjective": "Frequenz, Dauer und Intensität als dokumentierbare Belastungsmerkmale erkennen.",
+    "hints": [
+      "Suche Angaben dazu, wie oft, wie lange und wie anstrengend trainiert wurde."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie oft, wie lange und wie intensiv trainiert wurde."
+        },
+        {
+          "id": "b",
+          "text": "Nur die Farbe der Sportkleidung."
+        },
+        {
+          "id": "c",
+          "text": "Ausschließlich die Zahl der Zuschauer."
+        },
+        {
+          "id": "d",
+          "text": "Nur die Musik, die während des Trainings lief."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:db4ee1e7-d95d-5f3f-a41b-7be3706646f5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt die subjektive Belastungseinschätzung (RPE) beim Training?",
+    "explanation": "RPE steht für „Rating of Perceived Exertion“ und beschreibt, wie anstrengend eine Person eine Belastung selbst empfindet. Die Einschätzung ist subjektiv und ergänzt andere Beobachtungen oder Messwerte; sie ist keine medizinische Diagnose.",
+    "difficulty": "medium",
+    "learningObjective": "Die subjektive Belastungseinschätzung als Möglichkeit zur Beschreibung der Trainingsintensität erkennen.",
+    "hints": [
+      "Der Begriff beschreibt die eigene Wahrnehmung der Anstrengung."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wie anstrengend sich eine Belastung für die Person anfühlt."
+        },
+        {
+          "id": "b",
+          "text": "Wie viele Zuschauer ein Training beobachten."
+        },
+        {
+          "id": "c",
+          "text": "Wie schwer die Sportkleidung ist."
+        },
+        {
+          "id": "d",
+          "text": "Wie viele Kilometer ein Gerät unabhängig von der Person anzeigt."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9e839000-f331-5b3f-bd29-868d87a1d8ad",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.training-fitness.training-load",
+    "competenceId": "sport.training-fitness.understand-concepts",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Welches Verfahren liefert welche Information zur körperlichen Aktivität? Verbinde die Paare.",
+    "explanation": "MET-Werte dienen zur Einordnung des Energieaufwands einer Aktivität und werden für absolute Intensität verwendet. Herzfrequenz und Atmung helfen, die relative Beanspruchung einer Person einzuschätzen. RPE erfasst die subjektiv empfundene Anstrengung. Eine Schrittzahl zählt Schritte, misst aber die Intensität nicht direkt.",
+    "difficulty": "medium",
+    "learningObjective": "Unterschiedliche Verfahren zur Beschreibung und Messung körperlicher Aktivität unterscheiden.",
+    "hints": [
+      "Unterscheide objektive Energieaufwandswerte, persönliche Reaktionen und reine Schrittzählung."
+    ],
+    "sources": [
+      {
+        "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
+        "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+        "publisher": "University of Minnesota Libraries Publishing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "a",
+          "text": "MET-Wert"
+        },
+        {
+          "id": "b",
+          "text": "Herzfrequenz und Atmung"
+        },
+        {
+          "id": "c",
+          "text": "RPE"
+        },
+        {
+          "id": "d",
+          "text": "Schrittzähler"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "w",
+          "text": "Einordnung der absoluten Intensität über den Energieaufwand"
+        },
+        {
+          "id": "x",
+          "text": "Hinweise auf die relative körperliche Beanspruchung"
+        },
+        {
+          "id": "y",
+          "text": "Subjektive Einschätzung der Anstrengung"
+        },
+        {
+          "id": "z",
+          "text": "Zählt Schritte, misst die Intensität aber nicht direkt"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "a",
+          "rightId": "w"
+        },
+        {
+          "leftId": "b",
+          "rightId": "x"
+        },
+        {
+          "leftId": "c",
+          "rightId": "y"
+        },
+        {
+          "leftId": "d",
+          "rightId": "z"
+        }
+      ]
+    }
+  }
+]

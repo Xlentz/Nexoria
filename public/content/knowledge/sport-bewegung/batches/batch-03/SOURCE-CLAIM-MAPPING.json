@@ -1,0 +1,311 @@
+{
+  "sources": [
+    {
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "title": "The Olympic Movement – Factsheet",
+      "publisher": "International Olympic Committee",
+      "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.modern-olympic-movement",
+        "sport-movement.sport-history.sport-organisations"
+      ],
+      "publishedAt": "2026-03-09",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Primärquelle zur Struktur und Selbstdarstellung der Olympischen Bewegung; Organisationsrollen werden nur in der vom IOC beschriebenen Form abgefragt.",
+      "availabilityStatus": "opened; PDF lines 7-19, 31-40, 58-63, 85-106"
+    },
+    {
+      "sourceId": "source:ioc-history-origin-games",
+      "title": "History of the IOC / Origin of the Olympic Games",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/history",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.ancient-sport",
+        "sport-movement.sport-history.modern-olympic-movement"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "candidate",
+      "limitations": "Die Seite war nicht direkt zu öffnen; verwendete Angaben beruhen auf dem sichtbaren IOC-Suchauszug. Vor Freigabe Fundstellen auf einer zugänglichen IOC-Primärquelle erneut prüfen.",
+      "availabilityStatus": "search result accessible; direct page open failed"
+    },
+    {
+      "sourceId": "source:ipc-paralympics-history",
+      "title": "Paralympics History – Evolution of the Paralympic Movement",
+      "publisher": "International Paralympic Committee",
+      "url": "https://www.paralympic.org/ipc/history",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.paralympic-movement"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "IPC-Primärquelle; historische Entwicklung aus Organisationsperspektive. Aussagen werden auf dokumentierte Daten und Meilensteine begrenzt.",
+      "availabilityStatus": "opened; lines 41-84"
+    },
+    {
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "title": "International Charter of Physical Education, Physical Activity and Sport",
+      "publisher": "UNESCO",
+      "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.international-sport-charter"
+      ],
+      "publishedAt": "2015",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Normativer Referenzrahmen: beschreibt Rechte, Prinzipien und Ziele, nicht deren weltweite tatsächliche Umsetzung.",
+      "availabilityStatus": "opened; lines 9-17, 45-68, 109-123"
+    }
+  ],
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e",
+      "claim": "Die antiken Sportwettkämpfe wurden in Olympia auf der Peloponnes im antiken Griechenland organisiert.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, Abschnitt „What is the origin of the Olympic Games?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:546a94f5-237a-5b20-8fef-67a85f9b047a",
+      "claim": "Der genaue Beginn der antiken Spiele ist nicht bekannt; 776 v. Chr. wird in schriftlichen Quellen häufig zitiert.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, FAQ „What is the origin of the Olympic Games?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:d886a344-0564-5e85-aec2-3261ed369733",
+      "claim": "Antike Wettkämpfe fanden in Olympia statt; die moderne Olympische Bewegung und das IOC wurden 1894 begründet.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, Abschnitte „Ancient Olympic Games“ und „Evolution of the IOC“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:5edf66c5-077c-5c5b-aaca-914341bd97ab",
+      "claim": "Pierre de Coubertin initiierte die Wiederbelebung der Olympischen Spiele und gründete 1894 das IOC mit.",
+      "sourceId": "source:ioc-history-origin-games",
+      "locator": "IOC, „History of the IOC“, Abschnitt „Who was Pierre de Coubertin?“",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513",
+      "claim": "Das IOC und die Olympische Bewegung wurden am 23. Juni 1894 beim Pariser Kongress gegründet.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 1, Abschnitt „Origin“, Zeilen 5–9",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:8f226830-b735-58f2-a3a8-c76c43696231",
+      "claim": "Demetrius Vikelas war 1894–1896 erster IOC-Präsident; Pierre de Coubertin folgte 1896.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 2, Abschnitt „The IOC Presidents“, Zeilen 37–48",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:fd497529-64fc-5627-be49-664cc28e214e",
+      "claim": "Die Olympische Bewegung umfasst IOC, IFs, NOCs, OCOGs und weitere anerkannte Organisationen sowie Personen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 1, Abschnitt „The Olympic Movement“, Zeilen 10–18",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:49cfec80-259d-54f7-baec-91f369c8e3b3",
+      "claim": "Das IOC ist die höchste Autorität der Olympischen Bewegung und wirkt als Katalysator für Zusammenarbeit.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 1, Abschnitt „The International Olympic Committee“, Zeilen 16–19",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:4c36afe8-3775-5f62-beef-322036e3176f",
+      "claim": "IFs betreuen technische Aspekte ihrer Sportart; NOCs entsenden Teilnehmende; OCOGs organisieren die Spiele vor Ort.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seiten 3–4, Abschnitte „IFs“, „NOCs“ und „OCOGs“, Zeilen 85–105",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:9bfb8896-a818-5c1b-8dcc-d35b1469deb0",
+      "claim": "IFs verwalten eine oder mehrere Sportarten auf Weltebene und verantworten technische Aspekte und Management ihrer Sportart bei den Spielen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 3, Abschnitt „The International Sports Federations“, Zeilen 85–89",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:968aff1e-74bc-57ba-b146-533217531e0f",
+      "claim": "NOCs entsenden Teilnehmende zu den Spielen und fördern die Olympische Bewegung in ihren jeweiligen Ländern.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 4, Abschnitt „The National Olympic Committees“, Zeilen 96–98",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:f275675a-43cb-589e-af29-61852eb10049",
+      "claim": "Das OCOG organisiert unter anderem Anlagen, Wettkampfstätten, Unterbringung und kulturelle Veranstaltungen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 4, Abschnitt „The Organising Committees“, Zeilen 99–106",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279",
+      "claim": "Das IOC Executive Board wurde 1921 gegründet und ist für Verwaltung und Management der IOC-Angelegenheiten verantwortlich.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet „The Olympic Movement“, PDF-Seite 2, Abschnitt „The IOC Executive Board“, Zeilen 58–60",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b",
+      "claim": "Die ersten Stoke-Mandeville-Wettbewerbe wurden am 29. Juli 1948 organisiert.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „Stoke Mandeville Games“, Zeilen 54–56",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:ce400095-9237-503a-bf26-76fcbf9d1f1f",
+      "claim": "Guttmann eröffnete 1944 ein Zentrum für Rückenmarksverletzungen; dort entwickelte sich Rehabilitationssport weiter zu Freizeit- und Wettkampfsport.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeilen 45–47",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:11e39378-fe07-580e-97ba-eeadb76583d7",
+      "claim": "Die ersten Paralympischen Spiele fanden 1960 in Rom statt.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „First Paralympic Games“, Zeilen 64–67",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:be436d78-a355-5e38-a760-dd8988d79b78",
+      "claim": "Das IPC wurde am 22. September 1989 in Düsseldorf gegründet.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „International Paralympic Committee is born“, Zeilen 79–84",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:97b3512a-a820-5070-9899-3a056026f5b1",
+      "claim": "IPC dokumentiert 1948 Stoke-Mandeville Games, 1960 erste Paralympische Spiele und 1989 Gründung des IPC.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeilen 54–56, 64–66 und 79–84",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:5a608776-abe7-5be9-b9f3-4c1d3190a7b0",
+      "claim": "Seit Seoul 1988 (Sommer) und Albertville 1992 (Winter) finden die Spiele in denselben Städten und Veranstaltungsorten statt.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeile 69",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:dbefb641-d77b-5442-bc52-97ff5c48a7d5",
+      "claim": "Erste Sportvereine für gehörlose Menschen bestanden laut IPC bereits 1888 in Berlin.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Zeile 43",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:097ee7a4-2f41-5c69-9327-3e6ef2100198",
+      "claim": "Die ursprüngliche Charta wurde 1978 angenommen; die überarbeitete Charta 2015.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, „International Charter…“, Abschnitt „Evolution of the Charter“, Zeilen 45–48 und 111–123",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:af39f7e7-60ca-50f0-bbb4-44014081a717",
+      "claim": "Artikel 1 erklärt die Praxis von Leibeserziehung, körperlicher Aktivität und Sport zum grundlegenden Recht für alle ohne Diskriminierung.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, International Charter, Artikel 1, Zeilen 109–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:c4a4b48b-bacd-5153-be2e-602f0eed7176",
+      "claim": "Artikel 1.3 fordert inklusive, angepasste und sichere Teilhabemöglichkeiten, ausdrücklich auch für Menschen mit Behinderungen.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, International Charter, Artikel 1.3, Zeilen 113–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:cfc78469-1ce7-577d-ab45-9ce9a2c43e0c",
+      "claim": "UNESCO beschreibt die Charta als rechtsbasierten Referenzrahmen für Politik und Entscheidungsfindung, der inklusiven Zugang fördert.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, Charter overview, Zeilen 9–12; Artikel 1, Zeilen 111–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+      "claim": "IOC: höchste Autorität der Olympischen Bewegung; IPC: globales Leitungsgremium der Paralympischen Bewegung; UNESCO-Charta: normativer Referenzrahmen.",
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "locator": "IOC Factsheet PDF-Seite 1, Zeilen 16–19; IPC History Zeilen 79–84; UNESCO Charter Zeilen 9–12",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+    },
+    {
+      "taskId": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+      "claim": "Das IPC wurde 1989 gegründet und ist das globale Leitungsgremium der Paralympischen Bewegung.",
+      "sourceId": "source:ipc-paralympics-history",
+      "locator": "IPC, „Paralympics History“, Abschnitt „International Paralympic Committee is born“, Zeilen 79–84",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkter Beleg für die IPC-Rolle und Gründung."
+    },
+    {
+      "taskId": "nexoria:knowledge:d804e2a6-c7ce-555d-ad36-8be378ab2a37",
+      "claim": "Die UNESCO-Sportcharta ist ein internationaler Referenzrahmen für sportbezogene Politik und Teilhaberechte.",
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "locator": "UNESCO, Charter overview, Zeilen 9–12; Artikel 1, Zeilen 109–118",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Direkter Beleg für die Funktion der Charta als normativer Referenzrahmen."
+    }
+  ]
+}

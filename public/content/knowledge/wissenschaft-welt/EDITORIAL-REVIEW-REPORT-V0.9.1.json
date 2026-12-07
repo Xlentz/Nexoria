@@ -1,0 +1,181 @@
+{
+  "release": "NEXORIA V0.9.1 – SCIENCE & SPACE EDITORIAL REVIEW",
+  "categoryId": "knowledge.science-space",
+  "reviewDate": "2026-12-04",
+  "taskCount": 100,
+  "reviewScope": [
+    "Frage und Lernziel",
+    "Antwortschlüssel und Antwortoptionen",
+    "Erklärung",
+    "Difficulty",
+    "Aufgabentyp und Payload",
+    "Quellenzuordnung und Claim-Mapping",
+    "semantische Dublettenprüfung innerhalb der Kategorie"
+  ],
+  "sourceVerification": {
+    "NASA Solar System and planets": "Planetenanzahl, Klassifikation, Planeteneigenschaften, Kuipergürtel, Orionarm; primäre NASA-Fachseiten geprüft.",
+    "NASA stars and galaxies": "Sternentwicklung, Kernfusion, Milchstraße und Galaxien; NASA-Fachseiten geprüft.",
+    "NASA Apollo and rocket resources": "Apollo, Raumfahrzeugtypen und Raketenprinzip; NASA-Material geprüft.",
+    "OpenStax Physics": "Grundlagen Physik und wissenschaftliche Methode; Lehrbuchkapitel geprüft, nicht jede Spezialaussage separat auf Kapitel-/Seitenebene belegt.",
+    "OpenStax Chemistry": "Materie, Phasen, Messungen und chemische Grundlagen; Lehrbuchkapitel geprüft.",
+    "NIST SI": "SI-Basiseinheiten und Definitionen; NIST-Fachseite geprüft.",
+    "Science Buddies": "Hypothesen, Variablen, fairer Versuch, Wiederholung und wissenschaftliche Methode; konkrete Leitfäden geprüft."
+  },
+  "sourceCaveat": "Die Quellen wurden auf Aussagepassung anhand der jeweiligen veröffentlichten Fachseiten geprüft. Für mehrere breit angelegte OpenStax-Quellen wäre eine noch feinere Kapitel-/Abschnittsreferenz wünschenswert; dies ist im Claim-Mapping als redaktionelle Restaufgabe kenntlich zu machen.",
+  "changes": [
+    {
+      "task": 22,
+      "change": "Semantische Dublette zu Aufgabe 16 beseitigt; nun Lage im Orionarm statt Galaxiename."
+    },
+    {
+      "task": 33,
+      "change": "Semantische Dublette zur Rover-Frage beseitigt; abgefragt wird nun Lander."
+    },
+    {
+      "task": 11,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 12,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 13,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 14,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 15,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 24,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 25,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 36,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 37,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 38,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 39,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 40,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 62,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 63,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 64,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 65,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 66,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 67,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 68,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 69,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 70,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 82,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 83,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 84,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 85,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 97,
+      "change": "Generische Zuordnungserklärung durch konkrete Lösungspaare ersetzt."
+    },
+    {
+      "task": 98,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 99,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 100,
+      "change": "Generische Reihenfolgeerklärung durch konkrete Reihenfolge ersetzt."
+    },
+    {
+      "task": 34,
+      "change": "Erklärung fachlich präzisiert und inhaltlich erweitert."
+    },
+    {
+      "task": 43,
+      "change": "Erklärung fachlich präzisiert und inhaltlich erweitert."
+    },
+    {
+      "task": 57,
+      "change": "Erklärung fachlich präzisiert und inhaltlich erweitert."
+    },
+    {
+      "task": 58,
+      "change": "Erklärung fachlich präzisiert und inhaltlich erweitert."
+    },
+    {
+      "task": 59,
+      "change": "Erklärung fachlich präzisiert und inhaltlich erweitert."
+    },
+    {
+      "task": 81,
+      "change": "Erklärung fachlich präzisiert und inhaltlich erweitert."
+    }
+  ],
+  "semanticDuplicateResolution": [
+    "Aufgabe 22 geändert: statt Galaxienname nun Position im Orionarm.",
+    "Aufgabe 33 geändert: statt Rover erneut abzufragen nun Definition Lander."
+  ],
+  "status": "draft",
+  "releaseDecision": "Keine automatische Veröffentlichungsfreigabe. Eine unabhängige menschliche Fachredaktion muss die 100 Einzelprüfungen bestätigen; KI-Prüfung ersetzt diese nicht."
+}

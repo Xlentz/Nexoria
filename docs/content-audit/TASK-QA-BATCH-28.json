@@ -1,0 +1,523 @@
+{
+  "batchId": "denkraum-logisches-denken-rc13-01",
+  "reviewDate": "2026-12-07",
+  "total": 30,
+  "reviewed": 30,
+  "retired": 0,
+  "draft": 0,
+  "published": 0,
+  "tasks": [
+    {
+      "contentId": "nexoria:thinking:145c5cae-92bb-4f77-887f-d42d68b40342",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 0,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:120323ac-36e7-4c0d-94e9-9f203e156df0",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 1,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:2a984d43-d1d7-4ac8-8267-415e06aa13aa",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 2,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:c9a441d6-5457-4b66-81b6-2d69f5c8e619",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 3,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:39420222-056b-4048-9cdd-520349bac035",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 4,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:e8db1c85-7699-4f8b-baa9-4bfe80844e0d",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 5,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:79bb32c0-2441-43c1-abc4-0f71d0d8b052",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 6,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:1a850af6-1522-4d6c-883e-eaa3a9226a60",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 7,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:a2703463-4eda-4892-9e34-8e989189badf",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 8,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:a7d6a602-d004-4af9-92b7-8abab0c22673",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 9,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:6324ab45-74c4-4168-9398-d3d1b1b416fb",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 10,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:4495e303-2d3d-463a-acfc-39481d7d4e13",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 11,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:00cd2b16-09a9-48c1-9a2a-07c0360e0565",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 12,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:1d1071aa-82e6-49ea-8cff-655674f6c4be",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 13,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:13c559c2-e29f-40b4-b6b3-a8b2ee14cc53",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 14,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:b2ffbe41-a141-4e6b-b1fc-081a5dd0d180",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 15,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:a1a87052-6e02-4553-95fd-5830c188ee8f",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 16,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:07a3e752-d836-4143-83ef-f13e3bc73ba6",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 17,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:b03ba80b-7797-4924-bc71-b7fda1e9a3b1",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 18,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:df42deb9-0399-4fdc-b054-5f314c4d7ae3",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 19,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:3d66b203-3d66-45a9-ade4-6656330ecf83",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 20,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:620e90d2-4b33-402c-b05f-40e33edbbf28",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 21,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "explanation"
+      ]
+    },
+    {
+      "contentId": "nexoria:thinking:57d72060-1460-4c38-aa44-50863a079d99",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 22,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:88a2c46e-7f46-428b-812e-539a50e32a0f",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 23,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:49a20886-2ce6-422d-ae03-ad36aebabd6e",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 24,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:2b5ef89f-0405-4d42-8079-1f5b5e502d16",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 25,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:049b2a8c-c78c-4046-a88c-bf2c33a9c86b",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 26,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:3c512c89-d2a1-409a-893b-24b3d2b24ccb",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 27,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:fa770f9b-bff9-4ffd-99d7-5de316c76afe",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 28,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:79b190fc-528b-42a1-b552-fa4b50b3d938",
+      "sourceFile": "public/content/logic/logic-reasoning/tasks.json",
+      "sourceIndex": 29,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Nexoria V0.9.6 RC6
+
+The production build was attempted via `npm run build`.
+The TypeScript step stopped before Vite because the workspace has no installed React / React DOM type packages and no Vite / @vitejs/plugin-react packages.
+Representative diagnostics:
+- TS2307: Cannot find module 'react' or its corresponding type declarations.
+- TS2307: Cannot find module 'react-dom/client' or its corresponding type declarations.
+- TS2307: Cannot find module 'vite' or its corresponding type declarations.
+- TS2307: Cannot find module '@vitejs/plugin-react' or its corresponding type declarations.
+- TS7026: JSX.IntrinsicElements missing because React JSX typings are unavailable.
+
+This is an environment/dependency limitation. It is not evidence that the RC6 source passes or fails a complete TypeScript build. Vite production bundling and generated service-worker verification were not reached.

@@ -1,0 +1,1355 @@
+[
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:ffe1fd65-5f16-5d0f-b999-7d8b9f460224",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wofür verwendet man Pseudocode?",
+    "explanation": "Pseudocode beschreibt den Ablauf eines Algorithmus in einer strukturierten, für Menschen lesbaren Form. Er orientiert sich an Programmcode, muss aber nicht der genauen Schreibweise einer bestimmten Programmiersprache folgen und ist normalerweise nicht direkt ausführbar.",
+    "difficulty": "easy",
+    "learningObjective": "Pseudocode als menschenlesbare Darstellung eines Algorithmus von ausführbarem Programmcode unterscheiden.",
+    "hints": [
+      "Es geht um eine verständliche Beschreibung des Lösungswegs, nicht um direkt ausführbare Befehle."
+    ],
+    "sources": [
+      {
+        "label": "Pseudocode",
+        "url": "https://cs50.harvard.edu/ap/2021/curriculum/x/references/pseudocode.pdf",
+        "publisher": "Harvard University, CS50",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Um den Ablauf eines Algorithmus verständlich zu beschreiben, ohne die Syntax einer konkreten Programmiersprache festzulegen"
+        },
+        {
+          "id": "b",
+          "text": "Um ein Programm ohne Computer automatisch auszuführen"
+        },
+        {
+          "id": "c",
+          "text": "Um jede Programmiersprache in Maschinencode umzuwandeln"
+        },
+        {
+          "id": "d",
+          "text": "Um Fehler in der Hardware eines Computers zu reparieren"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.pseudocode"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:dd5b6b15-b0aa-547e-bc9d-664ea6244365",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche Anleitung ist am ehesten ein gut bestimmter Algorithmus?",
+    "explanation": "„Nimm ein Blatt, falte es einmal in der Mitte und lege es auf den Tisch“ enthält konkrete, ausführbare Schritte. „Mach etwas Schönes“ ist dagegen zu ungenau.",
+    "difficulty": "easy",
+    "learningObjective": "Zwischen präzisen und unbestimmten Handlungsanweisungen unterscheiden.",
+    "hints": [
+      "Achte darauf, ob die Schritte eindeutig ausführbar sind."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "„Falte das Blatt einmal in der Mitte und lege es auf den Tisch.“"
+        },
+        {
+          "id": "b",
+          "text": "„Mach irgendetwas Interessantes.“"
+        },
+        {
+          "id": "c",
+          "text": "„Sei möglichst kreativ.“"
+        },
+        {
+          "id": "d",
+          "text": "„Wähle spontan eine gute Lösung.“"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.algorithm"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b15a1744-9566-52e8-b7e8-770a79a416dd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet Sequenz bei einem Programm?",
+    "explanation": "Eine Sequenz ist eine Folge von Anweisungen, die in einer festgelegten Reihenfolge ausgeführt werden.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Sequenz als geordnete Ausführung von Anweisungen verstehen.",
+    "hints": [
+      "Denke an eine nummerierte Schrittfolge."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Anweisungen werden nacheinander in ihrer Reihenfolge ausgeführt."
+        },
+        {
+          "id": "b",
+          "text": "Alle Anweisungen laufen immer gleichzeitig."
+        },
+        {
+          "id": "c",
+          "text": "Das Programm wählt zufällig eine Anweisung aus."
+        },
+        {
+          "id": "d",
+          "text": "Die Anweisungen werden grundsätzlich übersprungen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.sequence"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:80406e2f-8fa5-590b-9157-8c18b09581b5",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wozu dient eine Variable in einem Programm?",
+    "explanation": "Eine Variable ist ein benannter Platz im Programm, über den ein Wert gespeichert und später verwendet oder geändert werden kann.",
+    "difficulty": "medium",
+    "learningObjective": "Die Funktion einer Variablen als benannten Wertspeicher erklären.",
+    "hints": [
+      "Der Name hilft, einen Wert im Programm wiederzufinden."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie gibt einem Wert einen Namen, damit das Programm ihn verwenden oder ändern kann."
+        },
+        {
+          "id": "b",
+          "text": "Sie sorgt dafür, dass ein Programm ohne Eingaben läuft."
+        },
+        {
+          "id": "c",
+          "text": "Sie übersetzt automatisch jeden Text in ein Bild."
+        },
+        {
+          "id": "d",
+          "text": "Sie ist immer eine feste Zahl, die nie geändert werden darf."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.variable"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:5bc4ec14-504d-520c-a350-73c0a37005f6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Variable „punkte“ hat zuerst den Wert 4. Danach wird ihr der Wert 7 zugewiesen. Welchen Wert hat sie anschließend?",
+    "explanation": "Bei einer neuen Zuweisung erhält die Variable den zugewiesenen Wert. Der vorherige Wert 4 wird hier durch 7 ersetzt.",
+    "difficulty": "medium",
+    "learningObjective": "Den Wert einer Variablen nach einer einfachen Zuweisung bestimmen.",
+    "hints": [
+      "Die zweite Zuweisung ersetzt den bisher gespeicherten Wert."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "4"
+        },
+        {
+          "id": "b",
+          "text": "7"
+        },
+        {
+          "id": "c",
+          "text": "11"
+        },
+        {
+          "id": "d",
+          "text": "47"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.variable"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:a10974d2-43a1-511f-b8cf-d21ce01cd4dc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne jedem Beispiel den passenden Datentyp zu.",
+    "explanation": "Zahlenwerte, Zeichenketten und Wahrheitswerte sind unterschiedliche grundlegende Datentypen. Die Beispiele zeigen jeweils einen solchen Wert.",
+    "difficulty": "medium",
+    "learningObjective": "Zahlen, Zeichenketten und Wahrheitswerte unterscheiden.",
+    "hints": [
+      "Überlege, ob das Beispiel eine Menge, Text oder eine Ja/Nein-Aussage darstellt."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "n",
+          "text": "42"
+        },
+        {
+          "id": "s",
+          "text": "„Hallo“"
+        },
+        {
+          "id": "b",
+          "text": "wahr"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "num",
+          "text": "Zahl"
+        },
+        {
+          "id": "str",
+          "text": "Zeichenkette / Text"
+        },
+        {
+          "id": "bool",
+          "text": "Wahrheitswert"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "n",
+          "rightId": "num"
+        },
+        {
+          "leftId": "s",
+          "rightId": "str"
+        },
+        {
+          "leftId": "b",
+          "rightId": "bool"
+        }
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.data-type"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b1da25c2-e1cb-51f7-96d2-90d772f9cea1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Programmsituation der passenden Rolle zu.",
+    "explanation": "Eine Eingabe liefert einem Programm Daten, die es verarbeiten kann. Eine Ausgabe ist ein Ergebnis oder eine Information, die das Programm nach außen bereitstellt.",
+    "difficulty": "easy",
+    "learningObjective": "Eingabe und Ausgabe aus Sicht eines Programms zuordnen.",
+    "hints": [
+      "Frage dich: Kommt Information in das Programm hinein oder gibt es etwas heraus?"
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "i",
+          "text": "Eine Person tippt eine Zahl ein."
+        },
+        {
+          "id": "o",
+          "text": "Das Programm zeigt das berechnete Ergebnis an."
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "in",
+          "text": "Eingabe"
+        },
+        {
+          "id": "out",
+          "text": "Ausgabe"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "i",
+          "rightId": "in"
+        },
+        {
+          "leftId": "o",
+          "rightId": "out"
+        }
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.input-output"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:dfc61f30-88ec-577d-9471-c6da1410c738",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wozu dient eine Bedingung in einem Programm?",
+    "explanation": "Eine Bedingung ermöglicht eine Auswahl: Je nachdem, ob eine Aussage zutrifft, wird ein bestimmter Anweisungsweg gewählt.",
+    "difficulty": "easy",
+    "learningObjective": "Die Funktion einer Bedingung bzw. Verzweigung erkennen.",
+    "hints": [
+      "Das Programm prüft eine Aussage und entscheidet danach."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Sie lässt das Programm abhängig von einer Aussage unterschiedlich weiterarbeiten."
+        },
+        {
+          "id": "b",
+          "text": "Sie wiederholt immer alle Anweisungen genau zehnmal."
+        },
+        {
+          "id": "c",
+          "text": "Sie löscht grundsätzlich alle gespeicherten Werte."
+        },
+        {
+          "id": "d",
+          "text": "Sie wandelt jede Zahl in einen Buchstaben um."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.condition"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:7649372c-95aa-5151-8925-1cf0fa01c072",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Regel lautet: „Wenn die Temperatur unter 0 °C liegt, zeige eine Frostwarnung.“ Es sind  −3 °C. Was geschieht nach der Regel?",
+    "explanation": "−3 °C liegt unter 0 °C. Deshalb ist die Bedingung erfüllt und die Frostwarnung wird angezeigt.",
+    "difficulty": "medium",
+    "learningObjective": "Eine einfache Wenn-dann-Bedingung auf einen konkreten Wert anwenden.",
+    "hints": [
+      "Vergleiche −3 mit 0."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die Frostwarnung wird angezeigt."
+        },
+        {
+          "id": "b",
+          "text": "Die Frostwarnung wird nur bei genau 0 °C angezeigt."
+        },
+        {
+          "id": "c",
+          "text": "Es geschieht nichts, weil −3 größer als 0 ist."
+        },
+        {
+          "id": "d",
+          "text": "Das Programm muss den Wert zufällig auswählen."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.condition"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:4bb0b32c-02d9-52fa-ad85-e08ecaffaa57",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist die typische Aufgabe einer Schleife?",
+    "explanation": "Eine Schleife führt einen oder mehrere Programmschritte wiederholt aus. Die Wiederholung kann beispielsweise an eine Anzahl oder eine Bedingung gebunden sein.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Schleife als Wiederholungsstruktur erkennen.",
+    "hints": [
+      "Das Schlüsselwort ist „wiederholen“."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Anweisungen wiederholt ausführen"
+        },
+        {
+          "id": "b",
+          "text": "Ein Programm ausschließlich beenden"
+        },
+        {
+          "id": "c",
+          "text": "Einen Bildschirm physisch einschalten"
+        },
+        {
+          "id": "d",
+          "text": "Jede Variable automatisch verdoppeln"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.loop"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:9d1577de-1942-5fee-b92e-c048cef88b42",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die Schleifenart ihrer typischen Steuerung zu.",
+    "explanation": "Eine Zählschleife wird typischerweise für eine festgelegte Anzahl oder eine Folge von Elementen verwendet. Eine bedingungsgesteuerte Schleife wiederholt, solange eine Bedingung gilt bzw. bis sie erfüllt ist.",
+    "difficulty": "hard",
+    "learningObjective": "Zählschleifen und bedingungsgesteuerte Schleifen grob unterscheiden.",
+    "hints": [
+      "Achte darauf, wodurch die Wiederholung gesteuert wird: Anzahl/Folge oder Bedingung."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "c",
+          "text": "Zählschleife"
+        },
+        {
+          "id": "w",
+          "text": "Bedingungsgesteuerte Schleife"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "c2",
+          "text": "Wiederholung anhand einer vorgegebenen Anzahl oder Elementfolge"
+        },
+        {
+          "id": "w2",
+          "text": "Wiederholung abhängig davon, ob eine Bedingung gilt"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "c",
+          "rightId": "c2"
+        },
+        {
+          "leftId": "w",
+          "rightId": "w2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.loop"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:23130bec-b036-5cf1-a003-012540561072",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was ist eine Funktion in einem Programm?",
+    "explanation": "Eine Funktion fasst Anweisungen unter einem Namen zusammen. Sie kann an verschiedenen Stellen eines Programms aufgerufen und wiederverwendet werden.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Funktion als benannten, wiederverwendbaren Programmbaustein erkennen.",
+    "hints": [
+      "Sie bündelt Schritte, die das Programm bei Bedarf ausführen kann."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Ein benannter Programmbaustein, der bei Bedarf aufgerufen werden kann"
+        },
+        {
+          "id": "b",
+          "text": "Ein zufälliger Wert, der sich selbst löscht"
+        },
+        {
+          "id": "c",
+          "text": "Eine Liste aller Computer im Netzwerk"
+        },
+        {
+          "id": "d",
+          "text": "Eine Regel, die jedes Programm automatisch beendet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.function"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:17f96ac3-2324-5fc3-b64c-37f42fdae947",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Funktion ist so definiert: verdopple(wert). Sie wird mit verdopple(6) aufgerufen. Welcher Begriff ist in der Funktionsdefinition der Parameter?",
+    "explanation": "„wert“ ist der Parameter: Er steht als Platzhalter in der Funktionsdefinition. Beim Aufruf verdopple(6) ist 6 das übergebene Argument; das Ergebnis der Verdopplung ist 12.",
+    "difficulty": "medium",
+    "learningObjective": "Parameter in einer Funktionsdefinition von einem beim Aufruf übergebenen Argument unterscheiden.",
+    "hints": [
+      "Achte auf den Namen in den Klammern der Funktionsdefinition – nicht auf einen konkreten Zahlenwert."
+    ],
+    "sources": [
+      {
+        "label": "Algorithmic Design – Glossary",
+        "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=159219&section=_glossary",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "wert"
+        },
+        {
+          "id": "b",
+          "text": "6"
+        },
+        {
+          "id": "c",
+          "text": "verdopple"
+        },
+        {
+          "id": "d",
+          "text": "12"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.function"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:6d59316b-a906-5c50-bb26-bb58e725517d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet Syntax bei einer Programmiersprache?",
+    "explanation": "Syntax bezeichnet die formalen Schreib- und Strukturregeln einer Programmiersprache. Ein Verstoß gegen diese Regeln kann dazu führen, dass der Code nicht korrekt gelesen werden kann.",
+    "difficulty": "medium",
+    "learningObjective": "Syntax als formale Schreibregeln einer Programmiersprache verstehen.",
+    "hints": [
+      "Vergleiche es mit Grammatik- und Rechtschreibregeln einer Sprache."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Die festgelegten Regeln, nach denen Programmcode geschrieben werden muss"
+        },
+        {
+          "id": "b",
+          "text": "Die Geschwindigkeit, mit der ein Computer Strom verbraucht"
+        },
+        {
+          "id": "c",
+          "text": "Die Reihenfolge, in der Dateien im Ordner angezeigt werden"
+        },
+        {
+          "id": "d",
+          "text": "Die Farbe, mit der ein Programm gestaltet ist"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.syntax"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:f3adf87a-a687-5981-b89f-a8eb5ebb601a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet Debugging?",
+    "explanation": "Debugging bezeichnet das systematische Suchen und Beheben von Fehlern in einem Programm.",
+    "difficulty": "easy",
+    "learningObjective": "Debugging als Fehlersuche und Fehlerbehebung einordnen.",
+    "hints": [
+      "Es geht darum, ein Problem im Programm zu finden und zu korrigieren."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Fehler in einem Programm suchen und beheben"
+        },
+        {
+          "id": "b",
+          "text": "Ein Programm besonders bunt gestalten"
+        },
+        {
+          "id": "c",
+          "text": "Ein Programm automatisch im Internet veröffentlichen"
+        },
+        {
+          "id": "d",
+          "text": "Alle Daten ohne Prüfung löschen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.testing-debugging"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:c4058352-43a2-5d12-9edc-659f8e1b8b92",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein Programm liefert bei einer Testeingabe das erwartete Ergebnis. Was lässt sich daraus sicher schließen?",
+    "explanation": "Der Test zeigt, dass das Programm in diesem geprüften Fall das erwartete Ergebnis geliefert hat. Er beweist nicht, dass alle denkbaren Fälle fehlerfrei sind.",
+    "difficulty": "medium",
+    "learningObjective": "Die Aussagekraft eines einzelnen Programmtests angemessen einschätzen.",
+    "hints": [
+      "Ein Test prüft konkrete Fälle, nicht automatisch jede denkbare Situation."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Das Programm hat in diesem geprüften Fall das erwartete Ergebnis geliefert."
+        },
+        {
+          "id": "b",
+          "text": "Das Programm ist damit garantiert in jeder Situation fehlerfrei."
+        },
+        {
+          "id": "c",
+          "text": "Alle möglichen Eingaben wurden automatisch getestet."
+        },
+        {
+          "id": "d",
+          "text": "Das Programm kann keine logischen Fehler enthalten."
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.programming",
+    "competenceId": "technology-digital.programming.testing-debugging"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:2a3d7894-2044-5dde-b044-7a5a1decbf8a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne den logischen Operator seiner Bedeutung zu.",
+    "explanation": "AND ist nur wahr, wenn beide Aussagen wahr sind. OR ist wahr, wenn mindestens eine Aussage wahr ist. NOT kehrt einen Wahrheitswert um.",
+    "difficulty": "medium",
+    "learningObjective": "Die Grundbedeutungen von AND, OR und NOT unterscheiden.",
+    "hints": [
+      "Überlege, ob beide, mindestens eine oder die umgekehrte Aussage gemeint ist."
+    ],
+    "sources": [
+      {
+        "label": "Concept: Boolean Logic",
+        "url": "https://downloads.bbc.co.uk/schools/teachers/doctorwho_coding/the_doctor_and_the_dalek_resource_pack.pdf",
+        "publisher": "BBC Schools Computing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "and",
+          "text": "AND"
+        },
+        {
+          "id": "or",
+          "text": "OR"
+        },
+        {
+          "id": "not",
+          "text": "NOT"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "and2",
+          "text": "Beide Aussagen müssen wahr sein."
+        },
+        {
+          "id": "or2",
+          "text": "Mindestens eine Aussage muss wahr sein."
+        },
+        {
+          "id": "not2",
+          "text": "Kehrt wahr und falsch um."
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "and",
+          "rightId": "and2"
+        },
+        {
+          "leftId": "or",
+          "rightId": "or2"
+        },
+        {
+          "leftId": "not",
+          "rightId": "not2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.data-logic",
+    "competenceId": "technology-digital.data-logic.operator"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:fdc0e673-fb21-5248-88f2-4aac3c7e6047",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Eine Bedingung lautet: „Es regnet UND ich habe keinen Regenschirm.“ Es regnet, aber du hast einen Regenschirm. Ist die gesamte Bedingung wahr oder falsch?",
+    "explanation": "Bei UND müssen beide Teilaussagen wahr sein. Da „ich habe keinen Regenschirm“ hier falsch ist, ist die gesamte UND-Bedingung falsch.",
+    "difficulty": "hard",
+    "learningObjective": "Eine einfache UND-Verknüpfung anhand zweier Wahrheitswerte auswerten.",
+    "hints": [
+      "Bei UND müssen beide Teile zutreffen."
+    ],
+    "sources": [
+      {
+        "label": "Concept: Boolean Logic",
+        "url": "https://downloads.bbc.co.uk/schools/teachers/doctorwho_coding/the_doctor_and_the_dalek_resource_pack.pdf",
+        "publisher": "BBC Schools Computing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Wahr"
+        },
+        {
+          "id": "b",
+          "text": "Falsch"
+        },
+        {
+          "id": "c",
+          "text": "Weder wahr noch falsch"
+        },
+        {
+          "id": "d",
+          "text": "Das hängt nur von der Temperatur ab"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ]
+    },
+    "topicId": "technology-digital.data-logic",
+    "competenceId": "technology-digital.data-logic.boolean"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1f76cf93-af88-5020-a9d3-10171eb7558b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was beschreibt eine Liste in der Programmierung am besten?",
+    "explanation": "Eine Liste ist eine Datenstruktur, in der mehrere Werte gemeinsam organisiert werden. Je nach Programmiersprache können Details wie Veränderbarkeit unterschiedlich sein.",
+    "difficulty": "medium",
+    "learningObjective": "Eine Liste als Sammlung mehrerer Werte erkennen.",
+    "hints": [
+      "Stell dir mehrere Einträge vor, die zusammengehören."
+    ],
+    "sources": [
+      {
+        "label": "Simple coding",
+        "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
+        "publisher": "The Open University – OpenLearn",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Eine Sammlung mehrerer Werte unter einer gemeinsamen Struktur"
+        },
+        {
+          "id": "b",
+          "text": "Ein einzelner Wahrheitswert"
+        },
+        {
+          "id": "c",
+          "text": "Eine feste Anweisung zum Ausschalten des Computers"
+        },
+        {
+          "id": "d",
+          "text": "Ein Kabel zur Datenübertragung"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.data-logic",
+    "competenceId": "technology-digital.data-logic.list"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:41d1b72c-6c38-5c17-b0e7-d700e118aa3d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Ein größeres Programm soll eine Klassenfahrt organisieren. Warum kann es sinnvoll sein, die Aufgabe in kleinere Teilaufgaben zu zerlegen?",
+    "explanation": "Durch Zerlegung werden Teilprobleme überschaubarer. Sie können einzeln geplant, bearbeitet und anschließend zu einer Gesamtlösung verbunden werden.",
+    "difficulty": "medium",
+    "learningObjective": "Problemlösung durch Zerlegung in kleinere Teilprobleme erklären.",
+    "hints": [
+      "Eine große Aufgabe wird in besser handhabbare Teile aufgeteilt."
+    ],
+    "sources": [
+      {
+        "label": "Computational thinking – A guide for teachers",
+        "url": "https://www.computingatschool.org.uk/media/ajylyssj/150818computationalthinking.pdf",
+        "publisher": "Computing At School",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "Weil Teilprobleme überschaubarer bearbeitet und später zusammengesetzt werden können"
+        },
+        {
+          "id": "b",
+          "text": "Weil dadurch jedes Problem automatisch ohne Planung verschwindet"
+        },
+        {
+          "id": "c",
+          "text": "Weil ein Programm dann keine Daten mehr benötigt"
+        },
+        {
+          "id": "d",
+          "text": "Weil alle Teilaufgaben zwingend gleichzeitig erledigt werden müssen"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.data-logic",
+    "competenceId": "technology-digital.data-logic.decomposition"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:b6650e52-3d84-51a7-b39e-43fd1122b100",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Welche beiden Ziffern verwendet das Binärsystem?",
+    "explanation": "Das Binärsystem arbeitet mit den Ziffern 0 und 1. Es ist ein Zahlensystem zur Darstellung von Werten mit zwei möglichen Ziffern.",
+    "difficulty": "easy",
+    "learningObjective": "Die Ziffern des Binärsystems benennen.",
+    "hints": [
+      "Es sind genau zwei Ziffern."
+    ],
+    "sources": [
+      {
+        "label": "Representations – from clay to silicon",
+        "url": "https://teachcomputing.org/curriculum/key-stage-3/representations-from-clay-to-silicon",
+        "publisher": "National Centre for Computing Education / Teach Computing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "0 und 1"
+        },
+        {
+          "id": "b",
+          "text": "1 und 2"
+        },
+        {
+          "id": "c",
+          "text": "0 bis 9"
+        },
+        {
+          "id": "d",
+          "text": "A bis F"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.data-representation",
+    "competenceId": "technology-digital.data-representation.bit-byte"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:46ce144b-9a0b-543c-8489-53dbd3394049",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Wie viele Bits bilden ein Byte?",
+    "explanation": "Ein Byte besteht aus acht Bits. Ein Bit ist eine einzelne binäre Stelle; acht solcher Stellen bilden ein Byte.",
+    "difficulty": "easy",
+    "learningObjective": "Ein Byte als Gruppe aus acht Bits erkennen.",
+    "hints": [
+      "Ein Byte besteht aus einer Gruppe von acht binären Stellen."
+    ],
+    "sources": [
+      {
+        "label": "Byte – Glossary",
+        "url": "https://csrc.nist.gov/glossary/term/Byte",
+        "publisher": "National Institute of Standards and Technology (NIST), Computer Security Resource Center",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "8"
+        },
+        {
+          "id": "b",
+          "text": "2"
+        },
+        {
+          "id": "c",
+          "text": "10"
+        },
+        {
+          "id": "d",
+          "text": "100"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.data-representation",
+    "competenceId": "technology-digital.data-representation.bit-byte"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:d206ad5e-d853-5faf-9ff5-124fb14839f6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "single-choice",
+    "title": null,
+    "prompt": "Was bedeutet die Zahlendarstellung 1010 im Binärsystem?",
+    "explanation": "Im Binärsystem stehen die Stellen von rechts für 1, 2, 4 und 8. Daher entspricht 1010 dem Wert 8 + 2 = 10 im Dezimalsystem.",
+    "difficulty": "medium",
+    "learningObjective": "Eine kurze Binärzahl mithilfe der Stellenwerte interpretieren.",
+    "hints": [
+      "Nutze die Stellenwerte 8, 4, 2 und 1 von links nach rechts."
+    ],
+    "sources": [
+      {
+        "label": "Data representations",
+        "url": "https://teachcomputing.org/curriculum/key-stage-4/data-representations",
+        "publisher": "National Centre for Computing Education / Teach Computing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "a",
+          "text": "10 im Dezimalsystem"
+        },
+        {
+          "id": "b",
+          "text": "8 im Dezimalsystem"
+        },
+        {
+          "id": "c",
+          "text": "12 im Dezimalsystem"
+        },
+        {
+          "id": "d",
+          "text": "1010 im Dezimalsystem"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ]
+    },
+    "topicId": "technology-digital.data-representation",
+    "competenceId": "technology-digital.data-representation.binary"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:91489928-fd7b-5431-9bdd-da5f7f2b9a58",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne die digitale Information ihrer typischen Darstellung zu.",
+    "explanation": "Textzeichen werden durch Zeichencodes auf Zahlenwerte abgebildet. Rasterbilder bestehen aus Bildpunkten (Pixeln), deren Bildinformationen digital codiert werden.",
+    "difficulty": "medium",
+    "learningObjective": "Grundideen der digitalen Darstellung von Text und Rasterbildern unterscheiden.",
+    "hints": [
+      "Einmal geht es um Zeichen in einem Zeichensatz, einmal um Bildpunkte."
+    ],
+    "sources": [
+      {
+        "label": "Data representations",
+        "url": "https://teachcomputing.org/curriculum/key-stage-4/data-representations",
+        "publisher": "National Centre for Computing Education / Teach Computing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "t",
+          "text": "Textzeichen"
+        },
+        {
+          "id": "p",
+          "text": "Rasterbild"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "t2",
+          "text": "Zeichencodes ordnen Zeichen digitale Werte zu."
+        },
+        {
+          "id": "p2",
+          "text": "Das Bild wird als Anordnung von Pixeln dargestellt."
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "t",
+          "rightId": "t2"
+        },
+        {
+          "leftId": "p",
+          "rightId": "p2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.data-representation",
+    "competenceId": "technology-digital.data-representation.text-encoding"
+  },
+  {
+    "schemaVersion": "1.3",
+    "id": "nexoria:knowledge:1bcc66cc-0aff-53e4-83e0-219e29f5a0ee",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.technology-digital",
+    "contentType": "matching",
+    "title": null,
+    "prompt": "Ordne das Kompressionsverfahren seiner Wirkung zu.",
+    "explanation": "Bei verlustfreier Kompression lassen sich die ursprünglichen Daten vollständig wiederherstellen. Verlustbehaftete Kompression reduziert Daten, indem Informationen dauerhaft weggelassen werden.",
+    "difficulty": "medium",
+    "learningObjective": "Verlustfreie und verlustbehaftete Kompression anhand der Wiederherstellbarkeit unterscheiden.",
+    "hints": [
+      "Entscheidend ist, ob sich die Originaldaten exakt wiederherstellen lassen."
+    ],
+    "sources": [
+      {
+        "label": "Data representations",
+        "url": "https://teachcomputing.org/curriculum/key-stage-4/data-representations",
+        "publisher": "National Centre for Computing Education / Teach Computing",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l",
+          "text": "Verlustfreie Kompression"
+        },
+        {
+          "id": "y",
+          "text": "Verlustbehaftete Kompression"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "l2",
+          "text": "Die ursprünglichen Informationen bleiben vollständig rekonstruierbar."
+        },
+        {
+          "id": "y2",
+          "text": "Ein Teil der ursprünglichen Informationen wird dauerhaft verworfen."
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l",
+          "rightId": "l2"
+        },
+        {
+          "leftId": "y",
+          "rightId": "y2"
+        }
+      ]
+    },
+    "topicId": "technology-digital.data-representation",
+    "competenceId": "technology-digital.data-representation.compression"
+  }
+]

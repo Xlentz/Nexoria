@@ -1,0 +1,87 @@
+{
+  "release": "NEXORIA V0.9.2.9 – Fachliche Zweitprüfung",
+  "date": "2026-12-05",
+  "categoryId": "knowledge.science-space",
+  "taskCount": 100,
+  "reviewType": "AI-assisted second-pass review of the complete task records, payloads, answer keys, explanations and difficulty labels; not an independent external subject-matter expert review.",
+  "basis": "Exact V0.9.2.8 project archive; tasks.json, source-claim mapping, source register, editorial report and age-calibration report were reopened and inspected.",
+  "scope": [
+    "prompt-answer alignment",
+    "single-choice answer keys and distractors",
+    "matching pair consistency",
+    "ordering sequence consistency",
+    "scientific wording and simplifications",
+    "explanation alignment",
+    "difficulty plausibility",
+    "age-orientation consistency"
+  ],
+  "reviewResult": "SECOND_PASS_COMPLETED_WITH_TWO_EDITORIAL_CORRECTIONS; NOT A RELEASE APPROVAL",
+  "changes": [
+    {
+      "task": 64,
+      "finding": "Examples for kinetic and gravitational potential energy were not mutually exclusive in all plausible contexts (a rolling ball may also be elevated; an elevated stone may also be moving).",
+      "correction": "Specified a ball rolling on a level surface and a stationary stone elevated above the ground; updated explanation and learning objective."
+    },
+    {
+      "task": 91,
+      "finding": "The option and explanation used “reproduzierbar” for repeated trials without distinguishing repeatability under the same conditions from reproducibility across changed conditions or teams.",
+      "correction": "Reworded the correct option and explanation to focus on similar results under the same conditions."
+    }
+  ],
+  "other_review_findings": [
+    {
+      "task": 24,
+      "severity": "minor_precision",
+      "finding": "The black-hole match “Bereich, aus dem kein Licht entkommt” is a simplified description; the event horizon is the boundary beyond which escape is impossible.",
+      "decision": "Acceptable at this level; retain as simplified definition, but consider more precise wording in a later revision."
+    },
+    {
+      "task": 31,
+      "severity": "minor_precision",
+      "finding": "The explanation correctly avoids reducing entry heating to friction alone, but “Bewegungsenergie wird ... in thermische Energie umgewandelt” remains a simplified energy-accounting statement.",
+      "decision": "Retain; wording is acceptable for the intended level."
+    },
+    {
+      "task": 38,
+      "severity": "minor_scope",
+      "finding": "The Artemis II ascent sequence is a selected sequence of major events, not an exhaustive sequence of all ascent events.",
+      "decision": "Prompt says four events; retain."
+    },
+    {
+      "task": 40,
+      "severity": "minor_scope",
+      "finding": "The Mars rover sequence starts at cruise and omits launch and cruise-stage separation.",
+      "decision": "Prompt explicitly begins after carrier separation; retain."
+    },
+    {
+      "task": 68,
+      "severity": "minor_wording",
+      "finding": "The ordering begins with the warmer body giving off heat and then says heat is transferred; these stages are conceptually overlapping.",
+      "decision": "Non-blocking; consider combining first two steps in a future editorial pass."
+    },
+    {
+      "task": 93,
+      "severity": "minor_precision",
+      "finding": "The control-group definition is suitable as a general model, but some experiments use placebo or standard-care controls rather than simply “no treatment”.",
+      "decision": "Current wording says the group does not receive the investigated change; acceptable."
+    }
+  ],
+  "coverage": {
+    "tasks_inspected": 100,
+    "single_choice": 56,
+    "short_answer": 20,
+    "matching": 13,
+    "ordering": 11,
+    "uniqueIds": 100,
+    "draftStatusCount": 100
+  },
+  "ageCalibration": "The existing 8–10, 11–14 and 15+ primary orientation assignments were checked for internal plausibility. They remain editorial estimates, not empirically normed age bands.",
+  "limitations": [
+    "This is a second-pass review by the AI assistant on the exact project files, not an independent review by a second human subject-matter expert.",
+    "Source claims were not re-opened and re-verified one by one in this pass; source-verification status remains governed by SOURCE-CLAIM-MAPPING-V1.0.json.",
+    "No learner pilot or teacher review has been conducted.",
+    "Full production build and integrated regression still need to be executed in an environment with installed dependencies."
+  ],
+  "releaseDecision": "DO_NOT_PUBLISH; keep all 100 tasks as draft.",
+  "status": "AI_SECOND_PASS_COMPLETE; EXTERNAL_HUMAN_REVIEW_AND_BUILD_OUTSTANDING"
+}

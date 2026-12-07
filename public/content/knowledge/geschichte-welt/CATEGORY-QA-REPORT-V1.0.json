@@ -1,0 +1,31 @@
+{
+  "categoryId": "knowledge.history-world",
+  "previousCount": 25,
+  "newCount": 75,
+  "totalCount": 100,
+  "batches": 3,
+  "difficultyCounts": {
+    "easy": 34,
+    "medium": 51,
+    "hard": 15
+  },
+  "contentTypes": {
+    "single-choice": 100
+  },
+  "allNewTasksDraft": true,
+  "ageFieldsPresent": false,
+  "checks": {
+    "jsonSyntax": "pass",
+    "schema": "pass",
+    "stableIds": "pass",
+    "answerKeys": "pass",
+    "exactDuplicates": "pass",
+    "semanticDuplicateEditorialPass": "pass",
+    "sourceLinks": "partial",
+    "claimSourceReview": "pending",
+    "difficultyReview": "pending",
+    "engineCompatibility": "pass"
+  },
+  "releaseDecision": "blocked_until_all_gates_pass",
+  "note": "100 Datensätze vorhanden; 75 neue Aufgaben in drei Batches. JSON-/Schema-/ID-/Antwortschlüsselprüfung bestanden; 12 Python-Tests und 10 Adaptive-/Selection-Tests bestanden. Exakte Dubletten: 0; die einzige hohe Textähnlichkeit betrifft zwei unterschiedliche Hauptstadtfragen (Deutschland/Spanien). Quellen sind zugeordnet, aber präzise Fundstellen- und Claim-to-source-Einzelprüfung ist noch offen; deshalb bleiben alle neuen Aufgaben draft und die formale Freigabe blockiert. Lokaler Produktionsbuild nicht abschließend verifiziert, da npm ci in der Arbeitsumgebung in einen Timeout lief."
+}

@@ -1,0 +1,311 @@
+{
+  "sources": [
+    {
+      "sourceId": "source:who-physical-activity-europe",
+      "title": "Physical activity",
+      "publisher": "World Health Organization, Regional Office for Europe",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.training-fitness.activity-basics",
+        "sport.training-fitness.public-health-guidelines"
+      ],
+      "publishedAt": "2021-09-01",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Definition körperlicher Aktivität, sedentäres Verhalten und altersbezogene WHO-Empfehlungen; keine individuellen Trainingspläne.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:cdc-measuring-physical-activity-intensity",
+      "title": "Measuring Physical Activity Intensity",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.training-fitness.training-load",
+        "sport.training-fitness.endurance-strength"
+      ],
+      "publishedAt": "2025-12-04",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "candidate",
+      "limitations": "Talk-Test als Faustregel zur relativen Intensität; individuelle Fitness beeinflusst Belastungsempfinden.",
+      "availabilityStatus": "search-result-accessible"
+    },
+    {
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "title": "A Guide to Physical Activity – Section 1.8: Training Principles",
+      "publisher": "University of Minnesota Libraries Publishing",
+      "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+      "sourceType": "university",
+      "topicIds": [
+        "sport.training-fitness.training-load",
+        "sport.training-fitness.adaptation",
+        "sport.training-fitness.recovery"
+      ],
+      "publishedAt": "2020",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Einführendes Lehrbuch; Trainingsprinzipien didaktisch vereinfacht, keine individuellen Belastungsvorgaben.",
+      "availabilityStatus": "search-result-accessible"
+    },
+    {
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "title": "The molecular athlete: exercise physiology from mechanisms to medals",
+      "publisher": "Physiological Reviews",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+      "sourceType": "peer_reviewed",
+      "topicIds": [
+        "sport.training-fitness.adaptation",
+        "sport.training-fitness.recovery"
+      ],
+      "publishedAt": "2023",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Wissenschaftlicher Übersichtsartikel mit Fokus auf leistungsorientiertes Training; nur allgemeine Trainingsprinzipien übernehmen, keine Elite-Sportwerte verallgemeinern.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:bjsm-sleep-athlete-consensus-2021",
+      "title": "Sleep and the athlete: narrative review and 2021 expert consensus recommendations",
+      "publisher": "British Journal of Sports Medicine",
+      "url": "https://bjsm.bmj.com/content/55/7/356",
+      "sourceType": "peer_reviewed",
+      "topicIds": [
+        "sport.training-fitness.recovery"
+      ],
+      "publishedAt": "2021-03-01",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Fokus auf Athletinnen und Athleten; keine pauschale Schlafdauer für alle Personen oder Sportarten ableiten. Konsensartikel weist auf Grenzen der Studienlage hin.",
+      "availabilityStatus": "search-result-accessible"
+    }
+  ],
+  "claimMappings": [
+    {
+      "taskId": "nexoria:knowledge:86c558f1-c2af-517d-ba24-30bf04ecaba4",
+      "claim": "Ein konkretes Trainingsziel beschreibt eine erkennbare und überprüfbare Zielhandlung oder Leistung.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, Beschreibung eines intentionalen Trainingsprogramms und Bezug zu individuellen Fitnesszielen.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle stützt, dass Trainingsprogramme auf konkrete Fitnessziele ausgerichtet sein sollen. Die beispielhafte Formulierung ist eine didaktische Operationalisierung, keine wörtliche SMART-Definition."
+    },
+    {
+      "taskId": "nexoria:knowledge:cf404907-df63-5a60-866a-7e31da1f4dce",
+      "claim": "Ausdaueraktivitäten wie zügiges Gehen, Radfahren und Schwimmen beanspruchen das Herz-Kreislauf-System über eine gewisse Zeit.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.7 „Components of Physical Fitness“, Definition cardiorespiratory endurance, Zeilen 693–694.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1078b187-33d8-56c2-a6f8-ee1e10bb3db9",
+      "claim": "Muskelkräftigung ist eine eigene Trainingskomponente; Widerstand stellt eine Form der Belastung dar.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.2 „Physical Activity Terminology“, „Resistance Training“, Zeilen 199–204.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:83e90b86-9894-507a-b8f6-7fc68e28bae5",
+      "claim": "Das Lehrbuch führt Flexibilität/Beweglichkeit als eigene Komponente körperlicher Fitness auf.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.2 „Physical Activity Terminology“, „Flexibility Exercise“, Zeilen 206–207.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3ebf04c4-837e-59b8-8dee-6ae1048a79ed",
+      "claim": "Der Fachartikel beschreibt aerobe und anaerobe Energiebereitstellung als zentrale Aspekte der Energieversorgung bei Belastung.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.2 „Physical Activity Terminology“, „Aerobic Exercise“, Zeilen 184–195.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:f9b98b9c-2f48-5b73-8494-fb171bc237a5",
+      "claim": "Der CDC-Talk-Test unterscheidet moderate Intensität (sprechen, nicht singen) von intensiver Aktivität (nur wenige Worte).",
+      "sourceId": "source:cdc-measuring-physical-activity-intensity",
+      "locator": "Abschnitt „Talk Test“; moderate und vigorous intensity.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    },
+    {
+      "taskId": "nexoria:knowledge:5064e23e-1a2f-5122-9b7b-69114ede6cc3",
+      "claim": "Die FITT-Prinzipien umfassen Frequency, Intensity, Time und Type.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, Aufzählung der FITT-Prinzipien.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    },
+    {
+      "taskId": "nexoria:knowledge:236a4818-fa32-5e9a-a775-59602c172d66",
+      "claim": "Das Lehrbuch nennt individuelle Unterschiede als Trainingsprinzip und berücksichtigt unterschiedliche Voraussetzungen.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, „Individual Differences“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1affa2db-1085-55f6-9c2b-a7b77d335199",
+      "claim": "Relative Intensität berücksichtigt die individuelle Beanspruchung, die sich unter anderem in Herzfrequenz und Atmung zeigt; dieselbe äußere Aktivität kann daher unterschiedlich anstrengend sein.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.3 „Measures of Physical Activity“, Unterabschnitt „Intensity“, Zeilen 257–260; relative Intensität anhand von Herzfrequenz und Atmung.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:8086d8fa-89c1-50a2-92c6-eecffa623b85",
+      "claim": "Das Overload-/Progressionsprinzip beschreibt eine schrittweise Anpassung der Trainingsbelastung.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "University of Minnesota, Abschnitt 1.8 „Overload“ und „Progression“; Physiological Reviews, Abschnitt 2.1.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:c00d49fe-8b00-5f31-8866-26e590b3ced3",
+      "claim": "Der Übersichtsartikel beschreibt Trainingsanpassungen als Ergebnis wiederholter Trainingsreize und abgestimmter Erholung.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Physiological Reviews, Abschnitt 2 „Optimizing Training Adaptations“; University of Minnesota, Abschnitt 1.8.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3ec601b9-6994-56d1-b879-37d20bf7ccce",
+      "claim": "Der Fachartikel beschreibt den Rückgang trainingsinduzierter Anpassungen bei längerem Trainingsabbau oder Trainingsstopp.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, „Reversibility Principle“, Zeilen 774–779.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:06ecf180-caf4-56fd-a519-1e46d905a7fb",
+      "claim": "Trainingsbelastung und Erholung müssen in einem angemessenen Verhältnis stehen.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Abschnitt 2.1, Darstellung des Zusammenhangs zwischen Trainingsbelastung, Erholung und Anpassung.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:3b273fae-e5ff-58d1-bd99-cef4181b5f0c",
+      "claim": "Belastungsreize und Erholung sind unterschiedliche, aufeinander bezogene Bestandteile des Trainingsprozesses.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Abschnitt 2.1, Beschreibung des Gleichgewichts zwischen Trainingsbelastung und Erholung.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    },
+    {
+      "taskId": "nexoria:knowledge:e012cca0-f52a-5e5e-bc4e-92f7e5823977",
+      "claim": "Die wissenschaftliche Übersicht verknüpft Trainingsanpassung mit Erholung und behandelt Schlaf bzw. Regenerationsfaktoren als Teil der Trainingsplanung.",
+      "sourceId": "source:bjsm-sleep-athlete-consensus-2021",
+      "locator": "Abstract und Schlussfolgerung des Konsensusreviews: Schlaf als wichtiger Faktor für sportliche Leistung und Erholung; Box 3 zur individuellen Schlafbedürfnissen.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle bezieht sich primär auf Athletinnen und Athleten. Aufgabe bleibt bewusst allgemein und behauptet weder eine feste Stundenzahl noch einen identischen Bedarf für alle."
+    },
+    {
+      "taskId": "nexoria:knowledge:44c5048f-d493-5076-a726-4ae7bab81ef9",
+      "claim": "Trainingsfortschritte hängen vom Gleichgewicht zwischen Trainingsbelastung und Erholung ab; deshalb müssen beide aufeinander abgestimmt werden.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Abschnitt 2.1, Aussage zum Verhältnis von training load und recovery.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Quelle stützt die Belastungs-Erholungs-Balance; daraus folgt keine einheitliche Pausenlänge. Die Aufgabe bleibt bei dieser begrenzten Schlussfolgerung."
+    },
+    {
+      "taskId": "nexoria:knowledge:a9b79a60-647b-54af-9fa4-9896a4579011",
+      "claim": "Die Fachübersicht beschreibt ungünstige Belastungs-Erholungs-Balance und Leistungsabfall; NHS rät bei Beschwerden zur Unterbrechung und gegebenenfalls medizinischem Rat.",
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "locator": "Physiological Reviews, Abschnitt 2.1; NHS, Sicherheitshinweise, Abschnitte „Get advice“ und „Stop the exercise“.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:8e3692c1-696b-5c6d-94fe-5c88be6df871",
+      "claim": "Wenn die Trainingsanforderung nach Anpassung nicht mehr ausreichend herausfordert, kann ein Leistungsplateau entstehen.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Overload“ und „Progression“; Erläuterung der Anpassung an die bisherige Belastung.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle stützt, dass ein gestörtes Verhältnis von Belastung und Erholung mit ungünstigen Trainingsreaktionen einhergehen kann. Die konkrete Empfehlung, bei ungewöhnlicher Erschöpfung nicht weiter zu steigern, ist eine vorsichtige didaktische Anwendung, keine Diagnose."
+    },
+    {
+      "taskId": "nexoria:knowledge:54759199-da4c-5256-831b-6780b7072b7b",
+      "claim": "WHO empfiehlt 5- bis 17-Jährigen durchschnittlich mindestens 60 Minuten moderat bis intensiv körperlich aktiv pro Tag über die Woche.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Europe, Abschnitt „Children and adolescents (aged 5–17 years)“, Zeile 157.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:0f54a600-86e0-572b-996c-d98c6e64287d",
+      "claim": "WHO empfiehlt Erwachsenen 18–64 Jahre 150–300 Minuten moderate oder 75–150 Minuten intensive aerobe Aktivität pro Woche oder eine Kombination.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Europe, Abschnitt „Adults (aged 18–64 years)“, Zeile 161.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:74505bb3-4464-5c21-bc4a-73252f48a4aa",
+      "claim": "WHO empfiehlt muskel- und knochenstärkende Aktivitäten für 5- bis 17-Jährige mindestens drei Tage pro Woche.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Europe, Abschnitt „Children and adolescents (aged 5–17 years)“, Zeile 158.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:1f2cf9a7-c56c-5470-be82-39c5cc48a989",
+      "claim": "Körperliche Aktivität und sedentäres Verhalten sind unterscheidbare Verhaltensdimensionen; sportliche Aktivität schließt lange Sitzzeiten nicht automatisch aus.",
+      "sourceId": "source:who-physical-activity-europe",
+      "locator": "WHO Abschnitt „Physical activity“ (Zeile 131) und „Sedentary behaviour“ (Zeile 140); beide Definitionen getrennt.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "WHO definiert körperliche Aktivität und sedentäres Verhalten getrennt; die Aussage, dass beides am selben Tag vorkommen kann, ist eine logische Anwendung dieser Definitionen."
+    },
+    {
+      "taskId": "nexoria:knowledge:47f46e10-05f7-5a74-af00-ba694877edce",
+      "claim": "Trainingshäufigkeit, Intensität und Dauer sind zentrale Merkmale, mit denen körperliche Aktivität bzw. Trainingsbelastung beschrieben werden kann.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.8 „Training Principles“, FITT-Prinzip, Zeilen 782–789.",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die konkrete Aussage wird durch die angegebene Fundstelle direkt gestützt."
+    },
+    {
+      "taskId": "nexoria:knowledge:db4ee1e7-d95d-5f3f-a41b-7be3706646f5",
+      "claim": "RPE erfasst die subjektive Wahrnehmung der Anstrengung während körperlicher Aktivität.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.3 „Measures of Physical Activity“, Unterabschnitt „Rating of Perceived Exertion“, Zeilen 315–321.",
+      "supportLevel": "partial",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Quelle beschreibt RPE ausdrücklich als subjektive Einschätzung der Anstrengung; die Erklärung grenzt sie ergänzend von objektiven Messwerten und Diagnosen ab."
+    },
+    {
+      "taskId": "nexoria:knowledge:9e839000-f331-5b3f-bd29-868d87a1d8ad",
+      "claim": "MET-Werte beschreiben den Energieaufwand (absolute Intensität); relative Intensität kann anhand von Herzfrequenz und Atmung eingeschätzt werden; RPE erfasst subjektive Anstrengung; Schrittzähler messen Schritte, nicht direkt die Intensität.",
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "locator": "Abschnitt 1.3 „Measures of Physical Activity“, Zeilen 257–260 (Intensität), 315–321 (RPE), 333–353 (Schrittzähler und MET).",
+      "supportLevel": "direct",
+      "checkedAt": "2026-12-05",
+      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+    }
+  ]
+}

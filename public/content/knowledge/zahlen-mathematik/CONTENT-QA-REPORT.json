@@ -1,0 +1,18 @@
+{
+  "file": "public/content/knowledge/zahlen-mathematik/tasks.json",
+  "taskCount": 100,
+  "uniqueIds": 100,
+  "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",
+  "blockingIssues": [],
+  "warnings": [
+    "92:nexoria:knowledge:66f100d5-db61-48b0-8e52-7f2b96672b23: lange Fragestellung – Lesbarkeit prüfen."
+  ],
+  "notAutomated": [
+    "Fachliche Richtigkeit jeder Aussage",
+    "ob jede Quelle genau die Aussage belegt",
+    "semantische Eindeutigkeit der Frage",
+    "didaktische Qualität und echte Schwierigkeit",
+    "Dubletten über andere Kategorien hinweg"
+  ],
+  "releaseRule": "Automatisches PASS ist keine Produktionsfreigabe. Die fünf redaktionellen Prüfungen müssen pro Aufgabe dokumentiert sein."
+}

@@ -1,0 +1,1027 @@
+{
+  "registryVersion": "1.0",
+  "project": "Nexoria",
+  "scope": "Sprache & Kommunikation – wiederverwendbare Kompetenzen des Wissensbereichs",
+  "status": "approved",
+  "approval": {
+    "approvalBasis": "Nutzerfreigabe im Chat durch „K“ auf Basis des Entscheidungsentwurfs V0.3 und der Datenmodell-Ergänzung V0.2.",
+    "approvedAt": "2026-12-05",
+    "approvedDecisions": [
+      "Kompetenz = wiederverwendbare, beobachtbare Fähigkeit; learningObjective bleibt auf Aufgabenebene.",
+      "topicId und competenceId sind unabhängige Dimensionen.",
+      "Globaler typisierter Namespace competence.<subject-scope>.<slug>.",
+      "Im Sprache-&-Kommunikation-Pilot genau eine primäre Kompetenz je Aufgabe."
+    ]
+  },
+  "idPolicy": {
+    "immutable": true,
+    "neverReuse": true,
+    "labelsAndDefinitionsMayBeVersioned": true,
+    "scope": "competence.language-communication.*"
+  },
+  "competenceCount": 66,
+  "competencies": [
+    {
+      "competenceId": "competence.language-communication.wortarten-erkennen",
+      "label": "Wortarten erkennen",
+      "definition": "Wortarten in einfachen und erweiterten Satzkontexten anhand ihrer grammatischen Funktion unterscheiden.",
+      "observableIndicators": [
+        "Nomen, Verben, Adjektive und Pronomen in Sätzen identifizieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.grammatik"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.satzglieder-bestimmen",
+      "label": "Satzglieder bestimmen",
+      "definition": "Zentrale Satzglieder anhand ihrer syntaktischen Funktion und geeigneter Frageproben bestimmen.",
+      "observableIndicators": [
+        "Subjekt, Prädikat und Akkusativobjekt in einfachen Sätzen bestimmen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.satzbau"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.nebensaetze-erkennen",
+      "label": "Nebensätze erkennen",
+      "definition": "Haupt- und Nebensätze in zusammengesetzten Sätzen anhand ihrer Funktion und Einleitung unterscheiden.",
+      "observableIndicators": [
+        "Einen mit einer kausalen Konjunktion eingeleiteten Nebensatz identifizieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.satzbau"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.kommasetzung-nebensaetze",
+      "label": "Kommasetzung bei Nebensätzen",
+      "definition": "Die Zeichensetzung an der Grenze zwischen Haupt- und Nebensatz korrekt anwenden.",
+      "observableIndicators": [
+        "Das erforderliche Komma zwischen Hauptsatz und Nebensatz setzen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.zeichensetzung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.substantivierungen-grossschreiben",
+      "label": "Substantivierungen großschreiben",
+      "definition": "Substantivierte Wörter erkennen und die regelgerechte Großschreibung begründen.",
+      "observableIndicators": [
+        "Ein substantiviertes Verb im Satz erkennen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.rechtschreibung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.getrennt-zusammenschreibung",
+      "label": "Getrennt- und Zusammenschreibung anwenden",
+      "definition": "Häufige Regeln der Getrennt- und Zusammenschreibung bei Verbverbindungen anwenden.",
+      "observableIndicators": [
+        "Eine korrekte Getrenntschreibung in einer Verbverbindung auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.rechtschreibung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.wortbildung-analysieren",
+      "label": "Wortbildungsstrukturen erkennen",
+      "definition": "Zusammensetzungen und Ableitungen sowie grundlegende Wortbildungselemente wie Präfixe und Suffixe in deutschen und englischen Wörtern erkennen.",
+      "observableIndicators": [
+        "Zusammengesetzte Wörter sowie Präfixe und Ableitungen in Wortfamilien identifizieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.wortbildung",
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.wortbeziehungen-erkennen",
+      "label": "Wortbedeutungsbeziehungen erkennen",
+      "definition": "Lexikalische Bedeutungsbeziehungen wie Synonymie und Antonymie erkennen und kontextgerecht nutzen.",
+      "observableIndicators": [
+        "Passende Synonyme und Antonyme auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.semantik"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.wortbedeutung-aus-kontext-erschliessen",
+      "label": "Wortbedeutung aus dem Kontext erschließen",
+      "definition": "Die Bedeutung mehrdeutiger oder unbekannter Wörter anhand sprachlicher und situativer Kontexte erschließen.",
+      "observableIndicators": [
+        "Kontextabhängige Wortbedeutungen bestimmen; unbekannte englische Ausdrücke aus dem Satzkontext erschließen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.semantik",
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.kausale-verknuepfungen-herstellen",
+      "label": "Kausale Verknüpfungen herstellen",
+      "definition": "Ursache-Folge-Beziehungen mit passenden Konjunktionen und Konnektoren sprachlich ausdrücken.",
+      "observableIndicators": [
+        "Eine kausale Konjunktion oder einen Ursache-Folge-Konnektor passend auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.grammatik",
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.pronomenbezuege-klaeren",
+      "label": "Pronomenbezüge klären",
+      "definition": "Bezüge von Pronomen zu möglichen Referenten im Satz- oder Textzusammenhang bestimmen und Mehrdeutigkeiten erkennen.",
+      "observableIndicators": [
+        "Den möglichen Bezug eines mehrdeutigen Personalpronomens identifizieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.grammatik"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.verbzeiten-erkennen",
+      "label": "Verbzeiten erkennen",
+      "definition": "Verbformen zeitlich einordnen und grundlegende Tempusunterschiede erkennen.",
+      "observableIndicators": [
+        "Präsens und Präteritum anhand einer Verbform unterscheiden."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.grammatik"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.direkte-indirekte-rede-umformen",
+      "label": "Direkte und indirekte Rede unterscheiden",
+      "definition": "Äußerungen in eine einfache Form der indirekten Rede übertragen und dabei die Perspektive beachten.",
+      "observableIndicators": [
+        "Eine direkte Aussage in eine passende indirekte Wiedergabe überführen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.deutsche-sprache.grammatik"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englisch-hoefliche-bitten-formulieren",
+      "label": "Höfliche Bitten auf Englisch formulieren",
+      "definition": "Höfliche englische Bitten in alltäglichen Situationen adressaten- und situationsgerecht formulieren.",
+      "observableIndicators": [
+        "Eine Bitte im allgemeinen Alltag und in einer Dienstleistungssituation passend ausdrücken."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag.hoefliche-bitten",
+        "language-communication.englisch-alltag.service"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.gespraechsreparatur-durch-rueckfragen",
+      "label": "Gesprächsverständigung durch Rückfragen sichern",
+      "definition": "Verständnisprobleme in mündlicher oder digitaler Kommunikation durch präzise, höfliche Rückfragen und Klärungsstrategien beheben.",
+      "observableIndicators": [
+        "Um Wiederholung oder langsameres Sprechen bitten; ein unsicher verstandenes Wort erfragen; Mehrdeutigkeit im Chat klären."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation",
+        "language-communication.englisch-alltag",
+        "language-communication.englisch-alltag.nachfragen"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englisch-wegfragen",
+      "label": "Auf Englisch nach dem Weg fragen",
+      "definition": "Einfache englische Fragen zur Orientierung und Wegbeschreibung verstehen und verwenden.",
+      "observableIndicators": [
+        "Nach einem bestimmten Ziel oder Weg fragen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag.wegfragen"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englisch-termine-absprechen",
+      "label": "Termine auf Englisch absprechen",
+      "definition": "Einfache englische Formulierungen zur Abstimmung eines Treffzeitpunkts verwenden.",
+      "observableIndicators": [
+        "Nach einem passenden Zeitpunkt für ein Treffen fragen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag.verabredungen"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englisch-meinungen-differenziert-aeussern",
+      "label": "Meinungen und Unsicherheit auf Englisch ausdrücken",
+      "definition": "Auf Englisch Zustimmung, Vorbehalte und Unsicherheit situationsgerecht ausdrücken.",
+      "observableIndicators": [
+        "Eine positive Einschätzung mit noch bestehender Unsicherheit verbinden."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englische-kollokationen-erkennen",
+      "label": "Englische Kollokationen erkennen",
+      "definition": "Typische Wortverbindungen im Englischen erkennen und von unüblichen Kombinationen unterscheiden.",
+      "observableIndicators": [
+        "Eine geläufige englische Wortverbindung auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englisch-formelles-register-anwenden",
+      "label": "Formelles Register im Englischen anwenden",
+      "definition": "Anrede und Einleitung formeller englischer E-Mails passend zu Adressat und Kommunikationszweck auswählen.",
+      "observableIndicators": [
+        "Eine angemessene formelle Anrede und eine zweckmäßige E-Mail-Einleitung wählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englische-sprachvarianten-einordnen",
+      "label": "Britische und amerikanische Sprachvarianten einordnen",
+      "definition": "Häufige lexikalische Varianten des britischen und amerikanischen Englisch als Gebrauchspräferenzen einordnen.",
+      "observableIndicators": [
+        "Eine typische Wortvariante einem Sprachgebrauch zuordnen, ohne eine exklusive Trennung zu behaupten."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englische-praepositionen-verwenden",
+      "label": "Englische Präpositionen verwenden",
+      "definition": "Einfache räumliche Beziehungen mit passenden englischen Präpositionen ausdrücken.",
+      "observableIndicators": [
+        "Eine Präposition für eine grundlegende Ortsbeziehung einsetzen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englische-alltagstexte-verstehen",
+      "label": "Englische Alltagstexte und Angaben verstehen",
+      "definition": "Kurze englischsprachige Hinweise und praktische Angaben sinngemäß erschließen.",
+      "observableIndicators": [
+        "Mengenangaben auf Etiketten und Öffnungs-/Schließhinweise verstehen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englische-lautunterschiede-erkennen",
+      "label": "Englische Lautunterschiede erkennen",
+      "definition": "Englische Minimalpaare als Wörter mit unterschiedlicher Bedeutung aufgrund eines Lautunterschieds identifizieren.",
+      "observableIndicators": [
+        "Ein Wortpaar erkennen, das sich durch genau einen Laut unterscheidet."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englische-chatabkuerzungen-verstehen",
+      "label": "Englische Chat-Abkürzungen verstehen",
+      "definition": "Verbreitete englische Kurzformen in digitalen Nachrichten entschlüsseln.",
+      "observableIndicators": [
+        "Eine gängige englische Chat-Abkürzung ausschreiben."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.englische-gespraeche-hoeflich-beenden",
+      "label": "Englische Gespräche höflich beenden",
+      "definition": "Kurze englische Gespräche mit einer passenden höflichen Schlussformel abschließen.",
+      "observableIndicators": [
+        "Eine situationsgerechte Gesprächsabschlussformel wählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.englisch-alltag"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.aktives-zuhoeren",
+      "label": "Aktives Zuhören einsetzen",
+      "definition": "Auf Gesprächspartner aufmerksam eingehen, emotionale Inhalte anerkennen und das Gespräch mit passenden Anschlussfragen fortführen.",
+      "observableIndicators": [
+        "Emotionen anerkennen und mit einer offenen Frage weiterhören."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.gespraechsfragen-zur-klaerung-nutzen",
+      "label": "Fragen zur Gesprächsführung und Klärung nutzen",
+      "definition": "Offene und gezielte Klärungsfragen unterscheiden und einsetzen, um ausführlichere oder präzisere Informationen zu erhalten.",
+      "observableIndicators": [
+        "Offene Fragen von Ja-Nein-Fragen unterscheiden; neutrale Klärungsfragen auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.ich-botschaften-formulieren",
+      "label": "Ich-Botschaften formulieren",
+      "definition": "Eigene Wahrnehmungen und Gefühle ohne pauschale Schuldzuweisung ausdrücken.",
+      "observableIndicators": [
+        "Eine Ich-bezogene Beschreibung von einem Vorwurf unterscheiden."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.kommunikationsebenen-deuten",
+      "label": "Kommunikationsebenen deuten",
+      "definition": "Sach- und Beziehungshinweise einer Äußerung im Kontext auseinanderhalten.",
+      "observableIndicators": [
+        "Eine mögliche Beziehungsaussage neben dem Sachinhalt erkennen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.konstruktives-feedback-geben",
+      "label": "Konstruktives Feedback geben",
+      "definition": "Rückmeldungen konkret, sachbezogen und handlungsorientiert formulieren oder erkennen.",
+      "observableIndicators": [
+        "Konkretes Feedback mit nachvollziehbarem Verbesserungshinweis auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.paraphrasieren-und-zusammenfassen",
+      "label": "Aussagen sinngemäß paraphrasieren und zusammenfassen",
+      "definition": "Kernaussagen aus Äußerungen und kurzen Texten in eigenen Worten wiedergeben, ohne den Sinn zu verändern.",
+      "observableIndicators": [
+        "Eine Aussage neutral paraphrasieren; zentrale Informationen knapp zusammenfassen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion",
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.gruppenkommunikation-koordinieren",
+      "label": "Gespräche in Gruppen fair koordinieren",
+      "definition": "Gesprächsregeln und faire Beteiligung in Gruppen unterstützen und Gesprächsanteile angemessen verteilen.",
+      "observableIndicators": [
+        "Eine geordnete Gesprächsregel wählen; unausgewogene Gesprächsanteile fair ausgleichen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.argumente-und-gegenargumente-pruefen",
+      "label": "Argumente und Gegenargumente prüfen",
+      "definition": "Thesen, Begründungen und Gegenargumente in einfachen Argumentationen unterscheiden und auf ihre argumentative Funktion prüfen.",
+      "observableIndicators": [
+        "Begründete Positionen, Begründungen und Gegenargumente identifizieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion",
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.adressatengerecht-erklaeren",
+      "label": "Adressatengerecht erklären",
+      "definition": "Erklärungen an Vorwissen, Verständnis und Situation der angesprochenen Person anpassen.",
+      "observableIndicators": [
+        "Eine Erklärung für eine Person mit anderem Vorwissen verständlich gestalten."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.konflikte-deeskalierend-bearbeiten",
+      "label": "Schwierige Gruppensituationen konstruktiv bearbeiten",
+      "definition": "In angespannten oder konfliktbehafteten Gruppensituationen den Sachstand klären, nächste Schritte koordinieren und eskalierende Formulierungen vermeiden.",
+      "observableIndicators": [
+        "Arbeitsstände und Zuständigkeiten klären; deeskalierende Formulierungen auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.nonverbale-signale-kontextbezogen-deuten",
+      "label": "Nonverbale Signale kontextbezogen deuten",
+      "definition": "Körpersprache, Mimik und Gestik als Kommunikationssignale erkennen und ihre Mehrdeutigkeit berücksichtigen.",
+      "observableIndicators": [
+        "Nonverbale Kommunikation erkennen und aus einzelnen Signalen keine vorschnellen Schlüsse ziehen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.sprachmittlung-und-sinngemaesse-uebertragung",
+      "label": "Mehrsprachige Verständigung durch sinngemäße Vermittlung unterstützen",
+      "definition": "Informationen bei unterschiedlichen Sprachkenntnissen sinngemäß, adressatengerecht und verständlich vermitteln sowie wortgetreue Übersetzung von sinngemäßer Sprachmittlung unterscheiden.",
+      "observableIndicators": [
+        "Eine Information adressatengerecht in eigenen Worten vermitteln; Strategien für Verständigung über Sprachgrenzen auswählen; sinngemäße Vermittlung von Wort-für-Wort-Übersetzung unterscheiden."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion",
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.informationen-strukturiert-darstellen",
+      "label": "Informationen strukturiert darstellen",
+      "definition": "Informationen in einer nachvollziehbaren Reihenfolge und mit klaren Zusammenhängen präsentieren.",
+      "observableIndicators": [
+        "Abläufe in verständlicher Reihenfolge darstellen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.implizite-botschaften-und-ironie-deuten",
+      "label": "Implizite Botschaften und Ironie deuten",
+      "definition": "Nichtwörtliche oder indirekte Bedeutungen anhand von Wortlaut, Kontext und Kommunikationskanal erschließen.",
+      "observableIndicators": [
+        "Indirekte Gesprächsabsichten und ironische Äußerungen im Kontext erkennen; Grenzen textbasierter Ironiekommunikation erklären."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation",
+        "language-communication.kommunikation-interaktion",
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.kommunikationskanaele-auswaehlen",
+      "label": "Kommunikationskanäle situationsgerecht auswählen",
+      "definition": "Kommunikationskanäle nach Dringlichkeit, Reichweite und Erreichbarkeit passend zum Informationsbedarf auswählen.",
+      "observableIndicators": [
+        "Für eine dringende Warnung einen geeigneten Kanal auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.kommunikation-interaktion"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.persuasive-und-manipulative-sprache-erkennen",
+      "label": "Persuasive und manipulative Sprache erkennen",
+      "definition": "Sprachliche Mittel erkennen, die durch Übertreibung, Gruppendruck oder neugierig machende Zuspitzung beeinflussen sollen.",
+      "observableIndicators": [
+        "Manipulative Appelle, übertreibende Werbesprache und Clickbait-Muster identifizieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation",
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.rhetorische-wiederholung-erkennen",
+      "label": "Rhetorische Wiederholungen erkennen",
+      "definition": "Die Wirkung sprachlicher Wiederholungen und Betonungen in mündlichen Beiträgen erkennen.",
+      "observableIndicators": [
+        "Die verstärkende Wirkung einer Wiederholung beschreiben."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.bildhafte-sprache-und-wortspiele-deuten",
+      "label": "Bildhafte Sprache und Wortspiele deuten",
+      "definition": "Übertragene Bedeutungen, Vergleiche und sprachliche Doppeldeutigkeiten erschließen.",
+      "observableIndicators": [
+        "Einen bildhaften Vergleich und ein mehrdeutiges Wortspiel sinngemäß erklären."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.ueberschrift-und-textinhalt-abgleichen",
+      "label": "Überschriften und Textinhalte abgleichen",
+      "definition": "Beurteilen, ob eine Überschrift die zentrale Aussage eines Textes zutreffend wiedergibt.",
+      "observableIndicators": [
+        "Die inhaltliche Passung einer Überschrift beurteilen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.fakten-wertungen-und-perspektiven-unterscheiden",
+      "label": "Fakten, Wertungen und Perspektiven unterscheiden",
+      "definition": "Sachliche Angaben, subjektive Werturteile und Standpunkte in Texten auseinanderhalten.",
+      "observableIndicators": [
+        "Faktische Angaben von Werturteilen unterscheiden und die Perspektive eines Kommentars erkennen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.textsorte-nach-funktion-erkennen",
+      "label": "Textsorten nach Funktion erkennen",
+      "definition": "Informierende Textsorten anhand ihres kommunikativen Zwecks und typischer Merkmale unterscheiden.",
+      "observableIndicators": [
+        "Eine überwiegend informierende Textsorte anhand ihrer Merkmale bestimmen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.wertende-aussagen-sachlich-umformulieren",
+      "label": "Wertende Aussagen sachlich umformulieren",
+      "definition": "Emotional oder wertend formulierte Aussagen neutral wiedergeben, ohne unbelegte Informationen hinzuzufügen.",
+      "observableIndicators": [
+        "Eine wertende Aussage in eine sachliche Formulierung übertragen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.rhetorik-texte-bedeutung"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.standardsprache-dialekte-und-akzente-einordnen",
+      "label": "Sprachliche Varietäten einordnen",
+      "definition": "Standardsprache und regional geprägte Dialekte anhand ihrer Verbreitung und Verwendung unterscheiden.",
+      "observableIndicators": [
+        "Standardsprache und regional geprägte Dialekte anhand typischer Merkmale unterscheiden."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.mehrsprachigkeit-und-sprachrepertoire-verstehen",
+      "label": "Mehrsprachigkeit und Sprachrepertoire verstehen",
+      "definition": "Mehrsprachigkeit als situationsabhängigen Gebrauch mehrerer Sprachen mit unterschiedlichen individuellen Kompetenzprofilen verstehen.",
+      "observableIndicators": [
+        "Mehrsprachigkeit ohne identische Kompetenz in allen Sprachen beschreiben; situationsabhängigen Sprachgebrauch erklären."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.sprachverwandtschaft-und-lehnwoerter-erkennen",
+      "label": "Sprachverwandtschaft und Sprachfamilien einordnen",
+      "definition": "Sprachen anhand ihrer historisch gemeinsamen Herkunft als Mitglieder einer Sprachfamilie einordnen.",
+      "observableIndicators": [
+        "Historisch verwandte Sprachen als Angehörige einer Sprachfamilie erkennen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.sprache-und-schriftsystem-unterscheiden",
+      "label": "Sprache und Schriftsystem unterscheiden",
+      "definition": "Gesprochene Sprache und ihre schriftliche Darstellung als unterschiedliche, miteinander verbundene Systeme einordnen.",
+      "observableIndicators": [
+        "Sprache und Schriftsystem begrifflich unterscheiden."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.gebaerdensprachen-einordnen",
+      "label": "Gebärdensprachen als natürliche Sprachen einordnen",
+      "definition": "Gebärdensprachen als eigenständige natürliche Sprachen und nicht als bloße Gestensysteme erkennen.",
+      "observableIndicators": [
+        "Die sprachliche Eigenständigkeit von Gebärdensprachen benennen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.sprachwandel-erkennen",
+      "label": "Sprachwandel erkennen",
+      "definition": "Veränderungen von Wortbedeutungen und Sprachgebrauch als Prozesse des Sprachwandels erkennen.",
+      "observableIndicators": [
+        "Beispiele für Bedeutungs- oder Gebrauchsveränderungen einordnen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.lehnwoerter-als-sprachkontakt-erkennen",
+      "namespace": "competence",
+      "subjectScope": "language-communication",
+      "label": "Lehnwörter als Ergebnis von Sprachkontakt erkennen",
+      "definition": "Übernommene Wörter als Ergebnis des Kontakts zwischen Sprachgemeinschaften erkennen.",
+      "observableIndicators": [
+        "Ein Lehnwort als aus einer anderen Sprache übernommenes Wort identifizieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved"
+    },
+    {
+      "competenceId": "competence.language-communication.sprachvielfalt-und-sprachenschutz-verstehen",
+      "label": "Sprachvielfalt und Sprachenschutz verstehen",
+      "definition": "Die Bedeutung bedrohter Sprachen für Wissen, kulturelles Erbe und sprachliche Vielfalt erklären.",
+      "observableIndicators": [
+        "Den Wert des Erhalts bedrohter Sprachen begründen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.sprachen-neutral-vergleichen",
+      "label": "Sprachen neutral vergleichen",
+      "definition": "Unterschiede zwischen Sprachen beschreiben, ohne unbegründete Rangordnungen oder Werturteile abzuleiten.",
+      "observableIndicators": [
+        "Aus unterschiedlichen Wörtern für denselben Gegenstand keine Überlegenheit einer Sprache ableiten."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.akzent-und-sprachkompetenz-unterscheiden",
+      "namespace": "competence",
+      "subjectScope": "language-communication",
+      "label": "Akzent und Sprachkompetenz unterscheiden",
+      "definition": "Einen hörbaren Akzent als Merkmal der Aussprache einordnen, ohne daraus allein auf die allgemeine Sprachkompetenz einer Person zu schließen.",
+      "observableIndicators": [
+        "Aussprachemerkmale von allgemeiner Sprachkompetenz unterscheiden und unbegründete Schlussfolgerungen vermeiden."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved"
+    },
+    {
+      "competenceId": "competence.language-communication.sprachdiskriminierung-erkennen",
+      "label": "Sprachdiskriminierung erkennen",
+      "definition": "Sprachbezogene Vorurteile und Benachteiligung als Formen von Ausgrenzung identifizieren.",
+      "observableIndicators": [
+        "Eine Situation sprachlicher Diskriminierung erkennen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.sprachvielfalt"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.digitale-netiquette-anwenden",
+      "label": "Digitale Netiquette anwenden",
+      "definition": "In digitalen Gruppenkommunikationen respektvoll, klar und situationsangemessen formulieren.",
+      "observableIndicators": [
+        "Eine respektvolle Nachricht in einer Gruppenunterhaltung auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.emojis-kontextbezogen-interpretieren",
+      "label": "Emojis kontextbezogen interpretieren",
+      "definition": "Emojis als kontextabhängige Zusatzsignale verstehen und nicht als eindeutigen Ersatz für Text behandeln.",
+      "observableIndicators": [
+        "Die Bedeutung von Emojis unter Berücksichtigung des Nachrichtenkontexts einordnen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.quellen-und-belege-pruefen",
+      "label": "Quellen und Belege prüfen",
+      "definition": "Behauptungen hinsichtlich ihrer Beleglage und der Überprüfbarkeit angegebener Quellen beurteilen.",
+      "observableIndicators": [
+        "Fehlende überprüfbare Belege für eine Tatsachenbehauptung erkennen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.digitale-texte-barrierearm-strukturieren",
+      "label": "Digitale Texte barrierearm strukturieren",
+      "definition": "Digitale Informationstexte durch semantisch sinnvolle Überschriften und klare Struktur zugänglicher gestalten.",
+      "observableIndicators": [
+        "Eine strukturierte Überschriftenhierarchie für längere Texte auswählen."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.abkuerzungen-zielgruppengerecht-verwenden",
+      "label": "Abkürzungen zielgruppengerecht verwenden",
+      "definition": "Abkürzungen in digitalen Nachrichten nach Zielgruppe, Verständlichkeit und Kommunikationssituation einsetzen.",
+      "observableIndicators": [
+        "Entscheiden, wann Abkürzungen hilfreich und verständlich sind."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.digitale-privatsphaere-beachten",
+      "label": "Digitale Privatsphäre und Reichweite beachten",
+      "definition": "Vor einer Veröffentlichung die Sichtbarkeit, Reichweite und Vertraulichkeit digitaler Inhalte berücksichtigen.",
+      "observableIndicators": [
+        "Unterschiede zwischen privater Nachricht und öffentlichem Beitrag beachten."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    },
+    {
+      "competenceId": "competence.language-communication.maschinenuebersetzungen-kritisch-pruefen",
+      "label": "Maschinelle Übersetzungen kritisch prüfen",
+      "definition": "Automatisch erzeugte Übersetzungen vor der Weitergabe auf Sinn, Kontext und wichtige Details prüfen.",
+      "observableIndicators": [
+        "Eine flüssig klingende maschinelle Übersetzung auf inhaltliche Fehler kontrollieren."
+      ],
+      "scope": "Sprache & Kommunikation",
+      "topicIds": [
+        "language-communication.digitale-kommunikation"
+      ],
+      "status": "approved",
+      "namespace": "competence",
+      "subjectScope": "language-communication"
+    }
+  ]
+}

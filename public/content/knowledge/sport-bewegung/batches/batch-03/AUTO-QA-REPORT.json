@@ -1,0 +1,24 @@
+{
+  "file": "/mnt/data/NEXORIA-SPORT-BEWEGUNG-BATCH-03-V0.1/tasks.json",
+  "taskCount": 25,
+  "uniqueIds": 25,
+  "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",
+  "blockingIssues": [],
+  "warnings": [
+    "1:nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "5:nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "13:nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "14:nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "16:nexoria:knowledge:11e39378-fe07-580e-97ba-eeadb76583d7: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "17:nexoria:knowledge:be436d78-a355-5e38-a760-dd8988d79b78: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
+    "21:nexoria:knowledge:097ee7a4-2f41-5c69-9327-3e6ef2100198: sehr kurze Antwortoption – Plausibilität redaktionell prüfen."
+  ],
+  "notAutomated": [
+    "Fachliche Richtigkeit jeder Aussage",
+    "ob jede Quelle genau die Aussage belegt",
+    "semantische Eindeutigkeit der Frage",
+    "didaktische Qualität und echte Schwierigkeit",
+    "Dubletten über andere Kategorien hinweg"
+  ],
+  "releaseRule": "Automatisches PASS ist keine Produktionsfreigabe. Die fünf redaktionellen Prüfungen müssen pro Aufgabe dokumentiert sein."
+}

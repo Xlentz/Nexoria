@@ -1,0 +1,623 @@
+{
+  "auditVersion": "1.0",
+  "projectVersion": "0.9.6-rc.8",
+  "auditDate": "2026-12-06",
+  "result": "not_release_ready",
+  "taskCount": 142,
+  "uniqueIds": 142,
+  "exactDuplicatePrompts": 0,
+  "nearDuplicatePairsSimilarityAtLeast072": 33,
+  "difficulty": {
+    "easy": 54,
+    "medium": 56,
+    "hard": 32
+  },
+  "byCategory": {
+    "brain-teasers": {
+      "count": 28,
+      "difficulty": {
+        "easy": 10,
+        "medium": 12,
+        "hard": 6
+      },
+      "types": {
+        "single-choice": 14,
+        "short-answer": 14
+      },
+      "topics": {
+        "thinking.brainteasers.mathematical": 4,
+        "thinking.brainteasers.weighing-combinations": 4,
+        "thinking.brainteasers.matchstick-puzzles": 4,
+        "thinking.brainteasers.everyday-problems": 4,
+        "thinking.brainteasers.lateral-thinking": 4,
+        "thinking.brainteasers.multi-step-puzzles": 4,
+        "thinking.brainteasers.surprise-riddles": 4
+      }
+    },
+    "logic-reasoning": {
+      "count": 30,
+      "difficulty": {
+        "easy": 12,
+        "medium": 11,
+        "hard": 7
+      },
+      "types": {
+        "single-choice": 15,
+        "short-answer": 15
+      },
+      "topics": {
+        "thinking.logic.statements": 6,
+        "thinking.logic.deduction": 6,
+        "thinking.logic.assignment": 6,
+        "thinking.logic.truth-lies": 6,
+        "thinking.logic.detective": 6
+      }
+    },
+    "patterns-sequences": {
+      "count": 28,
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "hard": 8
+      },
+      "types": {
+        "single-choice": 16,
+        "short-answer": 12
+      },
+      "topics": {
+        "thinking.patterns.numbers": 4,
+        "thinking.patterns.letters": 4,
+        "thinking.patterns.symbols": 4,
+        "thinking.patterns.geometry": 4,
+        "thinking.patterns.regularity": 4,
+        "thinking.patterns.errors": 4,
+        "thinking.patterns.complex": 4
+      }
+    },
+    "spatial-thinking": {
+      "count": 28,
+      "difficulty": {
+        "easy": 12,
+        "medium": 11,
+        "hard": 5
+      },
+      "types": {
+        "single-choice": 20,
+        "short-answer": 8
+      },
+      "topics": {
+        "thinking.spatial.rotation": 4,
+        "thinking.spatial.cubes-bodies": 4,
+        "thinking.spatial.mirror": 4,
+        "thinking.spatial.perspective": 4,
+        "thinking.spatial.shadows": 4,
+        "thinking.spatial.arrangement": 4,
+        "thinking.spatial.puzzles": 4
+      }
+    },
+    "strategy-planning": {
+      "count": 28,
+      "difficulty": {
+        "easy": 10,
+        "medium": 12,
+        "hard": 6
+      },
+      "types": {
+        "short-answer": 14,
+        "single-choice": 14
+      },
+      "topics": {
+        "thinking.strategy.foresight": 4,
+        "thinking.strategy.paths": 4,
+        "thinking.strategy.sequence": 4,
+        "thinking.strategy.resources": 4,
+        "thinking.strategy.decisions": 4,
+        "thinking.strategy.games": 4,
+        "thinking.strategy.optimization": 4
+      }
+    }
+  },
+  "hintCounts": {
+    "2": 128,
+    "1": 14
+  },
+  "missingAgeRange": 142,
+  "longAnswersOverTwoWords": [
+    {
+      "category": "logic-reasoning",
+      "title": "L10 – Der rote Ball",
+      "expectedAnswer": "Der rote Ball liegt nicht in der Kiste.",
+      "wordCount": 8,
+      "acceptedAnswers": [
+        "Der rote Ball liegt nicht in der Kiste."
+      ]
+    },
+    {
+      "category": "logic-reasoning",
+      "title": "L22 – Der verschwundene Keks",
+      "expectedAnswer": "Das lässt sich nicht eindeutig bestimmen.",
+      "wordCount": 6,
+      "acceptedAnswers": [
+        "Das lässt sich nicht eindeutig bestimmen."
+      ]
+    },
+    {
+      "category": "strategy-planning",
+      "title": "S16 – Vorrat für mehrere Runden",
+      "expectedAnswer": "5 Runden, 2 übrig",
+      "wordCount": 4,
+      "acceptedAnswers": [
+        "5 runden 2 übrig",
+        "5 runden und 2 übrig",
+        "5 und 2",
+        "5 Runden, 2 übrig"
+      ]
+    },
+    {
+      "category": "brain-teasers",
+      "title": "K08 – Zwölf Münzen",
+      "expectedAnswer": "4 gegen 4",
+      "wordCount": 3,
+      "acceptedAnswers": [
+        "4 gegen 4",
+        "4 zu 4"
+      ]
+    },
+    {
+      "category": "brain-teasers",
+      "title": "K10 – Vier Streichholzhaufen",
+      "expectedAnswer": "B nach A",
+      "wordCount": 3,
+      "acceptedAnswers": [
+        "B nach A",
+        "von B nach A"
+      ]
+    }
+  ],
+  "exactAnswerSubstringInHints": [
+    {
+      "category": "logic-reasoning",
+      "title": "L08 – Wer muss ganz vorne stehen?",
+      "answer": "bea",
+      "hints": [
+        "Verbinde zuerst die Hinweise zu Alex und Chris.",
+        "Prüfe anschließend, wo Bea im Verhältnis zu Alex und Dana stehen muss."
+      ]
+    },
+    {
+      "category": "logic-reasoning",
+      "title": "L17 – Die drei Getränke",
+      "answer": "wasser",
+      "hints": [
+        "Milch ist bereits Emil zugeordnet.",
+        "Für Lina bleiben Wasser und Apfelsaft."
+      ]
+    },
+    {
+      "category": "spatial-thinking",
+      "title": "R02 – Gegenüberliegende Richtung",
+      "answer": "südosten",
+      "hints": [
+        "180 Grad sind eine halbe Umdrehung.",
+        "Die Gegenrichtung zu Nordwesten ist Südosten."
+      ]
+    },
+    {
+      "category": "spatial-thinking",
+      "title": "R04 – Dreimal rechts herum",
+      "answer": "westen",
+      "hints": [
+        "Zähle jede Vierteldrehung einzeln.",
+        "Nach rechts: Osten, Süden, Westen."
+      ]
+    },
+    {
+      "category": "spatial-thinking",
+      "title": "H01 – Schattenrichtung",
+      "answer": "nach rechts",
+      "hints": [
+        "Der Schatten liegt auf der lichtabgewandten Seite.",
+        "Licht kommt von links, Schatten fällt nach rechts."
+      ]
+    },
+    {
+      "category": "spatial-thinking",
+      "title": "H02 – Licht von Nordosten",
+      "answer": "südwesten",
+      "hints": [
+        "Der Schatten liegt gegenüber der Lichtquelle.",
+        "Die Gegenrichtung zu Nordosten ist Südwesten."
+      ]
+    },
+    {
+      "category": "spatial-thinking",
+      "title": "H03 – Längere Schatten",
+      "answer": "gleich lang",
+      "hints": [
+        "Vergleiche die Stabhöhe und die parallele Lichtrichtung.",
+        "Im beschriebenen Modell sind die Schatten gleich lang."
+      ]
+    },
+    {
+      "category": "spatial-thinking",
+      "title": "H04 – Form des Schattens",
+      "answer": "kreis",
+      "hints": [
+        "Die Kugel ist von vorn rund.",
+        "Ihr Umriss ist ein Kreis."
+      ]
+    },
+    {
+      "category": "spatial-thinking",
+      "title": "A02 – Sitzordnung",
+      "answer": "tom",
+      "hints": [
+        "Lies die erste Positionsangabe genau.",
+        "Gegenüber von Lea sitzt Tom."
+      ]
+    }
+  ],
+  "tests": {
+    "contentValidation": "passed 142/142 thinking tasks; full project validator passed",
+    "python": "86/86 passed",
+    "node": "18/18 passed",
+    "typescript": "blocked missing React/Vite dependencies",
+    "productionBuild": "not completed",
+    "iphoneBrowserOffline": "not tested"
+  },
+  "findings": [
+    {
+      "id": "THINK-P1-01",
+      "severity": "P1",
+      "area": "Schwierigkeitssteuerung / Zielgruppe",
+      "title": "Alters- und Zielgruppenbezug fehlt vollständig",
+      "tasks": "142/142",
+      "evidence": "Kein Datensatz enthält ageRange oder ein vergleichbares Alters-/Klassenstufenfeld. Die Projektgrundlage definiert Junior 8–10, Senior 11–14 und Experte ab 15 Jahren.",
+      "impact": "Eine alters- und niveaugerechte Einordnung und die Kalibrierung der Schwierigkeitslabels lassen sich aus den Daten nicht prüfen.",
+      "recommendation": "Zielgruppenbezug im gemeinsamen Datenmodell ergänzen oder verbindlich über ein separates Mapping pflegen; anschließend jede Aufgabe didaktisch einer Zielgruppe zuordnen."
+    },
+    {
+      "id": "THINK-P1-02",
+      "severity": "P1",
+      "area": "Schwierigkeitsprogression",
+      "title": "Keine progressive oder adaptive Aufgabenreihenfolge in der Denkseite",
+      "tasks": "142/142",
+      "evidence": "ThinkingPage lädt die JSON-Reihenfolge und rendert tasks[taskIndex]. Es wird weder nach difficulty sortiert noch die adaptive Difficulty-/Task-Selection-Logik auf die Denkaufgaben angewendet.",
+      "impact": "Die Verteilung 54 easy / 56 medium / 32 hard ist nur eine Bestandsverteilung. Sie garantiert keine Lernprogression; innerhalb der Sessions wechseln die Stufen teils stark.",
+      "recommendation": "Eine bewusst gestaltete Progressionsreihenfolge je Modul oder adaptive Auswahl nach Leistungs- und Hinweisverlauf integrieren; keine verpflichtende Zeitsteuerung."
+    },
+    {
+      "id": "THINK-P1-03",
+      "severity": "P1",
+      "area": "Hinweissystem",
+      "title": "Mehrere Hinweise verraten die Lösung direkt",
+      "tasks": "Mehrere eindeutige Fälle; 9 exakte Antwort-Substring-Treffer maschinell erkannt, zusätzliche semantische Treffer manuell",
+      "evidence": "Beispiele: R02 nennt „Südosten“, R04 führt „… Westen“ vollständig auf, H01/H02 nennen die Schattenrichtung, H03 nennt „gleich lang“, H04 nennt „Kreis“, A02 nennt „Tom“; L17 grenzt Lina im zweiten Hinweis direkt auf Wasser ein; M08 nennt die Zielbuchstabenfolge bis N.",
+      "impact": "Der Hinweis wird zur Antwortausgabe. Die Erfassung als correct_supported ist dann kein belastbarer Indikator für eigenständiges Denken.",
+      "recommendation": "Hinweise als abgestufte Denkanstöße umformulieren: Methode/Teilbeziehung nennen, aber Zielwert oder vollständige Antwort nicht vorwegnehmen. Danach jeden Hinweis ohne Antwortoptionen gegen Antwort-Leakage prüfen."
+    },
+    {
+      "id": "THINK-P1-04",
+      "severity": "P1",
+      "area": "Technische Regression / Release-Gate",
+      "title": "TypeScript- und Produktionsbuild nicht verifizierbar",
+      "tasks": "Gesamte App",
+      "evidence": "tsc --noEmit scheitert, weil react, react-dom, vite und deren Typdeklarationen in der Umgebung fehlen. npm run build wurde nicht erfolgreich ausgeführt.",
+      "impact": "Kein belastbarer Nachweis, dass RC8 als Produktionsartefakt baut. Die 86 Python- und 18 Node-Tests ersetzen keinen TypeScript-/Vite-Build.",
+      "recommendation": "Mit installierten Lockfile-Abhängigkeiten npm ci ausführen, danach typecheck und build in CI wiederholen; erst dann Build-Gate schließen."
+    },
+    {
+      "id": "THINK-P1-05",
+      "severity": "P1",
+      "area": "Aufgabenlogik",
+      "title": "Mindestens zwei Aufgaben benötigen präzisere Bedingungen",
+      "tasks": "L28, M23",
+      "evidence": "L28 nennt Ava, Ben und Cem, erklärt aber nicht ausdrücklich, dass ausschließlich diese drei Personen Zugang zum Haus hatten. M23 lässt offen, ob die zyklisch verschobene Folge „Dreieck–Quadrat–Kreis“ als Wiederholung desselben Dreierblocks gilt; dadurch kann Option C als gültig interpretiert werden.",
+      "impact": "Die Eindeutigkeit der Antwort hängt von nicht ausdrücklich genannten Annahmen ab.",
+      "recommendation": "L28: Personenmenge als vollständig kennzeichnen. M23: Startposition/Blockgrenze ausdrücklich festlegen oder Option C ersetzen."
+    },
+    {
+      "id": "THINK-P1-06",
+      "severity": "P1",
+      "area": "Erklärungen / Lösungsqualität",
+      "title": "Wiegeaufgaben erklären die vollständige Lösungsstrategie nicht",
+      "tasks": "K05, K07, K08",
+      "evidence": "Die Erklärungen begründen überwiegend nur die erste Wägung (3:3, 9:9 bzw. 4:4). Die angekündigten maximal zwei bzw. drei Wägungen werden nicht vollständig bis zur eindeutigen Identifikation durchgespielt.",
+      "impact": "Die Aufgabe fragt nach einer Strategie unter einem Wiegelimit; die Rückmeldung belegt nicht, dass die Strategie innerhalb des Limits tatsächlich funktioniert.",
+      "recommendation": "Für jeden Fall Gleichgewicht/Ungleichgewicht und die Folge-Wägungen vollständig darstellen; bei K08 auch den Gleichgewichtsfall der zweiten Wägung mit Vergleich gegen eine bekannte Normalmünze erklären."
+    },
+    {
+      "id": "THINK-P2-01",
+      "severity": "P2",
+      "area": "Antwortprüfung / UI-Konsistenz",
+      "title": "UI-Hinweis „maximal zwei Wörter“ passt nicht zu fünf gültigen Lösungen",
+      "tasks": "L10, L22, S16, K08, K10",
+      "evidence": "Diese erwarteten Antworten umfassen drei bis acht Wörter. Das Eingabefeld erzwingt die Wortgrenze zwar nicht technisch, kommuniziert sie aber als Regel.",
+      "impact": "Nutzer können richtige ausführliche Antworten für unzulässig halten. Zusätzlich sind L10 und L22 auf jeweils eine vollständige Formulierung als acceptedAnswer festgelegt; sinngleiche Antworten werden abgewiesen.",
+      "recommendation": "Entweder die Aufgaben auf kurze eindeutige Antwortformen umstellen oder den UI-Hinweis entfernen und akzeptierte Varianten/Normalisierung sinnvoll erweitern."
+    },
+    {
+      "id": "THINK-P2-02",
+      "severity": "P2",
+      "area": "Hinweissystem / Produktkonzept",
+      "title": "Das vorgesehene vierstufige Hilfesystem ist nicht umgesetzt",
+      "tasks": "142/142",
+      "evidence": "Die Denkseite bietet je Aufgabe ein bis zwei Hinweise und danach erst nach Antwortabgabe die Erklärung. Im Konzept war ein vierstufiger Pfad aus Denkanstoß, konkretem Hinweis, stärkerer Hilfe und vollständiger Lösungserklärung vorgesehen. 128 Aufgaben haben zwei Hinweise, 14 nur einen.",
+      "impact": "Die Hilfestellung ist weniger fein steuerbar als vorgesehen; einige Aufgaben springen von einem Hinweis direkt zur Antwort oder Erklärung.",
+      "recommendation": "Vier klar getrennte Stufen im Datenmodell und UI abbilden oder das Konzept formell auf zwei Hinweise plus Feedback reduzieren."
+    },
+    {
+      "id": "THINK-P2-03",
+      "severity": "P2",
+      "area": "Inhaltliche Abgrenzung",
+      "title": "Mehrere Aufgabencluster sind stark verwandt oder überschneiden Denkbereiche",
+      "tasks": "Cluster siehe Bericht",
+      "evidence": "Beispiele: K09–K12 variieren viermal das Umlegen eines Streichholzes zwischen Haufen; K05–K08 verwenden vier Wiege-/Kugel-/Münzprobleme; R01–R04 trainieren fast ausschließlich Viertel-/Halbdrehungen; S01/S04 sind spiegelbildliche Koordinatenaufgaben; S05/S06/S07 und A01/A04 überlappen Raster-/Wegdenken; Strategie- und Logikaufgaben teilen Reihenfolge-/Zuordnungslogik.",
+      "impact": "Die nominelle Themenbreite ist größer als die tatsächliche Vielfalt der Denkoperationen. Es entstehen Wiederholungen, die als Progression statt als neue Kompetenz erscheinen können.",
+      "recommendation": "Kompetenz- und Denkoperationsmatrix erstellen; pro Cluster mindestens eine Aufgabe durch eine qualitativ andere Operation ersetzen oder bewusst als gestufte Übungsserie kennzeichnen."
+    },
+    {
+      "id": "THINK-P2-04",
+      "severity": "P2",
+      "area": "Räumliches Denken",
+      "title": "Räumliche Aufgaben sind überwiegend textlich und teilweise nur Leselogik",
+      "tasks": "insbesondere P01, P02, A02, Z01–Z03",
+      "evidence": "Die Aufgaben enthalten kaum visuelle Repräsentationen oder manipulierbare räumliche Modelle. A02 fragt die bereits wörtlich genannte Gegenüber-Position ab; P01/P02 sind einfache Sicht-/Zählaufgaben.",
+      "impact": "Der Bereich trainiert räumliche Vorstellung nur eingeschränkt und prüft teils das Lesen der Aufgabenbeschreibung statt mentale Rotation oder Perspektivwechsel.",
+      "recommendation": "Visuelle Aufgabenformate mit Raster, Würfelansichten, Spiegelachsen und Falt-/Drehdarstellungen priorisieren; Textaufgaben nur ergänzend einsetzen."
+    },
+    {
+      "id": "THINK-P2-05",
+      "severity": "P2",
+      "area": "Annahmen / Eindeutigkeit",
+      "title": "Einige Aufgaben benötigen explizite Modellannahmen",
+      "tasks": "K15, A01/A04",
+      "evidence": "K15 setzt voraus, dass ein Kind allein im Boot zurückfahren darf, obwohl die Kapazitätsregel nur „Erwachsener allein oder beide Kinder zusammen“ benennt. A01/A04 setzen eine Koordinatenkonvention (erste Koordinate Ost, zweite Nord) voraus, ohne sie im Prompt zu definieren.",
+      "impact": "Die Lösung ist mit der beabsichtigten Konvention plausibel, aber nicht vollständig aus dem Aufgabentext abgesichert.",
+      "recommendation": "Erlaubte Bootsbesetzung und Koordinatenachsen im Prompt ausdrücklich definieren."
+    },
+    {
+      "id": "THINK-P2-06",
+      "severity": "P2",
+      "area": "UI-Konsistenz",
+      "title": "Veralteter Hinweis im Kategorieauswahlbildschirm",
+      "tasks": "Denkbereich-Auswahl",
+      "evidence": "Der Text „Weitere Bereiche werden schrittweise ergänzt“ ist nach Integration aller fünf Bereiche nicht mehr aktuell.",
+      "impact": "Die Oberfläche vermittelt einen unvollständigen Ausbauzustand, obwohl alle fünf Kategorien auswählbar sind.",
+      "recommendation": "Text an den vollständigen Status anpassen."
+    }
+  ],
+  "nearDuplicateExamples": [
+    {
+      "similarity": 0.91,
+      "a": "W02 – Würfelkanten",
+      "categoryA": "spatial-thinking",
+      "b": "W04 – Genau eine bemalte Seite",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.89,
+      "a": "M01 – Zahlenfolge in Zweierschritten",
+      "categoryA": "patterns-sequences",
+      "b": "M19 – Zwei Regeln im Wechsel",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.87,
+      "a": "M05 – Buchstaben in Einerschritten",
+      "categoryA": "patterns-sequences",
+      "b": "M07 – Rückwärts im Alphabet",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.86,
+      "a": "M09 – Symbole wiederholen sich",
+      "categoryA": "patterns-sequences",
+      "b": "M11 – Zwei Symbole, ein Wechsel",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.86,
+      "a": "R01 – Pfeil drehen",
+      "categoryA": "spatial-thinking",
+      "b": "R03 – Richtung nach der Drehung",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.85,
+      "a": "R02 – Gegenüberliegende Richtung",
+      "categoryA": "spatial-thinking",
+      "b": "R03 – Richtung nach der Drehung",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.85,
+      "a": "M01 – Zahlenfolge in Zweierschritten",
+      "categoryA": "patterns-sequences",
+      "b": "M26 – Quadratzahlen erkennen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.84,
+      "a": "S01 – Spiegelpunkt",
+      "categoryA": "spatial-thinking",
+      "b": "S04 – Spiegelkoordinate",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.83,
+      "a": "M19 – Zwei Regeln im Wechsel",
+      "categoryA": "patterns-sequences",
+      "b": "M26 – Quadratzahlen erkennen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.82,
+      "a": "M25 – Zwei Zahlenfolgen verschachtelt",
+      "categoryA": "patterns-sequences",
+      "b": "M28 – Drei Teilfolgen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.81,
+      "a": "M26 – Quadratzahlen erkennen",
+      "categoryA": "patterns-sequences",
+      "b": "M27 – Wachsende Multiplikatoren",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.81,
+      "a": "M25 – Zwei Zahlenfolgen verschachtelt",
+      "categoryA": "patterns-sequences",
+      "b": "M27 – Wachsende Multiplikatoren",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.8,
+      "a": "M01 – Zahlenfolge in Zweierschritten",
+      "categoryA": "patterns-sequences",
+      "b": "M27 – Wachsende Multiplikatoren",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.79,
+      "a": "A01 – Auf dem Raster",
+      "categoryA": "spatial-thinking",
+      "b": "A04 – Weg durch das Feld",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.79,
+      "a": "M19 – Zwei Regeln im Wechsel",
+      "categoryA": "patterns-sequences",
+      "b": "M28 – Drei Teilfolgen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.79,
+      "a": "M26 – Quadratzahlen erkennen",
+      "categoryA": "patterns-sequences",
+      "b": "M28 – Drei Teilfolgen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.78,
+      "a": "M27 – Wachsende Multiplikatoren",
+      "categoryA": "patterns-sequences",
+      "b": "M28 – Drei Teilfolgen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.77,
+      "a": "W01 – Bemalter Würfel",
+      "categoryA": "spatial-thinking",
+      "b": "W02 – Würfelkanten",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.77,
+      "a": "M01 – Zahlenfolge in Zweierschritten",
+      "categoryA": "patterns-sequences",
+      "b": "M25 – Zwei Zahlenfolgen verschachtelt",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.75,
+      "a": "M03 – Rückwärts zählen",
+      "categoryA": "patterns-sequences",
+      "b": "M25 – Zwei Zahlenfolgen verschachtelt",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.75,
+      "a": "M25 – Zwei Zahlenfolgen verschachtelt",
+      "categoryA": "patterns-sequences",
+      "b": "M26 – Quadratzahlen erkennen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.75,
+      "a": "M02 – Immer drei mehr",
+      "categoryA": "patterns-sequences",
+      "b": "M20 – Muster in Paaren",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.75,
+      "a": "M07 – Rückwärts im Alphabet",
+      "categoryA": "patterns-sequences",
+      "b": "M08 – Buchstaben mit größerem Abstand",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.75,
+      "a": "M01 – Zahlenfolge in Zweierschritten",
+      "categoryA": "patterns-sequences",
+      "b": "M28 – Drei Teilfolgen",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.75,
+      "a": "M03 – Rückwärts zählen",
+      "categoryA": "patterns-sequences",
+      "b": "M27 – Wachsende Multiplikatoren",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.75,
+      "a": "M19 – Zwei Regeln im Wechsel",
+      "categoryA": "patterns-sequences",
+      "b": "M27 – Wachsende Multiplikatoren",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.74,
+      "a": "K10 – Vier Streichholzhaufen",
+      "categoryA": "brain-teasers",
+      "b": "K12 – Ist ein Zug genug?",
+      "categoryB": "brain-teasers"
+    },
+    {
+      "similarity": 0.74,
+      "a": "W03 – Versteckte Innenwürfel",
+      "categoryA": "spatial-thinking",
+      "b": "W04 – Genau eine bemalte Seite",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.74,
+      "a": "M04 – Größere Sprünge",
+      "categoryA": "patterns-sequences",
+      "b": "M08 – Buchstaben mit größerem Abstand",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.73,
+      "a": "W01 – Bemalter Würfel",
+      "categoryA": "spatial-thinking",
+      "b": "W04 – Genau eine bemalte Seite",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.73,
+      "a": "R01 – Pfeil drehen",
+      "categoryA": "spatial-thinking",
+      "b": "R02 – Gegenüberliegende Richtung",
+      "categoryB": "spatial-thinking"
+    },
+    {
+      "similarity": 0.72,
+      "a": "M05 – Buchstaben in Einerschritten",
+      "categoryA": "patterns-sequences",
+      "b": "M08 – Buchstaben mit größerem Abstand",
+      "categoryB": "patterns-sequences"
+    },
+    {
+      "similarity": 0.72,
+      "a": "M19 – Zwei Regeln im Wechsel",
+      "categoryA": "patterns-sequences",
+      "b": "M25 – Zwei Zahlenfolgen verschachtelt",
+      "categoryB": "patterns-sequences"
+    }
+  ]
+}

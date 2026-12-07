@@ -1,0 +1,32 @@
+[
+  {
+    "command": "python scripts/validate_content.py <four knowledge category task files>",
+    "result": "PASS",
+    "detail": "Alle vier Wissenswelten einschließlich Wissenschaft & Weltall; 100 Science-Aufgaben gültig."
+  },
+  {
+    "command": "python -m unittest discover -s tests -p test_*.py -v",
+    "result": "PASS",
+    "detail": "16/16 Tests, einschließlich vier neuer Science-Integrationstests."
+  },
+  {
+    "command": "npm run test:adaptive",
+    "result": "PASS",
+    "detail": "10/10 Tests."
+  },
+  {
+    "command": "npm ci --no-audit --no-fund",
+    "result": "BLOCKED",
+    "detail": "Timeout in der Arbeitsumgebung."
+  },
+  {
+    "command": "npm ci --offline --no-audit --no-fund",
+    "result": "BLOCKED",
+    "detail": "Benötigtes Paket nicht im lokalen npm-Cache vorhanden."
+  },
+  {
+    "command": "npm run build",
+    "result": "BLOCKED",
+    "detail": "TypeScript/Vite Build wegen fehlender React-/Vite-Abhängigkeiten nicht ausführbar."
+  }
+]

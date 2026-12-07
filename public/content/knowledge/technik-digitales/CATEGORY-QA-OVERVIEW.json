@@ -1,0 +1,12 @@
+{
+  "categoryId": "knowledge.technology-digital",
+  "totalTasks": 100,
+  "status": "draft",
+  "batchCount": 4,
+  "sourceCount": 31,
+  "claimMappingCount": 101,
+  "taskQaRecordCount": 12,
+  "appIntegration": "integrated_pending_live_user_review",
+  "editorialApproval": "open",
+  "technicalValidation": "pending_in_release_build"
+}

@@ -1,0 +1,41 @@
+{
+  "reportVersion": "0.1",
+  "projectVersion": "0.9.6-rc.5",
+  "categoryId": "thinking.patterns-sequences",
+  "status": "draft",
+  "taskCount": 28,
+  "subtopics": 7,
+  "tasksPerSubtopic": 4,
+  "contentTypes": {
+    "single-choice": 16,
+    "short-answer": 12
+  },
+  "difficulty": {
+    "easy": 10,
+    "medium": 10,
+    "hard": 8
+  },
+  "checks": {
+    "schemaValidation": "passed",
+    "categoryRegistry": "passed",
+    "uniqueContentIds": "passed",
+    "noOverlapWithLogicPilotIds": "passed",
+    "singleChoiceOptionReferences": "passed",
+    "singleChoiceDistinctOptions": "passed",
+    "shortAnswerTwoWordLimit": "passed",
+    "acceptedAnswersContainExpectedAnswer": "passed",
+    "duplicateReview": "passed_manual_editorial",
+    "targetGroupCalibration": "editorial_estimate_not_empirically_tested",
+    "pythonTests": "passed_62_of_62",
+    "nodeTests": "passed_18_of_18",
+    "typescriptCheck": "blocked_missing_react_types_and_vite_dependencies",
+    "productionBuild": "blocked_at_typescript_step",
+    "browserIphoneTest": "open",
+    "offlineRuntimeTest": "open"
+  },
+  "publication": {
+    "approved": false,
+    "reason": "RC5 remains a test integration; runtime, offline and production build checks are outstanding.",
+    "allTasksRemainDraft": true
+  }
+}

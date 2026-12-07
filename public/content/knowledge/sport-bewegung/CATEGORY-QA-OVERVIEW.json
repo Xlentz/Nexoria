@@ -1,0 +1,22 @@
+{
+  "categoryId": "knowledge.sport-movement",
+  "taskCount": 100,
+  "uniqueTaskIds": 100,
+  "statusDistribution": {
+    "draft": 100
+  },
+  "contentTypeDistribution": {
+    "single-choice": 90,
+    "matching": 10
+  },
+  "difficultyDistribution": {
+    "easy": 32,
+    "medium": 57,
+    "hard": 11
+  },
+  "sourceClaimMappingCount": 113,
+  "sourceRegisterCount": 27,
+  "editorialReview": "open",
+  "humanApproval": false,
+  "technicalValidation": "pending-integration-build"
+}

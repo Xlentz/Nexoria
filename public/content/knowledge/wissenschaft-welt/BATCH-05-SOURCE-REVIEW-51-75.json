@@ -1,0 +1,68 @@
+{
+  "version": "V0.9.2.3",
+  "date": "2026-12-04",
+  "range": "51-75",
+  "total": 25,
+  "source_checked_or_corrected": [
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    65,
+    66,
+    68,
+    69,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "partial_or_open": [
+    64,
+    67,
+    70
+  ],
+  "critical_correction": {
+    "task": 63,
+    "issue": "Incorrect matching pair IDs: speed was paired with cycle duration and period with mass/volume.",
+    "fix": "Replaced the three right-side descriptions and corrected all three correctPairs."
+  },
+  "other_corrections": [
+    {
+      "task": 54,
+      "issue": "BIPM base-unit page was not a precise reference for hertz.",
+      "fix": "Changed to OpenStax Physics Reference Tables A2."
+    },
+    {
+      "task": 61,
+      "issue": "Previous URL was not the clearest definition of acceleration.",
+      "fix": "Changed to OpenStax Physics 3.1."
+    },
+    {
+      "task": 71,
+      "issue": "Dalton atomic theory page did not directly support the modern proton-count definition.",
+      "fix": "Changed to OpenStax Chemistry 2.3."
+    },
+    {
+      "task": 72,
+      "issue": "Publisher metadata incorrectly named ACS.",
+      "fix": "Corrected publisher to OpenStax."
+    },
+    {
+      "task": 74,
+      "issue": "Prompt was slightly imprecise.",
+      "fix": "Clarified wording to three common states of matter on Earth."
+    }
+  ],
+  "review_limitations": "Direct source support does not constitute a complete independent subject-matter sign-off. All tasks remain draft."
+}

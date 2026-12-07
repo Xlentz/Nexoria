@@ -1,0 +1,458 @@
+{
+  "batchId": "natur-umwelt-rc13-02",
+  "reviewDate": "2026-12-07",
+  "total": 25,
+  "reviewed": 20,
+  "retired": 5,
+  "draft": 0,
+  "published": 0,
+  "tasks": [
+    {
+      "contentId": "nexoria:knowledge:f70306b6-6d19-4dad-878d-0bccbd1375f3",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 25,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:74f12888-0fa4-47c2-9a97-fb2bc364cb5c",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 26,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:15d7a43a-1db7-4ef8-8bb1-d8421597252d",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 27,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: überschneidet sich mit der bereits vorhandenen Aufgabe zur Rolle von Pflanzen als Produzenten/Nahrungsgrundlage (u. a. Aufgabe 68); die knappere Aufgabe 67 bleibt erhalten.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:2e17f6d2-082b-4d80-97b2-ca4b245348c7",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 28,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:6d0b5cff-aeb9-4ff0-8426-e9df207c916d",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 29,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "prompt"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:5b43648e-a140-4343-a24b-0ede0b6d157f",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 30,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:9534da86-5eff-4106-ac12-7bb14ca20cc9",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 31,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:d253bf19-47d1-4f8e-b693-b61899caa15b",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 32,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:5eb53890-1d46-405d-ae10-0c27b0dfc1ef",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 33,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:4ed069a6-ce1b-487c-b155-3fb894ff68e8",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 34,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:bf18d476-c164-4d24-9ac6-f5513f82c530",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 35,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:faf40897-98f6-40d6-baf1-2ddd193a856a",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 36,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:f8da97d6-13f7-477a-8e4c-669d6b8f7c52",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 37,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:fe6d24d8-79ea-424c-b4e5-acbf26f6d638",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 38,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:c87fe609-5f7c-4d5b-9b38-99315789ed1e",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 39,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: wiederholt die Abfrage der drei Biodiversitätsebenen aus Aufgabe 39 (Batch 02, Index 38) nahezu wortgleich.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:b610b765-c9ae-48df-8091-6e4b2c554941",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 40,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:7d2f6ed5-beb4-4660-936a-852acee36b85",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 41,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:db7e75e1-3ea9-47f2-877c-7b13fcbd3434",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 42,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: inhaltlich nahezu identisch mit der unmittelbar vorhergehenden Aufgabe zu Konkurrenz um Lebensraum und Ressourcen (Aufgabe 43 in der Datei).",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:893adb70-9fa2-4366-bf3b-ec13f3e8c22e",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 43,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:be8f0890-fbbd-4ea1-96ec-f3251d1f3e46",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 44,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "prompt"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:e1947ecb-3c4c-4ca8-aa59-dcb387e911dd",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 45,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:4c1c4195-1d80-403b-8470-3042109e9ebf",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 46,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: wiederholt die Definition genetischer Vielfalt aus Aufgabe 40 (Batch 02, Index 39) als reine Wiedererkennungsfrage.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:de9ab268-2ccf-4a3f-8c36-92c66be81b0d",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 47,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: dieselbe Wetterdefinition wird als freie Kurzantwort in Batch 03 geprüft.",
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:338cc408-e424-4fce-84bf-f400dd1387c7",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 48,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:05e8f8eb-3a13-4c72-a58f-99dc60b2de23",
+      "sourceFile": "public/content/knowledge/natur-umwelt/tasks.json",
+      "sourceIndex": 49,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    }
+  ]
+}

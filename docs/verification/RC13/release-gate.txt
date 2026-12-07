@@ -1,0 +1,5 @@
+Content-Dateien: 12 | Aufgaben: 842 | eindeutige IDs: 842
+Statusverteilung: draft=742, reviewed=100
+PRODUKTIONS-GATE: BLOCKED
+BLOCK: 842 Aufgaben sind nicht als published freigegeben.
+Draft/Review-Inhalte sind in statischen GitHub-Pages-Dateien öffentlich abrufbar; Statusfelder sind kein Zugriffsschutz.

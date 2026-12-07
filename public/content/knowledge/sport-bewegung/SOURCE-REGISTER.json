@@ -1,0 +1,371 @@
+{
+  "sources": [
+    {
+      "sourceId": "source:who-physical-activity",
+      "title": "Physical activity",
+      "publisher": "World Health Organization",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Definitionen und Beispiele körperlicher Aktivität sowie sedentäres Verhalten; keine individuellen Gesundheits- oder Trainingsratschläge.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:momo-motorik-modul",
+      "title": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
+      "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+      "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+      "sourceType": "university",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2009",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Abschlussbericht 2009; geeignet für konzeptionelle Begriffe und Grundfertigkeiten, nicht für aktuelle Prävalenz- oder Trendzahlen. Unterschiedliche Systematisierungsansätze beachten.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-skeletal-system",
+      "title": "7.1 Divisions of the Skeletal System",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch auf Englisch; nur grundlegende Funktionen altersgerecht vereinfachen.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-joints",
+      "title": "9.1 Classification of Joints",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch auf Englisch; beachten, dass nicht alle Gelenke frei beweglich sind.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-skeletal-muscle",
+      "title": "10.2 Skeletal Muscle",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch auf Englisch; nur grundlegende Kontraktion und Sehnen-Knochen-Kraftübertragung verwenden.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-heart",
+      "title": "19.1 Heart Anatomy",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch; nur grundlegende Pumpfunktion verwenden, keine klinischen Zahlen oder Diagnosen.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:openstax-gas-exchange",
+      "title": "22.4 Gas Exchange",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "sourceType": "educational",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2022",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Universitäres Lehrbuch; nur grundlegenden Gasaustausch verwenden.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:nhs-warm-up",
+      "title": "How to warm up before exercising",
+      "publisher": "National Health Service (NHS)",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2026-06-24",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Allgemeine Gesundheitsinformation; keine Verletzungsvermeidung garantieren und keine individuellen Anweisungen ableiten.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:nhs-cool-down",
+      "title": "How to stretch after exercising",
+      "publisher": "National Health Service (NHS)",
+      "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.movement-body"
+      ],
+      "publishedAt": "2026-03-16",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Allgemeine Cool-down-Information; keine zwingende medizinische Maßnahme oder individuelle Trainingsanweisung ableiten.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:who-physical-activity-europe",
+      "title": "Physical activity",
+      "publisher": "World Health Organization, Regional Office for Europe",
+      "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.training-fitness.activity-basics",
+        "sport.training-fitness.public-health-guidelines"
+      ],
+      "publishedAt": "2021-09-01",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Definition körperlicher Aktivität, sedentäres Verhalten und altersbezogene WHO-Empfehlungen; keine individuellen Trainingspläne.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:cdc-measuring-physical-activity-intensity",
+      "title": "Measuring Physical Activity Intensity",
+      "publisher": "Centers for Disease Control and Prevention",
+      "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
+      "sourceType": "official",
+      "topicIds": [
+        "sport.training-fitness.training-load",
+        "sport.training-fitness.endurance-strength"
+      ],
+      "publishedAt": "2025-12-04",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "candidate",
+      "limitations": "Talk-Test als Faustregel zur relativen Intensität; individuelle Fitness beeinflusst Belastungsempfinden.",
+      "availabilityStatus": "search-result-accessible"
+    },
+    {
+      "sourceId": "source:umn-guide-physical-activity-training-principles",
+      "title": "A Guide to Physical Activity – Section 1.8: Training Principles",
+      "publisher": "University of Minnesota Libraries Publishing",
+      "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
+      "sourceType": "university",
+      "topicIds": [
+        "sport.training-fitness.training-load",
+        "sport.training-fitness.adaptation",
+        "sport.training-fitness.recovery"
+      ],
+      "publishedAt": "2020",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Einführendes Lehrbuch; Trainingsprinzipien didaktisch vereinfacht, keine individuellen Belastungsvorgaben.",
+      "availabilityStatus": "search-result-accessible"
+    },
+    {
+      "sourceId": "source:physiological-reviews-molecular-athlete",
+      "title": "The molecular athlete: exercise physiology from mechanisms to medals",
+      "publisher": "Physiological Reviews",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
+      "sourceType": "peer_reviewed",
+      "topicIds": [
+        "sport.training-fitness.adaptation",
+        "sport.training-fitness.recovery"
+      ],
+      "publishedAt": "2023",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Wissenschaftlicher Übersichtsartikel mit Fokus auf leistungsorientiertes Training; nur allgemeine Trainingsprinzipien übernehmen, keine Elite-Sportwerte verallgemeinern.",
+      "availabilityStatus": "accessible"
+    },
+    {
+      "sourceId": "source:bjsm-sleep-athlete-consensus-2021",
+      "title": "Sleep and the athlete: narrative review and 2021 expert consensus recommendations",
+      "publisher": "British Journal of Sports Medicine",
+      "url": "https://bjsm.bmj.com/content/55/7/356",
+      "sourceType": "peer_reviewed",
+      "topicIds": [
+        "sport.training-fitness.recovery"
+      ],
+      "publishedAt": "2021-03-01",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Fokus auf Athletinnen und Athleten; keine pauschale Schlafdauer für alle Personen oder Sportarten ableiten. Konsensartikel weist auf Grenzen der Studienlage hin.",
+      "availabilityStatus": "search-result-accessible"
+    },
+    {
+      "sourceId": "source:ioc-olympic-movement-factsheet-2026",
+      "title": "The Olympic Movement – Factsheet",
+      "publisher": "International Olympic Committee",
+      "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.modern-olympic-movement",
+        "sport-movement.sport-history.sport-organisations"
+      ],
+      "publishedAt": "2026-03-09",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Primärquelle zur Struktur und Selbstdarstellung der Olympischen Bewegung; Organisationsrollen werden nur in der vom IOC beschriebenen Form abgefragt.",
+      "availabilityStatus": "opened; PDF lines 7-19, 31-40, 58-63, 85-106"
+    },
+    {
+      "sourceId": "source:ioc-history-origin-games",
+      "title": "History of the IOC / Origin of the Olympic Games",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/history",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.ancient-sport",
+        "sport-movement.sport-history.modern-olympic-movement"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "candidate",
+      "limitations": "Die Seite war nicht direkt zu öffnen; verwendete Angaben beruhen auf dem sichtbaren IOC-Suchauszug. Vor Freigabe Fundstellen auf einer zugänglichen IOC-Primärquelle erneut prüfen.",
+      "availabilityStatus": "search result accessible; direct page open failed"
+    },
+    {
+      "sourceId": "source:ipc-paralympics-history",
+      "title": "Paralympics History – Evolution of the Paralympic Movement",
+      "publisher": "International Paralympic Committee",
+      "url": "https://www.paralympic.org/ipc/history",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.paralympic-movement"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "IPC-Primärquelle; historische Entwicklung aus Organisationsperspektive. Aussagen werden auf dokumentierte Daten und Meilensteine begrenzt.",
+      "availabilityStatus": "opened; lines 41-84"
+    },
+    {
+      "sourceId": "source:unesco-international-sport-charter-2015",
+      "title": "International Charter of Physical Education, Physical Activity and Sport",
+      "publisher": "UNESCO",
+      "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.international-sport-charter"
+      ],
+      "publishedAt": "2015",
+      "lastCheckedAt": "2026-12-05",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Normativer Referenzrahmen: beschreibt Rechte, Prinzipien und Ziele, nicht deren weltweite tatsächliche Umsetzung.",
+      "availabilityStatus": "opened; lines 9-17, 45-68, 109-123"
+    },
+    {
+      "label": "Integrity at competitions",
+      "url": "https://www.olympics.com/ioc/integrity",
+      "publisher": "International Olympic Committee",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S1",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "IOC-Integritätsrahmen; Aussagen nicht ungeprüft auf jede lokale Vereinsordnung übertragen."
+    },
+    {
+      "label": "Prevention of competition manipulation",
+      "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
+      "publisher": "International Olympic Committee",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S2",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "IOC-Regeln zur Wettbewerbsmanipulation; konkreten Meldeweg organisationsabhängig formulieren."
+    },
+    {
+      "label": "DOSB Ethik-Code 2023",
+      "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+      "publisher": "Deutscher Olympischer Sportbund",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S3",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "DOSB-Ethik-Code 2023; Geltungsbereich beachten, keine automatische Rechtswirkung für jede Person behaupten."
+    },
+    {
+      "label": "Der Safe Sport Code",
+      "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+      "publisher": "Deutscher Olympischer Sportbund",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S4",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "DOSB-Muster-Safe-Sport-Code; gilt nicht automatisch für alle Vereine, Einführung erfordert formale Verankerung."
+    },
+    {
+      "label": "FAQs zum Safe Sport Code",
+      "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+      "publisher": "Deutscher Olympischer Sportbund",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S5",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "DOSB-FAQ; Zuständigkeit und Verfahren hängen von der jeweiligen Sportorganisation ab."
+    },
+    {
+      "label": "Inklusion – gleichberechtigte Teilhabe von Menschen mit und ohne Behinderungen",
+      "url": "https://www.dosb.de/themen/mensch-und-sportverein/diversitaet-und-teilhabe/inklusion",
+      "publisher": "Deutscher Olympischer Sportbund",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S6",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "DOSB-Position zur Inklusion; Zieldefinition nicht mit bereits flächendeckend erreichter Praxis verwechseln."
+    },
+    {
+      "label": "Article 30 – Participation in cultural life, recreation, leisure and sport",
+      "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-30-participation-in-cultural-life-recreation-leisure-and-sport.html",
+      "publisher": "Vereinte Nationen",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S7",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "UN-BRK Artikel 30 Absatz 5; normative Verpflichtung der Vertragsstaaten, keine Aussage über vollständige Umsetzung."
+    },
+    {
+      "label": "Classification",
+      "url": "https://www.paralympic.org/classification",
+      "publisher": "International Paralympic Committee",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S8",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "IPC-Klassifizierungsrahmen; sportartspezifisch, nicht als allgemeine medizinische Einordnung darstellen."
+    },
+    {
+      "label": "Unified Sports – Gemeinsam stark",
+      "url": "https://specialolympics.de/berlin/mitmachen/fuer-unified-partnerinnen",
+      "publisher": "Special Olympics Deutschland in Berlin e.V.",
+      "checkedAt": "2026-12-05",
+      "sourceId": "S9",
+      "sourceType": "primary",
+      "status": "inspected",
+      "limits": "Special Olympics Deutschland Berlin; Aussagen zu Unified Sports nicht automatisch auf jede inklusive Sportform übertragen."
+    }
+  ]
+}

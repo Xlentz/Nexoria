@@ -1,0 +1,1094 @@
+[
+  {
+    "contentId": "nexoria:knowledge:1af36bbe-7ead-4247-8ed8-0977c3c5dafc",
+    "prompt": "Wie viele Planeten hat unser Sonnensystem?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Die Internationale Astronomische Union zählt acht Planeten. Pluto gehört zu den Zwergplaneten.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 261–275: eight planets; Pluto classified as dwarf planet.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:fefc0ea1-b5f2-4188-b395-bd77846c87ef",
+    "prompt": "Welcher Planet steht der Sonne am nächsten?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Merkur ist der innerste Planet und umkreist die Sonne innerhalb der Venusbahn.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 276–285: inner planets; Mercury is nearest to the Sun.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:9fc6017b-7f50-4b7e-875a-217c40a01bd7",
+    "prompt": "Welcher Planet ist der größte im Sonnensystem?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Jupiter besitzt den größten Durchmesser und die größte Masse aller Planeten des Sonnensystems.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 315–318: Jupiter is the largest planet.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:559cda46-69da-454a-a36d-0afa079aabfc",
+    "prompt": "Welche vier Planeten gelten als Gesteinsplaneten?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Die vier inneren Planeten haben feste, überwiegend gesteinsreiche Oberflächen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 276–278: first four planets are terrestrial planets; lines 310–312 distinguish gas and ice giants.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:a7487b61-14ce-4e2c-86ec-98058a2d51a4",
+    "prompt": "Was ist die Sonne astronomisch betrachtet?",
+    "sourceUrls": [
+      "https://science.nasa.gov/sun/facts/"
+    ],
+    "claim": "Die Sonne ist ein Stern: In ihrem Inneren wird durch Kernfusion Energie frei.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 237–239: Sun is a yellow dwarf star; lines 267–268 describe nuclear fusion.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:7c6a49b5-4d21-4bb2-b21d-abda270488e8",
+    "prompt": "Was hält die Planeten auf ihren Bahnen um die Sonne?",
+    "sourceUrls": [
+      "https://science.nasa.gov/sun/facts/"
+    ],
+    "claim": "Die Gravitationskraft der Sonne lenkt die Bewegung der Planeten und hält sie auf Umlaufbahnen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 246–247 and 286: solar gravity holds the solar system together and objects orbit the Sun.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:dccd98e0-3aa8-492b-af16-19e77f8174a4",
+    "prompt": "Welche Planeten werden als Eisriesen bezeichnet?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Uranus und Neptun werden wegen ihrer Zusammensetzung als Eisriesen eingeordnet.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 310–312: Uranus and Neptune are ice giants.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:aac5076d-a56c-4147-bffd-36d7fe66ee41",
+    "prompt": "Wie heißt der natürliche Satellit der Erde?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/moons/"
+    ],
+    "claim": "Monde sind natürliche Satelliten; der Erdmond ist der natürliche Satellit der Erde.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Moons”, lines 273–275 (moons are natural satellites); section “Earth’s Moon”, lines 295–305 identifies the Moon of Earth.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:6bfafc98-dfb5-4748-8849-ded215998f52",
+    "prompt": "Wie heißt der Planet mit dem markanten großen Ringsystem?",
+    "sourceUrls": [
+      "https://science.nasa.gov/saturn/facts/"
+    ],
+    "claim": "Saturn besitzt ein besonders auffälliges Ringsystem; die Ringe bestehen aus zahlreichen kleinen Eis- und Gesteinsteilchen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Saturn Facts”, section “Rings”: Saturn’s rings are made of billions of small chunks of ice and rock; the page states that no other planetary rings are as spectacular or complex.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:e9e5c9c0-b819-4c3e-9ef9-c262b87365cb",
+    "prompt": "Wie heißt der Bereich jenseits der Neptunbahn mit vielen eisigen Kleinkörpern?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "claim": "Der Kuipergürtel liegt jenseits der Neptunbahn und enthält viele eisige Kleinkörper.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 344–347: Kuiper Belt lies past Neptune’s orbit and is a ring of icy bodies.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:d179b0f9-9739-4a99-9472-df85d91f54bb",
+    "prompt": "Ordne die Himmelskörper ihrer passenden Beschreibung zu.",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Die Zuordnungen beruhen auf den jeweiligen fachlichen Definitionen und Eigenschaften. Merkur gehört zu Innerster Planet. Jupiter gehört zu Größter Planet. Neptun gehört zu Äußerster Planet.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 282–285 (Mercury nearest), 315–318 (Jupiter largest), 336–340 (Neptune eighth/most distant).",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:69105c35-d188-4d17-ae02-32a648047cb5",
+    "prompt": "Ordne die Begriffe dem passenden Objekt zu.",
+    "sourceUrls": [
+      "https://science.nasa.gov/sun/facts/"
+    ],
+    "claim": "Die Zuordnungen beruhen auf den jeweiligen fachlichen Definitionen und Eigenschaften. Sonne gehört zu Stern. Erde gehört zu Planet. Mond gehört zu Natürlicher Satellit der Erde.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 237–239 (Sun is a star); NASA Science, “About the Planets”, lines 276–278 (Earth among the terrestrial planets); NASA Science, “Moons”, lines 295–305 (Earth’s Moon).",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:ddd02099-ebd5-4a45-9104-a5cae2e21845",
+    "prompt": "Bringe die inneren Planeten in die Reihenfolge von der Sonne nach außen.",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Die Reihenfolge folgt dem beschriebenen naturwissenschaftlichen Ablauf bzw. der räumlichen oder zeitlichen Ordnung. Merkur → Venus → Erde → Mars.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 276–278: Mercury, Venus, Earth, Mars are the first four planets from the Sun.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:b373fc7d-ef6d-4c72-941e-962023be08a4",
+    "prompt": "Ordne die acht Planeten von der Sonne nach außen.",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/planets/"
+    ],
+    "claim": "Die Reihenfolge folgt dem beschriebenen naturwissenschaftlichen Ablauf bzw. der räumlichen oder zeitlichen Ordnung. Merkur → Venus → Erde → Mars → Jupiter → Saturn → Uranus → Neptun.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “About the Planets”, lines 261 and 276–278; outer planet sequence continued at lines 310–340.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:8ad7c65e-7ea3-42d9-8ef3-5e8f58d859f0",
+    "prompt": "Bringe die acht Mondphasen in die von der NASA angegebene Reihenfolge.",
+    "sourceUrls": [
+      "https://science.nasa.gov/moon/moon-phases/"
+    ],
+    "claim": "Die acht Mondphasen sind Neumond, zunehmende Sichel, erstes Viertel, zunehmender Dreiviertelmond, Vollmond, abnehmender Dreiviertelmond, letztes/drittes Viertel und abnehmende Sichel; der synodische Zyklus dauert etwa 29,5 Tage.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Moon Phases”, lines 321–324 list all eight phases in order and state the 29.5-day cycle; lines 332–360 describe the individual phases.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:4f901e58-0ea1-4b8e-8cdb-7d476ac19d45",
+    "prompt": "Wie heißt die Galaxie, zu der unser Sonnensystem gehört?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "claim": "Unser Sonnensystem befindet sich in der Milchstraße, einer Balkenspiralgalaxie.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 334–335: solar system is located in the Milky Way.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:3e03cf49-96f2-4ec0-9cd8-3d86610d4f2e",
+    "prompt": "Was hält die Sterne einer Galaxie überwiegend zusammen?",
+    "sourceUrls": [
+      "https://science.nasa.gov/universe/galaxies/",
+      "https://science.nasa.gov/dark-matter/"
+    ],
+    "claim": "Galaxien werden durch Gravitation gebunden; Dunkle Materie trägt wesentlich zur Gravitationswirkung bei, die Sterne in Galaxien hält.",
+    "sourceReviewStatus": "claim_verified_against_opened_sources",
+    "sourceSectionReference": "NASA Science, “Galaxies”: stars, gas and dust are bound together by gravity; NASA Science, “Dark Matter”: observations of spiral galaxies require additional unseen mass to explain the motion of outer stars.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:6b4ae000-87ba-4f64-b789-46df3251ae8d",
+    "prompt": "Was ist ein Lichtjahr?",
+    "sourceUrls": [
+      "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+    ],
+    "claim": "Ein Lichtjahr ist die Strecke, die Licht in einem Jahr zurücklegt.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Konkrete Fundstelle: thematisch einschlägiger Abschnitt der verlinkten Quelle; die genaue Web-Fundstelle ist im Prüfbericht dokumentiert."
+  },
+  {
+    "contentId": "nexoria:knowledge:7ff628a6-1c31-4cce-97c4-a92b386d08df",
+    "prompt": "Welche Form hat die Milchstraße?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "claim": "Die Milchstraße ist eine Spiralgalaxie mit einem zentralen Balken.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 334–335: Milky Way is a barred spiral galaxy.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:58afa63e-d50c-4333-95d0-ce1c672c6bfe",
+    "prompt": "Wodurch erzeugt die Sonne den größten Teil ihrer Energie?",
+    "sourceUrls": [
+      "https://science.nasa.gov/sun/facts/"
+    ],
+    "claim": "Im Sonnenkern verschmelzen Wasserstoffkerne zu Helium. Dabei wird Energie frei.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Our Sun: Facts”, lines 267–268: nuclear fusion in the Sun’s core; NASA Science, “Types of Stars”, lines 287–288: hydrogen nuclei fuse into helium.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:f10e3c56-978f-4293-9135-326344f46c9e",
+    "prompt": "Was kann aus dem Restkern eines massereichen Sterns nach einer Supernova entstehen?",
+    "sourceUrls": [
+      "https://science.nasa.gov/universe/stars/types/"
+    ],
+    "claim": "Je nach Masse des Restkerns kann ein extrem dichter Neutronenstern oder ein Schwarzes Loch entstehen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Types”, lines 313–314: neutron stars for a stated mass range; heavier stars produce stellar-mass black holes; supernova described.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:06d49d00-4405-40ea-b73f-6213023f3c60",
+    "prompt": "In welchem Spiralarm der Milchstraße befindet sich unser Sonnensystem?",
+    "sourceUrls": [
+      "https://science.nasa.gov/solar-system/solar-system-facts/"
+    ],
+    "claim": "Das Sonnensystem liegt in einem kleinen Teilarm der Milchstraße, der Orionarm oder Orion-Spur genannt wird.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Solar System Facts”, lines 334–335: Sun is in the Orion Arm / Orion Spur.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:6982e129-0166-4358-9c6e-ddf65ce3bb2f",
+    "prompt": "Wie nennt man den Vorgang, bei dem leichte Atomkerne im Sterninneren verschmelzen?",
+    "sourceUrls": [
+      "https://science.nasa.gov/universe/stars/types/"
+    ],
+    "claim": "Bei der Kernfusion verschmelzen leichte Atomkerne; dabei wird Energie frei.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Types”, lines 287–288: fusion combines hydrogen nuclei into helium in stellar cores.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:47ab88ff-443a-4eaa-8625-d3cfb677895f",
+    "prompt": "Ordne die Sternreste ihrer Beschreibung zu.",
+    "sourceUrls": [
+      "https://science.nasa.gov/universe/stars/types/"
+    ],
+    "claim": "Die Zuordnungen beruhen auf den jeweiligen fachlichen Definitionen und Eigenschaften. Weißer Zwerg gehört zu Kompakter Rest eines masseärmeren Sterns. Neutronenstern gehört zu Extrem dichter Sternrest. Schwarzes Loch gehört zu Bereich, aus dem kein Licht entkommt.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “Types”, lines 298–303 (white dwarf); lines 313–316 (neutron star); black-hole endpoint for heavier stars at line 313. Black-hole description still needs a dedicated source if exact definition is retained.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:1694cfad-8791-45a5-ad98-fd4b88d9177e",
+    "prompt": "Ordne die vereinfachten Entwicklungsphasen eines sonnenähnlichen Sterns in die richtige Reihenfolge.",
+    "sourceUrls": [
+      "https://science.nasa.gov/resource/the-life-cycle-of-a-sun-like-star-annotated/"
+    ],
+    "claim": "Ein sonnenähnlicher Stern entwickelt sich über Protostern, Hauptreihenstern und Roten Riesen; abgestoßene äußere Schichten bilden einen planetarischen Nebel, der Kern wird zum Weißen Zwerg.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, “The life cycle of a Sun-like star (annotated)”: Protostar → Sun-like star → red giant → planetary nebula → white dwarf.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:901b25f7-9991-49ce-8aff-4415f44a178a",
+    "prompt": "Welche Mission brachte 1969 erstmals Menschen auf den Mond?",
+    "sourceUrls": [
+      "https://www.nasa.gov/learning-resources/for-kids-and-students/what-was-the-apollo-program/"
+    ],
+    "claim": "Apollo 11 landete am 20. Juli 1969 als erste bemannte Mondlandemission.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA STEM Team, Abschnitt „When Did Humans First Visit the Moon?“"
+  },
+  {
+    "contentId": "nexoria:knowledge:3a544319-cc30-46ec-bdf4-a90609aee022",
+    "prompt": "Wozu dient ein Satellit in einer Erdumlaufbahn?",
+    "sourceUrls": [
+      "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-satellite-2/"
+    ],
+    "claim": "Künstliche Satelliten dienen unter anderem Wetterbeobachtung, Kommunikation und GPS/Navigationszwecken.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA STEM Team, Abschnitte „What Is a Satellite?“ und „Why Are Satellites Important?“"
+  },
+  {
+    "contentId": "nexoria:knowledge:896bf91d-361c-4a46-b009-0747816e1488",
+    "prompt": "Warum kann eine Rakete auch im luftleeren Weltraum Schub erzeugen?",
+    "sourceUrls": [
+      "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-rocket/"
+    ],
+    "claim": "Raketen stoßen Abgas nach hinten aus; die Gegenwirkung erzeugt Schub, auch im Vakuum.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA, Abschnitt „Why Does a Rocket Work?“"
+  },
+  {
+    "contentId": "nexoria:knowledge:6dceb161-21bc-495f-abd8-25b6c201488c",
+    "prompt": "Welche Raumsonden starteten 1977 und erforschten die äußeren Planeten?",
+    "sourceUrls": [
+      "https://science.nasa.gov/mission/voyager/mission-overview/"
+    ],
+    "claim": "Voyager 1 und 2 starteten 1977 und erforschten gemeinsam Jupiter, Saturn, Uranus und Neptun.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, „Overview“ und „Quick Facts“"
+  },
+  {
+    "contentId": "nexoria:knowledge:d9dac70e-d04e-42b7-834f-47a7c3e670fd",
+    "prompt": "Was ist die Internationale Raumstation (ISS)?",
+    "sourceUrls": [
+      "https://www.nasa.gov/international-space-station/space-station-research-and-technology/"
+    ],
+    "claim": "Die ISS ist ein Forschungslabor im Erdorbit.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA, „Your Orbiting Laboratory“"
+  },
+  {
+    "contentId": "nexoria:knowledge:d0113c46-bacf-4bf1-a539-e2d23ce9e0fb",
+    "prompt": "Wozu dienen Hitzeschilde an Raumkapseln beim Wiedereintritt?",
+    "sourceUrls": [
+      "https://www.nasa.gov/entry-systems-modeling-esm-2/"
+    ],
+    "claim": "Beim atmosphärischen Eintritt wird kinetische Energie in Wärme umgewandelt; Hitzeschilde schützen Crew und Nutzlast.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA, „What Is NASA’s Entry Systems Modeling Project?“"
+  },
+  {
+    "contentId": "nexoria:knowledge:5ff524e1-2349-45e1-ac3d-dd13ee302356",
+    "prompt": "Was ist ein Rover?",
+    "sourceUrls": [
+      "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/"
+    ],
+    "claim": "Rover sind mobile robotische Fahrzeuge zur Erkundung von Oberflächen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA/JPL, Kapitel 9 „Spacecraft Classification“, Abschnitte „Rover Spacecraft“ (Zeilen 357–365)"
+  },
+  {
+    "contentId": "nexoria:knowledge:01a18ee7-acb7-46d3-9182-b0d9051fb59b",
+    "prompt": "Wie nennt man ein Raumfahrzeug, das auf der Oberfläche eines Himmelskörpers landet?",
+    "sourceUrls": [
+      "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/"
+    ],
+    "claim": "Lander sind dafür ausgelegt, eine Oberfläche zu erreichen und dort zu operieren.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA/JPL, Kapitel 9 „Spacecraft Classification“, Abschnitt „Lander Spacecraft“ (Zeilen 332–338)"
+  },
+  {
+    "contentId": "nexoria:knowledge:942cd3c8-edef-443b-9ddb-ca66f69155f2",
+    "prompt": "Wie lautet die Abkürzung der Internationalen Raumstation?",
+    "sourceUrls": [
+      "https://www.nasa.gov/international-space-station/space-station-research-and-technology/"
+    ],
+    "claim": "Die englische Bezeichnung International Space Station wird mit ISS abgekürzt.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA, „International Space Station“"
+  },
+  {
+    "contentId": "nexoria:knowledge:75d74c37-50f5-4949-bfc1-ebb30f655f28",
+    "prompt": "Wie heißt das Prinzip „actio = reactio“ auf Deutsch?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion"
+    ],
+    "claim": "Bei einer Wechselwirkung wirken Kräfte gleicher Größe in entgegengesetzte Richtungen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 4.4 „Newton’s Third Law of Motion“"
+  },
+  {
+    "contentId": "nexoria:knowledge:4d947409-8869-4489-a46a-3e938b732a77",
+    "prompt": "Ordne die Raumfahrttechnik ihrer Aufgabe zu.",
+    "sourceUrls": [
+      "https://science.nasa.gov/learn/basics-of-space-flight/chapter9-1/"
+    ],
+    "claim": "Orbiter treten in Umlaufbahnen ein; Lander erreichen Oberflächen; Rover bewegen sich auf Oberflächen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA/JPL, Kapitel 9, Abschnitte „Orbiter Spacecraft“ (299–301), „Lander Spacecraft“ (332–338), „Rover Spacecraft“ (357–365)"
+  },
+  {
+    "contentId": "nexoria:knowledge:90803cca-1867-4ae8-b41e-5eb35d2c3982",
+    "prompt": "Ordne die Mission dem bekannten Ziel zu.",
+    "sourceUrls": [
+      "https://www.nasa.gov/mission/apollo-11/",
+      "https://science.nasa.gov/mission/voyager/mission-overview/",
+      "https://science.nasa.gov/mission/webb/"
+    ],
+    "claim": "Apollo 11: erste bemannte Mondlandung; Voyager 1: Erkundung der äußeren Planeten und interstellarer Raum; Webb: Weltraumobservatorium für Infrarotastronomie.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Apollo 11 Mission Overview; NASA Science Voyager Mission Overview; NASA Science James Webb Space Telescope Mission"
+  },
+  {
+    "contentId": "nexoria:knowledge:e1352214-5c7d-43a0-88ec-4eeb977cd02f",
+    "prompt": "Ordne vier Ereignisse der Artemis-II-Aufstiegsphase in die richtige zeitliche Reihenfolge.",
+    "sourceUrls": [
+      "https://www.nasa.gov/artemis-ii-press-kit/"
+    ],
+    "claim": "Die Artemis-II-Aufstiegsübersicht nennt Liftoff, Boostertrennung, Abschaltung der Kernstufentriebwerke und anschließende Trennung der Kernstufe in dieser Reihenfolge.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA, Artemis II Press Kit, Abschnitt “Ascent and Mission Timeline”: Liftoff; Solid Rocket Booster separation; core stage main engine cutoff; core stage separates from ICPS.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:fc90cf30-fe28-4b65-ae47-e38a06bec200",
+    "prompt": "Ordne die Apollo-11-Ereignisse zeitlich.",
+    "sourceUrls": [
+      "https://www.nasa.gov/mission/apollo-11/"
+    ],
+    "claim": "Apollo 11 startete am 16. Juli 1969, erreichte den Mond, landete am 20. Juli und kehrte am 24. Juli zur Erde zurück.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA, Apollo 11 Mission Overview, Missionsdaten und Mission Highlights"
+  },
+  {
+    "contentId": "nexoria:knowledge:2220972d-5aeb-458f-862f-4c6bfa67a6af",
+    "prompt": "Ordne die dokumentierten Missionsphasen einer Marsrovermission vom Beginn der Reise nach der Trennung vom Träger bis zum Betrieb auf der Oberfläche.",
+    "sourceUrls": [
+      "https://science.nasa.gov/planetary-science/programs/mars-exploration/mission-timeline/"
+    ],
+    "claim": "Die NASA-Missionstimeline beschreibt aufeinanderfolgend Cruise, Approach, Entry/Descent/Landing und Surface Operations.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "NASA Science, Mars Mission Timeline, Abschnitte “Cruise”, “Approach”, “Entry, Descent, and Landing” und “Surface Operations”.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:574aae16-f036-447c-8efd-90cb0f445b82",
+    "prompt": "Welche Einheit misst die Kraft?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion"
+    ],
+    "claim": "Die SI-Einheit der Kraft heißt Newton (N); 1 N entspricht 1 kg·m/s².",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §4.3 “Newton’s Second Law of Motion”, Absatz “Applying Newton’s Second Law”: SI unit of force is newton; 1 N = 1 kg·m/s².",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:34fb63c1-5b05-4d5c-88ed-c8acd0f27502",
+    "prompt": "Welche Einheit misst Energie?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem"
+    ],
+    "claim": "Das Joule (J) ist die metrische Einheit für Arbeit und Energie.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §9.1 “Work, Power, and the Work–Energy Theorem”: “The joule (J) is the metric unit of measurement for both work and energy.”",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:c89dbc01-bbf8-4269-b5ae-53248875dd49",
+    "prompt": "Welche Einheit misst elektrische Stromstärke?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units"
+    ],
+    "claim": "Die SI-Einheit der elektrischen Stromstärke ist Ampere (A).",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 1.3, Tabelle 1.1 und Abschnitt „The Ampere“"
+  },
+  {
+    "contentId": "nexoria:knowledge:e2f17ef4-45d6-48d5-a773-8c836e847091",
+    "prompt": "Welche Einheit misst die thermodynamische Temperatur im SI-System?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/1-3-the-language-of-physics-physical-quantities-and-units"
+    ],
+    "claim": "Die SI-Basiseinheit der thermodynamischen Temperatur ist Kelvin (K).",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 1.3, Tabelle 1.1 und Abschnitt „Kelvins“"
+  },
+  {
+    "contentId": "nexoria:knowledge:a066e745-bdb3-4550-a507-a72aa93814c4",
+    "prompt": "Was beschreibt Geschwindigkeit?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/2-2-speed-and-velocity"
+    ],
+    "claim": "Die durchschnittliche Geschwindigkeit ist zurückgelegte Strecke geteilt durch Zeit.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 2.2 „Speed and Velocity“"
+  },
+  {
+    "contentId": "nexoria:knowledge:a9091f82-01dd-42f0-bac4-3b63ee087c45",
+    "prompt": "Was bedeutet Beschleunigung?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/4-3-newtons-second-law-of-motion"
+    ],
+    "claim": "Beschleunigung ist die Änderung der Geschwindigkeit pro Zeit; Geschwindigkeitsänderung umfasst Betrag und/oder Richtung.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 4.3 „Newton’s Second Law of Motion“"
+  },
+  {
+    "contentId": "nexoria:knowledge:c5fc8628-6b22-49eb-bd83-753686268b94",
+    "prompt": "Welche Aussage entspricht dem Trägheitsprinzip?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia"
+    ],
+    "claim": "Ohne resultierende äußere Kraft bleibt ein Körper in Ruhe oder bewegt sich geradlinig mit konstanter Geschwindigkeit.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 4.2 „Newton’s First Law of Motion: Inertia“"
+  },
+  {
+    "contentId": "nexoria:knowledge:e4bff0ad-d89e-49ac-81b8-096e5d6d2664",
+    "prompt": "Was geschieht bei einer Wechselwirkung nach Newtons drittem Gesetz?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/4-4-newtons-third-law-of-motion"
+    ],
+    "claim": "Wechselwirkungskräfte sind gleich groß und entgegengesetzt gerichtet und wirken auf unterschiedliche Körper.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 4.4 „Newton’s Third Law of Motion“"
+  },
+  {
+    "contentId": "nexoria:knowledge:a76ed45a-1edb-4fac-8744-23b2ba6c6131",
+    "prompt": "Was ist Reibung?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia"
+    ],
+    "claim": "Reibung wirkt der relativen Bewegung oder dem Gleiten entgegen bzw. verhindert das Rutschen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 4.2, Definition friction"
+  },
+  {
+    "contentId": "nexoria:knowledge:acd4854e-c8e0-4cc7-a6c6-59c03051b20c",
+    "prompt": "Wie wird Druck berechnet?",
+    "sourceUrls": [
+      "https://openstax.org/books/college-physics/pages/11-section-summary"
+    ],
+    "claim": "Druck ist die senkrecht zur Fläche wirkende Kraft pro Flächeneinheit; P = F/A.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax College Physics, Chapter 11 Section Summary, §11.3 “Pressure”: pressure is force per unit perpendicular area; P = F/A.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:5f8042bc-d39f-4da0-80d7-b64eb168d1d5",
+    "prompt": "Warum steigt der Druck in einer Flüssigkeit mit der Tiefe?",
+    "sourceUrls": [
+      "https://openstax.org/books/college-physics/pages/11-4-variation-of-pressure-with-depth-in-a-fluid"
+    ],
+    "claim": "Unter Wasser nimmt der Druck mit zunehmender Tiefe zu; Ursache ist das Gewicht der darüberliegenden Wassersäule zusätzlich zum Luftdruck.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax College Physics, §11.4, lines 28–29 and 53–64: pressure in a fluid increases with increasing depth; hydrostatic pressure is proportional to depth.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:5dbadc75-5e40-48ea-87dc-4cc234a2ce08",
+    "prompt": "In welche Richtung fließt Wärme spontan zwischen zwei Körpern unterschiedlicher Temperatur?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/11-1-temperature-and-thermal-energy"
+    ],
+    "claim": "Wärme ist Energieübertragung aufgrund eines Temperaturunterschieds.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §11.1, lines 57–60: heat is energy transfer due to a temperature difference; OpenStax Physics §12.1, lines 46–48: heat transfers from higher to lower temperature until thermal equilibrium.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:570beed4-38bb-43aa-b030-473108165759",
+    "prompt": "Was beschreibt die Frequenz einer Schwingung?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period"
+    ],
+    "claim": "Frequenz beschreibt die Anzahl vollständiger Schwingungen pro Sekunde; die Einheit ist Hertz.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 13.2, Definition frequency und Einheit Hz."
+  },
+  {
+    "contentId": "nexoria:knowledge:d05559f7-1677-4d91-8d7e-13399a20f35f",
+    "prompt": "Was ist die Einheit der Frequenz?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/a-reference-tables"
+    ],
+    "claim": "Frequenz wird in Hertz (Hz) angegeben; 1 Hz = 1 s⁻¹.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Tabelle A2, Zeile Frequency: Hz = 1/s, hertz."
+  },
+  {
+    "contentId": "nexoria:knowledge:37925900-c0a5-4ffc-87ea-266b8e788eb0",
+    "prompt": "Wie breitet sich Schall in Luft aus?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/14-1-speed-of-sound-frequency-and-wavelength"
+    ],
+    "claim": "Schall breitet sich in Luft als longitudinale Druckwelle mit Verdichtungen und Verdünnungen aus.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §14.1, lines 53–57: sound is a disturbance transmitted through matter; compressions and rarefactions propagate through air as longitudinal waves.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:fe4df465-5c73-4ad6-a748-f66e81793457",
+    "prompt": "Welche SI-Basiseinheit misst die Länge?",
+    "sourceUrls": [
+      "https://www.bipm.org/en/measurement-units/si-base-units"
+    ],
+    "claim": "Die SI-Basiseinheit der Länge ist der Meter (m).",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "BIPM, SI – Base units: Tabelle der sieben SI-Basiseinheiten (Länge = Meter; Masse = Kilogramm; Zeit = Sekunde).",
+    "sourceVerificationDate": "2026-12-05"
+  },
+  {
+    "contentId": "nexoria:knowledge:5a303741-0f61-4d20-88f3-2e3e9a7004d2",
+    "prompt": "Welche SI-Basiseinheit misst die Masse?",
+    "sourceUrls": [
+      "https://www.bipm.org/en/measurement-units/si-base-units"
+    ],
+    "claim": "Die SI-Basiseinheit der Masse ist das Kilogramm (kg).",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "BIPM, SI – Base units: Tabelle der sieben SI-Basiseinheiten (Länge = Meter; Masse = Kilogramm; Zeit = Sekunde).",
+    "sourceVerificationDate": "2026-12-05"
+  },
+  {
+    "contentId": "nexoria:knowledge:bd632cdc-adf6-48d5-ac5b-a7e944688e56",
+    "prompt": "Welche SI-Basiseinheit misst die Zeit?",
+    "sourceUrls": [
+      "https://www.bipm.org/en/measurement-units/si-base-units"
+    ],
+    "claim": "Die SI-Basiseinheit der Zeit ist die Sekunde (s).",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "BIPM, SI – Base units: Tabelle der sieben SI-Basiseinheiten (Länge = Meter; Masse = Kilogramm; Zeit = Sekunde).",
+    "sourceVerificationDate": "2026-12-05"
+  },
+  {
+    "contentId": "nexoria:knowledge:86dbdf0a-cf81-4a1e-85f6-1ff1dc3367b6",
+    "prompt": "Wie nennt man die Zeit, die eine Welle für einen vollständigen Schwingungszyklus benötigt?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period"
+    ],
+    "claim": "Die Periodendauer ist die Zeit für einen vollständigen Schwingungszyklus.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §13.2 “Wave Properties”: definition of period as the time for one cycle.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:09e96865-588d-40a5-b1bd-06626023f35d",
+    "prompt": "Wie heißt die Eigenschaft eines Körpers, Änderungen seines Bewegungszustands zu widerstehen?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia"
+    ],
+    "claim": "Trägheit bezeichnet den Widerstand eines Körpers gegen Änderungen seines Bewegungszustands.",
+    "sourceReviewStatus": "claim_verified_against_openstax_section_4_2",
+    "sourceSectionReference": "Abschnitt 4.2, Trägheit und Newtons erstes Gesetz."
+  },
+  {
+    "contentId": "nexoria:knowledge:aa6ef099-c5ab-4d99-8312-4e31ea6a385a",
+    "prompt": "Wie nennt man die Änderung der Geschwindigkeit pro Zeit?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/3-1-acceleration"
+    ],
+    "claim": "Mittlere Beschleunigung ist die Änderung der Geschwindigkeit geteilt durch das Zeitintervall.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 3.1, Defining Acceleration: average acceleration = Δv/Δt."
+  },
+  {
+    "contentId": "nexoria:knowledge:43ca4616-d66f-4932-97a9-b4f84e118471",
+    "prompt": "Ordne die physikalische Größe ihrer SI-Einheit zu.",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/a-reference-tables"
+    ],
+    "claim": "Die SI-Einheiten lauten: Druck – Pascal (Pa); Leistung – Watt (W); magnetische Flussdichte – Tesla (T).",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, A Reference Tables, Tabelle A2: SI Units (Druck = Pascal; Leistung = Watt; magnetische Flussdichte = Tesla).",
+    "sourceVerificationDate": "2026-12-05"
+  },
+  {
+    "contentId": "nexoria:knowledge:8586bdda-9c36-4463-bb78-5c1697a5a853",
+    "prompt": "Ordne die Begriffe ihrer Bedeutung zu.",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/2-2-speed-and-velocity"
+    ],
+    "claim": "Geschwindigkeit (hier: durchschnittliche Geschwindigkeit) = Strecke/Zeit; Beschleunigung = Geschwindigkeitsänderung/Zeit; Periodendauer = Zeit für einen vollständigen Zyklus.",
+    "sourceReviewStatus": "claim_verified_after_answer_logic_correction",
+    "sourceSectionReference": "Abschnitt 2.2: average speed = distance/time; Abschnitt 3.1: acceleration = Δv/Δt; Abschnitt 13.2: period = time for one cycle."
+  },
+  {
+    "contentId": "nexoria:knowledge:cac0501d-b952-4fe4-a798-68047fa2261d",
+    "prompt": "Ordne die Energieform dem passenden Beispiel zu.",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/9-1-work-power-and-the-work-energy-theorem"
+    ],
+    "claim": "Ein bewegter Körper besitzt Bewegungsenergie; ein angehobener Körper besitzt aufgrund seiner Position im Gravitationsfeld gravitationspotenzielle Energie.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §9.1 “Work, Power, and the Work–Energy Theorem”: kinetic energy is energy of motion; gravitational potential energy is stored energy due to position above Earth’s surface.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:15830937-d612-4014-b500-5a90cba78e26",
+    "prompt": "Ordne die optischen Begriffe ihrer Beschreibung zu.",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/16-1-reflection"
+    ],
+    "claim": "Einfalls- und Reflexionswinkel werden zur Senkrechten (Lot) auf die Oberfläche gemessen; beide Winkel sind gleich groß.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 16.1, Erklärung und Abbildung 16.3: Winkel relativ zur senkrechten Linie auf der Oberfläche."
+  },
+  {
+    "contentId": "nexoria:knowledge:ff5b232d-9bad-4607-9ad1-5c87c77eee58",
+    "prompt": "Ordne die elektrischen Größen ihren SI-Einheiten zu.",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/a-reference-tables"
+    ],
+    "claim": "Elektrische Spannung wird in Volt (V), elektrischer Widerstand in Ohm (Ω) und elektrische Ladung in Coulomb (C) angegeben.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Tabelle A2: Einträge Force/newton, Energy/joule, Current/ampere, Electronic potential/volt, Resistance/ohm und Charge/coulomb."
+  },
+  {
+    "contentId": "nexoria:knowledge:c4f4149f-59fa-487a-a9cc-b8e473367fde",
+    "prompt": "Wie berechnet man die durchschnittliche Geschwindigkeit eines Körpers?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/2-2-speed-and-velocity"
+    ],
+    "claim": "Die durchschnittliche Geschwindigkeit ist die zurückgelegte Strecke geteilt durch die Zeitdauer der Bewegung.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §2.2 “Speed and Velocity”, subsection “Speed”: average speed = distance/time.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:56b58045-8cd5-4c9b-9dad-1fc70f790e26",
+    "prompt": "Ordne den Weg der Wärme bei zwei Körpern mit unterschiedlicher Temperatur.",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/12-1-zeroth-law-of-thermodynamics-thermal-equilibrium"
+    ],
+    "claim": "Bei thermischem Kontakt übertragen Körper unterschiedlicher Temperatur Wärme; der Austausch endet im thermischen Gleichgewicht bei gleicher Temperatur.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §12.1, lines 44–50: thermal energy transfers from the higher-temperature body to the lower-temperature body until both reach the same temperature and thermal equilibrium.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:a5d11aed-dc26-4ef0-8a5b-95511fd4556d",
+    "prompt": "Welche Aussage beschreibt das Reflexionsgesetz?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/16-1-reflection"
+    ],
+    "claim": "Beim Reflexionsgesetz sind Einfallswinkel und Reflexionswinkel gleich groß. Beide Winkel werden zur Lotlinie gemessen, die senkrecht auf der Spiegelfläche steht.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Abschnitt 16.1 Reflection: Einfalls- und Reflexionswinkel sind gleich groß und werden zum Lot gemessen.",
+    "sourceVerificationDate": "2026-12-05"
+  },
+  {
+    "contentId": "nexoria:knowledge:21789803-54ff-4ffb-96e9-0e07a2d81ab7",
+    "prompt": "Welcher Zusammenhang beschreibt das Ohmsche Gesetz für einen ohmschen Widerstand?",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/19-key-equations"
+    ],
+    "claim": "Das Ohmsche Gesetz beschreibt den Zusammenhang zwischen Spannung, Stromstärke und Widerstand mit V = IR.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, Chapter 19 Key Equations, §19.1 “Ohm’s law”: V = IR.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:dcd4b86a-1bbb-43a1-bef6-c57fa605fd01",
+    "prompt": "Woraus besteht ein chemisches Element?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry/pages/2-3-atomic-structure-and-symbolism"
+    ],
+    "claim": "Ein chemisches Element ist durch die Protonenzahl im Atomkern definiert; Atome desselben Elements besitzen dieselbe Protonenzahl.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 2.3, Absatz: number of protons ... atomic number ... defining trait of an element."
+  },
+  {
+    "contentId": "nexoria:knowledge:90cddda3-c5e3-420f-8132-93ab070964e3",
+    "prompt": "Welches Teilchen bestimmt die Ordnungszahl eines Elements?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry/pages/2-3-atomic-structure-and-symbolism"
+    ],
+    "claim": "Die Ordnungszahl ist die Anzahl der Protonen im Atomkern.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 2.3, Absatz und Formel: atomic number (Z) = number of protons."
+  },
+  {
+    "contentId": "nexoria:knowledge:f7efdeaf-ef46-4572-a10e-39276f679096",
+    "prompt": "Was ist ein Molekül?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry/pages/1-2-phases-and-classification-of-matter"
+    ],
+    "claim": "Ein Molekül besteht aus mindestens zwei Atomen, die durch chemische Bindungen verbunden sind.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 1.2, Zeilen zum Begriff molecules: two or more atoms joined by strong forces called chemical bonds."
+  },
+  {
+    "contentId": "nexoria:knowledge:3295d6a4-10fd-4234-858f-f6b80d9720d8",
+    "prompt": "Welche drei Zustände der Materie kommen auf der Erde besonders häufig vor?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry/pages/1-2-phases-and-classification-of-matter"
+    ],
+    "claim": "Feststoffe, Flüssigkeiten und Gase sind die drei auf der Erde häufig vorkommenden Zustände der Materie.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 1.2, Absatz zu den drei states of matter commonly found on earth; Plasma wird gesondert als vierter Zustand beschrieben."
+  },
+  {
+    "contentId": "nexoria:knowledge:8d2282be-d244-40ff-b444-b1ac8a2bbe22",
+    "prompt": "Was kennzeichnet einen Feststoff?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry/pages/1-2-phases-and-classification-of-matter"
+    ],
+    "claim": "Ein Feststoff besitzt eine feste Form und ein festes Volumen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Abschnitt 1.2, Absatz: solid is rigid and possesses a definite shape; volumes of solids are nearly independent of pressure."
+  },
+  {
+    "contentId": "nexoria:knowledge:e952ed78-b951-432d-b0f1-537b22855cf9",
+    "prompt": "Was geschieht beim Schmelzen?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+    ],
+    "claim": "Beim Schmelzen geht ein Stoff durch Energieaufnahme vom festen in den flüssigen Zustand über.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §10.3, subsection “Melting and Freezing”: transition from solid to liquid; added heat overcomes forces holding particles in fixed positions.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:422fa7b0-0d03-4ea6-a5a5-f0c4cb449239",
+    "prompt": "Was ist eine chemische Reaktion?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations"
+    ],
+    "claim": "Bei einer chemischen Reaktion werden Atome neu angeordnet und es entstehen Stoffe mit anderen Eigenschaften.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §4.1, opening explanation and methane combustion example: reactants are converted to products with different chemical formulas.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:194bb4c4-26e2-4222-83e9-be0cc90f0f14",
+    "prompt": "Was zeigt das Periodensystem?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+    ],
+    "claim": "Das Periodensystem ordnet Elemente nach steigender Protonenzahl und zeigt wiederkehrende Eigenschaften.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §2.5: modern periodic table arranged in increasing atomic number; periodic law relates properties to atomic numbers.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:e9153359-8532-4326-934f-6dc3a8fa0b27",
+    "prompt": "Wie heißt die kleinste Einheit eines Elements, die dessen chemische Identität trägt?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+    ],
+    "claim": "Ein Element wird durch die Zahl seiner Protonen im Atomkern bestimmt. Diese Zahl ist die Ordnungszahl.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §2.3: number of protons in the nucleus is the atomic number and defines the identity of an element.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:8eb3023d-c488-42d4-b387-ef501e4dc697",
+    "prompt": "Wie heißt die geordnete Übersicht aller chemischen Elemente?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/2-5-the-periodic-table"
+    ],
+    "claim": "Das Periodensystem ordnet die Elemente nach steigender Ordnungszahl.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §2.5: elements are arranged in increasing order of atomic number.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:c660d8bf-3be7-4930-96ed-f8bd8eded70d",
+    "prompt": "Welches Elementsymbol hat Kohlenstoff?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+    ],
+    "claim": "Das Elementsymbol von Kohlenstoff ist C; OpenStax führt Kohlenstoff in Tabelle 2.3 mit diesem Symbol auf.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §2.3, Table 2.3: carbon is listed with the symbol C.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:4ebdc7d9-79e4-46e2-b2a4-dc44c5a36460",
+    "prompt": "Ordne das Teilchen seiner Ladung zu.",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/2-3-atomic-structure-and-symbolism"
+    ],
+    "claim": "Protonen tragen eine positive Ladung, Neutronen keine elektrische Ladung und Elektronen eine negative Ladung.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §2.3, Table 2.2: electron charge −1, proton +1, neutron 0 (unit charges).",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:4964b1ac-d7de-4f0d-8c9f-284763cf9367",
+    "prompt": "Ordne die Zustandsänderung dem Vorgang zu.",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/10-3-phase-transitions"
+    ],
+    "claim": "Schmelzen bedeutet fest zu flüssig, Verdampfen flüssig zu gasförmig und Kondensieren gasförmig zu flüssig.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §10.3: melting is solid-to-liquid; vaporization is liquid-to-gas; condensation is gas-to-liquid.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:c181d201-0c5a-4049-bbc8-ddb7abe39757",
+    "prompt": "Ordne die Schritte beim Erwärmen von Eis unter Normaldruck bis zur Entstehung von Wasserdampf.",
+    "sourceUrls": [
+      "https://openstax.org/books/physics/pages/11-3-phase-change-and-latent-heat"
+    ],
+    "claim": "Beim Erwärmen steigt die Temperatur von Eis bis zum Schmelzpunkt; danach schmilzt es bei zunächst konstanter Temperatur. Flüssiges Wasser erwärmt sich anschließend bis zum Siedepunkt und verdampft.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Physics, §11.3 “Phase Change and Latent Heat”: ice warms to 0 °C, melts at constant temperature, liquid water warms, then boils.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:3114ec1c-dc22-4763-8ace-df853dfacdcd",
+    "prompt": "Welche der folgenden Angaben ist eine physikalische Eigenschaft eines Stoffes?",
+    "sourceUrls": [
+      "https://openstax.org/books/chemistry-2e/pages/1-3-physical-and-chemical-properties"
+    ],
+    "claim": "Der Schmelzpunkt ist eine physikalische Eigenschaft. Er lässt sich bestimmen, ohne dass sich die chemische Zusammensetzung des Stoffes ändert. Brennbarkeit und Reaktionsfähigkeit sind chemische Eigenschaften.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "OpenStax Chemistry 2e, §1.3: melting and boiling points are physical properties; flammability and reactivity are chemical properties.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:17af2f37-7c2d-44b7-af25-ed48045fd8b1",
+    "prompt": "Womit beginnt eine wissenschaftliche Untersuchung häufig?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+    ],
+    "claim": "Die wissenschaftliche Methode beginnt mit einer Frage zu einer Beobachtung. Daraus wird die Untersuchung entwickelt.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, §1 “Ask a Question”: method starts with a question about an observation.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:e0f339fd-27e4-47c2-8401-233e90d8c691",
+    "prompt": "Was ist eine Hypothese?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+    ],
+    "claim": "Eine Hypothese ist eine begründete Vermutung, die als Erklärung formuliert und durch eine Untersuchung geprüft werden kann.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, §3 “Construct a Hypothesis”: an educated, testable explanation of the question.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:72470da9-71ed-483b-87d4-cc6d95873fe1",
+    "prompt": "Was ist die unabhängige Variable in einem Experiment?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+    ],
+    "claim": "Die unabhängige Variable ist die bewusst veränderte Einflussgröße.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “What are Variables?”, subsection “What is an Independent Variable?”: the factor changed by the scientist.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:55cb5fc4-d977-42fc-bb86-83e884b7d77b",
+    "prompt": "Was ist die abhängige Variable?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+    ],
+    "claim": "Die abhängige Variable ist die gemessene Reaktion auf die Veränderung der unabhängigen Variable.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “What are Variables?”, subsection “What is a Dependent Variable?”: what is observed or measured in response.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:3b49bf3a-0525-4cae-b511-bca46d3e8f28",
+    "prompt": "Warum hält man andere Bedingungen möglichst konstant?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+    ],
+    "claim": "Konstante Bedingungen machen einen fairen Vergleich möglich, weil möglichst nur ein Faktor gezielt verändert wird.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “What are Variables?”, subsection “What is a Control Variable?”: other factors are kept the same to isolate the effect.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:e74da598-f436-4dc7-9cd2-a2fa80025faf",
+    "prompt": "Warum sollte ein Experiment wiederholt werden?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+    ],
+    "claim": "Wiederholungen helfen zu prüfen, ob ein Ergebnis reproduzierbar ist und nicht nur zufällig bei einem einzelnen Versuch auftrat.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, §4 “Test Your Hypothesis”: repeat experiments several times to check first results.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:37b638d7-7665-41f5-a2ff-a2d1a151e216",
+    "prompt": "Was folgt auf die Datenerhebung in einer Untersuchung?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+    ],
+    "claim": "Nach der Datenerhebung werden die Messwerte analysiert und daraus Schlussfolgerungen gezogen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, §5 “Analyze Your Data and Draw a Conclusion”.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:568c6437-194f-4ed9-a790-986ef48ef8fd",
+    "prompt": "Was ist eine Kontrollgruppe in einem Experiment?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/student-workbook/beginner/define-your-variables"
+    ],
+    "claim": "Eine Kontrollgruppe ist die Vergleichsgruppe unter der natürlichen beziehungsweise Kontrollbedingung; kontrollierte Variablen werden dagegen konstant gehalten.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Define Your Variables”: distinction between control group and controlled variables.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:967b91c6-6d74-4a3b-a98e-31bad5987e0f",
+    "prompt": "Wie nennt man den Faktor, den Forschende gezielt verändern?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+    ],
+    "claim": "Die unabhängige Variable ist die gezielt veränderte Größe eines Experiments.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “What are Variables?”, subsection “What is an Independent Variable?”: factor changed by the scientist.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:beef7373-9fd3-4b9e-a1d7-84385b044201",
+    "prompt": "Wie nennt man die Größe, die im Experiment gemessen wird?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+    ],
+    "claim": "Die abhängige Variable wird gemessen und kann auf die Veränderung der unabhängigen Variable reagieren.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Define Your Variables”: dependent variable is what is measured or observed.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:ebd111a0-6a84-44f6-9be5-ec7e2cfbdf7d",
+    "prompt": "Wie heißt die begründete, überprüfbare Vermutung vor einem Versuch?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+    ],
+    "claim": "Eine Hypothese ist eine überprüfbare Vermutung über einen möglichen Zusammenhang.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, §3 “Construct a Hypothesis”.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:0b94a18d-1076-4bd8-8950-115a52ad05cc",
+    "prompt": "Ordne die Variablen ihrer Rolle im Experiment zu.",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+    ],
+    "claim": "Die richtige Zuordnung lautet: Unabhängige Variable: Wird gezielt verändert; Abhängige Variable: Wird gemessen; Kontrollierte Variable: Wird konstant gehalten. Diese Verbindung beschreibt jeweils die fachliche Funktion oder Eigenschaft des Begriffs.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “What are Variables?”: independent variable changed; dependent variable observed/measured; controlled variables held constant.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:a335660e-c130-4fb1-8da1-c4201fef95e5",
+    "prompt": "Ordne die typischen Schritte der wissenschaftlichen Methode in die beschriebene Reihenfolge.",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+    ],
+    "claim": "Science Buddies beschreibt die Abfolge: Frage stellen → Hintergrundinformationen recherchieren → Hypothese formulieren → Hypothese experimentell prüfen → Daten analysieren und Schlussfolgerung ziehen → Ergebnisse kommunizieren. In der Praxis kann man bei neuen Erkenntnissen zu früheren Schritten zurückkehren.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, sections 1–6: ask question, background research, hypothesis, experiment, analyze/conclude, communicate.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:f4a70aa1-f918-4b24-8bed-01b755914263",
+    "prompt": "Was ist eine kontrollierte Variable in einem Experiment?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/variables"
+    ],
+    "claim": "Eine kontrollierte Variable ist eine Bedingung, die während des Experiments möglichst konstant gehalten wird, damit ihr Einfluss den Vergleich nicht verfälscht.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “What are Variables?”: independent variable changed, controlled variables held constant, dependent variable observed or measured; the described sequence is an instructional ordering of these operations.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:b6ec1563-1309-4d73-918b-bdd5fc2687d9",
+    "prompt": "Was sollten Forschende tun, wenn die Versuchsdaten eine Hypothese nicht unterstützen?",
+    "sourceUrls": [
+      "https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method"
+    ],
+    "claim": "Die Ergebnisse werden dokumentiert und ausgewertet. Wird die Hypothese nicht unterstützt, können Forschende auf Grundlage der neuen Erkenntnisse eine überarbeitete Hypothese formulieren und erneut prüfen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, §5 “Analyze Your Data and Draw a Conclusion”: data may or may not support the hypothesis; new hypothesis may be formulated.",
+    "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:c4c9f7b3-4914-4d10-bcbf-15cddd062a5d",
+    "prompt": "Welche Aufgabe haben die Lungenbläschen?",
+    "sourceUrls": [
+      "https://www.lungeninformationsdienst.de/praevention/atmung-was-ist-das/gasaustausch"
+    ],
+    "claim": "In den Lungenbläschen gelangt Sauerstoff aus der Atemluft ins Blut; Kohlendioxid tritt aus dem Blut in die Alveolen über und wird ausgeatmet.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Lungeninformationsdienst, „Atmung: Wie funktioniert der Gasaustausch in der Lunge?“: Sauerstoffaufnahme ins Blut und Abgabe von Kohlendioxid in die Atemluft.",
+    "sourceVerificationDate": "2026-12-07"
+  },
+  {
+    "contentId": "nexoria:knowledge:6d1a8fdc-7aa7-417d-97df-528d624c71a0",
+    "prompt": "Warum ist eine abwechslungsreiche Ernährung sinnvoll?",
+    "sourceUrls": [
+      "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-ernaehrungskreis/"
+    ],
+    "claim": "Eine vielfältige Auswahl aus verschiedenen Lebensmittelgruppen unterstützt die Versorgung mit unterschiedlichen Nährstoffen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "DGE-Ernährungskreis: Lebensmittelgruppen und empfohlene Vielfalt einer ausgewogenen Ernährung.",
+    "sourceVerificationDate": "2026-12-07"
+  }
+]

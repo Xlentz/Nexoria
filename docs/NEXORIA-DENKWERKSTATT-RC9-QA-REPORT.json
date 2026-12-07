@@ -1,0 +1,181 @@
+{
+  "auditVersion": "1.1",
+  "projectVersion": "0.9.6-rc.9",
+  "auditDate": "2026-12-06",
+  "result": "not_release_ready",
+  "taskCount": 142,
+  "stableIdsPreserved": true,
+  "contentVersionCounts": {
+    "2": 142
+  },
+  "schemaVersionCounts": {
+    "1.4": 142
+  },
+  "ageRange": {
+    "tasksWithAgeRange": 142,
+    "min": 8,
+    "max": 10,
+    "meaning": "recommended Junior pilot target; no hard access restriction"
+  },
+  "difficulty": {
+    "easy": 54,
+    "medium": 56,
+    "hard": 32,
+    "progression": "stable easy -> medium -> hard ordering per selected category; authored order retained within each level"
+  },
+  "byCategory": {
+    "logic-reasoning": {
+      "count": 30,
+      "difficulty": {
+        "easy": 12,
+        "medium": 11,
+        "hard": 7
+      },
+      "contentTypes": {
+        "single-choice": 15,
+        "short-answer": 15
+      }
+    },
+    "strategy-planning": {
+      "count": 28,
+      "difficulty": {
+        "easy": 10,
+        "medium": 12,
+        "hard": 6
+      },
+      "contentTypes": {
+        "short-answer": 14,
+        "single-choice": 14
+      }
+    },
+    "patterns-sequences": {
+      "count": 28,
+      "difficulty": {
+        "easy": 10,
+        "medium": 10,
+        "hard": 8
+      },
+      "contentTypes": {
+        "single-choice": 16,
+        "short-answer": 12
+      }
+    },
+    "brain-teasers": {
+      "count": 28,
+      "difficulty": {
+        "easy": 10,
+        "medium": 12,
+        "hard": 6
+      },
+      "contentTypes": {
+        "single-choice": 14,
+        "short-answer": 14
+      }
+    },
+    "spatial-thinking": {
+      "count": 28,
+      "difficulty": {
+        "easy": 12,
+        "medium": 11,
+        "hard": 5
+      },
+      "contentTypes": {
+        "single-choice": 20,
+        "short-answer": 8
+      }
+    }
+  },
+  "exactDuplicatePrompts": 0,
+  "exactAnswerTextInHints": 0,
+  "shortAnswerInput": {
+    "maxLength": 120,
+    "longestExpectedAnswerChars": 41
+  },
+  "correctedTasks": [
+    "L08 – Wer muss ganz vorne stehen?",
+    "L10 – Der rote Ball",
+    "L17 – Die drei Getränke",
+    "L22 – Der verschwundene Keks",
+    "L28 – Der fehlende Schlüssel",
+    "M08 – Buchstaben mit größerem Abstand",
+    "M23 – Fehler im Symbolblock",
+    "R02 – Gegenüberliegende Richtung",
+    "R04 – Dreimal rechts herum",
+    "H01 – Schattenrichtung",
+    "H02 – Licht von Nordosten",
+    "H03 – Längere Schatten",
+    "H04 – Form des Schattens",
+    "A02 – Sitzordnung",
+    "K05 – Neun Kugeln",
+    "K07 – Siebenundzwanzig Kugeln",
+    "K08 – Zwölf Münzen",
+    "K10 – Vier Streichholzhaufen"
+  ],
+  "p1Findings": [
+    {
+      "id": "THINK-P1-01",
+      "status": "resolved",
+      "note": "All 142 tasks now carry ageRange 8–10 as recommended Junior pilot target."
+    },
+    {
+      "id": "THINK-P1-02",
+      "status": "resolved",
+      "note": "ThinkingPage uses stable easy-medium-hard ordering; order within each difficulty remains authored."
+    },
+    {
+      "id": "THINK-P1-03",
+      "status": "resolved",
+      "note": "Identified direct answer leaks revised; exact correct-answer phrase scan now reports zero matches in hints."
+    },
+    {
+      "id": "THINK-P1-04",
+      "status": "open",
+      "note": "npm dependencies unavailable. npm ci --offline failed with ENOTCACHED; online install did not complete. TypeScript check and production build remain unverified."
+    },
+    {
+      "id": "THINK-P1-05",
+      "status": "resolved",
+      "note": "L28 closes the person/time set; M23 fixes the block origin and has exactly one invalid option; A02 replaced a tautological prompt with a determinate circular seating inference."
+    },
+    {
+      "id": "THINK-P1-06",
+      "status": "resolved",
+      "note": "K05, K07 and K08 explanations now cover balanced and unbalanced branches through final identification."
+    }
+  ],
+  "p2Open": [
+    {
+      "id": "THINK-P2-01",
+      "status": "open",
+      "note": "33 similarity pairs from RC8 remain candidates for manual overlap review; no exact prompt duplicates."
+    },
+    {
+      "id": "THINK-P2-02",
+      "status": "open",
+      "note": "Four-stage hint system remains unimplemented; current content/UI use one or two hints."
+    },
+    {
+      "id": "THINK-P2-03",
+      "status": "open",
+      "note": "Spatial thinking remains predominantly text-based; visual/interactive spatial tasks need a separate engine extension."
+    },
+    {
+      "id": "THINK-P2-04",
+      "status": "open",
+      "note": "Difficulty progression is static; no adaptive difficulty selection is integrated into ThinkingPage."
+    }
+  ],
+  "tests": {
+    "contentValidation": "passed: npm run validate:content; all 842 project content records",
+    "python": "97/97 passed",
+    "node": "21/21 passed, including 3 new thinking task ordering tests",
+    "typecheck": "blocked: dependency installation unavailable",
+    "productionBuild": "not run; typecheck/build gate remains open",
+    "iphoneBrowserOffline": "not tested"
+  },
+  "releaseGate": {
+    "status": "blocked",
+    "reason": "P1-04 unresolved; no successful TypeScript/production build and no iPhone/browser/offline acceptance."
+  },
+  "hintLeakDetails": []
+}

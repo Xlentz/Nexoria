@@ -1,0 +1,14 @@
+===== public/content/knowledge/geschichte-welt/tasks.json =====
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+===== public/content/knowledge/natur-umwelt/tasks.json =====
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+===== public/content/knowledge/sport-bewegung/tasks.json =====
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+===== public/content/knowledge/sprache-kommunikation/tasks.json =====
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 1 | Gate: PASS_WITH_EDITORIAL_REVIEW
+===== public/content/knowledge/technik-digitales/tasks.json =====
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+===== public/content/knowledge/wissenschaft-welt/tasks.json =====
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+===== public/content/knowledge/zahlen-mathematik/tasks.json =====
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
