@@ -6,11 +6,11 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "tsc --noEmit && vite build && node scripts/generate-sw.mjs",
+    "build": "tsc --noEmit && vite build && node scripts/sanitize-deployment.mjs && node scripts/generate-sw.mjs",
     "preview": "vite preview",
     "validate:content": "python scripts/validate_content.py public/content/knowledge/natur-umwelt/tasks.json public/content/knowledge/zahlen-mathematik/tasks.json public/content/knowledge/geschichte-welt/tasks.json public/content/knowledge/wissenschaft-welt/tasks.json public/content/knowledge/technik-digitales/tasks.json public/content/knowledge/sport-bewegung/tasks.json public/content/knowledge/sprache-kommunikation/tasks.json public/content/logic/logic-reasoning/tasks.json public/content/logic/patterns-sequences/tasks.json public/content/logic/spatial-thinking/tasks.json public/content/logic/strategy-planning/tasks.json public/content/logic/brain-teasers/tasks.json",
     "test:content": "python -m unittest discover -s tests -p \"test_*.py\" -v",
-    "test:adaptive": "node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs tests/languageCommunicationIntegration.test.mjs tests/thinkingTaskOrder.test.mjs",
+    "test:adaptive": "node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs tests/languageCommunicationIntegration.test.mjs tests/thinkingTaskOrder.test.mjs tests/deploymentSanitization.test.mjs",
     "test": "npm run test:content && npm run test:adaptive",
     "quality:math": "python scripts/quality_gate.py public/content/knowledge/zahlen-mathematik/tasks.json",
     "sync:technology-digital": "node scripts/sync-technology-digital.mjs",
