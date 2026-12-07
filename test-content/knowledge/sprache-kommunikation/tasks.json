@@ -1,0 +1,49 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:knowledge:a87dc607-9181-5247-93de-870be8579b83",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.language-communication",
+    "topicId": "language-communication.deutsche-sprache.grammatik",
+    "competenceId": "language-communication.grammar.test-fixture",
+    "contentType": "single-choice",
+    "title": "[TEST] Sprache & Kommunikation – technische Lernprobe",
+    "prompt": "Welches Wort ist ein Verb?",
+    "explanation": "„Laufen“ bezeichnet eine Tätigkeit und ist ein Verb.",
+    "difficulty": "easy",
+    "learningObjective": "Ein Tätigkeitswort als Verb identifizieren.",
+    "hints": [
+      "Lies die Frage genau und prüfe jede Antwortmöglichkeit."
+    ],
+    "sources": [
+      {
+        "label": "Nexoria-Testfixture – keine externe Fachquelle",
+        "url": "https://example.invalid/nexoria-test-fixture",
+        "publisher": "Nexoria technische Testdaten",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "option-1",
+          "text": "schnell"
+        },
+        {
+          "id": "option-2",
+          "text": "Laufen"
+        },
+        {
+          "id": "option-3",
+          "text": "blau"
+        }
+      ],
+      "correctOptionIds": [
+        "option-2"
+      ]
+    }
+  }
+]

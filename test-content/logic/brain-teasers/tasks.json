@@ -1,0 +1,37 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:f8667a46-bd1d-53c5-84a5-598870d8e1d1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.brain-teasers",
+    "topicId": "thinking.brainteasers.mathematical",
+    "competenceId": "thinking.brainteasers.test-fixture",
+    "contentType": "short-answer",
+    "title": "[TEST] Knobelaufgaben – Texteingabe und Speicherung",
+    "prompt": "Wie lautet das Ergebnis von 5 + 7? Gib nur die Zahl ein.",
+    "explanation": "5 + 7 ergibt 12. Diese kurze Texteingabe prüft die Auswertung und das Speichern eines Freitext-Ergebnisses.",
+    "difficulty": "easy",
+    "learningObjective": "Eine kurze numerische Antwort eingeben und auswerten lassen.",
+    "hints": [
+      "Zähle von 5 aus sieben Schritte weiter."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "expectedAnswer": "12",
+      "acceptedAnswers": [
+        "12"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  }
+]

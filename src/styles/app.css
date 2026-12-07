@@ -594,3 +594,6 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 @media (max-width: 540px) { .thinking-category-grid { grid-template-columns: 1fr; } .thinking-category-card { min-height: 125px; } }
 
 .source-disclaimer { margin: 10px 0 6px; color: var(--text-muted, #9fb0c2); font-size: .82rem; }
+
+.test-mode-banner { display: flex; flex-direction: column; gap: 4px; margin: 0 0 18px; padding: 12px 14px; border: 1px solid rgba(247, 189, 77, .45); border-radius: 12px; background: rgba(247, 189, 77, .10); color: var(--text); font-size: calc(12px * var(--font-scale)); line-height: 1.45; }
+.test-mode-banner strong { color: #b7791f; font-size: calc(11px * var(--font-scale)); letter-spacing: .06em; }

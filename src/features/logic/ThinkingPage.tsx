@@ -82,7 +82,11 @@ function hasUniqueThinkingOptionIds(value: unknown): value is Option[] {
 }
 
 function isValidThinkingTask(item: unknown, categoryId: string): item is ThinkingTask {
-  if (!isRecord(item) || item.status !== 'published' || item.domain !== 'thinking' || item.categoryId !== categoryId) return false;
+  const testMode = new URLSearchParams(window.location.search).get('nexoriaTest') === '1';
+  const isPublished = isRecord(item) && item.status === 'published';
+  const isExplicitTestFixture = testMode && isRecord(item) && item.status === 'draft' &&
+    typeof item.title === 'string' && item.title.startsWith('[TEST] ');
+  if (!isRecord(item) || (!isPublished && !isExplicitTestFixture) || item.domain !== 'thinking' || item.categoryId !== categoryId) return false;
   if (!isNonEmptyString(item.schemaVersion) || !isNonEmptyString(item.id) ||
       !Number.isInteger(item.contentVersion) || Number(item.contentVersion) < 1 ||
       !isNonEmptyString(item.locale) || !isNonEmptyString(item.topicId) || !isNonEmptyString(item.competenceId) ||
@@ -232,7 +236,7 @@ export function ThinkingPage() {
       <PageHeading page="denken" />
       {selectedCategory && <div className="pilot-topline">
         <span className="task-meta">DENKBEREICH · {selectedCategory.label.toLocaleUpperCase('de-DE')}</span>
-        <span className="pilot-status">{tasks.length} FREIGEGEBENE AUFGABEN</span>
+        <span className="pilot-status">{tasks.length} {new URLSearchParams(window.location.search).get('nexoriaTest') === '1' ? 'TEST-/FREIGEGEBENE AUFGABEN' : 'FREIGEGEBENE AUFGABEN'}</span>
       </div>}
 
       {loading && <section className="pilot-panel" aria-live="polite">Denkaufgaben werden geladen …</section>}
@@ -264,7 +268,7 @@ export function ThinkingPage() {
           <div className="eyebrow">DENKWERKSTATT</div>
           <h2>{selectedCategory.label}</h2>
           <p>{selectedCategory.description}</p>
-          <div className="task-meta">{tasks.length} veröffentlichte Aufgaben</div>
+          <div className="task-meta">{tasks.length} {new URLSearchParams(window.location.search).get('nexoriaTest') === '1' ? 'Test-/veröffentlichte Aufgaben' : 'veröffentlichte Aufgaben'}</div>
           {tasks.length === 0 ? (
             <p className="field-hint" role="status">Für diesen Denkbereich sind aktuell noch keine redaktionell freigegebenen Aufgaben veröffentlicht.</p>
           ) : (

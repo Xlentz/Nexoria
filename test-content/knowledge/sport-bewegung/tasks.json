@@ -1,0 +1,49 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:knowledge:6d2810d2-b36f-51d5-8797-deb9f00ba3d2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.sport-movement",
+    "topicId": "sport.movement-body.concepts",
+    "competenceId": "sport.movement-body.test-fixture",
+    "contentType": "single-choice",
+    "title": "[TEST] Sport & Bewegung – technische Lernprobe",
+    "prompt": "Welche Aktivität trainiert typischerweise die Ausdauer?",
+    "explanation": "Laufen über einen längeren Zeitraum beansprucht das Herz-Kreislauf-System und trainiert die Ausdauer.",
+    "difficulty": "easy",
+    "learningObjective": "Eine typische Ausdaueraktivität erkennen.",
+    "hints": [
+      "Lies die Frage genau und prüfe jede Antwortmöglichkeit."
+    ],
+    "sources": [
+      {
+        "label": "Nexoria-Testfixture – keine externe Fachquelle",
+        "url": "https://example.invalid/nexoria-test-fixture",
+        "publisher": "Nexoria technische Testdaten",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Laufen über längere Zeit"
+        },
+        {
+          "id": "option-2",
+          "text": "Einmaliges kurzes Heben"
+        },
+        {
+          "id": "option-3",
+          "text": "Regungsloses Sitzen"
+        }
+      ],
+      "correctOptionIds": [
+        "option-1"
+      ]
+    }
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:thinking:7061cccf-deb3-59da-9211-f9f5e7532242",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "thinking",
+    "categoryId": "thinking.patterns-sequences",
+    "topicId": "thinking.patterns.numbers",
+    "competenceId": "thinking.patterns.numbers.test-fixture",
+    "contentType": "single-choice",
+    "title": "[TEST] Muster & Reihen – technische Lernprobe",
+    "prompt": "Welche Zahl folgt? 3 – 6 – 9 – 12 – ?",
+    "explanation": "Die Folge wächst jeweils um 3. Auf 12 folgt 15.",
+    "difficulty": "easy",
+    "learningObjective": "Eine Zahlenfolge mit konstanter Schrittweite fortsetzen.",
+    "hints": [
+      "Lies die Frage genau und prüfe jede Antwortmöglichkeit."
+    ],
+    "sources": [],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "option-1",
+          "text": "14"
+        },
+        {
+          "id": "option-2",
+          "text": "15"
+        },
+        {
+          "id": "option-3",
+          "text": "18"
+        }
+      ],
+      "correctOptionIds": [
+        "option-2"
+      ]
+    },
+    "ageRange": {
+      "min": 8,
+      "max": 10
+    }
+  }
+]

@@ -77,7 +77,11 @@ function isSource(value: unknown): value is Source {
 }
 
 function isPublishedKnowledgeTask(item: unknown, categoryId: string): item is ContentTask {
-  if (!isRecord(item) || item.status !== 'published' || item.domain !== 'knowledge' || item.categoryId !== categoryId) return false;
+  const testMode = new URLSearchParams(window.location.search).get('nexoriaTest') === '1';
+  const isPublished = isRecord(item) && item.status === 'published';
+  const isExplicitTestFixture = testMode && isRecord(item) && item.status === 'draft' &&
+    typeof item.title === 'string' && item.title.startsWith('[TEST] ');
+  if (!isRecord(item) || (!isPublished && !isExplicitTestFixture) || item.domain !== 'knowledge' || item.categoryId !== categoryId) return false;
   if (!isNonEmptyString(item.schemaVersion) || !isNonEmptyString(item.id) ||
       !Number.isInteger(item.contentVersion) || Number(item.contentVersion) < 1 ||
       !isNonEmptyString(item.locale) || !isNonEmptyString(item.topicId) || !isNonEmptyString(item.competenceId) ||
@@ -368,7 +372,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   }
 
 function exitLearningMode() {
-    window.history.pushState(null, '', `${window.location.pathname}#wissen`);
+    window.history.pushState(null, '', `${window.location.pathname}${new URLSearchParams(window.location.search).get('nexoriaTest') === '1' ? '?nexoriaTest=1' : ''}#wissen`);
     setLearningMode(false);
     setLearningStorageWarning('');
     setSelectionNotice('');
@@ -511,10 +515,13 @@ function exitLearningMode() {
         return (
           <section className="knowledge-world-card" key={world.key}>
             <div className="knowledge-world-symbol" aria-hidden="true">{world.icon}</div>
-            <div className="knowledge-world-copy"><span className="card-overline">WISSENSWELT</span><h2>{world.label}</h2><p>{world.description}</p><div className="knowledge-world-meta"><span>{stats ? `${stats.count} freigegebene Aufgaben` : "Freigabestand wird geladen …"}</span><span>{stats ? `${stats.types} Aufgabentypen` : "Aufgabentypen …"}</span><span>{stats ? `${stats.difficulties} Schwierigkeitsstufen` : "Schwierigkeitsstufen …"}</span></div></div>
+            <div className="knowledge-world-copy"><span className="card-overline">WISSENSWELT</span><h2>{world.label}</h2><p>{world.description}</p><div className="knowledge-world-meta"><span>{stats ? `${stats.count} ${new URLSearchParams(window.location.search).get('nexoriaTest') === '1' ? 'Test-/freigegebene Aufgaben' : 'freigegebene Aufgaben'}` : "Freigabestand wird geladen …"}</span><span>{stats ? `${stats.types} Aufgabentypen` : "Aufgabentypen …"}</span><span>{stats ? `${stats.difficulties} Schwierigkeitsstufen` : "Schwierigkeitsstufen …"}</span></div></div>
             <button className="primary-action knowledge-open" type="button" disabled={!stats || stats.count === 0} onClick={() => {
               setSelectedWorld(world);
-              window.history.pushState(null, '', `${window.location.pathname}?world=${world.key}#wissen`);
+              const params = new URLSearchParams();
+              params.set('world', world.key);
+              if (new URLSearchParams(window.location.search).get('nexoriaTest') === '1') params.set('nexoriaTest', '1');
+              window.history.pushState(null, '', `${window.location.pathname}?${params.toString()}#wissen`);
               setLearningMode(true);
             }}>{stats?.count ? 'Aufgaben öffnen' : 'Noch keine freigegebenen Aufgaben'}</button>
           </section>

@@ -37,10 +37,13 @@ class RC13AuditFixesTests(unittest.TestCase):
         correct = [o['text'] for o in task['payload']['options'] if o['id'] in task['payload']['correctOptionIds']]
         self.assertTrue(any('zusammenarbeiten' in value.lower() or 'unterschiedliche' in value.lower() for value in correct))
 
-    def test_thinking_task_data_is_strictly_published_and_invalid_rows_are_skipped(self):
-        self.assertIn("item.status !== 'published'", self.thinking_page)
+    def test_thinking_task_data_is_published_only_except_explicit_test_drafts_in_test_mode(self):
+        for source in (self.thinking_page, self.knowledge_page):
+            self.assertIn("item.status === 'published'", source)
+            self.assertIn("item.status === 'draft'", source)
+            self.assertIn("item.title.startsWith('[TEST] ')", source)
+            self.assertIn("get('nexoriaTest') === '1'", source)
         self.assertIn('data.filter((item): item is ThinkingTask => isValidThinkingTask', self.thinking_page)
-        self.assertIn("item.status !== 'published'", self.knowledge_page)
         self.assertIn('data.filter((item): item is ContentTask => isPublishedKnowledgeTask', self.knowledge_page)
 
     def test_short_answer_normalization_and_variants(self):
@@ -58,9 +61,9 @@ class RC13AuditFixesTests(unittest.TestCase):
         self.assertIn('Externe Quellen öffnen Websites außerhalb von Nexoria.', self.knowledge_page)
         self.assertIn('rel="noopener noreferrer"', self.knowledge_page)
 
-    def test_query_state_is_removed_when_leaving_knowledge_mode(self):
-        self.assertIn("window.history.pushState(null, '', `${window.location.pathname}#wissen`)", self.knowledge_page)
-        self.assertIn("window.history.pushState(null, '', `${window.location.pathname}#${page}`)", self.app)
+    def test_query_state_is_removed_when_leaving_knowledge_mode_but_test_flag_is_preserved(self):
+        self.assertIn("new URLSearchParams(window.location.search).get('nexoriaTest') === '1'", self.knowledge_page)
+        self.assertIn("window.history.pushState(null, '', `${window.location.pathname}${testModeQuery()}#${page}`)", self.app)
         self.assertIn('event.preventDefault()', self.app)
 
     def test_service_worker_uses_network_first_for_content_and_scoped_cache_cleanup(self):

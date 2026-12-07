@@ -1,0 +1,49 @@
+[
+  {
+    "schemaVersion": "1.4",
+    "id": "nexoria:knowledge:0b157b50-eea5-5d45-b1c7-e30ea81ac179",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "knowledge",
+    "categoryId": "knowledge.history-world",
+    "topicId": "history-world.early-civilizations",
+    "competenceId": "history-world.early-civilizations.test-fixture",
+    "contentType": "single-choice",
+    "title": "[TEST] Geschichte & Welt – technische Lernprobe",
+    "prompt": "Welches Bauwerk ist besonders mit dem alten Ägypten verbunden?",
+    "explanation": "Die Pyramiden von Gizeh sind bekannte Bauwerke des alten Ägypten.",
+    "difficulty": "easy",
+    "learningObjective": "Ein bekanntes Bauwerk einer historischen Kultur zuordnen.",
+    "hints": [
+      "Lies die Frage genau und prüfe jede Antwortmöglichkeit."
+    ],
+    "sources": [
+      {
+        "label": "Nexoria-Testfixture – keine externe Fachquelle",
+        "url": "https://example.invalid/nexoria-test-fixture",
+        "publisher": "Nexoria technische Testdaten",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "status": "draft",
+    "payload": {
+      "options": [
+        {
+          "id": "option-1",
+          "text": "Kolosseum"
+        },
+        {
+          "id": "option-2",
+          "text": "Pyramiden von Gizeh"
+        },
+        {
+          "id": "option-3",
+          "text": "Eiffelturm"
+        }
+      ],
+      "correctOptionIds": [
+        "option-2"
+      ]
+    }
+  }
+]
