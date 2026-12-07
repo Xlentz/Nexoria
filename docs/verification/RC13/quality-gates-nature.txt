@@ -1,1 +1,0 @@
-Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
