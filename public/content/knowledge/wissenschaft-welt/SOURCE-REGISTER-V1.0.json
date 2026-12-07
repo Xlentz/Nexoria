@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "categoryId": "knowledge.science-space",
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-07",
   "sources": [
     {
       "key": "solar",
@@ -188,6 +188,18 @@
       "label": "Phase Change and Latent Heat",
       "url": "https://openstax.org/books/physics/pages/11-3-phase-change-and-latent-heat",
       "publisher": "OpenStax"
+    },
+    {
+      "key": "human_biology_gas_exchange",
+      "label": "Atmung: Wie funktioniert der Gasaustausch in der Lunge?",
+      "url": "https://www.lungeninformationsdienst.de/praevention/atmung-was-ist-das/gasaustausch",
+      "publisher": "Lungeninformationsdienst / Helmholtz Munich"
+    },
+    {
+      "key": "human_biology_nutrition",
+      "label": "DGE-Ernährungskreis – abwechslungsreiche Ernährung",
+      "url": "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-ernaehrungskreis/",
+      "publisher": "Deutsche Gesellschaft für Ernährung"
     }
   ]
 }

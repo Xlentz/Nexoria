@@ -62,6 +62,55 @@ function difficultyLabel(value: DifficultyLevel) {
   return value === 'easy' ? 'Leicht' : value === 'medium' ? 'Mittel' : 'Schwer';
 }
 
+function shuffleArray<T>(items: T[]): T[] {
+  const shuffled = [...items];
+  for (let index = shuffled.length - 1; index > 0; index -= 1) {
+    const target = Math.floor(Math.random() * (index + 1));
+    [shuffled[index], shuffled[target]] = [shuffled[target], shuffled[index]];
+  }
+  return shuffled;
+}
+
+function isNonEmptyString(value: unknown): value is string {
+  return typeof value === 'string' && value.trim().length > 0;
+}
+
+function hasUniqueThinkingOptionIds(value: unknown): value is Option[] {
+  if (!Array.isArray(value) || !value.every((option) => isRecord(option) &&
+      isNonEmptyString(option.id) && isNonEmptyString(option.text))) return false;
+  return new Set(value.map((option) => option.id)).size === value.length;
+}
+
+function isValidThinkingTask(item: unknown, categoryId: string): item is ThinkingTask {
+  if (!isRecord(item) || item.status !== 'published' || item.domain !== 'thinking' || item.categoryId !== categoryId) return false;
+  if (!isNonEmptyString(item.schemaVersion) || !isNonEmptyString(item.id) ||
+      !Number.isInteger(item.contentVersion) || Number(item.contentVersion) < 1 ||
+      !isNonEmptyString(item.locale) || !isNonEmptyString(item.topicId) || !isNonEmptyString(item.competenceId) ||
+      !isNonEmptyString(item.prompt) || !isNonEmptyString(item.explanation) || !isNonEmptyString(item.learningObjective) ||
+      !['easy', 'medium', 'hard'].includes(String(item.difficulty)) ||
+      !(item.title === null || typeof item.title === 'string') ||
+      !Array.isArray(item.hints) || !item.hints.every((hint) => typeof hint === 'string') ||
+      !Array.isArray(item.sources) || !item.sources.every((source) => isRecord(source) &&
+        isNonEmptyString(source.label) && isNonEmptyString(source.url) &&
+        /^https?:\/\//i.test(source.url) && isNonEmptyString(source.checkedAt)) ||
+      !isRecord(item.ageRange) || !Number.isInteger(item.ageRange.min) || !Number.isInteger(item.ageRange.max) ||
+      Number(item.ageRange.min) < 0 || Number(item.ageRange.min) > Number(item.ageRange.max) ||
+      !isRecord(item.payload)) return false;
+  if (item.contentType === 'single-choice') {
+    const options = item.payload.options;
+    const correctIds = item.payload.correctOptionIds;
+    return hasUniqueThinkingOptionIds(options) && options.length >= 2 &&
+      Array.isArray(correctIds) && correctIds.length === 1 &&
+      correctIds.every((id) => typeof id === 'string' && options.some((option) => option.id === id));
+  }
+  if (item.contentType === 'short-answer') {
+    return isNonEmptyString(item.payload.expectedAnswer) && Array.isArray(item.payload.acceptedAnswers) &&
+      item.payload.acceptedAnswers.length > 0 && item.payload.acceptedAnswers.every(isNonEmptyString) &&
+      Array.isArray(item.payload.normalization) && item.payload.normalization.every(isNonEmptyString);
+  }
+  return false;
+}
+
 export function ThinkingPage() {
   const [tasks, setTasks] = useState<ThinkingTask[]>([]);
   const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
@@ -94,26 +143,9 @@ export function ThinkingPage() {
         if (!response.ok) throw new Error(`Denkaufgaben konnten nicht geladen werden (${response.status}).`);
         const data: unknown = await response.json();
         if (!Array.isArray(data)) throw new Error('Die Denkaufgaben-Datei hat kein gültiges Listenformat.');
-        const valid = data.filter((item): item is ThinkingTask =>
-          isRecord(item) &&
-          item.domain === 'thinking' &&
-          item.categoryId === selectedCategory.id &&
-          (item.status === 'draft' || item.status === 'reviewed') &&
-          (item.contentType === 'single-choice' || item.contentType === 'short-answer') &&
-          isRecord(item.payload) &&
-          typeof item.id === 'string' &&
-          typeof item.topicId === 'string' &&
-          typeof item.competenceId === 'string' &&
-          typeof item.prompt === 'string' &&
-          typeof item.explanation === 'string' &&
-          isRecord(item.ageRange) &&
-          typeof item.ageRange.min === 'number' &&
-          typeof item.ageRange.max === 'number' &&
-          item.ageRange.min <= item.ageRange.max
-        );
-        if (valid.length !== data.length || valid.length === 0) {
-          throw new Error('Die Pilotdatei enthält ungültige oder nicht freigegebene Denkaufgaben.');
-        }
+        // Only editorially released content is shown. Drafts, reviewed and retired rows
+        // are intentionally ignored; one bad row must not invalidate the entire file.
+        const valid = data.filter((item): item is ThinkingTask => isValidThinkingTask(item, selectedCategory.id));
         if (!cancelled) setTasks(orderThinkingTasks(valid));
       })
       .catch((error: unknown) => {
@@ -128,8 +160,7 @@ export function ThinkingPage() {
   const task = tasks[taskIndex];
   const shuffledOptions = useMemo(() => {
     if (!task || task.contentType !== 'single-choice') return [];
-    // Stable option order within a task: no random reshuffle between renders.
-    return task.payload.options;
+    return shuffleArray(task.payload.options);
   }, [task]);
 
   function resetSession() {
@@ -201,13 +232,13 @@ export function ThinkingPage() {
       <PageHeading page="denken" />
       {selectedCategory && <div className="pilot-topline">
         <span className="task-meta">DENKBEREICH · {selectedCategory.label.toLocaleUpperCase('de-DE')}</span>
-        <span className="pilot-status">TESTPILOT · {tasks.length || '…'} AUFGABEN</span>
+        <span className="pilot-status">{tasks.length} FREIGEGEBENE AUFGABEN</span>
       </div>}
 
       {loading && <section className="pilot-panel" aria-live="polite">Denkaufgaben werden geladen …</section>}
       {!loading && loadError && (
         <section className="pilot-panel" role="alert">
-          <strong>Der Denk-Pilot ist derzeit nicht verfügbar.</strong>
+          <strong>Die Denkwerkstatt ist derzeit nicht verfügbar.</strong>
           <p>{loadError}</p>
           <button className="secondary-action" type="button" onClick={() => setSelectedCategoryId(null)}>Zurück zu den Denkbereichen</button>
         </section>
@@ -230,12 +261,18 @@ export function ThinkingPage() {
 
       {!loading && !loadError && !started && !finished && selectedCategory && (
         <section className="pilot-panel">
-          <div className="eyebrow">DEIN DENK-PILOT</div>
+          <div className="eyebrow">DENKWERKSTATT</div>
           <h2>{selectedCategory.label}</h2>
           <p>{selectedCategory.description}</p>
-          <div className="task-meta">{tasks.length} Aufgaben <span>·</span> Zielgruppe: Junior ({tasks[0]?.ageRange.min}–{tasks[0]?.ageRange.max} Jahre) <span>·</span> Leicht bis anspruchsvoll</div>
-          <p className="field-hint">Nach jeder Antwort erhältst du eine Erklärung. Hinweise helfen dir weiter und werden als unterstützte Lösung erfasst.</p>
-          <button className="primary-action" type="button" onClick={() => setStarted(true)}>Denk-Pilot starten</button>
+          <div className="task-meta">{tasks.length} veröffentlichte Aufgaben</div>
+          {tasks.length === 0 ? (
+            <p className="field-hint" role="status">Für diesen Denkbereich sind aktuell noch keine redaktionell freigegebenen Aufgaben veröffentlicht.</p>
+          ) : (
+            <>
+              <p className="field-hint">Nach jeder Antwort erhältst du eine Erklärung. Hinweise helfen dir weiter und werden als unterstützte Lösung erfasst.</p>
+              <button className="primary-action" type="button" onClick={() => setStarted(true)}>Denkbereich starten</button>
+            </>
+          )}
           <button className="secondary-action" type="button" onClick={() => setSelectedCategoryId(null)}>Zurück zu den Denkbereichen</button>
         </section>
       )}
@@ -249,7 +286,7 @@ export function ThinkingPage() {
             </div>
             <span className="task-meta">{taskIndex + 1} / {tasks.length}</span>
           </div>
-          <div className="progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={tasks.length} aria-valuenow={taskIndex + (result !== null ? 1 : 0)} aria-label="Fortschritt im Denk-Pilot">
+          <div className="progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={tasks.length} aria-valuenow={taskIndex + (result !== null ? 1 : 0)} aria-label="Fortschritt im Denkbereich">
             <span style={{ width: `${((taskIndex + (result !== null ? 1 : 0)) / tasks.length) * 100}%` }} />
           </div>
           <div className="task-meta">{difficultyLabel(task.difficulty)} <span>·</span> {task.learningObjective}</div>
@@ -317,7 +354,7 @@ export function ThinkingPage() {
 
       {finished && (
         <section className="pilot-result">
-          <div className="eyebrow">PILOT ABGESCHLOSSEN</div>
+          <div className="eyebrow">DENKBEREICH ABGESCHLOSSEN</div>
           <h2>Dein Denk-Ergebnis</h2>
           <p className="pilot-score">{score} <span>/ {tasks.length} richtig</span></p>
           <p>Du hast den Bereich {selectedCategory?.label} abgeschlossen. Entscheidend ist nicht nur das Ergebnis, sondern auch, wie du Hinweise nutzt und Regeln nachvollziehst.</p>

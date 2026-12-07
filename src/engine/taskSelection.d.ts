@@ -4,3 +4,13 @@ export function prioritizeLearningTasks<T extends { id: string }>(
   results: StoredTaskResult[],
   getLatestResults: (results: StoredTaskResult[]) => StoredTaskResult[],
 ): T[];
+
+export function getOpenKnowledgeFailureCount(
+  results: StoredTaskResult[],
+  getLatestResults: (results: StoredTaskResult[]) => StoredTaskResult[],
+): number;
+export function getLatestResultsForCompetence(
+  results: StoredTaskResult[],
+  competenceId: string,
+  getLatestResults: (results: StoredTaskResult[]) => StoredTaskResult[],
+): StoredTaskResult[];

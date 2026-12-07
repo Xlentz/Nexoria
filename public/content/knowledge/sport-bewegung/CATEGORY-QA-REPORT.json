@@ -4,21 +4,7 @@
   "uniqueIds": 100,
   "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",
   "blockingIssues": [],
-  "warnings": [
-    "6:nexoria:knowledge:d2ab6764-b5c5-54d7-8195-4b2fff8a4af4: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "7:nexoria:knowledge:804ad69e-003a-5910-ae66-31632d590d91: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "8:nexoria:knowledge:42bbe2b5-f59e-5995-9dc4-b63ff052c398: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "10:nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "11:nexoria:knowledge:c4d40081-82a9-5243-b768-5e46570594f7: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "27:nexoria:knowledge:cf404907-df63-5a60-866a-7e31da1f4dce: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "51:nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "55:nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "63:nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "64:nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "66:nexoria:knowledge:11e39378-fe07-580e-97ba-eeadb76583d7: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "67:nexoria:knowledge:be436d78-a355-5e38-a760-dd8988d79b78: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.",
-    "71:nexoria:knowledge:097ee7a4-2f41-5c69-9327-3e6ef2100198: sehr kurze Antwortoption – Plausibilität redaktionell prüfen."
-  ],
+  "warnings": [],
   "notAutomated": [
     "Fachliche Richtigkeit jeder Aussage",
     "ob jede Quelle genau die Aussage belegt",

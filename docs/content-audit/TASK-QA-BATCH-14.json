@@ -1,0 +1,456 @@
+{
+  "batchId": "technik-digitales-rc13-02",
+  "reviewDate": "2026-12-07",
+  "total": 25,
+  "reviewed": 20,
+  "retired": 5,
+  "draft": 0,
+  "published": 0,
+  "tasks": [
+    {
+      "contentId": "nexoria:knowledge:2b2db5fb-a057-543e-a0ba-46e4e40bfbbb",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 25,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:3ee9b9ba-abf2-5ae4-bde7-f014a4b77349",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 26,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:c1850fbe-b502-5ad5-bb5b-c8fad0d17410",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 27,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:a7298c82-6521-5357-910c-0ef1023ef5d3",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 28,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:9004c024-204c-5117-98fe-31ab6552fcd4",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 29,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:2dd567fc-6bfe-5fb9-bc7b-b0129e0c0cfd",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 30,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:5bd1b9aa-cdac-574c-9c8c-59ec7b8fa347",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 31,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: Router- und Switch-Aufgaben werden bereits einzeln in den Aufgaben 30 und 31 geprüft.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:721838a4-65ca-5db3-9624-4877ceff5d88",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 32,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:a2222b0f-d0e5-5a67-b2d1-4be360bbcc4b",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 33,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: kabelgebundene und drahtlose Verbindungen sind bereits in Aufgabe 28 abgedeckt.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:1791c59b-7c36-5ad4-bb2c-380ecc6f42c8",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 34,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:e85bc211-32af-5246-82da-fbd9997f081d",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 35,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:4db43b39-6fbf-5f5d-b953-1333ce7c803b",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 36,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:90f4ad8a-afc7-5ae1-8f9e-8f383871a3fc",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 37,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:000a7460-3669-56fe-8459-a3a14e4894a2",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 38,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:268c5ddf-4bea-5585-b235-1ae22ae6a918",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 39,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:b10342a1-06a0-5f2e-bc45-44ca5a9b5c39",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 40,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:f9e987f7-a892-5eff-912b-354e8590e32c",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 41,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: Domainname, DNS und IP-Adresse werden bereits einzeln in den Aufgaben 39–41 geprüft.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:73f6a9b2-06fa-5756-9c74-a8baf1ecb087",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 42,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:8c05f7a1-2cd8-5f9e-8f91-bff666bbf739",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 43,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:cbff47dc-b21e-5356-ba4c-cef0efbe6a7c",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 44,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:956e08d1-b4c0-5faa-a240-62844c02f810",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 45,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:8c90d4a6-362d-5723-8de6-c66d18a600cb",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 46,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": [
+        "sources"
+      ]
+    },
+    {
+      "contentId": "nexoria:knowledge:f352f0ac-dd54-53e5-90eb-54c1a32f3154",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 47,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: E-Mail, Instant Messaging und Videokonferenz werden bereits einzeln in den Aufgaben 45–47 geprüft.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:666c06d6-01d1-538b-b8a2-649866c2daa5",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 48,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:knowledge:1daa796c-3edc-59b3-8b2e-5f8fb016b995",
+      "sourceFile": "public/content/knowledge/technik-digitales/tasks.json",
+      "sourceIndex": 49,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: synchron/asynchron wird bereits durch die Einzelaufgaben 45–47 und deren Beispiele abgedeckt.",
+      "contentChanges": []
+    }
+  ]
+}

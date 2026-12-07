@@ -1,3 +1,5 @@
+import { getLatestResultsForCompetence } from '../engine/taskSelection';
+
 /** Local learning-history foundation. No learning data is uploaded or synced. */
 export type TaskOutcome = 'correct_independent' | 'correct_supported' | 'incorrect';
 export type DifficultyLevel = 'easy' | 'medium' | 'hard';
@@ -39,8 +41,10 @@ function openLearningDatabase(): Promise<IDBDatabase> {
   if (typeof indexedDB === 'undefined') return Promise.reject(new Error('IndexedDB ist in diesem Browser nicht verfügbar.'));
   if (databasePromise) return databasePromise;
 
-  databasePromise = new Promise((resolve, reject) => {
+  let openingPromise: Promise<IDBDatabase>;
+  openingPromise = new Promise((resolve, reject) => {
     const request = indexedDB.open(DATABASE_NAME, DATABASE_VERSION);
+    let wasBlocked = false;
     request.onupgradeneeded = () => {
       const database = request.result;
       if (!database.objectStoreNames.contains(RESULTS_STORE)) {
@@ -60,19 +64,29 @@ function openLearningDatabase(): Promise<IDBDatabase> {
       }
     };
     request.onsuccess = () => {
-      request.result.onversionchange = () => request.result.close();
-      resolve(request.result);
+      const database = request.result;
+      if (wasBlocked) {
+        database.close();
+        return;
+      }
+      database.onversionchange = () => {
+        if (databasePromise === openingPromise) databasePromise = null;
+        database.close();
+      };
+      resolve(database);
     };
     request.onerror = () => {
-      databasePromise = null;
+      if (databasePromise === openingPromise) databasePromise = null;
       reject(request.error ?? new Error('Lernspeicher konnte nicht geöffnet werden.'));
     };
     request.onblocked = () => {
-      databasePromise = null;
+      wasBlocked = true;
+      if (databasePromise === openingPromise) databasePromise = null;
       reject(new Error('Der Lernspeicher ist durch einen anderen App-Tab blockiert.'));
     };
   });
-  return databasePromise;
+  databasePromise = openingPromise;
+  return openingPromise;
 }
 
 export async function saveTaskResult(result: StoredTaskResult): Promise<void> {
@@ -141,7 +155,8 @@ export function getLatestResultPerTask(results: StoredTaskResult[]): StoredTaskR
 }
 
 export async function getCurrentTaskResults(competenceId: string): Promise<StoredTaskResult[]> {
-  return getLatestResultPerTask(await getAllTaskResults(competenceId));
+  const results = await getAllTaskResults();
+  return getLatestResultsForCompetence(results, competenceId, getLatestResultPerTask);
 }
 
 export async function getOpenIncorrectResults(competenceId: string): Promise<StoredTaskResult[]> {

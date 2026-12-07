@@ -20,3 +20,22 @@ export function prioritizeLearningTasks(tasks, results, getLatestResults) {
 
   return [...unseen, ...openFailures, ...previouslyAnswered];
 }
+
+
+/** Counts only unresolved knowledge-world failures because the current global retry UI
+ * is intentionally limited to the seven knowledge worlds. Thinking tasks use a
+ * separate progression and are not currently part of that retry screen.
+ */
+export function getOpenKnowledgeFailureCount(results, getLatestResults) {
+  return getLatestResults(results).filter((result) =>
+    result.outcome === 'incorrect' && (
+      (typeof result.categoryId === 'string' && result.categoryId.startsWith('knowledge.')) ||
+      (!result.categoryId && typeof result.topicId === 'string' && result.topicId.startsWith('nature.'))
+    )
+  ).length;
+}
+
+/** Returns the latest result per task within one competence, not a category. */
+export function getLatestResultsForCompetence(results, competenceId, getLatestResults) {
+  return getLatestResults(results.filter((result) => result.competenceId === competenceId));
+}

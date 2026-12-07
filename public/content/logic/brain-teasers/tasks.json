@@ -19,16 +19,16 @@
       "Bei drei aufeinanderfolgenden Zahlen liegt die mittlere genau im Durchschnitt."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -62,7 +62,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:75dd3f30-711a-4e80-bd57-8652642170eb",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -79,16 +79,16 @@
       "Beide Ziffern zusammen müssen 11 ergeben."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -98,7 +98,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -126,16 +127,16 @@
       "Multipliziere diesen Einzelpreis mit drei."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -169,7 +170,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a90d7a3b-4e42-45d8-9cef-a0fb1eb1b652",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -186,16 +187,16 @@
       "Ordne die beiden übrigen Ziffern danach absteigend an."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -205,7 +206,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -216,7 +218,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d8df806f-7eed-4ca0-8f2c-f56489e3b67f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -226,23 +228,23 @@
     "title": "K05 – Neun Kugeln",
     "prompt": "Du hast neun äußerlich gleiche Kugeln. Eine Kugel ist schwerer als die anderen. Du darfst eine Balkenwaage höchstens zweimal benutzen. Wie viele Kugeln legst du beim ersten Wiegen auf jede Seite?",
     "explanation": "Wiege zuerst drei Kugeln gegen drei. Sind die Waagschalen im Gleichgewicht, liegt die schwerere Kugel unter den drei nicht gewogenen Kugeln. Ist eine Seite schwerer, liegt sie unter den drei Kugeln auf dieser Seite. Nimm die verdächtigen drei Kugeln und wiege eine gegen eine: Ist eine Seite schwerer, ist diese Kugel gesucht. Bei Gleichgewicht ist die dritte, nicht gewogene Kugel die schwerere. Damit reichen genau zwei Wägungen.",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "learningObjective": "Eine Suchmenge durch geschicktes Wiegen in gleich große Gruppen teilen.",
     "hints": [
       "Eine Balkenwaage kann drei unterschiedliche Ergebnisse liefern: links schwerer, rechts schwerer oder Gleichgewicht.",
       "Plane die erste Wägung so, dass jedes mögliche Ergebnis die Zahl der Kandidaten deutlich verkleinert."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -269,14 +271,14 @@
       ]
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 11,
+      "max": 14
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:319731be-ff5f-41c4-8f9c-4a1c1f1fe54f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -293,16 +295,16 @@
       "Zähle die nicht gewogenen Kugeln."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -312,7 +314,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -323,7 +326,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d1e4bf9d-c3a8-4787-8a39-1b7425d8d57b",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -340,16 +343,16 @@
       "Die Kandidatengruppe muss nach jeder Wägung so klein sein, dass noch zwei weitere Wägungen genügen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -376,14 +379,14 @@
       ]
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 11,
+      "max": 14
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:e45ce0c4-4f10-404c-a199-0d990b138ddd",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -393,39 +396,41 @@
     "title": "K08 – Zwölf Münzen",
     "prompt": "Unter zwölf äußerlich gleichen Münzen ist genau eine schwerer. Du weißt sicher, dass sie schwerer und nicht leichter ist. Du hast höchstens drei Wägungen. Wie viele Münzen legst du beim ersten Wiegen auf jede Seite?",
     "explanation": "Wiege zuerst vier Münzen gegen vier. Bei Gleichgewicht liegt die schwerere Münze unter den vier nicht gewogenen Münzen. Ist eine Seite schwerer, liegt sie unter den vier Münzen auf dieser Seite. Wiege aus der verdächtigen Vierergruppe zwei gegen zwei. Ist eine Seite schwerer, liegt die gesuchte Münze unter diesen beiden. Bei Gleichgewicht liegt sie unter den zwei nicht gewogenen Münzen dieser Gruppe. Wiege zuletzt eine der beiden verdächtigen Münzen gegen die andere. Die schwerere Münze ist die gesuchte. Da sicher bekannt ist, dass sie schwerer und nicht leichter ist, genügt diese Strategie in höchstens drei Wägungen.",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "learningObjective": "Eine bekannte Abweichungsrichtung beim Wiegen nutzen und Kandidaten gruppieren.",
     "hints": [
       "Nutze die Information, dass die gesuchte Münze sicher schwerer und nicht leichter ist.",
       "Teile die jeweils verdächtigen Münzen bei jeder Wägung möglichst gleichmäßig auf."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
       "expectedAnswer": "4 gegen 4",
       "acceptedAnswers": [
         "4 gegen 4",
-        "4 zu 4"
+        "4 zu 4",
+        "4:4"
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 11,
+      "max": 14
     }
   },
   {
@@ -448,16 +453,16 @@
       "Der kleinste Haufen muss gleichzeitig um eins wachsen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -487,7 +492,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d69e8244-956b-4e01-b3cb-64ba39c40968",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -504,16 +509,16 @@
       "Suche die beiden Haufen, deren Abweichungen sich mit genau einem Streichholz ausgleichen lassen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -524,7 +529,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -552,16 +558,16 @@
       "Ein Haufen muss um eins wachsen und einer um eins schrumpfen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "retired",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
-        "duplicates": true,
-        "technical": false
+        "duplicates": false,
+        "technical": true
       }
     },
     "payload": {
@@ -591,7 +597,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:09d585ce-8eaf-486c-bb46-5b543ff82958",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -608,16 +614,16 @@
       "Ein Zug verändert nur zwei der vier Haufen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -627,7 +633,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -655,16 +662,16 @@
       "Schalter B ist gerade eingeschaltet."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -694,7 +701,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:5e952c44-76b5-4ce7-85e8-b06ff3a2f4f2",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -711,16 +718,16 @@
       "Wenn beide Enden des zweiten Seils brennen, halbiert sich seine verbleibende Brenndauer."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -732,18 +739,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 11,
+      "max": 14
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:ef68d043-8334-4a34-8a82-1e2ef44c4d35",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -751,7 +759,7 @@
     "competenceId": "thinking.brainteasers.river-crossing",
     "contentType": "single-choice",
     "title": "K15 – Die Überfahrt",
-    "prompt": "Ein Erwachsener und zwei Kinder müssen einen Fluss überqueren. Das Boot kann entweder den Erwachsenen allein oder beide Kinder zusammen tragen. Jeder kann das Boot steuern. Wie viele einfache Überfahrten sind mindestens nötig, bis alle auf der anderen Seite sind?",
+    "prompt": "Ein Erwachsener und zwei Kinder müssen einen Fluss überqueren. Das Boot trägt den Erwachsenen allein oder bis zu zwei Kinder; auch ein einzelnes Kind darf fahren. Jeder kann das Boot steuern. Wie viele einfache Überfahrten sind mindestens nötig, bis alle auf der anderen Seite sind?",
     "explanation": "Zuerst fahren beide Kinder hinüber (1). Ein Kind bringt das Boot zurück (2). Der Erwachsene fährt allein hinüber (3). Das andere Kind bringt das Boot zurück (4). Beide Kinder fahren gemeinsam hinüber (5).",
     "difficulty": "medium",
     "learningObjective": "Eine Transportaufgabe unter Kapazitätsbedingungen in Schritten planen.",
@@ -760,16 +768,16 @@
       "Das Boot muss nach der Fahrt des Erwachsenen wieder zu den Kindern zurück."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -803,7 +811,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:cadaa601-dac8-4ebc-a702-a3f625e0176d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -811,7 +819,7 @@
     "competenceId": "thinking.brainteasers.timetable-waiting",
     "contentType": "short-answer",
     "title": "K16 – Der nächste Bus",
-    "prompt": "Ein Bus fährt regelmäßig alle 20 Minuten. Die Abfahrten sind um 8:00 Uhr, 8:20 Uhr, 8:40 Uhr und so weiter. Du kommst um 8:07 Uhr an. Wie viele Minuten musst du höchstens bis zur nächsten Abfahrt warten?",
+    "prompt": "Ein Bus fährt regelmäßig alle 20 Minuten. Die Abfahrten sind um 8:00 Uhr, 8:20 Uhr, 8:40 Uhr und so weiter. Du kommst um 8:07 Uhr an. Wie viele Minuten wartest du bis zur nächsten Abfahrt?",
     "explanation": "Die nächste Abfahrt nach 8:07 Uhr ist um 8:20 Uhr. Von 8:07 bis 8:20 vergehen 13 Minuten.",
     "difficulty": "easy",
     "learningObjective": "Zeitabstände in einem regelmäßigen Fahrplan berechnen.",
@@ -820,16 +828,16 @@
       "Berechne den Abstand zwischen 8:07 und dieser Zeit."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -841,7 +849,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -852,7 +861,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:24629774-08f1-4ab5-894a-49674ad03d86",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -869,16 +878,16 @@
       "Die Kiste mit der Aufschrift „Gemischt“ kann nicht gemischt sein."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -901,14 +910,14 @@
       ]
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 11,
+      "max": 14
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:bea0da4b-4634-45c6-b0cc-f925f3762a40",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -925,16 +934,16 @@
       "Gesucht sind die Tiere, die nicht weglaufen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -944,7 +953,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -972,16 +982,16 @@
       "Du nimmst den Platz der Person ein, an der du vorbeiläufst."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1011,7 +1021,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:7fd0ad6c-ee9c-42ec-98a9-c4fab84860b1",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1028,16 +1038,16 @@
       "Bei der dritten Socke gibt es nur noch zwei mögliche Farben."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1047,7 +1057,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1075,16 +1086,16 @@
       "Verdopple erst das Ergebnis nach dem Abziehen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1118,7 +1129,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:47ef46e7-c69f-446f-a775-283d876ab6f3",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1135,16 +1146,16 @@
       "Ermittle danach die Murmelzahl und ziehe sieben ab."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1154,7 +1165,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1182,16 +1194,16 @@
       "Die drei Ziffern müssen zusammen 16 ergeben."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1225,7 +1237,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:62736729-a26d-4400-8e62-fa1acc3e4d05",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1242,16 +1254,16 @@
       "Die Hälfte bezieht sich auf den Rest, nicht auf die ursprünglichen 36."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1261,7 +1273,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1289,16 +1302,16 @@
       "Prüfe, ob auch Monate mit 30 oder 31 Tagen dazugehören."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1332,7 +1345,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:24d5bb98-98df-4947-a283-41c5b8fd2860",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1349,16 +1362,16 @@
       "Der Stundenzeiger bewegt sich in einer Stunde um 30 Grad."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1371,12 +1384,13 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 11,
+      "max": 14
     }
   },
   {
@@ -1399,16 +1413,16 @@
       "Es gibt zwei Zeitabstände von jeweils 30 Minuten."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1442,7 +1456,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:f57cc26c-5f74-4b34-ac5a-cfd1b6472ab1",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1459,16 +1473,16 @@
       "Denke an drei Generationen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1480,7 +1494,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {

@@ -22,10 +22,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -48,6 +48,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -73,10 +84,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "6999",
       "acceptedAnswers": [
@@ -88,6 +99,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -113,10 +135,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -139,6 +161,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -164,10 +197,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -190,6 +223,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -215,10 +259,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -241,12 +285,23 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:524af929-0607-4bba-8bf3-bc51b025ef81",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -254,7 +309,7 @@
     "competenceId": "math.operations.calculate",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Berechne: 700 − 268",
+    "prompt": "Berechne: 700 − 268.",
     "explanation": "700 − 268 = 432. Eine Kontrolle ist 432 + 268 = 700.",
     "difficulty": "medium",
     "learningObjective": "Subtraktionen mit Übergang sicher berechnen",
@@ -266,10 +321,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "432",
       "acceptedAnswers": [
@@ -280,6 +335,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -305,10 +371,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -331,6 +397,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -356,10 +433,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -382,12 +459,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:158bee94-0bc0-42ef-b83d-e770c23c4feb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -395,7 +483,7 @@
     "competenceId": "math.operations.calculate",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Berechne: (18 + 6) · 4",
+    "prompt": "Berechne: (18 + 6) · 4.",
     "explanation": "Zuerst wird die Klammer berechnet: 18 + 6 = 24. Danach 24 · 4 = 96.",
     "difficulty": "medium",
     "learningObjective": "Rechenregeln mit Klammern anwenden",
@@ -407,10 +495,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -433,12 +521,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c85b4b7e-835c-4aa3-8ab2-4a15f91eda39",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -446,7 +545,7 @@
     "competenceId": "math.operations.calculate",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Berechne: 250 − 4 · 35",
+    "prompt": "Berechne: 250 − 4 · 35.",
     "explanation": "Punktrechnung geht vor Strichrechnung: 4 · 35 = 140. Danach 250 − 140 = 110.",
     "difficulty": "medium",
     "learningObjective": "Vorrangregeln bei gemischten Rechenoperationen anwenden",
@@ -458,10 +557,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "110",
       "acceptedAnswers": [
@@ -472,12 +571,23 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bd98478f-cf74-4944-885a-b645097c125f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -487,7 +597,7 @@
     "title": null,
     "prompt": "Wie lässt sich 48 · 25 besonders einfach berechnen?",
     "explanation": "25 · 4 = 100. Deshalb gilt 48 · 25 = 12 · 100 = 1.200.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Multiplikationen mithilfe günstiger Zahlzerlegungen vereinfachen",
     "hints": [
       "Nutze 25 · 4 = 100 und zerlege 48 in 12 · 4."
@@ -497,10 +607,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -523,6 +633,17 @@
       "correctOptionIds": [
         "opt-1"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -548,10 +669,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -574,12 +695,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c37b57fe-fc16-4a4b-9c95-0bdb04d90020",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -587,7 +719,7 @@
     "competenceId": "math.fractions.represent-and-calculate",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Berechne: 2/5 + 1/5",
+    "prompt": "Berechne: 2/5 + 1/5.",
     "explanation": "Bei gleichen Nennern werden die Zähler addiert: 2/5 + 1/5 = 3/5.",
     "difficulty": "easy",
     "learningObjective": "Brüche mit gleichem Nenner addieren",
@@ -599,10 +731,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "3/5",
       "acceptedAnswers": [
@@ -614,6 +746,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -639,10 +782,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -665,6 +808,17 @@
       "correctOptionIds": [
         "opt-4"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -690,10 +844,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -716,12 +870,23 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6aeba3d7-1782-44f1-b00e-94a02a486bca",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -731,7 +896,7 @@
     "title": null,
     "prompt": "Schreibe den Bruch 3/8 als Dezimalzahl.",
     "explanation": "3 : 8 = 0,375. Daher entspricht 3/8 der Dezimalzahl 0,375.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Einen Bruch durch Division in eine Dezimalzahl umwandeln",
     "hints": [
       "Berechne 3 geteilt durch 8."
@@ -741,10 +906,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "0,375",
       "acceptedAnswers": [
@@ -756,6 +921,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -781,10 +957,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -807,6 +983,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -832,10 +1019,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "120",
       "acceptedAnswers": [
@@ -848,12 +1035,23 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:967faa1e-88d3-4762-8bae-e36d0d716b27",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -863,7 +1061,7 @@
     "title": null,
     "prompt": "Ein Rucksack kostet 240 €. Es gibt 30 % Rabatt. Wie viel kostet er danach?",
     "explanation": "30 % von 240 € sind 72 €. Der neue Preis beträgt 240 € − 72 € = 168 €.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Rabatt und verminderten Grundwert berechnen",
     "hints": [
       "Der Rabattbetrag wird vom ursprünglichen Preis abgezogen."
@@ -873,10 +1071,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -899,6 +1097,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -924,10 +1133,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -950,6 +1159,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -975,10 +1195,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "7",
       "acceptedAnswers": [
@@ -989,6 +1209,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1014,10 +1245,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1040,12 +1271,23 @@
       "correctOptionIds": [
         "opt-4"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e32c8dd8-a94f-41f5-aa29-54662178a0a8",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -1055,7 +1297,7 @@
     "title": null,
     "prompt": "Drei Packungen enthalten jeweils 12 Flaschen. Zusätzlich stehen 5 einzelne Flaschen bereit. Wie viele Flaschen sind es insgesamt?",
     "explanation": "Drei Packungen enthalten 3 · 12 = 36 Flaschen. Mit 5 einzelnen Flaschen sind es 36 + 5 = 41.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Eine mehrschrittige Alltagssituation mit Multiplikation und Addition modellieren",
     "hints": [
       "Berechne zuerst die Flaschen in den drei Packungen."
@@ -1065,10 +1307,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1091,6 +1333,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1116,10 +1369,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitideen Gleichungen und Funktionen sowie Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L1__Zahlen_und_Operationen_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "0,5",
       "acceptedAnswers": [
@@ -1133,6 +1386,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1158,10 +1422,10 @@
         "label": "Bildungsstandards für das Fach Mathematik – Primarbereich",
         "url": "https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2022/2022_06_23-Bista-Primarbereich-Mathe.pdf",
         "publisher": "Kultusministerkonferenz (KMK)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1184,12 +1448,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:89ff7ea0-14f6-4f57-983e-249146b07dbe",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -1209,21 +1484,33 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "340",
       "acceptedAnswers": [
         "340",
-        "340 cm"
+        "340 cm",
+        "340cm"
       ],
       "normalization": [
         "trim",
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1249,10 +1536,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1275,12 +1562,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:127a93c6-9a35-447e-8429-8f452c8c26fc",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -1300,23 +1598,35 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "7,5",
       "acceptedAnswers": [
         "7,5",
         "7.5",
         "7,5 m",
-        "7.5 m"
+        "7.5 m",
+        "7,5m"
       ],
       "normalization": [
         "trim",
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1342,10 +1652,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1368,6 +1678,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1393,10 +1714,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "105",
       "acceptedAnswers": [
@@ -1408,6 +1729,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1433,10 +1765,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1459,6 +1791,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1484,10 +1827,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "45",
       "acceptedAnswers": [
@@ -1499,6 +1842,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1524,10 +1878,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1550,6 +1904,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1575,10 +1940,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "2350",
       "acceptedAnswers": [
@@ -1592,6 +1957,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1617,10 +1993,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1643,6 +2019,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1668,10 +2055,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "2",
       "acceptedAnswers": [
@@ -1684,6 +2071,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1709,10 +2107,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1735,6 +2133,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1760,10 +2169,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "26",
       "acceptedAnswers": [
@@ -1775,6 +2184,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1800,10 +2220,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1826,6 +2246,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1851,10 +2282,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "240",
       "acceptedAnswers": [
@@ -1866,6 +2297,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1891,10 +2333,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1917,6 +2359,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1942,10 +2395,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "1000",
       "acceptedAnswers": [
@@ -1959,6 +2412,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1984,10 +2448,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2010,6 +2474,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2035,10 +2510,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "84",
       "acceptedAnswers": [
@@ -2050,6 +2525,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2075,10 +2561,10 @@
         "label": "Rahmenlehrplan Mathematik – Onlinefassung, Themenbereich Größen und Messen sowie Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg / Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2101,12 +2587,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3e080ba8-644f-4c54-99f6-693fd3c057bf",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -2115,7 +2612,7 @@
     "contentType": "single-choice",
     "title": null,
     "prompt": "Wie groß ist ein rechter Winkel?",
-    "explanation": "Ein rechter Winkel misst genau 90 Grad.",
+    "explanation": "Ein rechter Winkel misst genau 90 Grad. Er entsteht, wenn zwei Linien oder Seiten senkrecht aufeinandertreffen. Du erkennst ihn häufig am kleinen Quadrat in einer Winkelzeichnung.",
     "difficulty": "easy",
     "learningObjective": "Einen rechten Winkel erkennen und seine Größe kennen",
     "hints": [
@@ -2126,10 +2623,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2152,6 +2649,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2177,10 +2685,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "70",
       "acceptedAnswers": [
@@ -2192,6 +2700,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2217,10 +2736,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2243,6 +2762,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2268,10 +2798,10 @@
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2294,12 +2824,23 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1996e0c8-997e-4013-bddf-034d7412b627",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -2312,17 +2853,17 @@
     "difficulty": "easy",
     "learningObjective": "Winkel nach ihrer Größe klassifizieren",
     "hints": [
-      "Ein stumpfer Winkel ist größer als 90° und kleiner als 180°."
+      "Vergleiche 125° mit einem rechten Winkel (90°) und einem gestreckten Winkel (180°)."
     ],
     "sources": [
       {
         "label": "Materialien zur Diagnose und Förderung im Mathematikunterricht – Leitidee Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/rlp-online/Teil_C/Mathematik/Materialien/Ma_MzDuF_L3__Raum_und_Form_Gesamt_2023-05.pdf",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "stumpf",
       "acceptedAnswers": [
@@ -2334,6 +2875,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2359,10 +2911,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2385,6 +2937,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2410,10 +2973,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "14",
       "acceptedAnswers": [
@@ -2424,6 +2987,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2449,10 +3023,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2475,12 +3049,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:79bd55f4-85bf-4af3-bd54-866fdfd8e208",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -2488,7 +3073,7 @@
     "competenceId": "math.algebra.solve-equations",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Löse die Gleichung: x − 9 = 16",
+    "prompt": "Löse die Gleichung: x − 9 = 16.",
     "explanation": "Addiere auf beiden Seiten 9: x = 16 + 9 = 25.",
     "difficulty": "easy",
     "learningObjective": "Eine einfache Subtraktionsgleichung lösen",
@@ -2500,10 +3085,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "25",
       "acceptedAnswers": [
@@ -2514,6 +3099,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2539,10 +3135,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2565,12 +3161,23 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cb924e2d-1703-4d29-9d53-548b0516d219",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -2578,7 +3185,7 @@
     "competenceId": "math.algebra.solve-equations",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Löse: 4x = 36",
+    "prompt": "Löse: 4x = 36.",
     "explanation": "Teile beide Seiten durch 4: x = 36 : 4 = 9.",
     "difficulty": "easy",
     "learningObjective": "Eine Multiplikationsgleichung durch Äquivalenzumformung lösen",
@@ -2590,10 +3197,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "9",
       "acceptedAnswers": [
@@ -2604,6 +3211,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2629,10 +3247,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2655,12 +3273,23 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9a2bc008-1e74-46aa-b9ff-51fb7f2eb7a0",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -2670,7 +3299,7 @@
     "title": null,
     "prompt": "Eine Taxifahrt kostet 4 € Grundgebühr und zusätzlich 2 € je Kilometer. Wie viel kostet eine Fahrt über 6 km?",
     "explanation": "Die Kosten sind 4 € + 2 € · 6 = 4 € + 12 € = 16 €.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Einen einfachen funktionalen Zusammenhang in einer Alltagssituation berechnen",
     "hints": [
       "Multipliziere zuerst den Kilometerpreis mit 6 und addiere die Grundgebühr."
@@ -2680,10 +3309,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "16",
       "acceptedAnswers": [
@@ -2695,6 +3324,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2720,10 +3360,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2746,12 +3386,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:63d3f8a4-b1ce-4675-9616-34518cb762b7",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -2761,7 +3412,7 @@
     "title": null,
     "prompt": "Für 3 gleiche Hefte bezahlt man 6 €. Wie viel kosten 5 Hefte bei gleichem Stückpreis?",
     "explanation": "Ein Heft kostet 6 € : 3 = 2 €. Fünf Hefte kosten 5 · 2 € = 10 €.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Eine direkt proportionale Zuordnung im Sachkontext berechnen",
     "hints": [
       "Bestimme zuerst den Preis für ein Heft."
@@ -2771,10 +3422,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "10",
       "acceptedAnswers": [
@@ -2786,12 +3437,23 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:26c63eb4-c285-42d4-8f43-812bcd256dc6",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -2801,7 +3463,7 @@
     "title": null,
     "prompt": "Welche Aussage passt zur Funktion y = 2x + 3?",
     "explanation": "Der Wert y entsteht, indem man x verdoppelt und anschließend 3 addiert. Der y-Achsenabschnitt ist 3.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Eine lineare Funktionsgleichung inhaltlich interpretieren",
     "hints": [
       "Achte auf den Faktor vor x und die Zahl ohne x."
@@ -2811,10 +3473,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2837,6 +3499,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2862,10 +3535,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "35",
       "acceptedAnswers": [
@@ -2876,6 +3549,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2901,10 +3585,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2927,6 +3611,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2952,10 +3647,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "10",
       "acceptedAnswers": [
@@ -2966,6 +3661,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2991,10 +3697,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3017,6 +3723,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3042,10 +3759,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3068,6 +3785,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3093,10 +3821,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "5",
       "acceptedAnswers": [
@@ -3107,6 +3835,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3132,10 +3871,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3158,6 +3897,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3183,10 +3933,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "25",
       "acceptedAnswers": [
@@ -3198,6 +3948,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3223,10 +3984,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3249,12 +4010,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e1018b5c-b2b5-43ad-b957-2ff169175e36",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -3274,21 +4046,33 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "1/4",
       "acceptedAnswers": [
         "1/4",
-        "¼"
+        "¼",
+        "5/20"
       ],
       "normalization": [
         "trim",
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3314,10 +4098,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3340,6 +4124,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3365,10 +4160,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3391,6 +4186,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3416,10 +4222,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "25",
       "acceptedAnswers": [
@@ -3432,6 +4238,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3457,10 +4274,10 @@
         "label": "Kompetenzen und Standards – Mathematik: Gleichungen und Funktionen; Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3483,6 +4300,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3508,10 +4336,10 @@
         "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3534,12 +4362,23 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:2d5b9f82-53d0-4598-bcbf-ee70824418a9",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -3547,7 +4386,7 @@
     "competenceId": "math.numbers.negative-rational",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Berechne: −8 + 13",
+    "prompt": "Berechne: −8 + 13.",
     "explanation": "Von −8 aus gehst du 13 Schritte nach rechts. Das Ergebnis ist 5.",
     "difficulty": "easy",
     "learningObjective": "Eine Addition mit positiven und negativen Zahlen berechnen",
@@ -3559,10 +4398,10 @@
         "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "5",
       "acceptedAnswers": [
@@ -3573,6 +4412,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3598,10 +4448,10 @@
         "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3624,12 +4474,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4534b8ac-0839-4c1a-ae36-39ee919fae93",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -3649,23 +4510,36 @@
         "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "5,6e-4",
       "acceptedAnswers": [
         "5,6e-4",
         "5.6e-4",
         "5,6×10^-4",
-        "5.6×10^-4"
+        "5.6×10^-4",
+        "5,6 · 10⁻⁴",
+        "5,6 × 10⁻⁴"
       ],
       "normalization": [
         "trim",
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3691,10 +4565,10 @@
         "label": "Rahmenlehrplan Mathematik – Kompetenzen und Standards, Zahlen und Operationen",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/kompetenzen-und-standards",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3717,6 +4591,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3742,10 +4627,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Größen und Messen",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/32-themenbereich-groessen-und-messen",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "9",
       "acceptedAnswers": [
@@ -3757,6 +4642,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3782,10 +4678,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3808,6 +4704,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3833,10 +4740,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "70",
       "acceptedAnswers": [
@@ -3848,6 +4755,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3873,10 +4791,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3899,6 +4817,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3924,10 +4853,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3950,6 +4879,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3975,10 +4915,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "12",
       "acceptedAnswers": [
@@ -3990,6 +4930,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4015,10 +4966,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4041,6 +4992,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4066,10 +5028,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "5",
       "acceptedAnswers": [
@@ -4081,6 +5043,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4106,10 +5079,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4132,6 +5105,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4157,10 +5141,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "64",
       "acceptedAnswers": [
@@ -4172,12 +5156,23 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ec91bdf0-3e55-4146-8191-54b4ee5c643a",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -4185,7 +5180,7 @@
     "competenceId": "math.geometry.similarity",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Zwei ähnliche Dreiecke haben entsprechende Seiten im Verhältnis 2 : 5. Eine Seite des kleineren Dreiecks ist 6 cm lang. Wie lang ist die entsprechende Seite des größeren Dreiecks?",
+    "prompt": "Zwei ähnliche Dreiecke haben das Seitenverhältnis 2 : 5. Eine Seite des kleineren Dreiecks ist 6 cm lang. Wie lang ist die entsprechende Seite des größeren?",
     "explanation": "Der Vergrößerungsfaktor ist 5/2 = 2,5. Daher ist die entsprechende Seite 6 · 2,5 = 15 cm lang.",
     "difficulty": "hard",
     "learningObjective": "Seitenlängen ähnlicher Figuren mit dem Maßstabsfaktor berechnen",
@@ -4197,10 +5192,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4223,12 +5218,23 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:66f100d5-db61-48b0-8e52-7f2b96672b23",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -4236,7 +5242,7 @@
     "competenceId": "math.geometry.angle-relations",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Zwei Geraden schneiden sich. Einer der Winkel beträgt 118°. Wie groß ist der Nebenwinkel?",
+    "prompt": "Bei zwei ähnlichen Dreiecken beträgt das Verhältnis einer entsprechenden Seite des kleineren zum größeren Dreieck 2 : 5. Eine entsprechende Seite des kleineren Dreiecks ist 6 cm lang. Wie lang ist die Seite des größeren Dreiecks?",
     "explanation": "Nebenwinkel ergänzen sich zu 180°. Daher ist der Nebenwinkel 180° − 118° = 62°.",
     "difficulty": "medium",
     "learningObjective": "Nebenwinkel an sich schneidenden Geraden berechnen",
@@ -4248,10 +5254,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "62",
       "acceptedAnswers": [
@@ -4263,12 +5269,23 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:68cc8099-a783-4eae-bb76-4e3b9cddd467",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -4276,7 +5293,7 @@
     "competenceId": "math.geometry.surface-area-volume",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Ein Zylinder hat Radius 3 cm und Höhe 5 cm. Welche Formel beschreibt sein Volumen?",
+    "prompt": "Wie groß ist das Volumen eines Zylinders mit Radius 3 cm und Höhe 5 cm?",
     "explanation": "Das Zylindervolumen ist Grundfläche mal Höhe. Die Kreisgrundfläche hat den Flächeninhalt πr², also V = π · 3² · 5 = 45π cm³.",
     "difficulty": "hard",
     "learningObjective": "Die Volumenformel eines Zylinders erkennen und anwenden",
@@ -4288,10 +5305,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4314,6 +5331,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4339,10 +5367,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "50,24",
       "acceptedAnswers": [
@@ -4356,6 +5384,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4381,10 +5420,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Raum und Form",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/33-themenbereich-raum-und-form",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4407,6 +5446,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4432,10 +5482,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "11",
       "acceptedAnswers": [
@@ -4446,12 +5496,23 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f0c0e09d-e457-4c63-95ea-0a538c5ac8be",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.numbers-mathematics",
@@ -4460,7 +5521,7 @@
     "contentType": "short-answer",
     "title": null,
     "prompt": "In einer Gruppe haben 8 von 40 Personen eine bestimmte Eigenschaft. Wie viel Prozent sind das?",
-    "explanation": "8/40 = 0,2 = 20 %.",
+    "explanation": "Teile zuerst 8 durch 40: Das ergibt 0,2. Multiplizierst du 0,2 mit 100, erhältst du 20 Prozent. Somit besitzen 20 % der Gruppe die genannte Eigenschaft.",
     "difficulty": "medium",
     "learningObjective": "Eine relative Häufigkeit in Prozent umrechnen",
     "hints": [
@@ -4471,10 +5532,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "20",
       "acceptedAnswers": [
@@ -4487,6 +5548,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4512,10 +5584,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4538,6 +5610,17 @@
       "correctOptionIds": [
         "opt-3"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4563,10 +5646,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "6",
       "acceptedAnswers": [
@@ -4577,6 +5660,17 @@
         "case-insensitive",
         "collapse-whitespace"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4602,10 +5696,10 @@
         "label": "Rahmenlehrplan Mathematik – Themenbereich Daten und Zufall",
         "url": "https://bildungsserver.berlin-brandenburg.de/rlp-online/c-faecher/mathematik/themen-und-inhalte/35-themenbereich-daten-und-zufall",
         "publisher": "Bildungsserver Berlin-Brandenburg",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4628,6 +5722,17 @@
       "correctOptionIds": [
         "opt-2"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   }
 ]

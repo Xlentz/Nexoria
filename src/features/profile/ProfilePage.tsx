@@ -1,8 +1,9 @@
 import { AVATAR_OPTIONS, type UserProfile, type ThemePreference, type TextScale, type DifficultyPreference } from '../../types';
 import { Icon } from '../../components/Icon';
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
+import { useDialogAccessibility } from '../../utils/useDialogAccessibility';
 
 interface ProfilePageProps {
   profile: UserProfile;
@@ -49,6 +50,10 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
   const [historyOpen, setHistoryOpen] = useState(false);
   const [resetOpen, setResetOpen] = useState(false);
   const [resetPhrase, setResetPhrase] = useState('');
+  const historyDialogRef = useRef<HTMLElement | null>(null);
+  const resetDialogRef = useRef<HTMLElement | null>(null);
+  useDialogAccessibility(historyDialogRef, historyOpen, () => setHistoryOpen(false));
+  useDialogAccessibility(resetDialogRef, resetOpen, () => { if (!resetting) setResetOpen(false); });
   const [resetError, setResetError] = useState('');
   const [resetting, setResetting] = useState(false);
 
@@ -196,7 +201,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
       <section className="settings-panel panel" aria-labelledby="difficulty-heading">
         <div className="panel-heading">
           <div className="settings-symbol"><Icon name="settings" size={20} /></div>
-          <div><h2 id="difficulty-heading">Schwierigkeit</h2><p>Eine Einstellung für alle Lernbereiche</p></div>
+          <div><h2 id="difficulty-heading">Schwierigkeitspräferenz</h2><p>Priorisierung der Aufgaben in den Wissenswelten</p></div>
         </div>
         <div className="difficulty-preference-options" role="group" aria-label="Schwierigkeitspräferenz auswählen">
           {difficultyOptions.map((option) => (
@@ -211,7 +216,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
             </button>
           ))}
         </div>
-        <p className="field-hint difficulty-note">Die gewählte Stufe bestimmt nur die Reihenfolge: passende Aufgaben erscheinen zuerst. Aufgaben anderer Schwierigkeitsstufen bleiben ebenfalls verfügbar. Die Einstellung gilt zentral für alle Wissenswelten und Denkbereiche.</p>
+        <p className="field-hint difficulty-note">Die gewählte Stufe priorisiert passende Aufgaben in den Wissenswelten. Andere Schwierigkeitsstufen bleiben verfügbar. Die Denkwerkstatt folgt weiterhin einer festen Progression von Leicht über Mittel zu Schwer.</p>
       </section>
 
       <section className="settings-panel panel" aria-labelledby="learning-status-heading">
@@ -259,14 +264,14 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
 
       {historyOpen && createPortal(
         <div className="profile-modal-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget) setHistoryOpen(false); }}>
-          <section className="profile-modal panel" role="dialog" aria-modal="true" aria-labelledby="profile-history-title">
+          <section ref={historyDialogRef} className="profile-modal panel" role="dialog" aria-modal="true" aria-labelledby="profile-history-title" tabIndex={-1}>
             <div className="profile-modal-heading">
               <div><div className="eyebrow">ALLE BEREICHE</div><h2 id="profile-history-title">Lernhistorie</h2><p>{allResults.length} gespeicherte Ereignisse</p></div>
               <button className="icon-button" onClick={() => setHistoryOpen(false)} aria-label="Lernhistorie schließen">×</button>
             </div>
             <ol className="learning-history-list">
               {allResults.map((item) => {
-                const area = LEARNING_AREAS.find((entry) => entry.id === item.competenceId);
+                const area = LEARNING_AREAS.find((entry) => entry.id === item.categoryId);
                 return <li key={item.id}>
                   <span className={`history-result-dot ${item.outcome === 'incorrect' ? 'is-incorrect' : item.outcome === 'correct_supported' ? 'is-supported' : 'is-correct'}`} />
                   <span className="history-entry-copy">
@@ -284,7 +289,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
 
       {resetOpen && createPortal(
         <div className="profile-modal-backdrop reset-backdrop" onMouseDown={(event) => { if (event.target === event.currentTarget && !resetting) setResetOpen(false); }}>
-          <section className="profile-modal reset-modal panel" role="alertdialog" aria-modal="true" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-description">
+          <section ref={resetDialogRef} className="profile-modal reset-modal panel" role="alertdialog" aria-modal="true" aria-labelledby="reset-dialog-title" aria-describedby="reset-dialog-description" tabIndex={-1}>
             <div className="profile-modal-heading">
               <div><div className="eyebrow">NICHT RÜCKGÄNGIG ZU MACHEN</div><h2 id="reset-dialog-title">Wirklich alles zurücksetzen?</h2></div>
               <button className="icon-button" onClick={() => setResetOpen(false)} aria-label="Dialog schließen" disabled={resetting}>×</button>
@@ -298,7 +303,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
             </ul>
             <p>Die App und ihre Aufgabeninhalte bleiben erhalten. Danach beginnst du mit einem leeren Standardprofil von vorn.</p>
             <label className="field-label" htmlFor="reset-confirmation">Zur Bestätigung bitte <strong>ZURÜCKSETZEN</strong> eingeben.</label>
-            <input id="reset-confirmation" className="text-input" value={resetPhrase} onChange={(event) => setResetPhrase(event.currentTarget.value)} autoComplete="off" spellCheck={false} />
+            <input id="reset-confirmation" className="text-input" value={resetPhrase} onChange={(event) => setResetPhrase(event.currentTarget.value)} autoComplete="off" autoCapitalize="characters" autoCorrect="off" spellCheck={false} />
             {resetError && <p className="reset-error" role="alert">{resetError}</p>}
             <div className="reset-actions">
               <button className="secondary-action" onClick={() => setResetOpen(false)} disabled={resetting}>Abbrechen</button>

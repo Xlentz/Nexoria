@@ -44,7 +44,7 @@ class ContentTests(unittest.TestCase):
 
     def test_nature_environment_category_records(self):
         records = load_json(BASE/"public/content/knowledge/natur-umwelt/tasks.json")
-        self.assertEqual(len(records), 100)
+        self.assertEqual(len(records), 98)
         ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual(len({record["topicId"] for record in records}), 7)
@@ -57,7 +57,7 @@ class ContentTests(unittest.TestCase):
         ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual({record["categoryId"] for record in records}, {"knowledge.numbers-mathematics"})
-        self.assertEqual({record["status"] for record in records}, {"draft"})
+        self.assertEqual({record["status"] for record in records}, {"reviewed"})
         self.assertEqual({record["contentType"] for record in records}, {"single-choice", "short-answer"})
         for record in records:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
@@ -68,13 +68,13 @@ class ContentTests(unittest.TestCase):
         self.assertEqual(len(records), 30)
         self.assertEqual({record["domain"] for record in records}, {"thinking"})
         self.assertEqual({record["categoryId"] for record in records}, {"thinking.logic-reasoning"})
-        self.assertEqual({record["status"] for record in records}, {"draft"})
+        self.assertEqual({record["status"] for record in records}, {"reviewed"})
         self.assertEqual({record["contentType"] for record in records}, {"single-choice", "short-answer"})
         ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
         for record in records:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
-            self.assertFalse(record["review"]["checks"]["technical"])
+            self.assertTrue(record["review"]["checks"]["technical"])
             payload = record["payload"]
             if record["contentType"] == "single-choice":
                 option_ids = [option["id"] for option in payload["options"]]

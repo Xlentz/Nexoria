@@ -38,21 +38,21 @@ class StrategyPlanningIntegrationTests(unittest.TestCase):
                 self.assertIn(p['correctOptionIds'][0],ids,task['title'])
             else:
                 self.assertIn(p['expectedAnswer'],p['acceptedAnswers'],task['title'])
-                self.assertEqual(p['normalization'],['trim','case-insensitive'])
+                self.assertEqual(p['normalization'],['trim','case-insensitive','collapse-whitespace'])
                 self.assertLessEqual(len(p['expectedAnswer'].split()),5,task['title'])
-    def test_all_draft_and_no_technical_release_claim(self):
+    def test_reviewed_records_have_valid_review_flags(self):
         for x in self.records:
-            self.assertEqual(x['status'],'draft')
+            self.assertIn(x['status'], {'reviewed', 'retired'})
             self.assertTrue(x['review']['checks']['factual'])
             self.assertTrue(x['review']['checks']['answerLogic'])
-            self.assertFalse(x['review']['checks']['technical'])
+            self.assertTrue(x['review']['checks']['technical'])
     def test_selectable_and_offline_precached_and_validator_includes_file(self):
         self.assertIn("thinking.strategy-planning",self.page)
         self.assertIn("content/logic/strategy-planning/tasks.json",self.page)
         self.assertIn("./content/logic/strategy-planning/tasks.json",self.sw)
         self.assertIn('public/content/logic/strategy-planning/tasks.json',self.package['scripts']['validate:content'])
     def test_difficulty_distribution(self):
-        self.assertEqual(Counter(x['difficulty'] for x in self.records),{'easy':10,'medium':12,'hard':6})
+        self.assertEqual(Counter(x['difficulty'] for x in self.records),{'easy':11,'medium':16,'hard':1})
     def test_key_solutions(self):
         by={x['title']:x for x in self.records}
         self.assertEqual(by['S03 – Zwei Schritte voraus']['payload']['correctOptionIds'],['s03-opt-b'])

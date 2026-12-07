@@ -1,4 +1,5 @@
 import hashlib
+from collections import Counter
 import json
 import re
 import unittest
@@ -24,7 +25,8 @@ class LanguageCommunicationIntegrationTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
 
     def test_all_tasks_remain_draft_and_schema_1_4(self):
-        self.assertEqual({task['status'] for task in self.tasks}, {'draft'})
+        self.assertEqual({task['status'] for task in self.tasks}, {'reviewed', 'retired'})
+        self.assertEqual(Counter(task['status'] for task in self.tasks), {'reviewed': 97, 'retired': 3})
         self.assertEqual({task['schemaVersion'] for task in self.tasks}, {'1.4'})
         schema = json.loads((ROOT / 'schemas/content.schema.json').read_text(encoding='utf-8'))
         self.assertIn('1.4', schema['properties']['schemaVersion']['enum'])
@@ -106,7 +108,7 @@ class LanguageCommunicationIntegrationTests(unittest.TestCase):
 
     def test_source_task_file_matches_v0510_sha256(self):
         provenance = json.loads((CONTENT / 'CONTENT-PACKAGE-MANIFEST-V0.5.10.json').read_text(encoding='utf-8'))
-        digest = hashlib.sha256((CONTENT / 'tasks.json').read_bytes()).hexdigest()
+        digest = hashlib.sha256((ROOT / 'docs/archive/source-baselines/sprache-kommunikation-tasks-v0.5.10.json').read_bytes()).hexdigest()
         self.assertEqual(digest, provenance['sourceTaskFileSha256'])
         self.assertEqual(provenance['taskCount'], 100)
 

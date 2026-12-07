@@ -19,7 +19,7 @@ interface NavigationProps {
 export function Navigation({ activePage, onNavigate, profile }: NavigationProps) {
   return (
     <>
-      <aside className="sidebar" aria-label="Hauptnavigation">
+      <aside className="sidebar" aria-label="Seitennavigation">
         <button className="brand-lockup" onClick={() => onNavigate('start')} aria-label="Nexoria Startseite">
           <img src="./icons/nexoria-app-icon.svg" alt="" className="brand-icon" />
           <span className="brand-copy">

@@ -2,7 +2,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:15a2c3be-b89e-4457-b8cc-bebe05db16d0",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -19,16 +19,16 @@
       "Ziehe zuerst den Bedarf des Spiels ab."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -38,7 +38,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -66,16 +67,16 @@
       "Der Drachen darf nicht ungesichert steigen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -122,16 +123,16 @@
       "Zerlege 3 in zwei erlaubte Zugweiten."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -161,7 +162,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:b6c913b0-d235-46f4-98f9-104dd228f860",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -178,16 +179,16 @@
       "Addiere zuerst Aufräumen und Vorzeigen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -198,7 +199,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -209,7 +211,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:0f18162d-62d8-49b1-a904-7f9fb63b82ae",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -226,16 +228,16 @@
       "Du brauchst zwei Schritte je Richtung."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -246,7 +248,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -274,16 +277,16 @@
       "Weiche eine Zeile nach oben oder unten aus."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -330,16 +333,16 @@
       "Du bist sowohl östlich als auch südlich."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -369,7 +372,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:892d0c4c-0c8a-49ca-881d-54a06241486f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -386,16 +389,16 @@
       "Ziehe die Gesamtzeit von 20 ab."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -406,7 +409,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -434,16 +438,16 @@
       "Welche Handlung steht direkt davor?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -473,7 +477,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:8e6bc7dc-7a13-4780-8d96-e0e3d8a99009",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -490,16 +494,16 @@
       "A vor B, B vor C."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -507,11 +511,13 @@
       "acceptedAnswers": [
         "A-B-C",
         "A, B, C",
-        "A B C"
+        "A B C",
+        "A,B,C"
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -522,7 +528,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d1a70d44-acc5-443c-ba10-1df8e46311e5",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -539,16 +545,16 @@
       "Warte auf die längere der beiden Aufgaben."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -559,7 +565,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -570,7 +577,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:04bb46a9-98b6-4ce8-84c0-218a6d65b1dc",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -587,16 +594,16 @@
       "Addiere alle drei Zeitangaben."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -607,7 +614,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -618,7 +626,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:4bc5abc3-1731-4cd5-8bf4-7d7768e35679",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -635,16 +643,16 @@
       "18 geteilt durch 3."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -655,7 +663,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -666,7 +675,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:324f45fe-3b29-4310-a4b3-24f3a59a0da7",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -683,16 +692,16 @@
       "Ziehe die Summe vom Budget ab."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -703,7 +712,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -714,7 +724,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:ab37487c-5200-4243-b5fb-ea86f4fd6c5c",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -724,23 +734,23 @@
     "title": "S15 – Knappes Material",
     "prompt": "Ein Team hat 14 Holzstäbe. Für ein kleines Modell braucht es 4 Stäbe, für ein großes 6 Stäbe. Es sollen genau zwei Modelle gebaut werden und möglichst viele Stäbe verwendet werden. Welche Kombination ist möglich und nutzt die meisten Stäbe?",
     "explanation": "Zwei große Modelle benötigen 12 Stäbe. Ein großes und ein kleines benötigen 10, zwei kleine 8. 12 ist die größte mögliche Nutzung ohne das Materiallimit zu überschreiten.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Ressourcenverbrauch mehrerer Kombinationen vergleichen.",
     "hints": [
       "Prüfe die drei möglichen Kombinationen.",
       "Keine Kombination darf mehr als 14 Stäbe brauchen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -770,7 +780,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:5015a459-7329-4280-9e56-940dd49c8d68",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -787,16 +797,16 @@
       "Zähle nur vollständige Runden."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -809,7 +819,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -837,16 +848,16 @@
       "Welcher Weg schützt den Gegenstand besser?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -893,16 +904,16 @@
       "Passt seine Dauer in die 9 Minuten?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -949,16 +960,16 @@
       "Welche Option bringt zusätzlich den Bonus?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -988,7 +999,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:c9f61f7e-83ba-4265-9426-f738e819df05",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -998,23 +1009,23 @@
     "title": "S20 – Zwei Ziele gleichzeitig",
     "prompt": "Du hast 10 Minuten. Aufgabe A bringt 6 Punkte und dauert 6 Minuten. Aufgabe B bringt 5 Punkte und dauert 4 Minuten. Du darfst beide erledigen. Wie viele Punkte erreichst du insgesamt?",
     "explanation": "Beide Aufgaben dauern zusammen 10 Minuten und passen genau in die verfügbare Zeit. Zusammen bringen sie 6 + 5 = 11 Punkte.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Mehrere kompatible Entscheidungen innerhalb eines Zeitlimits kombinieren.",
     "hints": [
       "Prüfe die Gesamtzeit beider Aufgaben.",
       "Addiere danach die Punkte."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "retired",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
-        "duplicates": true,
-        "technical": false
+        "duplicates": false,
+        "technical": true
       }
     },
     "payload": {
@@ -1025,7 +1036,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1036,7 +1048,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d085aa6f-c6b5-446d-aba0-b14c9bb91cbe",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1044,7 +1056,7 @@
     "competenceId": "thinking.strategy.games.winning-strategy",
     "contentType": "single-choice",
     "title": "S21 – Zielzahl erreichen",
-    "prompt": "Du darfst abwechselnd 1 oder 2 Schritte auf einer Zahlenlinie vorwärtsgehen. Das Zielfeld ist Feld 4. Du beginnst auf Feld 1. Welcher erste Zug bringt dich auf das Feld direkt vor dem Zielfeld?",
+    "prompt": "In jedem Zug darfst du genau 1 oder 2 Schritte auf einer Zahlenlinie vorwärtsgehen. Das Zielfeld ist Feld 4. Du beginnst auf Feld 1. Welcher erste Zug bringt dich auf das Feld direkt vor dem Zielfeld?",
     "explanation": "Von Feld 1 aus bringt ein Zug mit zwei Schritten direkt auf Feld 3. Danach kann der nächste Zug abhängig von der Spielsituation geplant werden.",
     "difficulty": "easy",
     "learningObjective": "Erlaubte Zugweiten gezielt einsetzen.",
@@ -1053,16 +1065,16 @@
       "Wie weit ist es von Feld 1 bis Feld 3?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1092,7 +1104,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:b19ecb9f-7b67-432d-ac1d-63d0b19a4de9",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1102,23 +1114,23 @@
     "title": "S22 – Letzte Marke",
     "prompt": "Auf dem Tisch liegen 5 Marken. In einem Zug darfst du 1 oder 2 Marken nehmen. Du möchtest deinem Gegenüber danach genau 3 Marken lassen. Wie viele Marken musst du nehmen?",
     "explanation": "Du nimmst 2 Marken. Dann bleiben genau 3 Marken liegen. Mit einem Zug von 1 Marke würden 4 bleiben.",
-    "difficulty": "hard",
+    "difficulty": "easy",
     "learningObjective": "Eine erlaubte Zugzahl passend zu einem gewünschten Spielzustand wählen.",
     "hints": [
       "Du möchtest 3 von 5 Marken übrig lassen.",
       "Berechne 5 minus 3."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1165,16 +1177,16 @@
       "Das Ziel liegt drei Felder entfernt."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "retired",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
-        "duplicates": true,
-        "technical": false
+        "duplicates": false,
+        "technical": true
       }
     },
     "payload": {
@@ -1204,7 +1216,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a84adaed-f5dd-4b6e-b59e-82a364cf8184",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1221,16 +1233,16 @@
       "Zähle bis Zug 7."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1240,7 +1252,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1251,7 +1264,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a682d579-364b-4d58-a63c-7d827daa10cc",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1261,23 +1274,23 @@
     "title": "S25 – Meiste Punkte in der Zeit",
     "prompt": "Du hast 12 Minuten. Aufgabe X bringt 4 Punkte und dauert 4 Minuten. Aufgabe Y bringt 5 Punkte und dauert 6 Minuten. Jede Aufgabe darf höchstens einmal erledigt werden. Welche Auswahl bringt die meisten Punkte?",
     "explanation": "X und Y zusammen dauern 10 Minuten und bringen 9 Punkte. Nur X bringt 4, nur Y 5. Beide sind die beste Auswahl.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Eine Auswahl unter Zeit- und Häufigkeitsgrenzen optimieren.",
     "hints": [
       "Prüfe, ob beide Aufgaben zusammen in 12 Minuten passen.",
       "Vergleiche die Punktzahlen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1307,7 +1320,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:6f9e1660-4abe-4617-910a-29ea7e870eea",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1324,16 +1337,16 @@
       "Addiere alle drei Zeiten."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "retired",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
-        "duplicates": true,
-        "technical": false
+        "duplicates": false,
+        "technical": true
       }
     },
     "payload": {
@@ -1344,7 +1357,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1355,7 +1369,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:0d261f3a-30f9-4ff3-839d-97d7fdf2501a",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1365,23 +1379,23 @@
     "title": "S27 – Maximale Auslastung",
     "prompt": "Ein Transportwagen kann höchstens 20 kg tragen. Drei Kisten wiegen 8 kg, 7 kg und 6 kg. Welche Kombination nutzt die Traglast am besten, ohne sie zu überschreiten?",
     "explanation": "8 + 7 = 15 kg, 8 + 6 = 14 kg, 7 + 6 = 13 kg und alle drei zusammen 21 kg. 15 kg ist die höchste mögliche Last unter 20 kg.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Kombinationen unter einer Kapazitätsgrenze vergleichen.",
     "hints": [
       "Alle drei Kisten zusammen sind zu schwer.",
       "Vergleiche die drei Zweierkombinationen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1411,7 +1425,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2d3d6e48-76da-4148-8cfc-9b0f2a623732",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1428,16 +1442,16 @@
       "Auch die übrige Karte braucht Platz."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1448,7 +1462,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {

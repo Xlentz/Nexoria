@@ -1068,5 +1068,27 @@
     "sourceReviewStatus": "claim_verified_against_opened_source",
     "sourceSectionReference": "Science Buddies, “Steps of the Scientific Method”, §5 “Analyze Your Data and Draw a Conclusion”: data may or may not support the hypothesis; new hypothesis may be formulated.",
     "sourceVerificationDate": "2026-12-04"
+  },
+  {
+    "contentId": "nexoria:knowledge:c4c9f7b3-4914-4d10-bcbf-15cddd062a5d",
+    "prompt": "Welche Aufgabe haben die Lungenbläschen?",
+    "sourceUrls": [
+      "https://www.lungeninformationsdienst.de/praevention/atmung-was-ist-das/gasaustausch"
+    ],
+    "claim": "In den Lungenbläschen gelangt Sauerstoff aus der Atemluft ins Blut; Kohlendioxid tritt aus dem Blut in die Alveolen über und wird ausgeatmet.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "Lungeninformationsdienst, „Atmung: Wie funktioniert der Gasaustausch in der Lunge?“: Sauerstoffaufnahme ins Blut und Abgabe von Kohlendioxid in die Atemluft.",
+    "sourceVerificationDate": "2026-12-07"
+  },
+  {
+    "contentId": "nexoria:knowledge:6d1a8fdc-7aa7-417d-97df-528d624c71a0",
+    "prompt": "Warum ist eine abwechslungsreiche Ernährung sinnvoll?",
+    "sourceUrls": [
+      "https://www.dge.de/gesunde-ernaehrung/gut-essen-und-trinken/dge-ernaehrungskreis/"
+    ],
+    "claim": "Eine vielfältige Auswahl aus verschiedenen Lebensmittelgruppen unterstützt die Versorgung mit unterschiedlichen Nährstoffen.",
+    "sourceReviewStatus": "claim_verified_against_opened_source",
+    "sourceSectionReference": "DGE-Ernährungskreis: Lebensmittelgruppen und empfohlene Vielfalt einer ausgewogenen Ernährung.",
+    "sourceVerificationDate": "2026-12-07"
   }
 ]

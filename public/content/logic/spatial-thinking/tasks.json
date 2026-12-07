@@ -19,16 +19,16 @@
       "Eine Vierteldrehung sind 90 Grad."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -75,16 +75,16 @@
       "Stelle dir die acht Himmelsrichtungen als gleichmäßig verteilte Positionen auf einem Kreis vor."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -131,16 +131,16 @@
       "Das Feld oberhalb des linken Feldes wandert nach rechts."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -170,7 +170,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2c2fc436-c37f-4bb6-a3c5-a1bcb03a6ed9",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -187,16 +187,16 @@
       "Beginne bei Norden und wende dreimal dieselbe Rechtsdrehung an."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -206,7 +206,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -234,16 +235,16 @@
       "Ein Würfel hat acht Ecken."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -290,16 +291,16 @@
       "Zähle die Kantenstücke zwischen den Ecken: zwölf Kanten."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -329,7 +330,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b85af3b-f036-4aa4-b7dc-12e46699bf45",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -346,16 +347,16 @@
       "Innen bleibt ein 2×2×2-Würfel."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -365,7 +366,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -393,16 +395,16 @@
       "Ein 3×3-Raster hat genau ein mittleres Feld."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -432,7 +434,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b3b5bc1-9481-4ee9-972b-e92a2e3977a8",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -449,16 +451,16 @@
       "Rechts wird links: +3 wird −3."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -468,7 +470,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -479,7 +482,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:5bcf2d62-a7f1-43db-8a5e-003ed0e3b99e",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -487,7 +490,7 @@
     "competenceId": "thinking.spatial.mirror.direction",
     "contentType": "single-choice",
     "title": "S02 – Pfeil im Spiegel",
-    "prompt": "Du hältst einen Spiegel senkrecht vor einen Pfeil, der nach links zeigt: ←. In welche Richtung zeigt das Spiegelbild?",
+    "prompt": "Das Zeichen ← wird an einer senkrechten Spiegelachse gespiegelt. In welche Richtung zeigt das Spiegelbild?",
     "explanation": "Eine senkrechte Spiegelung vertauscht links und rechts. Der Pfeil zeigt im Spiegel nach rechts.",
     "difficulty": "easy",
     "learningObjective": "Links-rechts-Umkehr bei senkrechter Spiegelung erkennen.",
@@ -496,16 +499,16 @@
       "Oben und unten bleiben gleich."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -552,16 +555,16 @@
       "Die beiden äußeren und die beiden inneren Felder sind gleich."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -591,43 +594,44 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:92730191-2508-4a14-8bfe-d14302dd137a",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
     "topicId": "thinking.spatial.mirror",
     "competenceId": "thinking.spatial.mirror.coordinate",
     "contentType": "short-answer",
-    "title": "S04 – Spiegelkoordinate",
-    "prompt": "Eine waagerechte Spiegelachse liegt bei y = 0. Punkt B liegt bei (−2|5). Welche y-Koordinate hat das Spiegelbild?",
-    "explanation": "Bei Spiegelung an y=0 bleibt x gleich und y wechselt das Vorzeichen: aus 5 wird −5.",
+    "title": "S04 – Spiegelung an verschobener Achse",
+    "prompt": "Eine waagerechte Spiegelachse liegt bei y = 2. Punkt B liegt bei (−2|5). Welche y-Koordinate hat sein Spiegelbild?",
+    "explanation": "Der Punkt liegt 3 Einheiten über der Spiegelachse y = 2. Das Spiegelbild liegt 3 Einheiten darunter: 2 − 3 = −1. Die x-Koordinate bleibt unverändert.",
     "difficulty": "medium",
-    "learningObjective": "Koordinaten an einer waagerechten Achse spiegeln.",
+    "learningObjective": "Punkte an einer nicht durch den Ursprung verlaufenden Spiegelachse spiegeln und den Abstand zur Achse übertragen.",
     "hints": [
-      "Die waagerechte Achse ist die x-Achse.",
-      "Die y-Koordinate wechselt ihr Vorzeichen."
+      "Bestimme zuerst den Abstand zwischen der y-Koordinate des Punktes und der Spiegelachse.",
+      "Das Spiegelbild liegt auf der anderen Seite der Achse im gleichen Abstand."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
-      "expectedAnswer": "-5",
+      "expectedAnswer": "-1",
       "acceptedAnswers": [
-        "-5"
+        "-1"
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -655,16 +659,16 @@
       "Die Blickrichtung verändert seine Höhe nicht."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -711,16 +715,16 @@
       "Es stehen zwei Reihen mit je zwei Würfeln."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -750,7 +754,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a4652154-ba94-4f81-a65e-b155950957ea",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -767,16 +771,16 @@
       "Der erste Würfel verdeckt die anderen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "retired",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
-        "duplicates": true,
-        "technical": false
+        "duplicates": false,
+        "technical": true
       }
     },
     "payload": {
@@ -786,7 +790,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -814,16 +819,16 @@
       "Der vordere Turm ist höher und verdeckt den hinteren."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -870,16 +875,16 @@
       "Unterscheide die Seite der Lichtquelle von der lichtabgewandten Seite."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -926,16 +931,16 @@
       "Suche die Richtung, die auf der Kompassrose genau gegenüberliegt."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -965,7 +970,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:8dbe0026-6e37-45ae-9986-a9d6d8e47130",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -982,16 +987,16 @@
       "Berücksichtige, dass die Lichtstrahlen im beschriebenen Modell parallel verlaufen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1001,7 +1006,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1012,7 +1018,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:dcc00344-3ed8-489d-8e5f-f53366521337",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -1020,8 +1026,8 @@
     "competenceId": "thinking.spatial.shadows.shape",
     "contentType": "single-choice",
     "title": "H04 – Form des Schattens",
-    "prompt": "Du hältst eine undurchsichtige Kugel vor eine kleine punktförmige Lampe. Welche Grundform hat ihr Schatten auf einer ebenen Wand, wenn die Kugel direkt zur Wand zeigt?",
-    "explanation": "Eine Kugel erzeugt bei dieser Ausrichtung einen kreisförmigen Schatten.",
+    "prompt": "Eine undurchsichtige Kugel steht vor einer kleinen punktförmigen Lampe. Die Lampe, der Kugelmittelpunkt und die Mitte einer ebenen Wand liegen auf einer geraden Linie; die Wand steht senkrecht zu dieser Linie. Welche Grundform hat der Schatten der Kugel auf der Wand?",
+    "explanation": "Bei dieser Anordnung ist die Wand senkrecht zur Blickrichtung der punktförmigen Lichtquelle. Die Silhouette einer Kugel erscheint deshalb als Kreis.",
     "difficulty": "medium",
     "learningObjective": "Den Umriss eines Körpers in einer einfachen Projektion erkennen.",
     "hints": [
@@ -1029,16 +1035,16 @@
       "Betrachte den Umriss, den die Lichtquelle auf der Wand entstehen lässt."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1085,16 +1091,16 @@
       "Osten verändert die erste Zahl."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1124,7 +1130,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d6edc705-7457-48d3-a0aa-3110e05c1dd2",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -1141,16 +1147,16 @@
       "Setze Lea auf den Platz im Uhrzeigersinn neben Mia. Welcher Platz bleibt gegenüber von Lea?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1160,7 +1166,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1188,16 +1195,16 @@
       "Buch links, Schlüssel rechts."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1244,16 +1251,16 @@
       "Du gehst insgesamt zwei Felder nach Osten."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1300,16 +1307,16 @@
       "Ziehe das eine Innenfeld von neun ab."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1356,16 +1363,16 @@
       "Vergleiche die drei belegten Felder mit dem vierten."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1395,7 +1402,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:80a0634b-e8cb-4e64-829e-c5f3378e4caf",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -1412,16 +1419,16 @@
       "Das Blatt liegt nun doppelt."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {
@@ -1431,7 +1438,8 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "ageRange": {
@@ -1459,16 +1467,16 @@
       "Vier Quadrate in einer Reihe können den Mantel bilden."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "payload": {

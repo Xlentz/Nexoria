@@ -20,10 +20,10 @@
         "label": "How Computers Work",
         "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
         "publisher": "Harvard University, CS50",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -48,7 +48,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.fundamentals",
-    "competenceId": "technology-digital.hardware.hardware-software"
+    "competenceId": "technology-digital.hardware.hardware-software",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -71,10 +82,10 @@
         "label": "Introduction to Computers",
         "url": "https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html",
         "publisher": "Intel Education",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -132,7 +143,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.fundamentals",
-    "competenceId": "technology-digital.hardware.processing-cycle"
+    "competenceId": "technology-digital.hardware.processing-cycle",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -155,10 +177,10 @@
         "label": "What is computer hardware?",
         "url": "https://www.ibm.com/think/topics/hardware",
         "publisher": "IBM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -183,7 +205,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.io",
-    "competenceId": "technology-digital.hardware.keyboard-input"
+    "competenceId": "technology-digital.hardware.keyboard-input",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -206,10 +239,10 @@
         "label": "Introduction to Computers",
         "url": "https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html",
         "publisher": "Intel Education",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -234,7 +267,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.io",
-    "competenceId": "technology-digital.hardware.microphone-input"
+    "competenceId": "technology-digital.hardware.microphone-input",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -257,10 +301,10 @@
         "label": "How Computers Work",
         "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
         "publisher": "Harvard University, CS50",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -285,7 +329,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.io",
-    "competenceId": "technology-digital.hardware.monitor-output"
+    "competenceId": "technology-digital.hardware.monitor-output",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -308,10 +363,10 @@
         "label": "What is computer hardware?",
         "url": "https://www.ibm.com/think/topics/hardware",
         "publisher": "IBM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -336,7 +391,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.io",
-    "competenceId": "technology-digital.hardware.touchscreen-dual"
+    "competenceId": "technology-digital.hardware.touchscreen-dual",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -359,10 +425,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -387,7 +453,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.cpu",
-    "competenceId": "technology-digital.hardware.cpu-function"
+    "competenceId": "technology-digital.hardware.cpu-function",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -410,10 +487,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -447,7 +524,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.cpu",
-    "competenceId": "technology-digital.hardware.cpu-vs-ram"
+    "competenceId": "technology-digital.hardware.cpu-vs-ram",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -470,10 +558,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -498,7 +586,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.cpu",
-    "competenceId": "technology-digital.hardware.multi-core-limits"
+    "competenceId": "technology-digital.hardware.multi-core-limits",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -521,10 +620,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -549,7 +648,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.memory",
-    "competenceId": "technology-digital.hardware.ram-purpose"
+    "competenceId": "technology-digital.hardware.ram-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -572,10 +682,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "flüchtig",
       "acceptedAnswers": [
@@ -591,7 +701,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.memory",
-    "competenceId": "technology-digital.hardware.memory.volatile-memory"
+    "competenceId": "technology-digital.hardware.memory.volatile-memory",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -614,10 +735,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -642,7 +763,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.memory",
-    "competenceId": "technology-digital.hardware.ram-vs-storage-scenario"
+    "competenceId": "technology-digital.hardware.ram-vs-storage-scenario",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -665,10 +797,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -693,7 +825,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.storage",
-    "competenceId": "technology-digital.hardware.persistent-storage-purpose"
+    "competenceId": "technology-digital.hardware.persistent-storage-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -716,10 +859,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -744,7 +887,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.storage",
-    "competenceId": "technology-digital.hardware.hdd-principle"
+    "competenceId": "technology-digital.hardware.hdd-principle",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -767,10 +921,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -795,7 +949,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.storage",
-    "competenceId": "technology-digital.hardware.ssd-principle"
+    "competenceId": "technology-digital.hardware.ssd-principle",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -818,10 +983,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -855,7 +1020,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.storage",
-    "competenceId": "technology-digital.hardware.hdd-ssd-compare"
+    "competenceId": "technology-digital.hardware.hdd-ssd-compare",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -878,10 +1054,10 @@
         "label": "What is computer hardware?",
         "url": "https://www.ibm.com/think/topics/hardware",
         "publisher": "IBM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -906,7 +1082,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.components",
-    "competenceId": "technology-digital.hardware.motherboard-role"
+    "competenceId": "technology-digital.hardware.motherboard-role",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -929,10 +1116,10 @@
         "label": "What is computer hardware?",
         "url": "https://www.ibm.com/think/topics/hardware",
         "publisher": "IBM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -957,7 +1144,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.components",
-    "competenceId": "technology-digital.hardware.gpu-function"
+    "competenceId": "technology-digital.hardware.gpu-function",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -980,10 +1178,10 @@
         "label": "Computer Hardware",
         "url": "https://web.stanford.edu/class/cs101/hardware-1.html",
         "publisher": "Stanford University, CS101",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -1017,7 +1215,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.components",
-    "competenceId": "technology-digital.hardware.cpu-gpu-roles"
+    "competenceId": "technology-digital.hardware.cpu-gpu-roles",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1040,10 +1249,10 @@
         "label": "What is computer hardware?",
         "url": "https://www.ibm.com/think/topics/hardware",
         "publisher": "IBM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1068,7 +1277,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.components",
-    "competenceId": "technology-digital.hardware.power-supply-role"
+    "competenceId": "technology-digital.hardware.power-supply-role",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1091,10 +1311,10 @@
         "label": "What is computer hardware?",
         "url": "https://www.ibm.com/think/topics/hardware",
         "publisher": "IBM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1119,7 +1339,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.components",
-    "competenceId": "technology-digital.hardware.cooling-purpose"
+    "competenceId": "technology-digital.hardware.cooling-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1142,10 +1373,10 @@
         "label": "How Computers Work",
         "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
         "publisher": "Harvard University, CS50",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1170,7 +1401,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.io",
-    "competenceId": "technology-digital.hardware.ports-purpose"
+    "competenceId": "technology-digital.hardware.ports-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1193,10 +1435,10 @@
         "label": "How Computers Work",
         "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
         "publisher": "Harvard University, CS50",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -1230,7 +1472,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.io",
-    "competenceId": "technology-digital.hardware.usb-hdmi-use"
+    "competenceId": "technology-digital.hardware.usb-hdmi-use",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1253,10 +1506,10 @@
         "label": "What is computer hardware?",
         "url": "https://www.ibm.com/think/topics/hardware",
         "publisher": "IBM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -1314,7 +1567,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.io",
-    "competenceId": "technology-digital.hardware.peripheral-functions"
+    "competenceId": "technology-digital.hardware.peripheral-functions",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1337,10 +1601,10 @@
         "label": "Introduction to Computers",
         "url": "https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html",
         "publisher": "Intel Education",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "items": [
         {
@@ -1363,7 +1627,18 @@
       ]
     },
     "topicId": "technology-digital.hardware.fundamentals",
-    "competenceId": "technology-digital.hardware.fundamentals.input-process-output"
+    "competenceId": "technology-digital.hardware.fundamentals.input-process-output",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1386,10 +1661,10 @@
         "label": "How the Internet Works",
         "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
         "publisher": "Internet Society",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1414,12 +1689,23 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.network-purpose"
+    "competenceId": "technology-digital.networks.network-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3ee9b9ba-abf2-5ae4-bde7-f014a4b77349",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1434,13 +1720,13 @@
     ],
     "sources": [
       {
-        "label": "Was ist ein Router?",
-        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
-        "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "label": "What Is a LAN?",
+        "url": "https://www.cisco.com/site/us/en/learn/topics/networking/what-is-computer-networking.html",
+        "publisher": "Cisco",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1465,12 +1751,23 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.lan"
+    "competenceId": "technology-digital.networks.lan",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c1850fbe-b502-5ad5-bb5b-c8fad0d17410",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1485,13 +1782,13 @@
     ],
     "sources": [
       {
-        "label": "WLAN – Überblick",
-        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
-        "publisher": "Bundesnetzagentur",
-        "checkedAt": "2026-12-05"
+        "label": "LAN und WLAN – Aufbau eines Heimnetzwerks",
+        "url": "https://www.telekom.de/pdf/mein-persoenliches-telekom-kundenhandbuch",
+        "publisher": "Deutsche Telekom",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -1525,12 +1822,23 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.network-media"
+    "competenceId": "technology-digital.networks.network-media",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a7298c82-6521-5357-910c-0ef1023ef5d3",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1545,13 +1853,13 @@
     ],
     "sources": [
       {
-        "label": "WLAN – Überblick",
-        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
-        "publisher": "Bundesnetzagentur",
-        "checkedAt": "2026-12-05"
+        "label": "WLAN-Router und Internetzugang",
+        "url": "https://www.telekom.de/shop/geraete/wlan-und-router",
+        "publisher": "Deutsche Telekom",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1576,12 +1884,23 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.wlan"
+    "competenceId": "technology-digital.networks.wlan",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9004c024-204c-5117-98fe-31ab6552fcd4",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1599,10 +1918,10 @@
         "label": "Was ist ein Router?",
         "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1627,12 +1946,23 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.router"
+    "competenceId": "technology-digital.networks.router",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:2dd567fc-6bfe-5fb9-bc7b-b0129e0c0cfd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1650,10 +1980,10 @@
         "label": "Was ist ein Netzwerk-Switch?",
         "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-network-switch/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1678,7 +2008,18 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.switch"
+    "competenceId": "technology-digital.networks.switch",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1701,10 +2042,10 @@
         "label": "Was ist ein Router?",
         "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -1738,12 +2079,23 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.router-switch"
+    "competenceId": "technology-digital.networks.router-switch",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:721838a4-65ca-5db3-9624-4877ceff5d88",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1758,13 +2110,13 @@
     ],
     "sources": [
       {
-        "label": "Was ist ein Router?",
-        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
-        "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "label": "WLAN-Router und Modem",
+        "url": "https://www.telekom.de/shop/geraete/wlan-und-router",
+        "publisher": "Deutsche Telekom",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1789,7 +2141,18 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.modem-access"
+    "competenceId": "technology-digital.networks.modem-access",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1812,10 +2175,10 @@
         "label": "WLAN – Überblick",
         "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
         "publisher": "Bundesnetzagentur",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -1840,7 +2203,18 @@
       ]
     },
     "topicId": "technology-digital.networks",
-    "competenceId": "technology-digital.networks.network-media"
+    "competenceId": "technology-digital.networks.network-media",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1863,10 +2237,10 @@
         "label": "How the Internet Works",
         "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
         "publisher": "Internet Society",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1891,7 +2265,18 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.network-of-networks"
+    "competenceId": "technology-digital.internet.network-of-networks",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1914,10 +2299,10 @@
         "label": "How the Internet Works",
         "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
         "publisher": "Internet Society",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1942,7 +2327,18 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.network-of-networks"
+    "competenceId": "technology-digital.internet.network-of-networks",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1965,10 +2361,10 @@
         "label": "How does the Internet work?",
         "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1993,7 +2389,18 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.packets"
+    "competenceId": "technology-digital.internet.packets",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2016,10 +2423,10 @@
         "label": "How the Internet Works",
         "url": "https://www.internetsociety.org/our-work/how-the-internet-works/",
         "publisher": "Internet Society",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2044,12 +2451,23 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.protocols"
+    "competenceId": "technology-digital.internet.protocols",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:000a7460-3669-56fe-8459-a3a14e4894a2",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2064,13 +2482,13 @@
     ],
     "sources": [
       {
-        "label": "What is DNS?",
-        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+        "label": "What is my IP address?",
+        "url": "https://www.cloudflare.com/en-gb/learning/dns/glossary/what-is-my-ip-address/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2095,7 +2513,18 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.ip-address"
+    "competenceId": "technology-digital.internet.ip-address",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2118,10 +2547,10 @@
         "label": "What is DNS?",
         "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2146,7 +2575,18 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.domain-name"
+    "competenceId": "technology-digital.internet.domain-name",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2169,10 +2609,10 @@
         "label": "What is DNS?",
         "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2197,7 +2637,18 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.dns"
+    "competenceId": "technology-digital.internet.dns",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2220,10 +2671,10 @@
         "label": "What is DNS?",
         "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -2269,7 +2720,18 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.dns"
+    "competenceId": "technology-digital.internet.dns",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2292,10 +2754,10 @@
         "label": "How does the Internet work?",
         "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -2329,50 +2791,61 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.client-server"
+    "competenceId": "technology-digital.internet.client-server",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8c05f7a1-2cd8-5f9e-8f91-bff666bbf739",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Warum sind offene Internetstandards wichtig?",
-    "explanation": "Offene Standards ermöglichen, dass Geräte, Dienste und Anwendungen unterschiedlicher Anbieter miteinander kommunizieren und zusammenarbeiten können.",
+    "prompt": "Welchen Vorteil bieten offene Internetstandards?",
+    "explanation": "Offene Standards sind öffentlich dokumentierte technische Regeln. Sie ermöglichen es unterschiedlichen Geräten, Programmen und Diensten, miteinander zu kommunizieren.",
     "difficulty": "medium",
     "learningObjective": "Die Bedeutung offener Standards für die Zusammenarbeit unterschiedlicher Geräte und Dienste im Internet erklären.",
     "hints": [
-      "Denke daran, dass Geräte und Dienste verschiedener Hersteller miteinander funktionieren sollen."
+      "Achte darauf, was Zusammenarbeit zwischen unterschiedlichen Geräten und Diensten ermöglicht."
     ],
     "sources": [
       {
         "label": "Open Internet Standards",
         "url": "https://www.internetsociety.org/our-work/how-the-internet-works/open-internet-standards/",
         "publisher": "Internet Society",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Das Web ist ein Dienst, der das Internet nutzt; das Internet umfasst auch andere Dienste"
+          "text": "Geräte und Dienste verschiedener Anbieter können zusammenarbeiten."
         },
         {
           "id": "b",
-          "text": "Das Internet ist nur ein anderer Name für das Web"
+          "text": "Alle Anbieter müssen dieselbe Software verwenden."
         },
         {
           "id": "c",
-          "text": "Das Web funktioniert grundsätzlich ohne Netzwerkverbindungen"
+          "text": "Nur ein Hersteller darf technische Regeln festlegen."
         },
         {
           "id": "d",
-          "text": "E-Mail ist das gesamte Internet"
+          "text": "Internetdienste funktionieren dadurch ohne Netzwerkverbindung."
         }
       ],
       "correctOptionIds": [
@@ -2380,12 +2853,23 @@
       ]
     },
     "topicId": "technology-digital.internet",
-    "competenceId": "technology-digital.internet.open-standards"
+    "competenceId": "technology-digital.internet.open-standards",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cbff47dc-b21e-5356-ba4c-cef0efbe6a7c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2400,13 +2884,13 @@
     ],
     "sources": [
       {
-        "label": "Digitalisation in Europe – 2026 edition",
-        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
-        "publisher": "Eurostat",
-        "checkedAt": "2026-12-05"
+        "label": "Digital communication – synchronous and asynchronous",
+        "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
+        "publisher": "WJEC",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2431,12 +2915,23 @@
       ]
     },
     "topicId": "technology-digital.digital-communication",
-    "competenceId": "technology-digital.digital-communication.email"
+    "competenceId": "technology-digital.digital-communication.email",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:956e08d1-b4c0-5faa-a240-62844c02f810",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2451,13 +2946,13 @@
     ],
     "sources": [
       {
-        "label": "Digitalisation in Europe – 2026 edition",
-        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
-        "publisher": "Eurostat",
-        "checkedAt": "2026-12-05"
+        "label": "Digital communication – synchronous and asynchronous",
+        "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
+        "publisher": "WJEC",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2482,12 +2977,23 @@
       ]
     },
     "topicId": "technology-digital.digital-communication",
-    "competenceId": "technology-digital.digital-communication.messaging"
+    "competenceId": "technology-digital.digital-communication.messaging",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8c90d4a6-362d-5723-8de6-c66d18a600cb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2502,13 +3008,13 @@
     ],
     "sources": [
       {
-        "label": "Digitalisation in Europe – 2026 edition",
-        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
-        "publisher": "Eurostat",
-        "checkedAt": "2026-12-05"
+        "label": "Digital communication – synchronous and asynchronous",
+        "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
+        "publisher": "WJEC",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2533,7 +3039,18 @@
       ]
     },
     "topicId": "technology-digital.digital-communication",
-    "competenceId": "technology-digital.digital-communication.video-calls"
+    "competenceId": "technology-digital.digital-communication.video-calls",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2556,10 +3073,10 @@
         "label": "Digitalisation in Europe – 2026 edition",
         "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
         "publisher": "Eurostat",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -2605,7 +3122,18 @@
       ]
     },
     "topicId": "technology-digital.digital-communication",
-    "competenceId": "technology-digital.digital-communication.communication-types"
+    "competenceId": "technology-digital.digital-communication.communication-types",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2628,10 +3156,10 @@
         "label": "How does the Internet work?",
         "url": "https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/",
         "publisher": "Cloudflare Learning Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2656,7 +3184,18 @@
       ]
     },
     "topicId": "technology-digital.digital-communication",
-    "competenceId": "technology-digital.digital-communication.file-transfer"
+    "competenceId": "technology-digital.digital-communication.file-transfer",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2679,10 +3218,10 @@
         "label": "Digitalisation in Europe – 2026 edition",
         "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
         "publisher": "Eurostat",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -2716,7 +3255,18 @@
       ]
     },
     "topicId": "technology-digital.digital-communication",
-    "competenceId": "technology-digital.digital-communication.realtime-vs-asynchronous"
+    "competenceId": "technology-digital.digital-communication.realtime-vs-asynchronous",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2739,10 +3289,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2767,7 +3317,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.os-purpose"
+    "competenceId": "technology-digital.operating-systems.os-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2790,10 +3351,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -2827,7 +3388,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.system-vs-application"
+    "competenceId": "technology-digital.operating-systems.system-vs-application",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2850,10 +3422,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2878,7 +3450,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.user-hardware-interface"
+    "competenceId": "technology-digital.operating-systems.user-hardware-interface",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2901,10 +3484,10 @@
         "label": "Topic C: Basic Operations of an Operating System",
         "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
         "publisher": "OpenTextBC – Key Concepts of Computer Studies",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -2929,7 +3512,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.os-examples"
+    "competenceId": "technology-digital.operating-systems.os-examples",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2952,10 +3546,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -3013,7 +3607,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.resource-management"
+    "competenceId": "technology-digital.operating-systems.resource-management",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3036,10 +3641,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3064,7 +3669,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.process-management"
+    "competenceId": "technology-digital.operating-systems.process-management",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3087,10 +3703,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3115,7 +3731,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.gui"
+    "competenceId": "technology-digital.operating-systems.gui",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3138,10 +3765,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -3199,7 +3826,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.gui-elements"
+    "competenceId": "technology-digital.operating-systems.gui-elements",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3222,10 +3860,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3250,7 +3888,18 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.interface-variation"
+    "competenceId": "technology-digital.operating-systems.interface-variation",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3273,10 +3922,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3301,12 +3950,23 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.desktop-purpose"
+    "competenceId": "technology-digital.operating-systems.desktop-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6363215e-f8a6-51a0-819e-f5494d1fa2a2",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3321,13 +3981,13 @@
     ],
     "sources": [
       {
-        "label": "Integrierten Screenreader von Chromebook verwenden",
-        "url": "https://support.google.com/chrome/answer/7031755?hl=de_ALL",
-        "publisher": "Google Chrome-Hilfe",
-        "checkedAt": "2026-12-05"
+        "label": "TalkBack screen reader – spoken feedback and reading controls",
+        "url": "https://support.google.com/accessibility/android/answer/6006598?hl=en",
+        "publisher": "Google Accessibility Help",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3352,12 +4012,23 @@
       ]
     },
     "topicId": "technology-digital.operating-systems",
-    "competenceId": "technology-digital.operating-systems.accessibility-interface"
+    "competenceId": "technology-digital.operating-systems.accessibility-interface",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e08a58a2-1c38-5f43-8f79-daf788aedb13",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3372,13 +4043,13 @@
     ],
     "sources": [
       {
-        "label": "Recommended Chromebook apps",
-        "url": "https://support.google.com/chromebook/answer/1056325",
-        "publisher": "Google Chromebook-Hilfe",
-        "checkedAt": "2026-12-05"
+        "label": "Microsoft 365 apps – Word, Excel and PowerPoint",
+        "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
+        "publisher": "Microsoft Support",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3403,12 +4074,23 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.application-purpose"
+    "competenceId": "technology-digital.applications.application-purpose",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:99759718-e7b4-53e0-a3da-f5b7c06f8e51",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3423,13 +4105,13 @@
     ],
     "sources": [
       {
-        "label": "Recommended Chromebook apps",
-        "url": "https://support.google.com/chromebook/answer/1056325",
-        "publisher": "Google Chromebook-Hilfe",
-        "checkedAt": "2026-12-05"
+        "label": "Microsoft 365 apps – Word, Excel and PowerPoint",
+        "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
+        "publisher": "Microsoft Support",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -3475,12 +4157,23 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.productivity-types"
+    "competenceId": "technology-digital.applications.productivity-types",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c3a68ad2-7cb3-5181-87e7-cb83ceef75ec",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3495,13 +4188,13 @@
     ],
     "sources": [
       {
-        "label": "Recommended Chromebook apps",
-        "url": "https://support.google.com/chromebook/answer/1056325",
-        "publisher": "Google Chromebook-Hilfe",
-        "checkedAt": "2026-12-05"
+        "label": "Google Sheets – formulas and calculations",
+        "url": "https://support.google.com/docs/answer/46977?hl=en",
+        "publisher": "Google Docs Editors Help",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3526,12 +4219,23 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.spreadsheets"
+    "competenceId": "technology-digital.applications.spreadsheets",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:670abd5b-835f-552c-8161-ccec69801b1b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3546,13 +4250,13 @@
     ],
     "sources": [
       {
-        "label": "Recommended Chromebook apps",
-        "url": "https://support.google.com/chromebook/answer/1056325",
-        "publisher": "Google Chromebook-Hilfe",
-        "checkedAt": "2026-12-05"
+        "label": "Microsoft 365 apps – PowerPoint",
+        "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
+        "publisher": "Microsoft Support",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3577,12 +4281,23 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.presentations"
+    "competenceId": "technology-digital.applications.presentations",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7372313d-5079-5a8b-927d-a3ee17640449",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3597,13 +4312,13 @@
     ],
     "sources": [
       {
-        "label": "Browser – Glossary",
+        "label": "Browser – definition and examples",
         "url": "https://developer.mozilla.org/de/docs/Glossary/Browser",
         "publisher": "MDN Web Docs",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3628,7 +4343,18 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.browser-role"
+    "competenceId": "technology-digital.applications.browser-role",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3651,10 +4377,10 @@
         "label": "Recommended Chromebook apps",
         "url": "https://support.google.com/chromebook/answer/1056325",
         "publisher": "Google Chromebook-Hilfe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -3700,7 +4426,18 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.media-and-image-apps"
+    "competenceId": "technology-digital.applications.media-and-image-apps",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3723,10 +4460,10 @@
         "label": "Understanding operating systems",
         "url": "https://www.uow.edu.au/student/support-services/academic-skills/online-resources/technology-and-software/operating-systems/",
         "publisher": "University of Wollongong",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3751,12 +4488,23 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.multiple-applications"
+    "competenceId": "technology-digital.applications.multiple-applications",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7ee73412-3b45-50ce-99e8-8c8f1f3760aa",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3771,13 +4519,13 @@
     ],
     "sources": [
       {
-        "label": "Informationen zu Chromebooks",
-        "url": "https://support.google.com/chromebook/answer/3265094?hl=de",
-        "publisher": "Google Chromebook-Hilfe",
-        "checkedAt": "2026-12-05"
+        "label": "Install and use Android apps on your Chromebook",
+        "url": "https://support.google.com/chromebook/answer/7021273?hl=en",
+        "publisher": "Google Chromebook Help",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3802,7 +4550,18 @@
       ]
     },
     "topicId": "technology-digital.applications",
-    "competenceId": "technology-digital.applications.compatibility"
+    "competenceId": "technology-digital.applications.compatibility",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3825,10 +4584,10 @@
         "label": "Topic C: Basic Operations of an Operating System",
         "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
         "publisher": "OpenTextBC – Key Concepts of Computer Studies",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3853,7 +4612,18 @@
       ]
     },
     "topicId": "technology-digital.files-folders",
-    "competenceId": "technology-digital.files-folders.file-folder-distinction"
+    "competenceId": "technology-digital.files-folders.file-folder-distinction",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3876,10 +4646,10 @@
         "label": "Topic C: Basic Operations of an Operating System",
         "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
         "publisher": "OpenTextBC – Key Concepts of Computer Studies",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3904,7 +4674,18 @@
       ]
     },
     "topicId": "technology-digital.files-folders",
-    "competenceId": "technology-digital.files-folders.organization"
+    "competenceId": "technology-digital.files-folders.organization",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3927,10 +4708,10 @@
         "label": "Topic C: Basic Operations of an Operating System",
         "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
         "publisher": "OpenTextBC – Key Concepts of Computer Studies",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3955,7 +4736,18 @@
       ]
     },
     "topicId": "technology-digital.files-folders",
-    "competenceId": "technology-digital.files-folders.naming"
+    "competenceId": "technology-digital.files-folders.naming",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3978,10 +4770,10 @@
         "label": "Suchen von Dateien und Apps in Windows",
         "url": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/find-your-files-and-apps-in-windows",
         "publisher": "Microsoft Support",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4006,7 +4798,18 @@
       ]
     },
     "topicId": "technology-digital.files-folders",
-    "competenceId": "technology-digital.files-folders.search"
+    "competenceId": "technology-digital.files-folders.search",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4029,10 +4832,10 @@
         "label": "Topic C: Basic Operations of an Operating System",
         "url": "https://opentextbc.ca/computerstudies/chapter/basic-operations-of-an-operating-system/",
         "publisher": "OpenTextBC – Key Concepts of Computer Studies",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -4090,7 +4893,18 @@
       ]
     },
     "topicId": "technology-digital.files-folders",
-    "competenceId": "technology-digital.files-folders.file-operations"
+    "competenceId": "technology-digital.files-folders.file-operations",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4113,10 +4927,10 @@
         "label": "Allgemeine Dateierweiterungen in Windows",
         "url": "https://support.microsoft.com/de-de/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows",
         "publisher": "Microsoft Support",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4141,7 +4955,18 @@
       ]
     },
     "topicId": "technology-digital.files-folders",
-    "competenceId": "technology-digital.files-folders.file-types"
+    "competenceId": "technology-digital.files-folders.file-types",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4164,10 +4989,10 @@
         "label": "Pseudocode",
         "url": "https://cs50.harvard.edu/ap/2021/curriculum/x/references/pseudocode.pdf",
         "publisher": "Harvard University, CS50",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4192,7 +5017,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.pseudocode"
+    "competenceId": "technology-digital.programming.pseudocode",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4215,10 +5051,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4243,7 +5079,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.algorithm"
+    "competenceId": "technology-digital.programming.algorithm",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4266,10 +5113,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4294,7 +5141,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.sequence"
+    "competenceId": "technology-digital.programming.sequence",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4317,10 +5175,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4345,7 +5203,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.variable"
+    "competenceId": "technology-digital.programming.variable",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4368,10 +5237,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4396,7 +5265,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.variable"
+    "competenceId": "technology-digital.programming.variable",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4419,10 +5299,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -4468,7 +5348,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.data-type"
+    "competenceId": "technology-digital.programming.data-type",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4491,10 +5382,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -4528,7 +5419,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.input-output"
+    "competenceId": "technology-digital.programming.input-output",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4551,10 +5453,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4579,7 +5481,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.condition"
+    "competenceId": "technology-digital.programming.condition",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4602,10 +5515,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4630,7 +5543,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.condition"
+    "competenceId": "technology-digital.programming.condition",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4653,10 +5577,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4681,7 +5605,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.loop"
+    "competenceId": "technology-digital.programming.loop",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4704,10 +5639,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -4741,7 +5676,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.loop"
+    "competenceId": "technology-digital.programming.loop",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4764,10 +5710,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4792,7 +5738,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.function"
+    "competenceId": "technology-digital.programming.function",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4815,10 +5772,10 @@
         "label": "Algorithmic Design – Glossary",
         "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=159219&section=_glossary",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4843,7 +5800,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.function"
+    "competenceId": "technology-digital.programming.function",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4866,10 +5834,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4894,7 +5862,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.syntax"
+    "competenceId": "technology-digital.programming.syntax",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4917,10 +5896,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4945,7 +5924,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.testing-debugging"
+    "competenceId": "technology-digital.programming.testing-debugging",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4968,10 +5958,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4996,7 +5986,18 @@
       ]
     },
     "topicId": "technology-digital.programming",
-    "competenceId": "technology-digital.programming.testing-debugging"
+    "competenceId": "technology-digital.programming.testing-debugging",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5019,10 +6020,10 @@
         "label": "Concept: Boolean Logic",
         "url": "https://downloads.bbc.co.uk/schools/teachers/doctorwho_coding/the_doctor_and_the_dalek_resource_pack.pdf",
         "publisher": "BBC Schools Computing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -5068,7 +6069,18 @@
       ]
     },
     "topicId": "technology-digital.data-logic",
-    "competenceId": "technology-digital.data-logic.operator"
+    "competenceId": "technology-digital.data-logic.operator",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5091,10 +6103,10 @@
         "label": "Concept: Boolean Logic",
         "url": "https://downloads.bbc.co.uk/schools/teachers/doctorwho_coding/the_doctor_and_the_dalek_resource_pack.pdf",
         "publisher": "BBC Schools Computing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5119,7 +6131,18 @@
       ]
     },
     "topicId": "technology-digital.data-logic",
-    "competenceId": "technology-digital.data-logic.boolean"
+    "competenceId": "technology-digital.data-logic.boolean",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5142,10 +6165,10 @@
         "label": "Simple coding",
         "url": "https://www.open.edu/openlearn/digital-computing/simple-coding/",
         "publisher": "The Open University – OpenLearn",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5170,7 +6193,18 @@
       ]
     },
     "topicId": "technology-digital.data-logic",
-    "competenceId": "technology-digital.data-logic.list"
+    "competenceId": "technology-digital.data-logic.list",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5193,10 +6227,10 @@
         "label": "Computational thinking – A guide for teachers",
         "url": "https://www.computingatschool.org.uk/media/ajylyssj/150818computationalthinking.pdf",
         "publisher": "Computing At School",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5221,7 +6255,18 @@
       ]
     },
     "topicId": "technology-digital.data-logic",
-    "competenceId": "technology-digital.data-logic.decomposition"
+    "competenceId": "technology-digital.data-logic.decomposition",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5244,10 +6289,10 @@
         "label": "Representations – from clay to silicon",
         "url": "https://teachcomputing.org/curriculum/key-stage-3/representations-from-clay-to-silicon",
         "publisher": "National Centre for Computing Education / Teach Computing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5272,7 +6317,18 @@
       ]
     },
     "topicId": "technology-digital.data-representation",
-    "competenceId": "technology-digital.data-representation.bit-byte"
+    "competenceId": "technology-digital.data-representation.bit-byte",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5295,10 +6351,10 @@
         "label": "Byte – Glossary",
         "url": "https://csrc.nist.gov/glossary/term/Byte",
         "publisher": "National Institute of Standards and Technology (NIST), Computer Security Resource Center",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5323,7 +6379,18 @@
       ]
     },
     "topicId": "technology-digital.data-representation",
-    "competenceId": "technology-digital.data-representation.bit-byte"
+    "competenceId": "technology-digital.data-representation.bit-byte",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5346,10 +6413,10 @@
         "label": "Data representations",
         "url": "https://teachcomputing.org/curriculum/key-stage-4/data-representations",
         "publisher": "National Centre for Computing Education / Teach Computing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5374,7 +6441,18 @@
       ]
     },
     "topicId": "technology-digital.data-representation",
-    "competenceId": "technology-digital.data-representation.binary"
+    "competenceId": "technology-digital.data-representation.binary",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5397,10 +6475,10 @@
         "label": "Data representations",
         "url": "https://teachcomputing.org/curriculum/key-stage-4/data-representations",
         "publisher": "National Centre for Computing Education / Teach Computing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -5434,7 +6512,18 @@
       ]
     },
     "topicId": "technology-digital.data-representation",
-    "competenceId": "technology-digital.data-representation.text-encoding"
+    "competenceId": "technology-digital.data-representation.text-encoding",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5457,10 +6546,10 @@
         "label": "Data representations",
         "url": "https://teachcomputing.org/curriculum/key-stage-4/data-representations",
         "publisher": "National Centre for Computing Education / Teach Computing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -5494,6 +6583,17 @@
       ]
     },
     "topicId": "technology-digital.data-representation",
-    "competenceId": "technology-digital.data-representation.compression"
+    "competenceId": "technology-digital.data-representation.compression",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   }
 ]

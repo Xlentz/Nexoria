@@ -1,7 +1,9 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { PageId, UserProfile } from '../../types';
 import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
 import { Icon } from '../../components/Icon';
+import { getOpenKnowledgeFailureCount } from '../../engine/taskSelection';
+import { useDialogAccessibility } from '../../utils/useDialogAccessibility';
 
 interface StartPageProps {
   profile: UserProfile;
@@ -16,6 +18,8 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
   const [openIncorrectCount, setOpenIncorrectCount] = useState(0);
   const [currentResults, setCurrentResults] = useState<StoredTaskResult[]>([]);
   const [historyOpen, setHistoryOpen] = useState(false);
+  const historyDialogRef = useRef<HTMLElement | null>(null);
+  useDialogAccessibility(historyDialogRef, historyOpen, () => setHistoryOpen(false));
 
   useEffect(() => {
     if (!historyOpen) return;
@@ -56,7 +60,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
         const current = getLatestResultPerTask(items);
         setHistory(items);
         setCurrentResults(current);
-        setOpenIncorrectCount(current.filter((item) => item.outcome === 'incorrect').length);
+        setOpenIncorrectCount(getOpenKnowledgeFailureCount(items, getLatestResultPerTask));
       })
       .catch(() => { if (!cancelled) setHistoryError('Die lokale Lernhistorie konnte gerade nicht geladen werden.'); })
       .finally(() => { if (!cancelled) setHistoryLoaded(true); });
@@ -88,9 +92,9 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
       <div className="section-title-row">
         <div>
           <div className="eyebrow">DEIN ÜBERBLICK</div>
-          <h2>Dein Lernraum entsteht.</h2>
+          <h2>Dein Lernraum ist bereit.</h2>
         </div>
-        <span className="setup-pill">GRUNDGERÜST AKTIV</span>
+        <span className="setup-pill">WISSEN · DENKEN · LERNEN</span>
       </div>
 
       <div className="home-grid">
@@ -99,8 +103,8 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
           <div className="home-card-content">
             <span className="card-overline">WEITERLERNEN</span>
             <h3>Dein nächster Schritt</h3>
-            <p>Sobald Lerninhalte bereitstehen, kannst du hier direkt weitermachen.</p>
-            <button className="text-action" onClick={() => onNavigate('wissen')}>Wissen entdecken <Icon name="chevron" size={16} /></button>
+            <p>Starte in einer Wissenswelt oder trainiere deine Denkfähigkeiten. Deine Lernaktivitäten werden lokal gespeichert.</p>
+            <button className="text-action" onClick={() => onNavigate('wissen')}>Wissenswelten öffnen <Icon name="chevron" size={16} /></button>
           </div>
         </section>
 
@@ -117,8 +121,8 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
                 <div><strong>{correctCount}</strong><small>Richtig gelöst</small></div>
                 <div><strong>{incorrectCount}</strong><small>Noch offen</small></div>
               </div><p className="progress-summary">{Math.round(correctCount / currentResults.length * 100)} % richtig bei {currentResults.length} bearbeiteten Aufgaben</p></>}
-            <button className="text-action" onClick={() => onNavigate('wissen')}>Zur Wissenswelt <Icon name="chevron" size={16} /></button>
-            {historyLoaded && openIncorrectCount > 0 && <button className="primary-action repeat-wrong-action" onClick={onRepeatWrong}>Gezielt wiederholen · {openIncorrectCount} {openIncorrectCount === 1 ? 'Aufgabe' : 'Aufgaben'}</button>}
+            <button className="text-action" onClick={() => onNavigate('wissen')}>Wissenswelten öffnen <Icon name="chevron" size={16} /></button>
+            {historyLoaded && openIncorrectCount > 0 && <button className="primary-action repeat-wrong-action" onClick={onRepeatWrong}>Wissensaufgaben wiederholen · {openIncorrectCount}</button>}
           </div>
         </section>
       </div>
@@ -133,7 +137,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
 
       {historyOpen && (
         <div className="history-dialog-backdrop" role="presentation" onMouseDown={(event) => { if (event.target === event.currentTarget) setHistoryOpen(false); }}>
-          <section className="history-dialog panel" role="dialog" aria-modal="true" aria-labelledby="history-dialog-title">
+          <section ref={historyDialogRef} className="history-dialog panel" role="dialog" aria-modal="true" aria-labelledby="history-dialog-title" tabIndex={-1}>
             <div className="history-dialog-heading">
               <div><div className="eyebrow">ALLE LERNBEREICHE</div><h2 id="history-dialog-title">Lernhistorie</h2><p>{history.length} gespeicherte Bearbeitungen</p></div>
               <button className="icon-button" onClick={() => setHistoryOpen(false)} aria-label="Lernhistorie schließen">×</button>

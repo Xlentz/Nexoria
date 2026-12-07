@@ -22,10 +22,10 @@
         "label": "Physical activity",
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -48,6 +48,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -73,10 +84,10 @@
         "label": "Physical activity",
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -99,6 +110,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -124,10 +146,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -150,6 +172,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -175,10 +208,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -201,6 +234,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -226,10 +270,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -252,6 +296,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -277,10 +332,10 @@
         "label": "10.2 Skeletal Muscle",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -303,6 +358,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -328,10 +394,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -354,6 +420,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -379,10 +456,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -405,6 +482,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -430,10 +518,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -456,6 +544,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -481,10 +580,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -507,6 +606,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -532,10 +642,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -558,6 +668,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -583,10 +704,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -630,6 +751,17 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -655,10 +787,10 @@
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
         "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -681,6 +813,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -706,10 +849,10 @@
         "label": "10.2 Skeletal Muscle",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -732,6 +875,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -757,10 +911,10 @@
         "label": "10.2 Skeletal Muscle",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -804,6 +958,17 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -829,10 +994,10 @@
         "label": "7.1 Divisions of the Skeletal System",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -855,6 +1020,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -880,10 +1056,10 @@
         "label": "9.1 Classification of Joints",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/9-1-classification-of-joints",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -906,6 +1082,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -931,10 +1118,10 @@
         "label": "10.2 Skeletal Muscle",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -957,6 +1144,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -982,10 +1180,10 @@
         "label": "19.1 Heart Anatomy",
         "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1008,6 +1206,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1033,10 +1242,10 @@
         "label": "22.4 Gas Exchange",
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1059,6 +1268,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1084,10 +1304,10 @@
         "label": "19.1 Heart Anatomy",
         "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
         "publisher": "OpenStax",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -1143,6 +1363,17 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1168,10 +1399,10 @@
         "label": "Physical activity",
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1194,6 +1425,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1219,10 +1461,10 @@
         "label": "Physical activity",
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1245,6 +1487,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1270,10 +1523,10 @@
         "label": "How to warm up before exercising",
         "url": "https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/",
         "publisher": "National Health Service (NHS)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1296,6 +1549,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1321,10 +1585,10 @@
         "label": "How to stretch after exercising",
         "url": "https://www.nhs.uk/live-well/exercise/how-to-stretch-after-exercising/",
         "publisher": "National Health Service (NHS)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1347,12 +1611,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:86c558f1-c2af-517d-ba24-30bf04ecaba4",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1361,7 +1636,7 @@
     "contentType": "single-choice",
     "title": null,
     "prompt": "Welche Formulierung ist ein konkretes Trainingsziel statt einer allgemeinen Absicht?",
-    "explanation": "Ein konkretes Trainingsziel beschreibt eine erkennbare, überprüfbare Veränderung oder Leistung. „Fitter werden“ bleibt ungenau; ein klarer Bezug zu einer Strecke und Zeit ist messbarer. Ziele müssen dennoch realistisch und individuell passend sein.",
+    "explanation": "Ein konkretes Trainingsziel beschreibt eine erkennbare und überprüfbare Leistung. „In sechs Wochen 3 Kilometer ohne Pause laufen“ enthält eine messbare Strecke, einen klaren Zeitraum und ein überprüfbares Ergebnis. Das Ziel muss zusätzlich realistisch und individuell passend sein.",
     "difficulty": "easy",
     "learningObjective": "Ein konkretes Trainingsziel von einer unbestimmten Absicht unterscheiden.",
     "hints": [
@@ -1372,15 +1647,15 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "In sechs Wochen eine festgelegte Laufstrecke ohne Pause bewältigen."
+          "text": "In sechs Wochen 3 Kilometer ohne Pause laufen können."
         },
         {
           "id": "b",
@@ -1398,12 +1673,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cf404907-df63-5a60-866a-7e31da1f4dce",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1423,23 +1709,23 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Ausdauertraining"
+          "text": "Ausdauertraining über längere Zeit"
         },
         {
           "id": "b",
-          "text": "Reines Beweglichkeitstraining"
+          "text": "Beweglichkeitstraining für Gelenke"
         },
         {
           "id": "c",
-          "text": "Techniktraining für einen einzelnen Wurf"
+          "text": "Techniktraining für einzelne Bewegungen"
         },
         {
           "id": "d",
@@ -1449,6 +1735,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1474,10 +1771,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1500,6 +1797,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1525,10 +1833,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -1551,6 +1859,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -1576,10 +1895,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1602,6 +1921,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1627,10 +1957,10 @@
         "label": "Measuring Physical Activity Intensity",
         "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
         "publisher": "Centers for Disease Control and Prevention",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -1674,6 +2004,17 @@
           "rightId": "y"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1699,10 +2040,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -1758,6 +2099,17 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1783,10 +2135,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1809,6 +2161,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1834,10 +2197,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1860,6 +2223,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1885,16 +2259,16 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "The molecular athlete: exercise physiology from mechanisms to medals",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
         "publisher": "Physiological Reviews",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1917,6 +2291,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1942,16 +2327,16 @@
         "label": "The molecular athlete: exercise physiology from mechanisms to medals",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
         "publisher": "Physiological Reviews",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1974,6 +2359,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1999,10 +2395,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2025,6 +2421,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2050,10 +2457,10 @@
         "label": "The molecular athlete: exercise physiology from mechanisms to medals",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
         "publisher": "Physiological Reviews",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2076,6 +2483,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2101,10 +2519,10 @@
         "label": "The molecular athlete: exercise physiology from mechanisms to medals",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
         "publisher": "Physiological Reviews",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2127,6 +2545,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2152,10 +2581,10 @@
         "label": "Sleep and the athlete: narrative review and 2021 expert consensus recommendations",
         "url": "https://bjsm.bmj.com/content/55/7/356",
         "publisher": "British Journal of Sports Medicine",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2178,6 +2607,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2203,10 +2643,10 @@
         "label": "The molecular athlete: exercise physiology from mechanisms to medals",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
         "publisher": "Physiological Reviews",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2229,6 +2669,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2254,10 +2705,10 @@
         "label": "The molecular athlete: exercise physiology from mechanisms to medals",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10110736/",
         "publisher": "Physiological Reviews",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2280,6 +2731,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2305,10 +2767,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2331,12 +2793,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:54759199-da4c-5256-831b-6780b7072b7b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2353,13 +2826,13 @@
     ],
     "sources": [
       {
-        "label": "Physical activity",
-        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
-        "publisher": "World Health Organization, Regional Office for Europe",
-        "checkedAt": "2026-12-05"
+        "label": "Physical activity – WHO recommendations",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2382,12 +2855,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0f54a600-86e0-572b-996c-d98c6e64287d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2404,13 +2888,13 @@
     ],
     "sources": [
       {
-        "label": "Physical activity",
-        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
-        "publisher": "World Health Organization, Regional Office for Europe",
-        "checkedAt": "2026-12-05"
+        "label": "Physical activity – WHO recommendations",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2433,12 +2917,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:74505bb3-4464-5c21-bc4a-73252f48a4aa",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2455,13 +2950,13 @@
     ],
     "sources": [
       {
-        "label": "Physical activity",
-        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
-        "publisher": "World Health Organization, Regional Office for Europe",
-        "checkedAt": "2026-12-05"
+        "label": "Physical activity – WHO recommendations",
+        "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+        "publisher": "World Health Organization",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2484,6 +2979,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2509,10 +3015,10 @@
         "label": "Physical activity",
         "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
         "publisher": "World Health Organization, Regional Office for Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2535,6 +3041,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2560,10 +3077,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2586,6 +3103,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2611,10 +3139,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2637,6 +3165,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2662,10 +3201,10 @@
         "label": "A Guide to Physical Activity – Section 1.8: Training Principles",
         "url": "https://open.lib.umn.edu/physicalactivity/open/download?type=print_pdf#page=39",
         "publisher": "University of Minnesota Libraries Publishing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -2721,6 +3260,17 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2746,10 +3296,10 @@
         "label": "History of the IOC / Origin of the Olympic Games",
         "url": "https://www.olympics.com/ioc/history",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2772,6 +3322,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2797,10 +3358,10 @@
         "label": "History of the IOC / Origin of the Olympic Games",
         "url": "https://www.olympics.com/ioc/history",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2823,6 +3384,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2848,10 +3420,10 @@
         "label": "History of the IOC / Origin of the Olympic Games",
         "url": "https://www.olympics.com/ioc/history",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -2883,6 +3455,17 @@
           "rightId": "y"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -2908,10 +3491,10 @@
         "label": "History of the IOC / Origin of the Olympic Games",
         "url": "https://www.olympics.com/ioc/history",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2934,6 +3517,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2959,10 +3553,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2985,6 +3579,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3010,10 +3615,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3036,6 +3641,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3061,10 +3677,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3087,6 +3703,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3112,10 +3739,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3138,6 +3765,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3163,10 +3801,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -3210,6 +3848,17 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3235,10 +3884,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -3261,6 +3910,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -3286,10 +3946,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -3312,6 +3972,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -3337,10 +4008,10 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -3363,6 +4034,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -3385,13 +4067,13 @@
     ],
     "sources": [
       {
-        "label": "The Olympic Movement – Factsheet",
-        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "label": "1921: Founding of the IOC Executive Board",
+        "url": "https://www.olympics.com/ioc/1921-founding-of-the-ioc-executive-board",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3414,12 +4096,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:2edd7523-b396-5c62-89a8-33005549f65b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -3432,17 +4125,17 @@
     "difficulty": "medium",
     "learningObjective": "Den historischen Beginn der Stoke-Mandeville-Wettbewerbe datieren.",
     "hints": [
-      "Das Ereignis fand parallel zur Eröffnungsfeier der Londoner Spiele 1948 statt."
+      "Die Wettbewerbe waren zeitlich mit den Olympischen Spielen in London verbunden."
     ],
     "sources": [
       {
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3465,6 +4158,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3490,10 +4194,10 @@
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3516,6 +4220,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3541,10 +4256,10 @@
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3567,6 +4282,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3592,10 +4318,10 @@
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3618,6 +4344,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3643,10 +4380,10 @@
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "leftItems": [
         {
@@ -3690,6 +4427,17 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -3715,10 +4463,10 @@
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3741,6 +4489,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3766,10 +4525,10 @@
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3792,6 +4551,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3817,10 +4587,10 @@
         "label": "International Charter of Physical Education, Physical Activity and Sport",
         "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3843,6 +4613,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3868,10 +4649,10 @@
         "label": "International Charter of Physical Education, Physical Activity and Sport",
         "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3894,6 +4675,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3919,10 +4711,10 @@
         "label": "International Charter of Physical Education, Physical Activity and Sport",
         "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3945,6 +4737,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3970,10 +4773,10 @@
         "label": "International Charter of Physical Education, Physical Activity and Sport",
         "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3996,6 +4799,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4021,22 +4835,22 @@
         "label": "The Olympic Movement – Factsheet",
         "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "Paralympics History – Evolution of the Paralympic Movement",
         "url": "https://www.paralympic.org/ipc/history",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "International Charter of Physical Education, Physical Activity and Sport",
         "url": "https://www.unesco.org/en/sport-and-anti-doping/international-charter-sport",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "leftItems": [
         {
@@ -4080,12 +4894,23 @@
           "rightId": "z"
         }
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d321a1a9-c69b-5099-8007-3aadac3e37ab",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4102,19 +4927,13 @@
     ],
     "sources": [
       {
-        "label": "Integrity at competitions",
-        "url": "https://www.olympics.com/ioc/integrity",
-        "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
-      },
-      {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Ethik-Code – Respekt, Würde, Fair Play und Integrität",
+        "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4137,12 +4956,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:19a70003-f7c2-51f3-8b5f-7a1e98dc53cd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4159,13 +4989,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Ethik-Code – Respekt, Würde, Fair Play und Integrität",
+        "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4188,12 +5018,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:043cb5bd-7425-5394-9a69-d95d46756718",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4210,19 +5051,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Ethik-Code – Respekt, Würde, Fair Play und Integrität",
+        "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
-      },
-      {
-        "label": "Integrity at competitions",
-        "url": "https://www.olympics.com/ioc/integrity",
-        "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4245,12 +5080,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:842f2c6d-6b1a-5d98-8851-e78b64cb28fe",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4267,13 +5113,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Ethik-Code – Respekt, Würde, Fair Play und Integrität",
+        "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4296,12 +5142,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7558684b-59b7-53e7-8cda-997822c8e0d7",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4318,13 +5175,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Ethik-Code – Respekt, Würde, Fair Play und Integrität",
+        "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4347,12 +5204,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ae2db3a0-f527-584c-b96b-653f2425441d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4369,19 +5237,13 @@
     ],
     "sources": [
       {
-        "label": "Integrity at competitions",
-        "url": "https://www.olympics.com/ioc/integrity",
-        "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
-      },
-      {
         "label": "Prevention of competition manipulation",
         "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4404,12 +5266,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0064ce6d-c3da-50ff-a67b-c514d303ec9c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4426,19 +5299,13 @@
     ],
     "sources": [
       {
-        "label": "Prevention of competition manipulation",
-        "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
+        "label": "IOC Integrity Hotline – reporting and investigations",
+        "url": "https://www.olympics.com/ioc/prevention-competition-manipulation/intelligence-investigations",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
-      },
-      {
-        "label": "Integrity at competitions",
-        "url": "https://www.olympics.com/ioc/integrity",
-        "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4461,12 +5328,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9b3e4d82-75b6-5b60-9ae7-9682478906e1",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4483,13 +5361,13 @@
     ],
     "sources": [
       {
-        "label": "Integrity at competitions",
+        "label": "IOC Code of Ethics and conflict-of-interest rules",
         "url": "https://www.olympics.com/ioc/integrity",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4512,12 +5390,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:dec48f97-3af5-5da3-bc1b-270aca3008be",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4534,13 +5423,19 @@
     ],
     "sources": [
       {
-        "label": "Integrity at competitions",
-        "url": "https://www.olympics.com/ioc/integrity",
-        "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-05"
+        "label": "2026 Prohibited List",
+        "url": "https://www.wada-ama.org/sites/default/files/2025-09/2026list_en_final_clean_september_2025.pdf?embed=true",
+        "publisher": "World Anti-Doping Agency",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "World Anti-Doping Code – criteria for prohibited substances",
+        "url": "https://www.wada-ama.org/sites/default/files/resources/files/2021_wada_code.pdf",
+        "publisher": "World Anti-Doping Agency",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4563,12 +5458,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:be8ac20d-571e-5975-bd0d-964cd76e2f0f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4585,19 +5491,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Ethik-Code – Respekt, Würde, Fair Play und Integrität",
+        "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
-      },
-      {
-        "label": "Der Safe Sport Code",
-        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
-        "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4620,12 +5520,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0e1008cc-3525-5c10-8196-2c77bf6bd422",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4642,13 +5553,13 @@
     ],
     "sources": [
       {
-        "label": "Der Safe Sport Code",
+        "label": "DOSB Muster Safe Sport Code – aktuelle Fassung und FAQ",
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4671,12 +5582,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7e8c36f0-4bc4-5caa-8e20-e0ff5e57cd23",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4693,13 +5615,13 @@
     ],
     "sources": [
       {
-        "label": "Der Safe Sport Code",
+        "label": "DOSB Muster Safe Sport Code – aktuelle Fassung und FAQ",
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4722,12 +5644,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:aeca9809-aec6-5b7c-8339-a5313104a3c1",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4744,19 +5677,13 @@
     ],
     "sources": [
       {
-        "label": "Der Safe Sport Code",
+        "label": "DOSB Muster Safe Sport Code – aktuelle Fassung und FAQ",
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
-      },
-      {
-        "label": "FAQs zum Safe Sport Code",
-        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
-        "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4779,12 +5706,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7aa63798-fcd7-5967-a04e-a7b3e4dcb891",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4801,19 +5739,13 @@
     ],
     "sources": [
       {
-        "label": "Der Safe Sport Code",
+        "label": "DOSB Muster Safe Sport Code – aktuelle Fassung und FAQ",
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
-      },
-      {
-        "label": "FAQs zum Safe Sport Code",
-        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
-        "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4836,12 +5768,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8a38eece-1066-5247-9551-720bdd37d5ce",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4858,13 +5801,13 @@
     ],
     "sources": [
       {
-        "label": "Inklusion – gleichberechtigte Teilhabe von Menschen mit und ohne Behinderungen",
+        "label": "Inklusion – gleichberechtigte Teilhabe im Sport",
         "url": "https://www.dosb.de/themen/mensch-und-sportverein/diversitaet-und-teilhabe/inklusion",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4887,12 +5830,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:79f38c10-8c67-5c19-b43a-379cbbfe812e",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4909,13 +5863,13 @@
     ],
     "sources": [
       {
-        "label": "Article 30 – Participation in cultural life, recreation, leisure and sport",
+        "label": "UN-Behindertenrechtskonvention, Artikel 30",
         "url": "https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-30-participation-in-cultural-life-recreation-leisure-and-sport.html",
-        "publisher": "Vereinte Nationen",
-        "checkedAt": "2026-12-05"
+        "publisher": "United Nations",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4938,12 +5892,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:87a6385c-d3ac-53f6-b265-c4b7464938c7",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4960,13 +5925,13 @@
     ],
     "sources": [
       {
-        "label": "Unified Sports – Gemeinsam stark",
-        "url": "https://specialolympics.de/berlin/mitmachen/fuer-unified-partnerinnen",
-        "publisher": "Special Olympics Deutschland in Berlin e.V.",
-        "checkedAt": "2026-12-05"
+        "label": "Unified Sports – gemeinsamer Sport mit und ohne geistige Beeinträchtigung",
+        "url": "https://www.specialolympics.de/sport/unified-sports/",
+        "publisher": "Special Olympics Deutschland",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4989,12 +5954,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d841ae64-a403-56e8-a0dc-e12afc85d6f2",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5011,13 +5987,13 @@
     ],
     "sources": [
       {
-        "label": "Classification",
+        "label": "IPC Classification – purpose and sport-specific systems",
         "url": "https://www.paralympic.org/classification",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5040,12 +6016,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8869d2ef-0885-5ff1-829b-9be38fb04a53",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5062,13 +6049,13 @@
     ],
     "sources": [
       {
-        "label": "Classification",
+        "label": "IPC Classification – purpose and sport-specific systems",
         "url": "https://www.paralympic.org/classification",
         "publisher": "International Paralympic Committee",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5091,12 +6078,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:484bc43c-fc1e-52a1-88cc-dce761e249dc",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5113,13 +6111,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "Ehrenamt und Engagement im Sport",
+        "url": "https://www.dosb.de/themen/mensch-und-sportverein/ehrenamt-und-engagement",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5142,12 +6140,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e69ee9f7-f5cb-56c5-abb4-877e7c541fdf",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5164,13 +6173,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
-        "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "label": "Kinderrechte – Beteiligung und Mitbestimmung",
+        "url": "https://www.dsj.de/themen/kinderrechte",
+        "publisher": "Deutsche Sportjugend",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5193,12 +6202,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bc2d9f18-a322-5e86-8db8-ca7b073a25a0",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5215,13 +6235,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "Sport und Demokratie – Sportvereine als Orte des Zusammenhalts",
+        "url": "https://www.dosb.de/themen/werte-des-sports/sport-und-demokratie",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5244,12 +6264,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:21b306bd-d845-5467-bf47-bac0c3eed8b5",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5266,13 +6297,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "Good Governance im DOSB",
+        "url": "https://www.dosb.de/ueber-uns/leitbild/good-governance",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5295,12 +6326,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a612f83c-b8e4-559b-8bc3-2db0855f7395",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5317,13 +6359,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Ethik-Code – Respekt, Würde, Fair Play und Integrität",
+        "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5346,12 +6388,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ad47a8e6-f29c-5889-9b56-4100f821fc3b",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5368,13 +6421,13 @@
     ],
     "sources": [
       {
-        "label": "DOSB Ethik-Code 2023",
-        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "label": "DOSB Muster Safe Sport Code – aktuelle Fassung und FAQ",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5397,6 +6450,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   }
 ]

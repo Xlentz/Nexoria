@@ -52,7 +52,7 @@ class ThinkingIntegrationTests(unittest.TestCase):
                 self.assertIn(payload["correctOptionIds"][0], option_ids)
             else:
                 self.assertIn(payload["expectedAnswer"], payload["acceptedAnswers"])
-                self.assertEqual(payload["normalization"], ["trim", "case-insensitive"])
+                self.assertEqual(payload["normalization"], ["trim", "case-insensitive", "collapse-whitespace"])
 
     def test_learning_results_use_existing_local_storage_service(self):
         self.assertIn("saveTaskResult", self.thinking_page)

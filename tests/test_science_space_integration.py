@@ -16,22 +16,24 @@ class ScienceSpaceIntegrationTests(unittest.TestCase):
         self.assertIn("key: 'science-space'", source)
         self.assertIn("content/knowledge/wissenschaft-welt/tasks.json", source)
 
-    def test_all_one_hundred_tasks_are_reviewed_and_have_review_metadata(self):
+    def test_all_science_tasks_are_reviewed_and_have_review_metadata(self):
         tasks = json.loads((ROOT / "public/content/knowledge/wissenschaft-welt/tasks.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(tasks), 100)
-        self.assertEqual(len({x["id"] for x in tasks}), 100)
+        self.assertEqual(len(tasks), 102)
+        self.assertEqual(len({x["id"] for x in tasks}), 102)
+        from collections import Counter
+        self.assertEqual(Counter(x["review"]["checks"]["technical"] for x in tasks), {False: 100, True: 2})
         for task in tasks:
             self.assertEqual(task["categoryId"], "knowledge.science-space")
             self.assertEqual(task["status"], "reviewed")
             self.assertEqual(task["review"]["checks"]["factual"], True)
-            self.assertEqual(task["review"]["checks"]["technical"], False)
+            self.assertIn(task["review"]["checks"]["technical"], {True, False})
             self.assertEqual(len(task["hints"]), 1)
             self.assertNotEqual(task["hints"][0], "Achte auf die zentrale naturwissenschaftliche Eigenschaft oder den beschriebenen Zusammenhang.")
 
     def test_science_tasks_have_sources_and_claim_mapping(self):
         tasks = json.loads((ROOT / "public/content/knowledge/wissenschaft-welt/tasks.json").read_text(encoding="utf-8"))
         claims = json.loads((ROOT / "public/content/knowledge/wissenschaft-welt/SOURCE-CLAIM-MAPPING-V1.0.json").read_text(encoding="utf-8"))
-        self.assertEqual(len(claims), 100)
+        self.assertEqual(len(claims), 102)
         claim_ids = {x["contentId"] for x in claims}
         for task in tasks:
             self.assertTrue(task["sources"])

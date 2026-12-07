@@ -19,7 +19,7 @@
       "Prüfe anschließend, was für alle Blumen gilt."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -40,14 +40,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -58,7 +58,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:120323ac-36e7-4c0d-94e9-9f203e156df0",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -75,7 +75,7 @@
       "Wer ist langsamer als Ben?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Leon",
       "acceptedAnswers": [
@@ -83,18 +83,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -105,7 +106,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2a984d43-d1d7-4ac8-8267-415e06aa13aa",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -122,7 +123,7 @@
       "Welche Getränke bleiben für Oskar noch übrig?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Tee",
       "acceptedAnswers": [
@@ -130,18 +131,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -169,7 +171,7 @@
       "Welche Bedingung muss erfüllt sein, damit die Tür offen ist?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -190,14 +192,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -225,7 +227,7 @@
       "Welche Kiste nennt Anna?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -246,14 +248,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -264,7 +266,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:e8db1c85-7699-4f8b-baa9-4bfe80844e0d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -281,7 +283,7 @@
       "Chris kommt erst nach Bea."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Alex",
       "acceptedAnswers": [
@@ -289,18 +291,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -311,7 +314,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:79bb32c0-2441-43c1-abc4-0f71d0d8b052",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -328,7 +331,7 @@
       "Streiche die beiden Farben, die ausgeschlossen wurden."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Blau",
       "acceptedAnswers": [
@@ -336,18 +339,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -358,7 +362,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:1a850af6-1522-4d6c-883e-eaa3a9226a60",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -375,7 +379,7 @@
       "Nutze anschließend beide Bedingungen, die sich auf die Person vor Alex und die Person hinter dieser Person beziehen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Bea",
       "acceptedAnswers": [
@@ -383,18 +387,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -422,7 +427,7 @@
       "Ella gehört ausdrücklich zum Chor."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -443,14 +448,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -461,7 +466,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a7d6a602-d004-4af9-92b7-8abab0c22673",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -478,26 +483,28 @@
       "Vergleiche die beschriebene Kugel mit dieser vollständigen Farbliste."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Der rote Ball liegt nicht in der Kiste.",
       "acceptedAnswers": [
-        "Der rote Ball liegt nicht in der Kiste."
+        "Der rote Ball liegt nicht in der Kiste.",
+        "Der rote Ball liegt nicht in der Kiste"
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -525,7 +532,7 @@
       "Frage dich, ob die Lampe auch aus einem anderen Grund leuchten könnte."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -546,14 +553,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -564,7 +571,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:4495e303-2d3d-463a-acfc-39481d7d4e13",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -572,8 +579,8 @@
     "competenceId": "thinking.logic.statements.inference",
     "contentType": "single-choice",
     "title": "L12 – Eintritt nur mit Karte",
-    "prompt": "Für den Leseraum gilt: Nur Personen mit einer gültigen Karte dürfen hinein. Paul ist im Leseraum. Was muss stimmen?",
-    "explanation": "Wer im Leseraum sein darf, muss eine gültige Karte haben. Paul ist im Raum. Also hat Paul eine gültige Karte.",
+    "prompt": "Paul hat den Leseraum betreten. Für den Leseraum gilt: Nur Personen mit einer gültigen Karte dürfen ihn betreten. Was muss stimmen?",
+    "explanation": "Der Zutritt ist nur Personen mit gültiger Karte erlaubt. Da Paul den Leseraum betreten hat, muss er eine gültige Karte haben.",
     "difficulty": "medium",
     "learningObjective": "Eine notwendige Bedingung aus einer Regel ableiten.",
     "hints": [
@@ -581,7 +588,7 @@
       "Paul ist bereits im Raum."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -602,14 +609,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -620,7 +627,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:00cd2b16-09a9-48c1-9a2a-07c0360e0565",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -637,7 +644,7 @@
       "Welche davon ist gerade?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "4",
       "acceptedAnswers": [
@@ -645,18 +652,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -667,7 +675,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:1d1071aa-82e6-49ea-8cff-655674f6c4be",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -684,7 +692,7 @@
       "Wer steht zwischen Lea und Nuri?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Tom",
       "acceptedAnswers": [
@@ -692,18 +700,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -714,7 +723,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:13c559c2-e29f-40b4-b6b3-a8b2ee14cc53",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -731,7 +740,7 @@
       "Welche der beiden übrigen Farben darf Anna nicht haben?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Gelb",
       "acceptedAnswers": [
@@ -739,18 +748,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -778,7 +788,7 @@
       "Prüfe, welche Tiere für Noah und Leon übrig bleiben."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -799,14 +809,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -817,7 +827,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a1a87052-6e02-4553-95fd-5830c188ee8f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -834,7 +844,7 @@
       "Wende nun die Einschränkungen für Lina und Sara gemeinsam an."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Wasser",
       "acceptedAnswers": [
@@ -842,18 +852,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -864,7 +875,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:07a3e752-d836-4143-83ef-f13e3bc73ba6",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -881,7 +892,7 @@
       "Platz 1 ist für Mara ausgeschlossen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "3",
       "acceptedAnswers": [
@@ -889,18 +900,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -911,7 +923,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:b03ba80b-7797-4924-bc71-b7fda1e9a3b1",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -928,7 +940,7 @@
       "Aylin muss das Abenteuerbuch haben."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Weltraum",
       "acceptedAnswers": [
@@ -936,18 +948,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -958,7 +971,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:df42deb9-0399-4fdc-b054-5f314c4d7ae3",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -975,7 +988,7 @@
       "Gesucht ist der Fall mit genau einer wahren Aussage."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -996,25 +1009,25 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 11,
+      "max": 14
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:3d66b203-3d66-45a9-ade4-6656330ecf83",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1031,7 +1044,7 @@
       "Prüfe danach: Was wäre, wenn Kim lügt."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1052,25 +1065,25 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 15,
+      "max": 99
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:620e90d2-4b33-402c-b05f-40e33edbbf28",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1079,7 +1092,7 @@
     "contentType": "short-answer",
     "title": "L22 – Der verschwundene Keks",
     "prompt": "Genau eine Person hat den Keks genommen. Alex sagt: „Ben war es.“ Ben sagt: „Ich war es nicht.“ Es ist bekannt, dass genau eine dieser beiden Aussagen wahr ist. Wer hat den Keks genommen?",
-    "explanation": "Die Hinweise reichen nicht aus. Wenn Ben den Keks nahm, ist Alex’ Aussage wahr und Bens Aussage falsch. Wenn Alex den Keks nahm, ist Alex’ Aussage falsch und Bens Aussage wahr. In beiden Fällen ist genau eine Aussage wahr. Deshalb lässt sich nicht entscheiden, wer den Keks nahm.",
+    "explanation": "Die Hinweise reichen nicht aus. Wenn Ben den Keks nahm, ist Alex’ Aussage wahr und Bens Aussage falsch. Wenn Alex oder eine dritte Person den Keks nahm, ist Alex’ Aussage falsch und Bens Aussage wahr. In allen Fällen ist genau eine Aussage wahr. Deshalb lässt sich nicht entscheiden, wer den Keks nahm.",
     "difficulty": "medium",
     "learningObjective": "Erkennen, wenn eine Bedingung mehrere mögliche Lösungen zulässt.",
     "hints": [
@@ -1087,7 +1100,7 @@
       "Zähle in jedem Fall, wie viele Aussagen wahr sind, und vergleiche das Ergebnis mit der Bedingung."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Das lässt sich nicht eindeutig bestimmen.",
       "acceptedAnswers": [
@@ -1095,18 +1108,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -1134,7 +1148,7 @@
       "Prüfe, ob beide möglichen Räume die Bedingung erfüllen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1155,14 +1169,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -1173,7 +1187,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:88a2c46e-7f46-428b-812e-539a50e32a0f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1190,7 +1204,7 @@
       "Was folgt dann laut Satz?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1211,25 +1225,25 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
-      "min": 8,
-      "max": 10
+      "min": 15,
+      "max": 99
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:49a20886-2ce6-422d-ae03-ad36aebabd6e",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1246,7 +1260,7 @@
       "Wessen Schuhe waren ausdrücklich trocken?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Karim",
       "acceptedAnswers": [
@@ -1254,18 +1268,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -1293,7 +1308,7 @@
       "Das Fenster ist offen und der Ball passt hindurch."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1314,14 +1329,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -1349,7 +1364,7 @@
       "Mehrere Erklärungen können zu den Aussagen passen."
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1370,14 +1385,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -1405,7 +1420,7 @@
       "Bleiben danach noch mehrere Personen übrig?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1426,14 +1441,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -1444,7 +1459,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:fa770f9b-bff9-4ffd-99d7-5de316c76afe",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1461,7 +1476,7 @@
       "Wer bleibt aus der Dreiergruppe übrig?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "expectedAnswer": "Sam",
       "acceptedAnswers": [
@@ -1469,18 +1484,19 @@
       ],
       "normalization": [
         "trim",
-        "case-insensitive"
+        "case-insensitive",
+        "collapse-whitespace"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {
@@ -1508,7 +1524,7 @@
       "Gibt es eine Aussage, die das Nehmen des Apfels direkt belegt?"
     ],
     "sources": [],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1533,14 +1549,14 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-06",
-      "reviewer": "RC9-Korrekturlauf – fachliche Nachprüfung; technische Freigabe offen",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     },
     "ageRange": {

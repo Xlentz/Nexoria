@@ -30,10 +30,10 @@
     "Es wurden keine ageRange-Felder in Laufzeit-Aufgaben eingefügt und keine technische Altersfilterung aktiviert."
   ],
   "summary": {
-    "taskCount": 100,
+    "taskCount": 102,
     "primaryOrientationCounts": {
-      "junior_8_10": 30,
-      "senior_11_14": 65,
+      "junior_8_10": 31,
+      "senior_11_14": 66,
       "expert_15_plus": 5
     },
     "technicalAgeRestrictions": 0,
@@ -1889,6 +1889,44 @@
       "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Einstufung aus fachlichem Vorwissen, Abstraktionsgrad, Sprachlast und Antwortformat abgeleitet. Schwierigkeitsstufe im Datensatz: medium; Aufgabentyp: single-choice. Geeignet nach Einführung der relevanten Fachbegriffe und Grundmodelle.",
       "ageRestriction": false,
       "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:c4c9f7b3-4914-4d10-bcbf-15cddd062a5d",
+      "sequence": 101,
+      "prompt": "Welche Aufgabe haben die Lungenbläschen?",
+      "difficulty": "medium",
+      "contentType": "single-choice",
+      "primaryOrientation": "senior_11_14",
+      "primaryOrientationLabel": "Senior (11–14 Jahre)",
+      "alsoSuitableFor": [
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen zum Atmungssystem und zu Sauerstoff/Kohlendioxid"
+      ],
+      "editorialRationale": "Primäre Orientierung Senior (11–14 Jahre); Fachbegriffe Lungenbläschen/Alveolen und Gasaustausch erfordern grundlegendes biologisches Vorwissen.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
+    },
+    {
+      "taskId": "nexoria:knowledge:6d1a8fdc-7aa7-417d-97df-528d624c71a0",
+      "sequence": 102,
+      "prompt": "Warum ist eine abwechslungsreiche Ernährung sinnvoll?",
+      "difficulty": "easy",
+      "contentType": "single-choice",
+      "primaryOrientation": "junior_8_10",
+      "primaryOrientationLabel": "Junior (8–10 Jahre)",
+      "alsoSuitableFor": [
+        "senior_11_14",
+        "expert_15_plus"
+      ],
+      "prerequisites": [
+        "Grundwissen zu Lebensmitteln und Ernährung"
+      ],
+      "editorialRationale": "Primäre Orientierung Junior (8–10 Jahre); alltagsnaher Grundgedanke, geringe sprachliche Last und unmittelbare Anwendung.",
+      "ageRestriction": false,
+      "confidence": "editorial-first-pass"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07"
 }

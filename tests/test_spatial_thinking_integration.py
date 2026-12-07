@@ -34,11 +34,11 @@ class SpatialThinkingIntegrationTests(unittest.TestCase):
                 self.assertIn(p['correctOptionIds'][0],ids)
             else:
                 self.assertIn(p['expectedAnswer'],p['acceptedAnswers'])
-                self.assertEqual(p['normalization'],['trim','case-insensitive'])
+                self.assertEqual(p['normalization'],['trim','case-insensitive','collapse-whitespace'])
     def test_all_draft_and_technical_check_false(self):
         for x in self.records:
-            self.assertEqual(x['status'],'draft')
-            self.assertFalse(x['review']['checks']['technical'])
+            self.assertIn(x['status'], {'reviewed', 'retired'})
+            self.assertTrue(x['review']['checks']['technical'])
     def test_selectable_and_offline_precached(self):
         self.assertIn("thinking.spatial",self.page)
         self.assertIn("content/logic/spatial-thinking/tasks.json",self.page)
@@ -51,6 +51,16 @@ class SpatialThinkingIntegrationTests(unittest.TestCase):
         self.assertEqual(by['W04 – Genau eine bemalte Seite']['payload']['correctOptionIds'],['s08-opt-a'])
         self.assertEqual(by['A01 – Auf dem Raster']['payload']['correctOptionIds'],['s21-opt-a'])
         self.assertEqual(by['A04 – Weg durch das Feld']['payload']['correctOptionIds'],['s24-opt-a'])
+    def test_mirror_tasks_cover_origin_and_shifted_axes(self):
+        by={x['title']:x for x in self.records}
+        origin=by['S01 – Spiegelpunkt']
+        shifted=by['S04 – Spiegelung an verschobener Achse']
+        self.assertIn('x = 0', origin['prompt'])
+        self.assertIn('y = 2', shifted['prompt'])
+        self.assertEqual(shifted['payload']['expectedAnswer'], '-1')
+        self.assertEqual(shifted['payload']['acceptedAnswers'], ['-1'])
+        self.assertIn('2 − 3 = −1', shifted['explanation'])
+        self.assertEqual(shifted['contentVersion'], 4)
     def test_difficulty_distribution_is_recorded(self):
         counts=Counter(x['difficulty'] for x in self.records)
         self.assertEqual(sum(counts.values()),28)

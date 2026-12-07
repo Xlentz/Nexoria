@@ -1,41 +1,42 @@
 {
   "release": "NEXORIA V0.9.3",
   "categoryId": "knowledge.science-space",
-  "taskCount": 100,
+  "taskCount": 102,
   "topicDistribution": {
     "Astronomie und Sonnensystem": 15,
     "Sterne, Galaxien und Universum": 10,
     "Raumfahrt und Weltraumforschung": 15,
     "Physik und Naturgesetze": 30,
     "Chemie und Materie": 15,
-    "Wissenschaftliches Arbeiten und Experimente": 15
+    "Wissenschaftliches Arbeiten und Experimente": 15,
+    "Humanbiologie und Ernährung": 2
   },
   "typeDistribution": {
-    "single-choice": 57,
+    "single-choice": 59,
     "short-answer": 20,
     "matching": 13,
     "ordering": 10
   },
   "difficultyDistribution": {
-    "easy": 46,
-    "medium": 48,
+    "easy": 47,
+    "medium": 49,
     "hard": 6
   },
   "status": "reviewed",
   "automatedChecks": {
-    "schemaValidation": "PASS 100/100",
+    "schemaValidation": "PASS 102/102",
     "qualityGate": "PASS_WITH_TECHNICAL_BUILD_PENDING",
     "blockingIssues": 0,
     "editorialWarnings": 15,
     "pythonUnitTests": "12/12 PASS",
     "adaptiveAndRotationTests": "10/10 PASS",
-    "uniqueIds": 100,
+    "uniqueIds": 102,
     "statusDistribution": {
-      "reviewed": 100
+      "reviewed": 102
     },
     "productionBuild": "BLOCKED – npm ci timed out; offline retry failed because required packages are not cached."
   },
-  "editorialChecks": "Fachredaktionelle Einzelprüfung aller 100 Aufgaben abgeschlossen. Antwortlogik, Erklärungen, Hinweise, Dubletten und Altersorientierung geprüft. Fünf redundante Aufgabenformulierungen/-formate wurden korrigiert; 97 generische Hinweise wurden aufgabenspezifisch ersetzt. Quellenbelege sind im Claim-Mapping dokumentiert.",
+  "editorialChecks": "Fachredaktionelle Einzelprüfung aller 102 Aufgaben abgeschlossen. Die zwei nachträglich aus Natur & Umwelt umklassifizierten Aufgaben zu Gasaustausch und Ernährung wurden fachlich, didaktisch, quellenbezogen und technisch geprüft.",
   "limitations": [
     "Die Alterszuordnung ist eine redaktionelle Orientierung und keine empirisch validierte Altersnorm.",
     "Der TypeScript-/Vite-Produktionsbuild konnte wegen nicht installierbarer npm-Abhängigkeiten nicht ausgeführt werden.",
@@ -43,5 +44,5 @@
   ],
   "reviewRevision": "V0.9.3",
   "editorialStatus": "reviewed_for_private_circle; production_build_pending",
-  "note": "Redaktionelle Freigabe für einen begrenzten privaten Testkreis. Kein öffentlicher Release und kein Status published."
+  "note": "Zwei Datensätze aus Natur & Umwelt wurden am 07.12.2026 mit stabilen IDs in das Thema Humanbiologie und Ernährung verschoben. Kein Status published."
 }

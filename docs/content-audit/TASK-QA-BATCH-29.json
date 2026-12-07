@@ -1,0 +1,487 @@
+{
+  "batchId": "denkraum-strategie-planung-rc13-01",
+  "reviewDate": "2026-12-07",
+  "total": 28,
+  "reviewed": 25,
+  "retired": 3,
+  "draft": 0,
+  "published": 0,
+  "tasks": [
+    {
+      "contentId": "nexoria:thinking:15a2c3be-b89e-4457-b8cc-bebe05db16d0",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 0,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:d077b83d-dbd5-4be4-8db9-d1aa35b65a49",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 1,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:bae71631-8f8c-446c-8019-17e95ef234b9",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 2,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:b6c913b0-d235-46f4-98f9-104dd228f860",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 3,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:0f18162d-62d8-49b1-a904-7f9fb63b82ae",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 4,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:bce302fb-6084-4da7-a25b-b62042c73df0",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 5,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:5f9fdba5-2ec4-4f0e-a47e-b936e23dae3b",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 6,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:892d0c4c-0c8a-49ca-881d-54a06241486f",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 7,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:dcd2873a-bbd5-4163-b018-bfd6dc96a0d1",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 8,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:8e6bc7dc-7a13-4780-8d96-e0e3d8a99009",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 9,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:d1a70d44-acc5-443c-ba10-1df8e46311e5",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 10,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:04bb46a9-98b6-4ce8-84c0-218a6d65b1dc",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 11,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:4bc5abc3-1731-4cd5-8bf4-7d7768e35679",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 12,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:324f45fe-3b29-4310-a4b3-24f3a59a0da7",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 13,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:ab37487c-5200-4243-b5fb-ea86f4fd6c5c",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 14,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:5015a459-7329-4280-9e56-940dd49c8d68",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 15,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:30140911-eb8a-4afb-af70-302d6cc04a50",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 16,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:f9ed335d-a365-48fc-8b2b-28d7871099fc",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 17,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:1a92e89c-0cd2-4a57-92e8-0fe91094852f",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 18,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:c9f61f7e-83ba-4265-9426-f738e819df05",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 19,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: die Auswahl und Addition der Punkte innerhalb eines Zeitbudgets wird in Aufgabe 25 als Auswahlentscheidung geprüft.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:d085aa6f-c6b5-446d-aba0-b14c9bb91cbe",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 20,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:b19ecb9f-7b67-432d-ac1d-63d0b19a4de9",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 21,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:fbd54b86-8af6-4775-8f84-7ed882ec444f",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 22,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: die zulässigen Ein- oder Zwei-Schritt-Züge zum Zielfeld werden bereits in Aufgabe 21 geprüft.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:a84adaed-f5dd-4b6e-b59e-82a364cf8184",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 23,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:a682d579-364b-4d58-a63c-7d827daa10cc",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 24,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:6f9e1660-4abe-4617-910a-29ea7e870eea",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 25,
+      "status": "retired",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      },
+      "blockingNote": "Redundanz: das Addieren aufeinanderfolgender Arbeitsschritte wird bereits in Aufgabe 12 anhand eines vollständigen Ablaufs geprüft.",
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:0d261f3a-30f9-4ff3-839d-97d7fdf2501a",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 26,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    },
+    {
+      "contentId": "nexoria:thinking:2d3d6e48-76da-4148-8cfc-9b0f2a623732",
+      "sourceFile": "public/content/logic/strategy-planning/tasks.json",
+      "sourceIndex": 27,
+      "status": "reviewed",
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      },
+      "blockingNote": null,
+      "contentChanges": []
+    }
+  ]
+}

@@ -19,13 +19,15 @@ class TechnologyDigitalIntegrationTests(unittest.TestCase):
         sw = (ROOT / "scripts/generate-sw.mjs").read_text(encoding="utf-8")
         self.assertIn("./content/knowledge/technik-digitales/tasks.json", sw)
 
-    def test_all_100_tasks_are_available_as_drafts(self):
+    def test_all_100_tasks_are_available_and_audited(self):
         tasks = json.loads((CONTENT / "tasks.json").read_text(encoding="utf-8"))
         self.assertEqual(len(tasks), 100)
         self.assertEqual(len({x["id"] for x in tasks}), 100)
+        from collections import Counter
+        self.assertEqual(Counter(task["status"] for task in tasks), {"reviewed": 91, "retired": 9})
         for task in tasks:
             self.assertEqual(task["categoryId"], "knowledge.technology-digital")
-            self.assertEqual(task["status"], "draft")
+            self.assertIn(task["status"], {"reviewed", "retired"})
             self.assertTrue(task["topicId"])
             self.assertTrue(task["competenceId"])
             self.assertTrue(task["sources"])

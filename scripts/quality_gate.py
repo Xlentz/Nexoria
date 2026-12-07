@@ -54,12 +54,21 @@ def inspect(tasks):
             texts=[o.get("text","") for o in opts]
             if len(opts)<3 or len(correct)!=1: issues.append(f"{label}: Single Choice benötigt mindestens 3 Optionen und genau 1 Lösung.")
             if len({x.strip().casefold() for x in texts}) != len(texts): issues.append(f"{label}: doppelte Antwortoptionen.")
-            if any(len(x.split())<2 for x in texts):
-                warnings.append(f"{label}: sehr kurze Antwortoption – Plausibilität redaktionell prüfen.")
+            # Single-word answers are normal for names, places, units, numbers and terms.
+            # Flag only isolated short options in strongly length-imbalanced option sets.
+            lengths=[len(x.split()) for x in texts]
+            short_count=sum(n < 2 for n in lengths)
+            if short_count == 1 and lengths and max(lengths) >= 4 and max(lengths)-min(lengths) >= 3:
+                warnings.append(f"{label}: einzelne Antwortoption deutlich kürzer als die übrigen – Plausibilität redaktionell prüfen.")
         elif t.get("contentType") not in {"ordering","matching"}:
             issues.append(f"{label}: unbekannter Aufgabentyp.")
-        if "?" not in t.get("prompt","") and t.get("contentType") in {"single-choice","short-answer"}:
-            warnings.append(f"{label}: Fragestellung ohne Fragezeichen – Form prüfen.")
+        # Prompts can be questions or imperative exercise instructions. Check sentence
+        # punctuation, not the presence of a question mark; quoted sentences may close
+        # with a quotation mark after their punctuation.
+        prompt=t.get("prompt","").strip()
+        punctuation_checked=re.sub(r'[\"\'»”’“‟\)\]]+$', '', prompt).rstrip()
+        if t.get("contentType") in {"single-choice","short-answer"} and punctuation_checked and punctuation_checked[-1] not in ".?!…":
+            warnings.append(f"{label}: Prompt ohne abschließendes Satzzeichen – Form prüfen.")
         if len(t.get("prompt","").split()) > 28:
             warnings.append(f"{label}: lange Fragestellung – Lesbarkeit prüfen.")
         if len(t.get("explanation","").split()) < 8:

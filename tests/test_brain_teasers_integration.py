@@ -34,14 +34,14 @@ class BrainTeasersIntegrationTests(unittest.TestCase):
                 self.assertEqual(len(p['correctOptionIds']),1,task['title']); self.assertIn(p['correctOptionIds'][0],ids,task['title'])
             else:
                 self.assertIn(p['expectedAnswer'],p['acceptedAnswers'],task['title'])
-                self.assertEqual(p['normalization'],['trim','case-insensitive'])
-    def test_all_draft_and_review_flags(self):
+                self.assertEqual(p['normalization'],['trim','case-insensitive','collapse-whitespace'])
+    def test_audit_status_and_review_flags(self):
         for x in self.records:
-            self.assertEqual(x['status'],'draft'); self.assertTrue(x['review']['checks']['factual'])
+            self.assertIn(x['status'], {'reviewed', 'retired'}); self.assertTrue(x['review']['checks']['factual'])
             self.assertTrue(x['review']['checks']['didactic']); self.assertTrue(x['review']['checks']['answerLogic'])
-            self.assertTrue(x['review']['checks']['duplicates']); self.assertFalse(x['review']['checks']['technical'])
+            self.assertEqual(x['review']['checks']['duplicates'], x['status'] == 'reviewed'); self.assertTrue(x['review']['checks']['technical'])
     def test_difficulty_distribution(self):
-        self.assertEqual(Counter(x['difficulty'] for x in self.records),{'easy':10,'medium':12,'hard':6})
+        self.assertEqual(Counter(x['difficulty'] for x in self.records),{'easy':8,'medium':14,'hard':6})
     def test_selectable_precached_and_validated(self):
         self.assertIn('thinking.brain-teasers',self.page)
         self.assertIn('content/logic/brain-teasers/tasks.json',self.page)

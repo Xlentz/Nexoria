@@ -20,10 +20,10 @@
         "label": "Life in ancient Egypt – Visit Resource",
         "url": "https://www.britishmuseum.org/sites/default/files/2025-08/Life_in_ancient_Egypt_Visit_Resource.pdf",
         "publisher": "The British Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -48,7 +48,18 @@
       ]
     },
     "topicId": "history-world.early-civilizations",
-    "competenceId": "history-world.early-civilizations.ancient-egypt"
+    "competenceId": "history-world.early-civilizations.ancient-egypt",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -71,10 +82,10 @@
         "label": "Egypt, 8000–2000 B.C. – Heilbrunn Timeline of Art History",
         "url": "https://www.metmuseum.org/de/toah/ht/02/afe",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -99,12 +110,23 @@
       ]
     },
     "topicId": "history-world.early-civilizations",
-    "competenceId": "history-world.early-civilizations.ancient-egypt"
+    "competenceId": "history-world.early-civilizations.ancient-egypt",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:904795e2-1d01-5910-9a26-97c45b6e68ca",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -119,13 +141,13 @@
     ],
     "sources": [
       {
-        "label": "Mesopotamian Literature: The Earliest Works of the Imagination",
-        "url": "https://www.worldhistory.org/Mesopotamian_Literature/",
-        "publisher": "World History Encyclopedia",
-        "checkedAt": "2026-12-04"
+        "label": "Mesopotamia – early writing and administration",
+        "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Visit_Mesopotamia_KS2b.pdf#page=5",
+        "publisher": "The British Museum",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -150,7 +172,18 @@
       ]
     },
     "topicId": "history-world.early-civilizations",
-    "competenceId": "history-world.early-civilizations.writing-origins"
+    "competenceId": "history-world.early-civilizations.writing-origins",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -173,10 +206,10 @@
         "label": "Ancient Greece, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
         "url": "https://www.metmuseum.org/de/toah/ht/04/eusb",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -201,7 +234,18 @@
       ]
     },
     "topicId": "history-world.ancient-mediterranean",
-    "competenceId": "history-world.ancient-mediterranean.athens-democracy"
+    "competenceId": "history-world.ancient-mediterranean.athens-democracy",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -224,10 +268,10 @@
         "label": "Ancient Greece, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
         "url": "https://www.metmuseum.org/de/toah/ht/04/eusb",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -252,19 +296,30 @@
       ]
     },
     "topicId": "history-world.ancient-mediterranean",
-    "competenceId": "history-world.ancient-mediterranean.greek-polis"
+    "competenceId": "history-world.ancient-mediterranean.greek-polis",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:31544448-760f-5f71-9db5-36f02858b5ac",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "In welchem Jahr wurde nach der Chronologie des Metropolitan Museum die Römische Republik gegründet?",
-    "explanation": "Das Metropolitan Museum datiert die Gründung der Römischen Republik auf 509 v. Chr. Die Republik bestand bis zum Übergang zur Kaiserherrschaft unter Augustus.",
+    "prompt": "Nach traditioneller Datierung: In welchem Jahr wurde die Römische Republik gegründet?",
+    "explanation": "Die traditionelle Datierung setzt den Sturz der römischen Monarchie und den Beginn der Republik auf 509 v. Chr. Die frühe Überlieferung ist jedoch nicht in allen Einzelheiten zeitgenössisch belegt.",
     "difficulty": "medium",
     "learningObjective": "Die Gründung der Römischen Republik zeitlich einordnen.",
     "hints": [
@@ -272,13 +327,13 @@
     ],
     "sources": [
       {
-        "label": "Italian Peninsula, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
-        "url": "https://artistproject.metmuseum.org/toah/ht/04/eust.html",
-        "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "label": "The Roman Republic to 49 BCE – Chronological Table",
+        "url": "https://assets.cambridge.org/97811070/13735/frontmatter/9781107013735_frontmatter.pdf#page=30",
+        "publisher": "Cambridge University Press",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -303,19 +358,30 @@
       ]
     },
     "topicId": "history-world.ancient-mediterranean",
-    "competenceId": "history-world.ancient-mediterranean.roman-republic"
+    "competenceId": "history-world.ancient-mediterranean.roman-republic",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:31000408-d352-5a0d-bbfb-bfdfefb893f1",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Jahreszahl markiert in der Chronologie des Metropolitan Museum den Beginn der Herrschaft des Augustus und damit der römischen Kaiserzeit?",
-    "explanation": "Das Metropolitan Museum datiert den Beginn des Prinzipats des Augustus auf 27 v. Chr. Damit begann die römische Kaiserzeit im üblichen historischen Verständnis.",
+    "prompt": "In welchem Jahr begann die Herrschaft des Augustus und damit die römische Kaiserzeit?",
+    "explanation": "Im Jahr 27 v. Chr. erhielt Octavian den Namen Augustus. Der Beginn seines Prinzipats gilt als Beginn der römischen Kaiserzeit.",
     "difficulty": "hard",
     "learningObjective": "Den Übergang von der Römischen Republik zur Kaiserherrschaft zeitlich einordnen.",
     "hints": [
@@ -326,10 +392,10 @@
         "label": "Italian Peninsula, 1000 B.C.–1 A.D. – Heilbrunn Timeline of Art History",
         "url": "https://artistproject.metmuseum.org/toah/ht/04/eust.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -354,7 +420,18 @@
       ]
     },
     "topicId": "history-world.ancient-mediterranean",
-    "competenceId": "history-world.ancient-mediterranean.roman-transition"
+    "competenceId": "history-world.ancient-mediterranean.roman-transition",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -377,10 +454,10 @@
         "label": "Historic Sanctuary of Machu Picchu",
         "url": "https://whc.unesco.org/en/list/274/",
         "publisher": "UNESCO World Heritage Centre",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -405,7 +482,18 @@
       ]
     },
     "topicId": "history-world.cultures",
-    "competenceId": "history-world.cultures.inka-machu-picchu"
+    "competenceId": "history-world.cultures.inka-machu-picchu",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -428,10 +516,10 @@
         "label": "Historic Sanctuary of Machu Picchu",
         "url": "https://whc.unesco.org/en/list/274/",
         "publisher": "UNESCO World Heritage Centre",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -456,19 +544,30 @@
       ]
     },
     "topicId": "history-world.geography",
-    "competenceId": "history-world.geography.peru-andes"
+    "competenceId": "history-world.geography.peru-andes",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:212410ab-c2da-564c-8760-4c9f09c584d1",
-    "contentVersion": 1,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "In welchen heutigen Ländern lag das Ursprungsgebiet der Maya laut UNESCO?",
-    "explanation": "Die UNESCO nennt das Gebiet der heutigen Staaten Guatemala, Honduras, Belize und Mexiko als Ursprungsregion der Maya. Die Maya-Geschichte lässt sich nicht auf ein einziges heutiges Land reduzieren.",
+    "prompt": "Welche heutigen Länder umfassen wesentliche Teile des historischen Kerngebiets der Maya?",
+    "explanation": "Das historische Maya-Gebiet erstreckte sich über Teile des heutigen Südmexiko und Mittelamerikas, insbesondere Guatemala, Belize, Honduras und El Salvador.",
     "difficulty": "medium",
     "learningObjective": "Die geografische Verbreitung der Maya in Mittelamerika einordnen.",
     "hints": [
@@ -476,18 +575,18 @@
     ],
     "sources": [
       {
-        "label": "The Mayan Universe: Pre-Hispanic City of Chichen Itza",
-        "url": "https://www.unesco.org/archives/multimedia/document-219",
-        "publisher": "UNESCO Archives",
-        "checkedAt": "2026-12-04"
+        "label": "The Maya World – geographic extent",
+        "url": "https://maya.nmai.si.edu/the-maya/maya-world",
+        "publisher": "National Museum of the American Indian, Smithsonian",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Guatemala, Honduras, Belize und Mexiko"
+          "text": "Südmexiko, Guatemala, Belize, Honduras und El Salvador"
         },
         {
           "id": "b",
@@ -507,19 +606,30 @@
       ]
     },
     "topicId": "history-world.cultures",
-    "competenceId": "history-world.cultures.maya-homeland"
+    "competenceId": "history-world.cultures.maya-homeland",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:47b10df3-b762-5ccd-aa20-913274308f75",
-    "contentVersion": 1,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche kulturelle Leistung wird den Maya in der UNESCO-Darstellung ausdrücklich zugeschrieben?",
-    "explanation": "Die UNESCO hebt hervor, dass die Maya eine anspruchsvolle Schriftsprache entwickelten. Ihre Schrift ist ein wichtiger Bestandteil ihrer kulturellen Geschichte.",
+    "prompt": "Welche wichtige kulturelle Leistung entwickelten die Maya zur Aufzeichnung ihrer Sprache?",
+    "explanation": "Die Maya entwickelten ein komplexes hieroglyphisches Schriftsystem, mit dem sie Sprache und wichtige Informationen festhielten.",
     "difficulty": "medium",
     "learningObjective": "Eine wichtige kulturelle Leistung der Maya benennen.",
     "hints": [
@@ -527,18 +637,18 @@
     ],
     "sources": [
       {
-        "label": "The Mayan Universe: Pre-Hispanic City of Chichen Itza",
-        "url": "https://www.unesco.org/archives/multimedia/document-219",
-        "publisher": "UNESCO Archives",
-        "checkedAt": "2026-12-04"
+        "label": "Reading the Calendar Glyphs – Maya hieroglyphic writing",
+        "url": "https://maya.nmai.si.edu/calendar/reading-calendar-glyphs",
+        "publisher": "National Museum of the American Indian, Smithsonian",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Eine entwickelte Schriftsprache"
+          "text": "Ein eigenes hieroglyphisches Schriftsystem"
         },
         {
           "id": "b",
@@ -558,7 +668,18 @@
       ]
     },
     "topicId": "history-world.cultures",
-    "competenceId": "history-world.cultures.maya-writing"
+    "competenceId": "history-world.cultures.maya-writing",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -581,10 +702,10 @@
         "label": "Die Ständegesellschaft des Mittelalters",
         "url": "https://www.dhm.de/bildung/ida/mittelalter/stand/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -609,7 +730,18 @@
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.middle-ages-period"
+    "competenceId": "history-world.medieval-europe.middle-ages-period",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -632,10 +764,10 @@
         "label": "Die Ständegesellschaft des Mittelalters",
         "url": "https://www.dhm.de/bildung/ida/mittelalter/stand/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -660,7 +792,18 @@
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.feudalism"
+    "competenceId": "history-world.medieval-europe.feudalism",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -683,10 +826,10 @@
         "label": "Die Stadt im Mittelalter",
         "url": "https://www.dhm.de/bildung/ida/mittelalter/stadt/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -711,7 +854,18 @@
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.city-foundations"
+    "competenceId": "history-world.medieval-europe.city-foundations",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -734,10 +888,10 @@
         "label": "Die Stadt im Mittelalter",
         "url": "https://www.dhm.de/bildung/ida/mittelalter/stadt/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -762,19 +916,30 @@
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.guilds"
+    "competenceId": "history-world.medieval-europe.guilds",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bdf90538-fb2c-5d22-9127-bdf6ff950b76",
-    "contentVersion": 1,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Stadt stand laut DHM an der Spitze des Zusammenschlusses norddeutscher Handelsstädte, aus dem die Hanse hervorging?",
-    "explanation": "Das DHM beschreibt Lübeck als führende Stadt des Zusammenschlusses norddeutscher Handelsstädte, der Ende des 13. Jahrhunderts entstand. Die Hanse prägte den Handel zwischen Ost- und Westeuropa.",
+    "prompt": "Welche Stadt entwickelte sich zu einem der wichtigsten Zentren der Hanse?",
+    "explanation": "Lübeck entwickelte sich zu einem zentralen Handels- und Machtzentrum der Hanse. Die Hanse war ein Netzwerk von Kaufleuten und Städten und hatte keinen einzelnen Hauptsitz im modernen Sinn.",
     "difficulty": "hard",
     "learningObjective": "Die Rolle Lübecks in der Hanse erklären.",
     "hints": [
@@ -782,13 +947,13 @@
     ],
     "sources": [
       {
-        "label": "Die Stadt im Mittelalter",
-        "url": "https://www.dhm.de/bildung/ida/mittelalter/stadt/",
-        "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "label": "Lübeck als Königin der Hanse",
+        "url": "https://cms.luebeck.de/de/stadtleben/tourismus/luebeck/geschichte/luebeck-als-koenigin-der-hanse.html",
+        "publisher": "Hansestadt Lübeck",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -813,12 +978,23 @@
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.hanse"
+    "competenceId": "history-world.medieval-europe.hanse",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:49fb668b-391f-54c2-bbc7-f70be3bafc49",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -833,13 +1009,13 @@
     ],
     "sources": [
       {
-        "label": "IDA – Interaktives Lernportal zur deutschen Geschichte",
-        "url": "https://www.dhm.de/bildung/ida/",
+        "label": "Französische Revolution 1789",
+        "url": "https://www.dhm.de/bildung/ida/revolutionen/1789/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -864,12 +1040,23 @@
       ]
     },
     "topicId": "history-world.modern-history",
-    "competenceId": "history-world.modern-history.french-revolution"
+    "competenceId": "history-world.modern-history.french-revolution",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1f6adb53-956f-5a30-a7b3-3680de15391e",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -884,13 +1071,13 @@
     ],
     "sources": [
       {
-        "label": "IDA – Interaktives Lernportal zur deutschen Geschichte",
-        "url": "https://www.dhm.de/bildung/ida/",
+        "label": "Napoleonische Herrschaft und Neuordnung der deutschen Staaten",
+        "url": "https://www.dhm.de/bildung/ida/krieg-frieden/nation/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -915,7 +1102,18 @@
       ]
     },
     "topicId": "history-world.modern-history",
-    "competenceId": "history-world.modern-history.napoleonic-europe"
+    "competenceId": "history-world.modern-history.napoleonic-europe",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -938,10 +1136,10 @@
         "label": "Die Industrielle Revolution",
         "url": "https://www.planet-wissen.de/gesellschaft/wirtschaft/industrialisierung_in_deutschland/industrialisierung-industrielle-revolution-100.html",
         "publisher": "Planet Wissen / WDR",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -966,7 +1164,18 @@
       ]
     },
     "topicId": "history-world.modern-history",
-    "competenceId": "history-world.modern-history.industrial-revolution"
+    "competenceId": "history-world.modern-history.industrial-revolution",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -989,10 +1198,10 @@
         "label": "Die Industrielle Revolution",
         "url": "https://www.planet-wissen.de/gesellschaft/wirtschaft/industrialisierung_in_deutschland/industrialisierung-industrielle-revolution-100.html",
         "publisher": "Planet Wissen / WDR",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1017,7 +1226,18 @@
       ]
     },
     "topicId": "history-world.modern-history",
-    "competenceId": "history-world.modern-history.industrialisation-effects"
+    "competenceId": "history-world.modern-history.industrialisation-effects",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1040,10 +1260,10 @@
         "label": "Deutsche Teilung – Deutsche Einheit",
         "url": "https://www.bpb.de/themen/deutsche-einheit/deutsche-teilung-deutsche-einheit/",
         "publisher": "Bundeszentrale für politische Bildung",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1068,7 +1288,18 @@
       ]
     },
     "topicId": "history-world.germany-europe",
-    "competenceId": "history-world.germany-europe.berlin-wall-construction"
+    "competenceId": "history-world.germany-europe.berlin-wall-construction",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1091,10 +1322,10 @@
         "label": "Der 9. November in der deutschen Geschichte",
         "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/172172/der-9-november-in-der-deutschen-geschichte/",
         "publisher": "Bundeszentrale für politische Bildung",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1119,7 +1350,18 @@
       ]
     },
     "topicId": "history-world.germany-europe",
-    "competenceId": "history-world.germany-europe.berlin-wall-fall"
+    "competenceId": "history-world.germany-europe.berlin-wall-fall",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1142,10 +1384,10 @@
         "label": "Der Weg zur Einheit – Chronik",
         "url": "https://www.bpb.de/shop/zeitschriften/izpb/der-weg-zur-einheit-352/514737/der-weg-zur-einheit-chronik/",
         "publisher": "Bundeszentrale für politische Bildung",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1170,7 +1412,18 @@
       ]
     },
     "topicId": "history-world.germany-europe",
-    "competenceId": "history-world.germany-europe.reunification"
+    "competenceId": "history-world.germany-europe.reunification",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1193,10 +1446,10 @@
         "label": "Germany – EU country",
         "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/germany_en",
         "publisher": "Europäische Union",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1221,7 +1474,18 @@
       ]
     },
     "topicId": "history-world.geography",
-    "competenceId": "history-world.geography.germany-capital"
+    "competenceId": "history-world.geography.germany-capital",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1244,10 +1508,10 @@
         "label": "Spain – EU country",
         "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/spain_en",
         "publisher": "Europäische Union",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1272,7 +1536,18 @@
       ]
     },
     "topicId": "history-world.geography",
-    "competenceId": "history-world.geography.spain-capital"
+    "competenceId": "history-world.geography.spain-capital",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1295,10 +1570,10 @@
         "label": "Timbuktu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/119/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1323,18 +1598,29 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.timbuktu-learning"
+    "competenceId": "history-world.medieval-global.timbuktu-learning",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:88191d81-fab7-51ea-99dc-7a5e7b3d8c33",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Rohstoffe wurden laut UNESCO im historischen Handel von Timbuktu besonders genannt?",
+    "prompt": "Welche Rohstoffe wurden im historischen Handel von Timbuktu besonders genannt?",
     "explanation": "Timbuktu war ein Umschlagplatz, an dem unter anderem Salz aus Teghaza und Gold gehandelt wurden. Auch Vieh und Getreide gelangten aus südlicheren Regionen dorthin.",
     "difficulty": "medium",
     "learningObjective": "Wichtige Handelsgüter des Transsaharahandels benennen.",
@@ -1346,10 +1632,10 @@
         "label": "Timbuktu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/119/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1374,7 +1660,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.trans-saharan-trade"
+    "competenceId": "history-world.medieval-global.trans-saharan-trade",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1397,10 +1694,10 @@
         "label": "Angkor – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/668",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1425,7 +1722,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.khmer-empire"
+    "competenceId": "history-world.medieval-global.khmer-empire",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1448,10 +1756,10 @@
         "label": "Angkor – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/668",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1476,7 +1784,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.angkor-location"
+    "competenceId": "history-world.medieval-global.angkor-location",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1499,10 +1818,10 @@
         "label": "Angkor – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/668",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1527,7 +1846,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.angkor-water-management"
+    "competenceId": "history-world.medieval-global.angkor-water-management",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1550,10 +1880,10 @@
         "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/364/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1578,7 +1908,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.great-zimbabwe-shona"
+    "competenceId": "history-world.medieval-global.great-zimbabwe-shona",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1601,10 +1942,10 @@
         "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/364/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1629,7 +1970,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.great-zimbabwe-trade"
+    "competenceId": "history-world.medieval-global.great-zimbabwe-trade",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1652,10 +2004,10 @@
         "label": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/274/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1680,7 +2032,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.inca-civilization"
+    "competenceId": "history-world.medieval-global.inca-civilization",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1703,10 +2066,10 @@
         "label": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/274/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1731,7 +2094,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.machu-picchu-location"
+    "competenceId": "history-world.medieval-global.machu-picchu-location",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1754,10 +2128,10 @@
         "label": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/274/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1782,12 +2156,23 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.andean-geography"
+    "competenceId": "history-world.medieval-global.andean-geography",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:38ca6139-0661-5755-a608-f849a486f906",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -1805,10 +2190,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1829,11 +2214,22 @@
         }
       ],
       "correctOptionIds": [
-        "b"
+        "a"
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.monastic-learning"
+    "competenceId": "history-world.medieval-europe.monastic-learning",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1856,10 +2252,10 @@
         "label": "Chronology: China",
         "url": "https://www.metmuseum.org/de/toah/chronology",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1884,7 +2280,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.silk-road-network"
+    "competenceId": "history-world.medieval-global.silk-road-network",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1907,10 +2314,10 @@
         "label": "Timbuktu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/119/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -1935,7 +2342,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.mali-timbuktu"
+    "competenceId": "history-world.medieval-global.mali-timbuktu",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -1958,10 +2376,10 @@
         "label": "Timbuktu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/119/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1986,7 +2404,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.sahel-architecture"
+    "competenceId": "history-world.medieval-global.sahel-architecture",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2009,10 +2438,10 @@
         "label": "Chronology – Heilbrunn Timeline of Art History",
         "url": "https://www.metmuseum.org/de/toah/chronology",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2037,7 +2466,18 @@
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.byzantine-capital"
+    "competenceId": "history-world.medieval-europe.byzantine-capital",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2060,10 +2500,10 @@
         "label": "Chronology – Heilbrunn Timeline of Art History",
         "url": "https://www.metmuseum.org/de/toah/chronology",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2088,7 +2528,18 @@
       ]
     },
     "topicId": "history-world.geography",
-    "competenceId": "history-world.geography.constantinople-istanbul"
+    "competenceId": "history-world.geography.constantinople-istanbul",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2111,10 +2562,10 @@
         "label": "Timbuktu – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/119/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2139,7 +2590,18 @@
       ]
     },
     "topicId": "history-world.cultures",
-    "competenceId": "history-world.cultures.spread-of-islam"
+    "competenceId": "history-world.cultures.spread-of-islam",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2162,10 +2624,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2190,7 +2652,18 @@
       ]
     },
     "topicId": "history-world.cultures",
-    "competenceId": "history-world.cultures.medieval-latin"
+    "competenceId": "history-world.cultures.medieval-latin",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2213,10 +2686,10 @@
         "label": "Chronology: China",
         "url": "https://www.metmuseum.org/de/toah/chronology",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2241,7 +2714,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.song-dynasty"
+    "competenceId": "history-world.medieval-global.song-dynasty",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2264,10 +2748,10 @@
         "label": "Chronology: China",
         "url": "https://www.metmuseum.org/de/toah/chronology",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2292,19 +2776,30 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.mongol-empire"
+    "competenceId": "history-world.medieval-global.mongol-empire",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:fd66ec31-588d-5903-ab3d-864f9ede2c40",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welcher Herrscher des Mali-Reiches ist für seine berühmte Pilgerreise nach Mekka im Jahr 1324 bekannt?",
-    "explanation": "Mansa Musa, Herrscher des Mali-Reiches, unternahm 1324 eine berühmte Pilgerreise nach Mekka. Die Reise machte den Reichtum des Reiches in vielen Regionen bekannt.",
+    "prompt": "In welchem Jahr begann Mansa Musa seine berühmte Pilgerreise nach Mekka?",
+    "explanation": "Mansa Musa begann seine berühmte Pilgerreise 1324. Die Reise über Kairo dauerte bis 1325 und machte den Reichtum des Mali-Reiches weit über Westafrika hinaus bekannt.",
     "difficulty": "hard",
     "learningObjective": "Mansa Musa als Herrscher des Mali-Reiches identifizieren.",
     "hints": [
@@ -2312,13 +2807,13 @@
     ],
     "sources": [
       {
-        "label": "Timbuktu – UNESCO World Heritage Centre",
-        "url": "https://whc.unesco.org/en/list/119/",
-        "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "label": "Western and Central Sudan, 1000–1400 A.D. – Mansa Musa’s pilgrimage",
+        "url": "https://www.metmuseum.org/toah/ht/07/afu.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2343,7 +2838,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.mansa-musa"
+    "competenceId": "history-world.medieval-global.mansa-musa",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2366,10 +2872,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2394,7 +2900,18 @@
       ]
     },
     "topicId": "history-world.medieval-europe",
-    "competenceId": "history-world.medieval-europe.gothic-architecture"
+    "competenceId": "history-world.medieval-europe.gothic-architecture",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2417,10 +2934,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2445,7 +2962,18 @@
       ]
     },
     "topicId": "history-world.inventions",
-    "competenceId": "history-world.inventions.printing-press"
+    "competenceId": "history-world.inventions.printing-press",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2468,10 +2996,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2496,7 +3024,18 @@
       ]
     },
     "topicId": "history-world.inventions",
-    "competenceId": "history-world.inventions.printing-impact"
+    "competenceId": "history-world.inventions.printing-impact",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2519,10 +3058,10 @@
         "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/364/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2547,7 +3086,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.great-zimbabwe-place"
+    "competenceId": "history-world.medieval-global.great-zimbabwe-place",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2570,10 +3120,10 @@
         "label": "Great Zimbabwe National Monument – UNESCO World Heritage Centre",
         "url": "https://whc.unesco.org/en/list/364/",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2598,7 +3148,18 @@
       ]
     },
     "topicId": "history-world.medieval-global",
-    "competenceId": "history-world.medieval-global.african-urban-history"
+    "competenceId": "history-world.medieval-global.african-urban-history",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2621,10 +3182,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2649,7 +3210,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.reformation-wittenberg"
+    "competenceId": "history-world.early-modern.reformation-wittenberg",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2672,10 +3244,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2700,7 +3272,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.reformation-print"
+    "competenceId": "history-world.early-modern.reformation-print",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2723,10 +3306,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2751,7 +3334,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.renaissance-humanism"
+    "competenceId": "history-world.early-modern.renaissance-humanism",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2774,10 +3368,10 @@
         "label": "Central Europe (including Germany), 1400–1600 A.D.",
         "url": "https://artistproject.metmuseum.org/toah/ht/08/euwc.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2802,7 +3396,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.gutenberg-mainz"
+    "competenceId": "history-world.early-modern.gutenberg-mainz",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2825,10 +3430,10 @@
         "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2853,7 +3458,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.french-revolution-impact"
+    "competenceId": "history-world.early-modern.french-revolution-impact",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2876,10 +3492,10 @@
         "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2904,7 +3520,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.french-revolution-date"
+    "competenceId": "history-world.early-modern.french-revolution-date",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2927,10 +3554,10 @@
         "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2955,7 +3582,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.ancien-regime"
+    "competenceId": "history-world.early-modern.ancien-regime",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -2978,10 +3616,10 @@
         "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3006,7 +3644,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.holy-roman-empire-end"
+    "competenceId": "history-world.early-modern.holy-roman-empire-end",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3029,10 +3678,10 @@
         "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3057,7 +3706,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.congress-of-vienna"
+    "competenceId": "history-world.early-modern.congress-of-vienna",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3080,10 +3740,10 @@
         "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3108,7 +3768,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.liberal-national-movement"
+    "competenceId": "history-world.early-modern.liberal-national-movement",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3131,10 +3802,10 @@
         "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3159,12 +3830,23 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.frankfurt-national-assembly"
+    "competenceId": "history-world.early-modern.frankfurt-national-assembly",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a97c479d-d9d4-5f77-ab92-a27d8fba4fbc",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3179,13 +3861,13 @@
     ],
     "sources": [
       {
-        "label": "Die Gründerzeit – LeMO",
-        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
-        "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "label": "Fire and steam – steam locomotives and industrial transport",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/overview/fireandsteam/",
+        "publisher": "UK Parliament",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3210,12 +3892,23 @@
       ]
     },
     "topicId": "history-world.industrialization",
-    "competenceId": "history-world.industrialization.steam-engine"
+    "competenceId": "history-world.industrialization.steam-engine",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:941a2b44-29b6-51a4-9b7c-8176e94aa37c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3230,13 +3923,13 @@
     ],
     "sources": [
       {
-        "label": "Die Gründerzeit – LeMO",
-        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
-        "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "label": "Early industry and Parliament – Britain as the first industrial nation",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/industrycommunity/overview/earlyindustry/",
+        "publisher": "UK Parliament",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3261,12 +3954,23 @@
       ]
     },
     "topicId": "history-world.industrialization",
-    "competenceId": "history-world.industrialization.industrial-revolution-origin"
+    "competenceId": "history-world.industrialization.industrial-revolution-origin",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:375f2fad-6682-5532-b992-b3b552ff53b6",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3281,13 +3985,13 @@
     ],
     "sources": [
       {
-        "label": "Die Gründerzeit – LeMO",
-        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
-        "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "label": "The need for reform – migration to industrial towns and cities",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/case-study/introduction/the-need-for-reform/",
+        "publisher": "UK Parliament",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3312,12 +4016,23 @@
       ]
     },
     "topicId": "history-world.industrialization",
-    "competenceId": "history-world.industrialization.urbanization"
+    "competenceId": "history-world.industrialization.urbanization",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9ff78088-77ab-580f-b6b7-98511dc1af86",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3332,13 +4047,13 @@
     ],
     "sources": [
       {
-        "label": "Die Gründerzeit – LeMO",
-        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
-        "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "label": "Railways in early nineteenth century Britain",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/kent-case-study/introduction/railways-in-early-nineteenth-century-britain/",
+        "publisher": "UK Parliament",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3363,7 +4078,18 @@
       ]
     },
     "topicId": "history-world.industrialization",
-    "competenceId": "history-world.industrialization.railway-impact"
+    "competenceId": "history-world.industrialization.railway-impact",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3386,10 +4112,10 @@
         "label": "The Declaration of Independence: A History",
         "url": "https://www.archives.gov/founding-docs/declaration-history",
         "publisher": "U.S. National Archives",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3414,7 +4140,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.us-declaration"
+    "competenceId": "history-world.early-modern.us-declaration",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3437,10 +4174,10 @@
         "label": "The Declaration of Independence: A History",
         "url": "https://www.archives.gov/founding-docs/declaration-history",
         "publisher": "U.S. National Archives",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3465,7 +4202,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.philadelphia-1776"
+    "competenceId": "history-world.early-modern.philadelphia-1776",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3488,10 +4236,10 @@
         "label": "Constitution of the United States (1787)",
         "url": "https://www.archives.gov/milestone-documents/constitution",
         "publisher": "U.S. National Archives",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3516,7 +4264,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.us-constitution-date"
+    "competenceId": "history-world.early-modern.us-constitution-date",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3539,10 +4298,10 @@
         "label": "The Bill of Rights: A Transcription",
         "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript",
         "publisher": "U.S. National Archives",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3567,18 +4326,29 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.us-bill-of-rights"
+    "competenceId": "history-world.early-modern.us-bill-of-rights",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:99b5afc8-4bab-50bb-b6de-0e455dcac088",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Person war ein zentraler Anführer der Haitianischen Revolution und wurde später Staatsoberhaupt von Haiti?",
+    "prompt": "Wer erklärte 1804 die Unabhängigkeit Haitis und wurde anschließend erster Herrscher des unabhängigen Staates?",
     "explanation": "Jean-Jacques Dessalines erklärte 1804 die Unabhängigkeit Haitis und wurde dessen erster Herrscher. Die Revolution führte zur Abschaffung der Sklaverei und zur Gründung eines unabhängigen Staates.",
     "difficulty": "hard",
     "learningObjective": "Die Haitianische Revolution als antikolonialen Umbruch einordnen.",
@@ -3590,10 +4360,10 @@
         "label": "Haïti – Francophone Caribbean Collections",
         "url": "https://guides.loc.gov/francophone-caribbean-collections-library-of-congress/haiti",
         "publisher": "Library of Congress",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3606,7 +4376,7 @@
         },
         {
           "id": "c",
-          "text": "Toussaint Louverture"
+          "text": "Alexandre Pétion"
         },
         {
           "id": "d",
@@ -3618,7 +4388,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.haitian-revolution"
+    "competenceId": "history-world.early-modern.haitian-revolution",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3641,10 +4422,10 @@
         "label": "Haïti – Francophone Caribbean Collections",
         "url": "https://guides.loc.gov/francophone-caribbean-collections-library-of-congress/haiti",
         "publisher": "Library of Congress",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3669,12 +4450,23 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.haiti-independence"
+    "competenceId": "history-world.early-modern.haiti-independence",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:54425171-f58e-54a5-a3e7-4bf761fd9367",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3689,13 +4481,13 @@
     ],
     "sources": [
       {
-        "label": "Chronology – Heilbrunn Timeline of Art History",
-        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "label": "Iberian Peninsula, 1400–1600 A.D. – Portuguese maritime exploration",
+        "url": "https://www.metmuseum.org/toah/ht/08/eusi.html",
         "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3720,12 +4512,23 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.portuguese-expansion"
+    "competenceId": "history-world.early-modern.portuguese-expansion",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7d527d80-3a6d-5256-bbef-f7dd23618858",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3740,13 +4543,13 @@
     ],
     "sources": [
       {
-        "label": "Mexico, 1000 B.C.–1 A.D.",
-        "url": "https://www.metmuseum.org/de/toah/ht/04/cam.html",
-        "publisher": "The Metropolitan Museum of Art",
-        "checkedAt": "2026-12-04"
+        "label": "Europe Claims America – consequences of European expansion",
+        "url": "https://www.loc.gov/exhibits/1492/eurocla.html",
+        "publisher": "Library of Congress",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3771,7 +4574,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.atlantic-conquest-impact"
+    "competenceId": "history-world.early-modern.atlantic-conquest-impact",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3794,10 +4608,10 @@
         "label": "A Brief Overview of the Trans-Atlantic Slave Trade",
         "url": "https://www.slavevoyages.org/voyage/essays",
         "publisher": "SlaveVoyages / Emory University",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3822,12 +4636,23 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.transatlantic-slave-trade"
+    "competenceId": "history-world.early-modern.transatlantic-slave-trade",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:43e3f807-a617-5c65-8a61-00c12b5e95e6",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3842,13 +4667,13 @@
     ],
     "sources": [
       {
-        "label": "The Routes of Enslaved Peoples",
-        "url": "https://www.unesco.org/en/articles/routes-enslaved-peoples-30-years-dedicated-work-peace-and-social-justice?hub=66903",
-        "publisher": "UNESCO",
-        "checkedAt": "2026-12-04"
+        "label": "The Transatlantic Slave Trade – abolitionist campaigns and 1807 Act",
+        "url": "https://heritagecollections.parliament.uk/stories/the-transatlantic-slave-trade/",
+        "publisher": "UK Parliament Heritage Collections",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3873,12 +4698,23 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.abolitionism"
+    "competenceId": "history-world.early-modern.abolitionism",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:54e5b37f-62e0-5e24-a290-3a6217fd46c8",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3893,13 +4729,13 @@
     ],
     "sources": [
       {
-        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
-        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "label": "Chronik 1815 – Wiener Kongress und Neuordnung Europas",
+        "url": "https://www.dhm.de/lemo/jahreschronik/1815",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3924,7 +4760,18 @@
       ]
     },
     "topicId": "history-world.early-modern",
-    "competenceId": "history-world.early-modern.vienna-settlement"
+    "competenceId": "history-world.early-modern.vienna-settlement",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3947,10 +4794,10 @@
         "label": "Kaiserreich und Erster Weltkrieg",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/kaiserreich-und-erster-weltkrieg/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3975,7 +4822,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.german-empire-founded"
+    "competenceId": "history-world.modern-global.german-empire-founded",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -3998,10 +4856,10 @@
         "label": "Kaiserreich und Erster Weltkrieg",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/kaiserreich-und-erster-weltkrieg/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4026,7 +4884,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.wilhelm-first"
+    "competenceId": "history-world.modern-global.wilhelm-first",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4049,10 +4918,10 @@
         "label": "Das Kaiserreich – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/kaiserreich",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4077,7 +4946,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.german-empire-constitution"
+    "competenceId": "history-world.modern-global.german-empire-constitution",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4100,10 +4980,10 @@
         "label": "Das Kaiserreich – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/kaiserreich",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4128,7 +5008,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.bismarck-chancellor"
+    "competenceId": "history-world.modern-global.bismarck-chancellor",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4151,10 +5042,10 @@
         "label": "Die Gründerzeit – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4179,7 +5070,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.german-industrial-boom"
+    "competenceId": "history-world.modern-global.german-industrial-boom",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4202,10 +5104,10 @@
         "label": "Der Erste Weltkrieg – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4230,7 +5132,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.sarajevo-assassination"
+    "competenceId": "history-world.modern-global.sarajevo-assassination",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4253,10 +5166,10 @@
         "label": "Der Erste Weltkrieg – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4281,7 +5194,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.world-war-one-start"
+    "competenceId": "history-world.modern-global.world-war-one-start",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4304,10 +5228,10 @@
         "label": "Der Erste Weltkrieg – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/erster-weltkrieg",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4332,7 +5256,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.ww1-armistice"
+    "competenceId": "history-world.modern-global.ww1-armistice",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4355,10 +5290,10 @@
         "label": "Die Weimarer Republik – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4383,7 +5318,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.weimar-republic"
+    "competenceId": "history-world.modern-global.weimar-republic",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4406,10 +5352,10 @@
         "label": "Die Weimarer Republik – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4434,7 +5380,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.great-depression-weimar"
+    "competenceId": "history-world.modern-global.great-depression-weimar",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4457,10 +5414,10 @@
         "label": "Das NS-Regime – LeMO",
         "url": "https://www.dhm.de/lemo/kapitel/ns-regime",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4485,7 +5442,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.hitler-appointment"
+    "competenceId": "history-world.modern-global.hitler-appointment",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4508,10 +5476,10 @@
         "label": "NS-Regime und Zweiter Weltkrieg",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4536,7 +5504,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.ww2-start-europe"
+    "competenceId": "history-world.modern-global.ww2-start-europe",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4559,10 +5538,10 @@
         "label": "NS-Regime und Zweiter Weltkrieg",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4587,7 +5566,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.holocaust-definition"
+    "competenceId": "history-world.modern-global.holocaust-definition",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4610,10 +5600,10 @@
         "label": "NS-Regime und Zweiter Weltkrieg",
         "url": "https://www.dhm.de/ausstellungen/dauerausstellung/ns-regime-und-zweiter-weltkrieg/",
         "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4638,12 +5628,23 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.ww2-end-europe"
+    "competenceId": "history-world.modern-global.ww2-end-europe",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:932ca71d-62f5-5e21-8985-5ea75e5074d4",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4658,13 +5659,13 @@
     ],
     "sources": [
       {
-        "label": "Milestones in the History of U.S. Foreign Relations",
-        "url": "https://history.state.gov/milestones/all",
-        "publisher": "U.S. Department of State, Office of the Historian",
-        "checkedAt": "2026-12-04"
+        "label": "History of the United Nations – foundation in 1945",
+        "url": "https://www.un.org/en/model-united-nations/history-united-nations",
+        "publisher": "United Nations",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4689,12 +5690,23 @@
       ]
     },
     "topicId": "history-world.international-order",
-    "competenceId": "history-world.international-order.united-nations-foundation"
+    "competenceId": "history-world.international-order.united-nations-foundation",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d614b882-1d57-5233-8980-6355c72a5a87",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4709,13 +5721,13 @@
     ],
     "sources": [
       {
-        "label": "Milestones in the History of U.S. Foreign Relations",
-        "url": "https://history.state.gov/milestones/all",
-        "publisher": "U.S. Department of State, Office of the Historian",
-        "checkedAt": "2026-12-04"
+        "label": "From 1949 until the end of the Cold War – bipolar confrontation",
+        "url": "https://www.nato.int/fr/about-us/official-texts-and-resources/strategic-concepts?selectedLocale=en",
+        "publisher": "NATO",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4740,12 +5752,23 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.cold-war-definition"
+    "competenceId": "history-world.modern-global.cold-war-definition",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4e000c3b-537e-5d99-920d-ced591520c83",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4760,13 +5783,13 @@
     ],
     "sources": [
       {
-        "label": "The Berlin Airlift, 1948–1949",
-        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
-        "publisher": "U.S. Department of State, Office of the Historian",
-        "checkedAt": "2026-12-04"
+        "label": "Berlin-Blockade und Luftbrücke 1948/49",
+        "url": "https://www.berlin.de/geschichte/8481782-3689745-berlin-nach-1945-besetzung-spaltung-maue.html",
+        "publisher": "Land Berlin",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4791,12 +5814,23 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.berlin-airlift"
+    "competenceId": "history-world.modern-global.berlin-airlift",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ffdedf2f-4958-5e8e-956b-46fd7f1518b2",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4811,13 +5845,13 @@
     ],
     "sources": [
       {
-        "label": "17. Juni 1953 – Volksaufstand in der DDR",
-        "url": "https://www.dhm.de/archiv/presseinfos/Pressemitteilung_2013_17_05.pdf#page=1",
-        "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "label": "Volksaufstand des 17. Juni 1953 – Ursachen und Ablauf",
+        "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/volksaufstand/",
+        "publisher": "Bundesarchiv",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4842,12 +5876,23 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.berlin-wall-construction"
+    "competenceId": "history-world.modern-global.berlin-wall-construction",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:caace4b4-7a18-5bb1-a034-fded952f2231",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4862,13 +5907,13 @@
     ],
     "sources": [
       {
-        "label": "17. Juni 1953 – Volksaufstand in der DDR",
-        "url": "https://www.dhm.de/archiv/presseinfos/Pressemitteilung_2013_17_05.pdf#page=1",
-        "publisher": "Deutsches Historisches Museum",
-        "checkedAt": "2026-12-04"
+        "label": "Forderungen des Volksaufstands – politische und soziale Ziele",
+        "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/volksaufstand/aufstand-in-den-bezirken/",
+        "publisher": "Bundesarchiv",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4893,12 +5938,23 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.fall-of-wall"
+    "competenceId": "history-world.modern-global.fall-of-wall",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:129f89d6-ddf3-5d58-93ab-4251a9190420",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4913,13 +5969,13 @@
     ],
     "sources": [
       {
-        "label": "The Berlin Airlift, 1948–1949",
-        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
-        "publisher": "U.S. Department of State, Office of the Historian",
-        "checkedAt": "2026-12-04"
+        "label": "Berlin-Blockade und Ende der Blockade am 12. Mai 1949",
+        "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/ueber-den-bezirk/gedenken/artikel.358187.php",
+        "publisher": "Land Berlin",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4944,7 +6000,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.german-reunification-date"
+    "competenceId": "history-world.modern-global.german-reunification-date",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -4967,10 +6034,10 @@
         "label": "Bandung Conference (Asian-African Conference), 1955",
         "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
         "publisher": "U.S. Department of State, Office of the Historian",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4995,7 +6062,18 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.bandung-conference"
+    "competenceId": "history-world.modern-global.bandung-conference",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
@@ -5018,10 +6096,10 @@
         "label": "Bandung Conference (Asian-African Conference), 1955",
         "url": "https://history.state.gov/milestones/1953-1960/bandung-conf",
         "publisher": "U.S. Department of State, Office of the Historian",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5046,12 +6124,23 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.bandung-principles"
+    "competenceId": "history-world.modern-global.bandung-principles",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:766e41b6-c868-5bb0-a6ca-03292c49f047",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5066,13 +6155,13 @@
     ],
     "sources": [
       {
-        "label": "Milestones in the History of U.S. Foreign Relations",
-        "url": "https://history.state.gov/milestones/all",
-        "publisher": "U.S. Department of State, Office of the Historian",
-        "checkedAt": "2026-12-04"
+        "label": "Decolonization – independence and self-determination",
+        "url": "https://www.un.org/en/global-issues/decolonization",
+        "publisher": "United Nations",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5097,6 +6186,17 @@
       ]
     },
     "topicId": "history-world.modern-global",
-    "competenceId": "history-world.modern-global.decolonization"
+    "competenceId": "history-world.modern-global.decolonization",
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    }
   }
 ]

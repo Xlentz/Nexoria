@@ -54,14 +54,14 @@ class PatternsSequencesIntegrationTests(unittest.TestCase):
             payload = task['payload']
             self.assertLessEqual(len(payload['expectedAnswer']), 120, task['title'])
             self.assertIn(payload['expectedAnswer'], payload['acceptedAnswers'], task['title'])
-            self.assertEqual(payload['normalization'], ['trim','case-insensitive'])
+            self.assertEqual(payload['normalization'], ['trim','case-insensitive','collapse-whitespace'])
             self.assertNotIn('maximal zwei Wörter', self.page)
 
-    def test_all_records_remain_draft_and_review_not_claiming_technical_release(self):
+    def test_reviewed_records_have_valid_review_flags(self):
         for task in self.records:
-            self.assertEqual(task['status'], 'draft')
-            self.assertTrue(task['review']['checks']['duplicates'])
-            self.assertFalse(task['review']['checks']['technical'])
+            self.assertIn(task['status'], {'reviewed', 'retired'})
+            self.assertEqual(task['review']['checks']['duplicates'], task['status'] == 'reviewed')
+            self.assertTrue(task['review']['checks']['technical'])
 
     def test_patterns_category_is_selectable_and_offline_precached(self):
         self.assertIn("thinking.patterns-sequences", self.page)

@@ -22,10 +22,10 @@
         "label": "Übersicht zu den Wortarten",
         "url": "https://www.duden.de/sprachwissen/fuer-lernende/wortarten-tabelle",
         "publisher": "Duden",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -48,6 +48,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -73,10 +84,10 @@
         "label": "Übersicht zu den Wortarten",
         "url": "https://www.duden.de/sprachwissen/fuer-lernende/wortarten-tabelle",
         "publisher": "Duden",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -99,6 +110,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -124,10 +146,10 @@
         "label": "Übersicht zu den Wortarten",
         "url": "https://www.duden.de/sprachwissen/fuer-lernende/wortarten-tabelle",
         "publisher": "Duden",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -150,6 +172,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -175,10 +208,10 @@
         "label": "Pronomen",
         "url": "https://grammis.ids-mannheim.de/systematische-grammatik/274",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -201,6 +234,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -226,10 +270,10 @@
         "label": "Übersicht zu den Satzgliedern",
         "url": "https://www.duden.de/sprachwissen/fuer-lernende/satzglieder-tabelle",
         "publisher": "Duden",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -252,6 +296,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -277,10 +332,10 @@
         "label": "Übersicht zu den Satzgliedern",
         "url": "https://www.duden.de/sprachwissen/fuer-lernende/satzglieder-tabelle",
         "publisher": "Duden",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -303,6 +358,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -328,10 +394,10 @@
         "label": "Übersicht zu den Satzgliedern",
         "url": "https://www.duden.de/sprachwissen/fuer-lernende/satzglieder-tabelle",
         "publisher": "Duden",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -354,6 +420,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -379,10 +456,10 @@
         "label": "Kausale Konnektoren (weil, da, denn)",
         "url": "https://grammis.ids-mannheim.de/terminologie/1870",
         "publisher": "Leibniz-Institut für Deutsche Sprache – grammis",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -405,6 +482,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -430,10 +518,10 @@
         "label": "Komma – Rechtschreibregeln",
         "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/komma",
         "publisher": "Duden",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -456,6 +544,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -481,10 +580,10 @@
         "label": "Substantivierungen, §57",
         "url": "https://grammis.ids-mannheim.de/rechtschreibung/6194",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -507,6 +606,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -532,10 +642,10 @@
         "label": "Getrennt- und Zusammenschreibung, Regel D 55",
         "url": "https://www.duden.de/sprachwissen/rechtschreibregeln/getrennt-und-zusammenschreibung",
         "publisher": "Dudenredaktion",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -558,6 +668,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -583,10 +704,10 @@
         "label": "Komposition",
         "url": "https://grammis.ids-mannheim.de/systematische-grammatik/585",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -609,12 +730,23 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:7cd9d784-fea5-556b-8e54-620f63b7c9e0",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -631,13 +763,13 @@
     ],
     "sources": [
       {
-        "label": "Word formation – English Grammar Today",
-        "url": "https://dictionary.cambridge.org/grammar/british-grammar/word-formation_2",
-        "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "label": "Wortbildungsaffixe und Präfixe im Deutschen",
+        "url": "https://grammis.ids-mannheim.de/systematische-grammatik/488",
+        "publisher": "Leibniz-Institut für Deutsche Sprache – grammis",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -660,6 +792,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -685,10 +828,10 @@
         "label": "Synonymie",
         "url": "https://grammis.ids-mannheim.de/terminologie/263",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -711,6 +854,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -736,10 +890,10 @@
         "label": "Antonym",
         "url": "https://www.duden.de/rechtschreibung/Antonym",
         "publisher": "Dudenredaktion",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -762,6 +916,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -787,10 +952,10 @@
         "label": "Polysemie",
         "url": "https://grammis.ids-mannheim.de/terminologie/534",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -813,6 +978,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -838,10 +1014,10 @@
         "label": "Kausale Konnektoren (weil, da, denn)",
         "url": "https://grammis.ids-mannheim.de/terminologie/1870",
         "publisher": "Leibniz-Institut für Deutsche Sprache – grammis",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -864,6 +1040,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -889,16 +1076,16 @@
         "label": "Pronomen",
         "url": "https://grammis.ids-mannheim.de/systematische-grammatik/274",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "Pronomen – mehrdeutiger Bezug",
         "url": "https://grammis.ids-mannheim.de/sgt/2194",
         "publisher": "Leibniz-Institut für Deutsche Sprache (IDS grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -921,6 +1108,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -946,10 +1144,10 @@
         "label": "Präteritum",
         "url": "https://grammis.ids-mannheim.de/systematische-grammatik/258",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -972,6 +1170,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -997,10 +1206,10 @@
         "label": "Mit welchen Mitteln kann Indirektheit zum Ausdruck gebracht werden?",
         "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1276",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1023,12 +1232,23 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:b2c2f5b6-35ee-5c70-912f-6e2631ecb461",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1037,7 +1257,7 @@
     "contentType": "single-choice",
     "title": null,
     "prompt": "Du möchtest eine fremde Person höflich bitten, das Fenster zu schließen. Welche Formulierung ist am passendsten?",
-    "explanation": "„Could you …, please?“ ist eine höfliche Bitte. Das British Council nennt „could you“ und „would you“ als höfliche Formen für Bitten.",
+    "explanation": "“Could you close the window, please?” is a polite question form. “Close the window now” is a direct command and is less suitable when speaking politely to a stranger.",
     "difficulty": "easy",
     "learningObjective": "Eine höfliche Bitte im Englischen situationsgerecht formulieren.",
     "hints": [
@@ -1048,10 +1268,10 @@
         "label": "Requests, offers and invitations",
         "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations",
         "publisher": "British Council",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1064,7 +1284,7 @@
         },
         {
           "id": "a",
-          "text": "Shut the window, please."
+          "text": "Close the window now."
         },
         {
           "id": "d",
@@ -1074,6 +1294,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1099,10 +1330,10 @@
         "label": "Checking understanding – A1 Elementary",
         "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding",
         "publisher": "British Council",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1125,6 +1356,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1150,16 +1392,16 @@
         "label": "Elementary Podcast Series 01 Episode 02 – Support Pack",
         "url": "https://learnenglish.britishcouncil.org/sites/podcasts/files/learnenglish-podcasts-elementary-01-02-support-pack_0.pdf",
         "publisher": "British Council LearnEnglish",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "A1 Elementary – CEFR language level",
         "url": "https://learnenglish.britishcouncil.org/level/understand-your-level/a1-elementary",
         "publisher": "British Council LearnEnglish",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1182,6 +1424,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1207,16 +1460,16 @@
         "label": "Unit 5: Making arrangements",
         "url": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-5-making-arrangements",
         "publisher": "British Council LearnEnglish",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "Question forms – A1–A2 grammar",
         "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms",
         "publisher": "British Council LearnEnglish",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1239,6 +1492,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1264,10 +1528,10 @@
         "label": "Can and could – polite requests",
         "url": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/can-could",
         "publisher": "British Council LearnEnglish",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1290,12 +1554,23 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:04722b93-5a3b-53e6-8f5a-f1f5c4813a2c",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1304,7 +1579,7 @@
     "contentType": "single-choice",
     "title": null,
     "prompt": "Die Ansage ist zu schnell. Welche englische Formulierung bittet höflich darum, langsamer zu sprechen?",
-    "explanation": "„Could you …, please?“ ist eine höfliche Bitte. „Could you speak a little more slowly, please?“ verbindet diese höfliche Form mit der konkreten Bitte um ein langsameres Sprechtempo.",
+    "explanation": "„Could you …, please?“ ist eine höfliche Frageform. „Speak slower“ ist dagegen eine direkte Aufforderung und passt weniger gut, wenn du höflich um langsameres Sprechen bitten möchtest.",
     "difficulty": "easy",
     "learningObjective": "Eine höfliche englische Bitte um ein langsameres Sprechtempo formulieren.",
     "hints": [
@@ -1315,10 +1590,10 @@
         "label": "Checking understanding – A1 Elementary",
         "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding",
         "publisher": "British Council",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1327,7 +1602,7 @@
         },
         {
           "id": "b",
-          "text": "Please slow down your speech."
+          "text": "Speak slower."
         },
         {
           "id": "c",
@@ -1341,6 +1616,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1366,10 +1652,10 @@
         "label": "Agreeing and disagreeing",
         "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/b1/agreeing-disagreeing",
         "publisher": "British Council LearnEnglish",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1392,12 +1678,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:5e2e97be-d1a5-598a-a659-308d66341f4d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1405,35 +1702,35 @@
     "competenceId": "competence.language-communication.englische-kollokationen-erkennen",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Wortverbindung ist eine übliche englische Kollokation?",
+    "prompt": "Welche englische Wendung ist die übliche Übersetzung von „starker Regen“?",
     "explanation": "„Heavy rain“ ist eine typische Kollokation. Im Englischen verbinden sich bestimmte Wörter gebräuchlich miteinander; eine wörtliche Übertragung aus dem Deutschen führt nicht immer zur üblichen Verbindung.",
     "difficulty": "easy",
     "learningObjective": "Eine geläufige englische Kollokation erkennen.",
     "hints": [
-      "Cambridge nennt „heavy rain“ als typisches Beispiel."
+      "Gesucht ist eine feste Wortverbindung aus einem Adjektiv und einem Wetterbegriff."
     ],
     "sources": [
       {
         "label": "Collocation – Cambridge Dictionary",
         "url": "https://dictionary.cambridge.org/grammar/british-grammar/collocation_2",
         "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
           "id": "d",
-          "text": "hardly rain"
+          "text": "strong wind"
         },
         {
           "id": "b",
-          "text": "thick rain"
+          "text": "thick fog"
         },
         {
           "id": "c",
-          "text": "strong rainly"
+          "text": "high rain"
         },
         {
           "id": "a",
@@ -1443,12 +1740,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:7fb4a882-31ec-5571-99e8-5f56a749ab00",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1456,7 +1764,7 @@
     "competenceId": "competence.language-communication.englisch-formelles-register-anwenden",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Du schreibst einer dir unbekannten Person in einer Firma. Welcher Einstieg passt eher zu einer formellen E-Mail?",
+    "prompt": "Du schreibst einer dir unbekannten Ansprechpartnerin in einer Firma. Du kennst ihren Nachnamen Taylor. Welcher Einstieg passt eher zu einer formellen E-Mail?",
     "explanation": "„Dear Ms Taylor,“ ist eine formelle Anrede. Bei einer unbekannten Person oder in einem beruflichen Zusammenhang ist ein höflicher, formeller Einstieg meist angemessen.",
     "difficulty": "easy",
     "learningObjective": "Die Anrede einer formellen E-Mail passend zum Adressaten wählen.",
@@ -1468,10 +1776,10 @@
         "label": "Starting and finishing emails – LearnEnglish",
         "url": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-4-starting-finishing-emails",
         "publisher": "British Council",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1494,6 +1802,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1519,10 +1838,10 @@
         "label": "holiday / vacation – British and American English",
         "url": "https://dictionary.cambridge.org/dictionary/english/holiday",
         "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1545,6 +1864,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1570,10 +1900,10 @@
         "label": "Prepositions – Cambridge Dictionary",
         "url": "https://dictionary.cambridge.org/grammar/british-grammar/prepositions-position",
         "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1596,6 +1926,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1621,10 +1962,10 @@
         "label": "contain – meaning “have something inside/include”",
         "url": "https://dictionary.cambridge.org/dictionary/english/contain",
         "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1647,6 +1988,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1672,10 +2024,10 @@
         "label": "A2 reading – LearnEnglish",
         "url": "https://learnenglish.britishcouncil.org/free-resources/reading/a2",
         "publisher": "British Council",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1698,6 +2050,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1723,10 +2086,10 @@
         "label": "Unit 7: Organising your writing – LearnEnglish",
         "url": "https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-7-organising-your-writing",
         "publisher": "British Council",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1749,6 +2112,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1774,16 +2148,16 @@
         "label": "Checking understanding – A1 Elementary",
         "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding",
         "publisher": "British Council",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "Checking comprehension",
         "url": "https://www.teachingenglish.org.uk/professional-development/teachers/managing-lesson/checking-comprehension",
         "publisher": "British Council TeachingEnglish",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1806,6 +2180,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1831,10 +2216,10 @@
         "label": "Pouring rain – dictionary entry",
         "url": "https://dictionary.cambridge.org/dictionary/english/pouring-rain",
         "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1857,12 +2242,23 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:79996060-8cb6-598c-b702-17c8db93f7e4",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1870,27 +2266,27 @@
     "competenceId": "competence.language-communication.wortbildung-analysieren",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welches Wort ist ein Nomen, das von „to teach“ abgeleitet ist?",
+    "prompt": "Welche Bezeichnung für eine Person wird aus dem Verb „to teach“ gebildet?",
     "explanation": "„Teacher“ bezeichnet eine Person, die unterrichtet, und wird mit der Endung „-er“ aus dem Verb „teach“ gebildet. Die Endung kennzeichnet hier eine handelnde Person.",
     "difficulty": "medium",
     "learningObjective": "Ein abgeleitetes Nomen in einer englischen Wortfamilie erkennen.",
     "hints": [
-      "Gesucht ist die Bezeichnung für eine Person, die unterrichtet."
+      "Gesucht ist ein Wort für jemanden, dessen Beruf oder Aufgabe das Unterrichten ist."
     ],
     "sources": [
       {
         "label": "Word formation – English Grammar Today",
         "url": "https://dictionary.cambridge.org/grammar/british-grammar/word-formation_2",
         "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
           "id": "b",
-          "text": "teachingly"
+          "text": "teaching"
         },
         {
           "id": "a",
@@ -1898,16 +2294,27 @@
         },
         {
           "id": "d",
-          "text": "teached"
+          "text": "taught"
         },
         {
           "id": "c",
-          "text": "teachful"
+          "text": "teaches"
         }
       ],
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1933,10 +2340,10 @@
         "label": "Phonics and Literacy instruction for young learners in EFL",
         "url": "https://www.cambridgeenglish.org/Images/765400-phonics-and-literacy-instruction-for-young-learners-in-efl.pdf",
         "publisher": "Cambridge English",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -1959,6 +2366,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -1984,10 +2402,10 @@
         "label": "BTW – written abbreviation",
         "url": "https://dictionary.cambridge.org/dictionary/english/btw",
         "publisher": "Cambridge Dictionary",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2010,6 +2428,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2035,10 +2464,10 @@
         "label": "Conversation Group Phrases – ending a conversation",
         "url": "https://www.englishconnect.org/teacher-manual-english.pdf",
         "publisher": "EnglishConnect",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2061,6 +2490,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2086,10 +2526,10 @@
         "label": "Active Listening – Barnard Center for Engaged Pedagogy",
         "url": "https://cep.barnard.edu/active-listening",
         "publisher": "Barnard College",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2112,6 +2552,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2137,10 +2588,10 @@
         "label": "Active Listening – Barnard Center for Engaged Pedagogy",
         "url": "https://cep.barnard.edu/active-listening",
         "publisher": "Barnard College",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2163,6 +2614,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2188,10 +2650,10 @@
         "label": "Conflict management skills",
         "url": "https://www.college.police.uk/guidance/conflict-management/conflict-management-skills",
         "publisher": "College of Policing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2214,6 +2676,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2239,10 +2712,10 @@
         "label": "Das Kommunikationsquadrat",
         "url": "https://www.schulz-von-thun.de/die-modelle/das-kommunikationsquadrat",
         "publisher": "Schulz von Thun Institut für Kommunikation",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2265,6 +2738,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2290,10 +2774,10 @@
         "label": "The STAR Feedback Framework",
         "url": "https://uoes.rutgers.edu/resource-library/STAR-Feedback",
         "publisher": "Rutgers University, University Online Education Services",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2316,6 +2800,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2341,10 +2836,10 @@
         "label": "Conflict management skills",
         "url": "https://www.college.police.uk/guidance/conflict-management/conflict-management-skills",
         "publisher": "College of Policing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2367,6 +2862,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2392,10 +2898,10 @@
         "label": "Effective Communication – FEMA IS-242.b",
         "url": "https://training.fema.gov/emiweb/is/is242b/instructor%20guide/ig_complete.pdf",
         "publisher": "Federal Emergency Management Agency",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2418,6 +2924,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2443,10 +2960,10 @@
         "label": "Argumenttypen unterscheiden",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/sprachen/deutsch/Schulinterne_Fachplaene_und_Planungshilfen/Deutschunterricht_kompetenzorientiert_planen_und_durchfuehren_final.pdf#page=130",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2469,6 +2986,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2494,10 +3022,10 @@
         "label": "Effective Communication – FEMA IS-242.b",
         "url": "https://training.fema.gov/emiweb/is/is242b/instructor%20guide/ig_complete.pdf",
         "publisher": "Federal Emergency Management Agency",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2520,6 +3048,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2545,10 +3084,10 @@
         "label": "CEFR Companion Volume with New Descriptors (2020)",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2571,6 +3110,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2596,10 +3146,10 @@
         "label": "Interpersonal Communication, UNI edition – Chapter 5: Nonverbal Communication",
         "url": "https://manifold.open.umn.edu/read/interpersonal-communication-uni-edition/section/a9dcc95b-7f6f-4237-a0a2-200588b7840a",
         "publisher": "University of Minnesota / Open Education Network",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2622,6 +3172,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2647,10 +3208,10 @@
         "label": "Interpersonal Communication, UNI edition – Chapter 5: Nonverbal Communication",
         "url": "https://manifold.open.umn.edu/read/interpersonal-communication-uni-edition/section/a9dcc95b-7f6f-4237-a0a2-200588b7840a",
         "publisher": "University of Minnesota / Open Education Network",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2673,6 +3234,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2698,10 +3270,10 @@
         "label": "CEFR Companion Volume with New Descriptors (2020)",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2724,6 +3296,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2749,10 +3332,10 @@
         "label": "CEFR Companion Volume with New Descriptors (2020)",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2775,6 +3358,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2800,10 +3394,10 @@
         "label": "Mediation – Common European Framework of Reference for Languages",
         "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/mediation",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2826,6 +3420,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2851,10 +3456,10 @@
         "label": "CEFR Companion Volume with New Descriptors (2020)",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2877,6 +3482,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2902,10 +3518,10 @@
         "label": "Lesestrategien",
         "url": "https://bildungsserver.berlin-brandenburg.de/lesestrategien/",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2928,6 +3544,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -2953,10 +3580,10 @@
         "label": "Vocal Strategies in Verbal Irony",
         "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-irony-and-thought/vocal-strategies-in-verbal-irony/1171511C2E4FECDE10979D89EDB75151",
         "publisher": "Cambridge University Press",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -2979,6 +3606,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3004,10 +3642,10 @@
         "label": "Conflict management skills",
         "url": "https://www.college.police.uk/guidance/conflict-management/conflict-management-skills",
         "publisher": "College of Policing",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3030,6 +3668,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3055,10 +3704,10 @@
         "label": "Bundesweiter Warntag – Warnkanäle",
         "url": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Bundesweiter-Warntag/bundesweiter-warntag_node.html",
         "publisher": "Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3081,6 +3730,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3106,10 +3766,10 @@
         "label": "Argumenttypen unterscheiden",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/sprachen/deutsch/Schulinterne_Fachplaene_und_Planungshilfen/Deutschunterricht_kompetenzorientiert_planen_und_durchfuehren_final.pdf#page=130",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -3132,6 +3792,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -3157,10 +3828,10 @@
         "label": "CEFR Companion Volume with New Descriptors (2020)",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3183,6 +3854,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3208,10 +3890,10 @@
         "label": "Wenn die Gruppe Druck macht – Konformitätsdruck/Gruppenzwang",
         "url": "https://www.bpb.de/lernen/angebote/grafstat/klassencheckup/46342/m-02-09-wenn-die-gruppe-druck-macht/",
         "publisher": "Bundeszentrale für politische Bildung",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3234,6 +3916,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3259,10 +3952,10 @@
         "label": "Vocal Strategies in Verbal Irony",
         "url": "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-irony-and-thought/vocal-strategies-in-verbal-irony/1171511C2E4FECDE10979D89EDB75151",
         "publisher": "Cambridge University Press",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -3285,6 +3978,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -3310,10 +4014,10 @@
         "label": "Stylistic devices – anaphora and emphasis",
         "url": "https://www.schullv.de/basiswissen/englisch/bayern/stylistic-devices",
         "publisher": "SchulLV",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3336,6 +4040,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3361,10 +4076,10 @@
         "label": "Sprachliche Stilmittel",
         "url": "https://www.ardalpha.de/lernen/alpha-lernen/faecher/deutsch/sprachliche-stilmittel-100.html",
         "publisher": "ARD alpha",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3387,6 +4102,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3412,10 +4138,10 @@
         "label": "Rahmenlehrplan C Deutsch – Lesestrategien nutzen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf#page=27",
         "publisher": "Bildungsserver Berlin-Brandenburg / LISUM",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3438,6 +4164,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3463,10 +4200,10 @@
         "label": "Lesestrategien",
         "url": "https://bildungsserver.berlin-brandenburg.de/lesestrategien/",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3489,6 +4226,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3514,10 +4262,10 @@
         "label": "Fact-opinion differentiation",
         "url": "https://misinforeview.hks.harvard.edu/article/fact-opinion-differentiation/",
         "publisher": "Harvard Kennedy School Misinformation Review",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3540,6 +4288,17 @@
       "correctOptionIds": [
         "c"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3565,10 +4324,10 @@
         "label": "Journalistische Textsorten: Der Kommentar",
         "url": "https://www.ardalpha.de/lernen/alpha-lernen/faecher/deutsch/5-kommentar-journalistische-formen-100.html",
         "publisher": "ARD alpha",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3591,6 +4350,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3616,10 +4386,10 @@
         "label": "Rhetorische Analyse von Slogans in der Werbeanzeige",
         "url": "https://www.teachsam.de/pro/pro_werbung/werbesprache/anzeigenwerbung/pro_werbung_spr_anz_3_3_5_4_1.htm",
         "publisher": "teachSam",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3642,6 +4412,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3667,10 +4448,10 @@
         "label": "Polysemie",
         "url": "https://grammis.ids-mannheim.de/terminologie/534",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3693,6 +4474,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3718,10 +4510,10 @@
         "label": "Nachrichten und Berichte als Zeitungstextsorte – in Deutschunterricht kompetenzorientiert planen und durchführen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/sprachen/deutsch/Schulinterne_Fachplaene_und_Planungshilfen/Deutschunterricht_kompetenzorientiert_planen_und_durchfuehren_final.pdf#page=71",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3744,6 +4536,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3769,10 +4572,10 @@
         "label": "deswegen – Adverbkonnektor mit konsekutiver Bedeutung",
         "url": "https://grammis.ids-mannheim.de/konnektoren/407028",
         "publisher": "Leibniz-Institut für Deutsche Sprache – grammis",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3795,6 +4598,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3820,10 +4634,10 @@
         "label": "Nachrichten und Berichte als Zeitungstextsorte – in Deutschunterricht kompetenzorientiert planen und durchführen",
         "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/faecher/sprachen/deutsch/Schulinterne_Fachplaene_und_Planungshilfen/Deutschunterricht_kompetenzorientiert_planen_und_durchfuehren_final.pdf#page=71",
         "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3846,6 +4660,17 @@
       "correctOptionIds": [
         "b"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3871,10 +4696,10 @@
         "label": "Welche Gegenstandsbereiche kann eine Grammatik behandeln?",
         "url": "https://grammis.ids-mannheim.de/progr%40mm/3124",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3897,6 +4722,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3922,10 +4758,10 @@
         "label": "CEFR Companion Volume",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3948,6 +4784,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -3973,10 +4820,10 @@
         "label": "The Cambridge Handbook of Germanic Linguistics – excerpt",
         "url": "https://assets.cambridge.org/97811084/34386/excerpt/9781108434386_excerpt.pdf",
         "publisher": "Cambridge University Press",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -3999,6 +4846,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4024,10 +4882,10 @@
         "label": "Multilingualism and Linguistic Diversity",
         "url": "https://www.unesco.org/en/multilingualism-linguistic-diversity",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4050,6 +4908,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4075,10 +4944,10 @@
         "label": "International Day of Sign Languages",
         "url": "https://www.un.org/en/observances/sign-languages-day",
         "publisher": "United Nations",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4101,6 +4970,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4126,10 +5006,10 @@
         "label": "Wortschatzerweiterung",
         "url": "https://grammis.ids-mannheim.de/systematische-grammatik/1330",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4152,6 +5032,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4177,10 +5068,10 @@
         "label": "Entlehnung",
         "url": "https://grammis.ids-mannheim.de/terminologie/68",
         "publisher": "Leibniz-Institut für Deutsche Sprache (grammis)",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4203,6 +5094,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4228,10 +5130,10 @@
         "label": "Multilingualism and Linguistic Diversity",
         "url": "https://www.unesco.org/en/multilingualism-linguistic-diversity",
         "publisher": "UNESCO",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4254,6 +5156,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4279,10 +5192,10 @@
         "label": "Mediation – Common European Framework of Reference for Languages",
         "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/mediation",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4305,6 +5218,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4330,10 +5254,10 @@
         "label": "An Introduction to Language and Linguistics – Universal properties of language",
         "url": "https://assets.cambridge.org/97811070/70646/excerpt/9781107070646_excerpt.pdf#page=6",
         "publisher": "Cambridge University Press",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4356,6 +5280,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4381,10 +5316,10 @@
         "label": "CEFR Companion Volume",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4407,6 +5342,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4432,28 +5378,28 @@
         "label": "CEFR Companion Volume",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "Phonological competence",
         "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/phonological-competence",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "Defining Language Proficiency, Fluency, and Accent – supplementary material",
         "url": "https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS0003055423000084/resource/name/S0003055423000084sup001.pdf#page=24",
         "publisher": "Cambridge University Press",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       },
       {
         "label": "The relationships among L2 fluency, intelligibility, comprehensibility, and accentedness: A meta-analysis",
         "url": "https://doi.org/10.1017/S0272263125000014",
         "publisher": "Studies in Second Language Acquisition / Cambridge University Press",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4476,6 +5422,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4501,10 +5458,10 @@
         "label": "Linguistic diversity in the EU",
         "url": "https://translation.ec.europa.eu/languages-eu-why-multilingualism-matters/linguistic-diversity-eu_en",
         "publisher": "European Commission – Directorate-General for Translation",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4527,6 +5484,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4552,10 +5520,10 @@
         "label": "CEFR Companion Volume with New Descriptors (2020)",
         "url": "https://rm.coe.int/cefr-companion-volume-with-new-descriptors-2020/16809ea0d4",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4578,6 +5546,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4603,10 +5582,10 @@
         "label": "Mediation – Common European Framework of Reference for Languages",
         "url": "https://www.coe.int/en/web/common-european-framework-reference-languages/mediation",
         "publisher": "Council of Europe",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "retired",
     "payload": {
       "options": [
         {
@@ -4629,6 +5608,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": false,
+        "technical": true
+      }
     }
   },
   {
@@ -4654,10 +5644,10 @@
         "label": "Etiquette for mobile messaging",
         "url": "https://www.unicef.org/innovation/media/20781/file/Unicef_Superstar-Teacher-Toolbox_Mobile-Messaging-revised-26may24.pdf.pdf",
         "publisher": "UNICEF – Superstar Teacher’s Toolbox",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4680,6 +5670,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4705,10 +5706,10 @@
         "label": "Etiquette for mobile messaging",
         "url": "https://www.unicef.org/innovation/media/20781/file/Unicef_Superstar-Teacher-Toolbox_Mobile-Messaging-revised-26may24.pdf.pdf",
         "publisher": "UNICEF – Superstar Teacher’s Toolbox",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4731,6 +5732,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4756,10 +5768,10 @@
         "label": "Etiquette for mobile messaging",
         "url": "https://www.unicef.org/innovation/media/20781/file/Unicef_Superstar-Teacher-Toolbox_Mobile-Messaging-revised-26may24.pdf.pdf",
         "publisher": "UNICEF – Superstar Teacher’s Toolbox",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4782,6 +5794,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4807,10 +5830,10 @@
         "label": "Clickbaiting: Wie reißerische Überschriften in die Irre führen",
         "url": "https://www.polizei-beratung.de/aktuelles/detailansicht/clickbaits/",
         "publisher": "Polizeiliche Kriminalprävention der Länder und des Bundes",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4833,6 +5856,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4858,10 +5892,10 @@
         "label": "Quelle: Künstliche Intelligenz?",
         "url": "https://www.bpb.de/system/files/dokument_pdf/bpb_TB_138_Quelle_KI_BF.pdf#page=3",
         "publisher": "Bundeszentrale für politische Bildung",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4884,6 +5918,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4909,10 +5954,10 @@
         "label": "Writing for Web Accessibility – Tips for Getting Started",
         "url": "https://www.w3.org/WAI/tips/writing/",
         "publisher": "W3C Web Accessibility Initiative",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4935,6 +5980,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -4960,10 +6016,10 @@
         "label": "Accessibility Principles",
         "url": "https://www.w3.org/WAI/fundamentals/accessibility-principles/",
         "publisher": "W3C Web Accessibility Initiative",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -4986,6 +6042,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -5011,10 +6078,10 @@
         "label": "Etiquette for mobile messaging",
         "url": "https://www.unicef.org/innovation/media/20781/file/Unicef_Superstar-Teacher-Toolbox_Mobile-Messaging-revised-26may24.pdf.pdf",
         "publisher": "UNICEF – Superstar Teacher’s Toolbox",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5037,6 +6104,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -5062,10 +6140,10 @@
         "label": "Etiquette for mobile messaging",
         "url": "https://www.unicef.org/innovation/media/20781/file/Unicef_Superstar-Teacher-Toolbox_Mobile-Messaging-revised-26may24.pdf.pdf",
         "publisher": "UNICEF – Superstar Teacher’s Toolbox",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5088,6 +6166,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   },
   {
@@ -5113,10 +6202,10 @@
         "label": "Translation quality evaluation – error types and accuracy",
         "url": "https://commission.europa.eu/system/files/2024-02/DGT_Translation_quality_evaluation_Info%20pack_for_FL_contractors_27.02.2024.pdf#page=14",
         "publisher": "European Commission, Directorate-General for Translation",
-        "checkedAt": "2026-12-05"
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "draft",
+    "status": "reviewed",
     "payload": {
       "options": [
         {
@@ -5139,6 +6228,17 @@
       "correctOptionIds": [
         "a"
       ]
+    },
+    "review": {
+      "reviewedAt": "2026-12-07",
+      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
     }
   }
 ]

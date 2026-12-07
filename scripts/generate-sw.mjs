@@ -72,6 +72,23 @@ self.addEventListener('fetch', (event) => {
       }
     }
 
+    const relativePath = requestUrl.pathname.slice(scopePath.length);
+    const isContentJson = relativePath.startsWith('content/') && relativePath.endsWith('.json');
+    if (isContentJson) {
+      // Content updates must reach installed users without a shell version change.
+      // Network-first preserves fresh content and uses the last known package only offline.
+      try {
+        const response = await fetch(request);
+        if (response.ok && response.type === 'basic') await cache.put(request, response.clone());
+        return response;
+      } catch {
+        return (await cache.match(request)) || new Response(
+          JSON.stringify({ error: 'Dieser Inhalt ist offline nicht verfügbar.' }),
+          { status: 503, headers: { 'Content-Type': 'application/json; charset=utf-8' } }
+        );
+      }
+    }
+
     const cached = await cache.match(request);
     if (cached) return cached;
     try {
@@ -86,4 +103,5 @@ self.addEventListener('fetch', (event) => {
 `;
 
 await writeFile(resolve(dist, 'sw.js'), serviceWorker, 'utf8');
+await writeFile(resolve('public/sw.js'), serviceWorker, 'utf8');
 console.log(`Service Worker erzeugt. ${uniqueAssets.length} Precache-Einträge; Cache ${cacheName}.`);

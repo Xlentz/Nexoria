@@ -13,12 +13,24 @@ class ThinkingRC9QualityTests(unittest.TestCase):
         cls.page=(BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
         cls.schema=json.loads((BASE/'schemas/content-1.4.schema.json').read_text(encoding='utf-8'))
 
-    def test_all_142_tasks_have_junior_pilot_age_range_and_schema_14(self):
+    def test_all_142_tasks_have_schema_14_and_calibrated_age_ranges(self):
         self.assertEqual(len(self.records),142)
+        age_overrides = {
+            'nexoria:thinking:d8df806f-7eed-4ca0-8f2c-f56489e3b67f': {'min':11,'max':14},
+            'nexoria:thinking:d1e4bf9d-c3a8-4787-8a39-1b7425d8d57b': {'min':11,'max':14},
+            'nexoria:thinking:e45ce0c4-4f10-404c-a199-0d990b138ddd': {'min':11,'max':14},
+            'nexoria:thinking:5e952c44-76b5-4ce7-85e8-b06ff3a2f4f2': {'min':11,'max':14},
+            'nexoria:thinking:24629774-08f1-4ab5-894a-49674ad03d86': {'min':11,'max':14},
+            'nexoria:thinking:24d5bb98-98df-4947-a283-41c5b8fd2860': {'min':11,'max':14},
+            'nexoria:thinking:df42deb9-0399-4fdc-b054-5f314c4d7ae3': {'min':11,'max':14},
+            'nexoria:thinking:3d66b203-3d66-45a9-ade4-6656330ecf83': {'min':15,'max':99},
+            'nexoria:thinking:88a2c46e-7f46-428b-812e-539a50e32a0f': {'min':15,'max':99},
+        }
         for task in self.records:
             self.assertEqual(task['schemaVersion'],'1.4',task['title'])
-            self.assertEqual(task['ageRange'],{'min':8,'max':10},task['title'])
-            self.assertEqual(task['status'],'draft',task['title'])
+            expected_age = age_overrides.get(task['id'], {'min':8,'max':10})
+            self.assertEqual(task['ageRange'],expected_age,task['title'])
+            self.assertIn(task['status'], {'reviewed', 'retired'}, task['title'])
 
     def test_ui_orders_tasks_by_increasing_difficulty(self):
         self.assertIn('orderThinkingTasks(valid)',self.page)

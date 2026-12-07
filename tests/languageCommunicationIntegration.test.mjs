@@ -18,7 +18,9 @@ const latest = (results) => {
 
 test('Sprache & Kommunikation: 100 Single-Choice-Draft-Aufgaben sind spielmechanisch verfügbar', () => {
   assert.equal(tasks.length, 100);
-  assert.ok(tasks.every((task) => task.contentType === 'single-choice' && task.status === 'draft'));
+  assert.ok(tasks.every((task) => task.contentType === 'single-choice' && ['reviewed', 'retired'].includes(task.status)));
+  assert.equal(tasks.filter((task) => task.status === 'reviewed').length, 97);
+  assert.equal(tasks.filter((task) => task.status === 'retired').length, 3);
 });
 
 test('Wissenskatalog enthält sieben eindeutige Wissenswelten', () => {
