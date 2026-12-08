@@ -153,7 +153,7 @@
     },
     {
       "sourceId": "source:cdc-measuring-physical-activity-intensity",
-      "title": "Measuring Physical Activity Intensity",
+      "title": "How to Measure Physical Activity Intensity",
       "publisher": "Centers for Disease Control and Prevention",
       "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
       "sourceType": "official",
@@ -162,10 +162,10 @@
         "sport.training-fitness.endurance-strength"
       ],
       "publishedAt": "2025-12-04",
-      "lastCheckedAt": "2026-12-05",
-      "suitabilityStatus": "candidate",
-      "limitations": "Talk-Test als Faustregel zur relativen Intensität; individuelle Fitness beeinflusst Belastungsempfinden.",
-      "availabilityStatus": "search-result-accessible"
+      "lastCheckedAt": "2026-12-08",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "CDC-Primärquelle; der Talk-Test ist ausdrücklich als Faustregel zur relativen Intensität beschrieben.",
+      "availabilityStatus": "accessible"
     },
     {
       "sourceId": "source:umn-guide-physical-activity-training-principles",
@@ -242,10 +242,10 @@
         "sport-movement.sport-history.modern-olympic-movement"
       ],
       "publishedAt": null,
-      "lastCheckedAt": "2026-12-05",
-      "suitabilityStatus": "candidate",
-      "limitations": "Die Seite war nicht direkt zu öffnen; verwendete Angaben beruhen auf dem sichtbaren IOC-Suchauszug. Vor Freigabe Fundstellen auf einer zugänglichen IOC-Primärquelle erneut prüfen.",
-      "availabilityStatus": "search result accessible; direct page open failed"
+      "lastCheckedAt": "2026-12-08",
+      "suitabilityStatus": "approved_reference",
+      "limitations": "Offizielle IOC-Historien- und FAQ-Inhalte wurden anhand der indexierten Originalseiten abgeglichen. Die drei aktiven Aufgaben verlinken nun auf die jeweils passende IOC-FAQ-Fundstelle.",
+      "availabilityStatus": "accessible_search_result"
     },
     {
       "sourceId": "source:ipc-paralympics-history",
@@ -366,6 +366,36 @@
       "sourceType": "primary",
       "status": "inspected",
       "limits": "Special Olympics Deutschland Berlin; Aussagen zu Unified Sports nicht automatisch auf jede inklusive Sportform übertragen."
+    },
+    {
+      "sourceId": "source:ioc-origin-olympic-games-faq",
+      "title": "What is the origin of the Olympic Games?",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.ancient-sport"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-08",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible_search_result",
+      "limitations": "Offizielle IOC-FAQ: Austragungsort Olympia auf der Peloponnes; exaktes Anfangsdatum unbekannt, 776 v. Chr. häufig in schriftlichen Quellen genannt."
+    },
+    {
+      "sourceId": "source:ioc-pierre-de-coubertin-faq",
+      "title": "Who was Pierre de Coubertin?",
+      "publisher": "International Olympic Committee",
+      "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/who-was-pierre-de-coubertin",
+      "sourceType": "official",
+      "topicIds": [
+        "sport-movement.sport-history.modern-olympic-movement"
+      ],
+      "publishedAt": null,
+      "lastCheckedAt": "2026-12-08",
+      "suitabilityStatus": "approved_reference",
+      "availabilityStatus": "accessible_search_result",
+      "limitations": "Offizielle IOC-FAQ zur Rolle Coubertins bei Wiederbelebung der modernen Spiele und Gründung des IOC 1894."
     }
   ]
 }

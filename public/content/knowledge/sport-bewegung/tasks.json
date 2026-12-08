@@ -25,7 +25,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -87,7 +87,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -149,7 +149,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -211,7 +211,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -273,7 +273,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -335,7 +335,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -397,7 +397,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -459,7 +459,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -521,7 +521,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -583,7 +583,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -645,7 +645,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -707,7 +707,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -790,7 +790,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -852,7 +852,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -891,7 +891,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -912,9 +912,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
         "publisher": "OpenStax",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "7.1 Divisions of the Skeletal System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -997,7 +1003,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1059,7 +1065,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1121,7 +1127,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1183,7 +1189,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1245,7 +1251,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1284,7 +1290,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1305,9 +1311,27 @@
         "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
         "publisher": "OpenStax",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "7.1 Divisions of the Skeletal System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "22.4 Gas Exchange",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1402,7 +1426,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1464,7 +1488,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1526,7 +1550,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1588,7 +1612,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1650,7 +1674,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1712,7 +1736,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1774,7 +1798,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1898,7 +1922,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1954,13 +1978,13 @@
     ],
     "sources": [
       {
-        "label": "Measuring Physical Activity Intensity",
+        "label": "How to Measure Physical Activity Intensity",
         "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
         "publisher": "Centers for Disease Control and Prevention",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2043,7 +2067,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2138,7 +2162,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2200,7 +2224,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2268,7 +2292,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2336,7 +2360,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2398,7 +2422,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2460,7 +2484,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2522,7 +2546,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2584,7 +2608,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2646,7 +2670,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2708,7 +2732,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2770,7 +2794,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2809,7 +2833,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:54759199-da4c-5256-831b-6780b7072b7b",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2830,9 +2854,15 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2871,7 +2901,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0f54a600-86e0-572b-996c-d98c6e64287d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2892,9 +2922,15 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2933,7 +2969,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:74505bb3-4464-5c21-bc4a-73252f48a4aa",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2954,9 +2990,15 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3018,7 +3060,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3080,7 +3122,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3142,7 +3184,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3204,7 +3246,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3293,13 +3335,13 @@
     ],
     "sources": [
       {
-        "label": "History of the IOC / Origin of the Olympic Games",
-        "url": "https://www.olympics.com/ioc/history",
+        "label": "What is the origin of the Olympic Games?",
+        "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3355,13 +3397,13 @@
     ],
     "sources": [
       {
-        "label": "History of the IOC / Origin of the Olympic Games",
-        "url": "https://www.olympics.com/ioc/history",
+        "label": "What is the origin of the Olympic Games?",
+        "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3488,13 +3530,13 @@
     ],
     "sources": [
       {
-        "label": "History of the IOC / Origin of the Olympic Games",
-        "url": "https://www.olympics.com/ioc/history",
+        "label": "Who was Pierre de Coubertin?",
+        "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/who-was-pierre-de-coubertin",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3556,7 +3598,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3618,7 +3660,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3680,7 +3722,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3742,7 +3784,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3804,7 +3846,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4050,7 +4092,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4071,9 +4113,15 @@
         "url": "https://www.olympics.com/ioc/1921-founding-of-the-ioc-executive-board",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4135,7 +4183,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4197,7 +4245,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4259,7 +4307,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4321,7 +4369,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4466,7 +4514,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4528,7 +4576,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4590,7 +4638,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4652,7 +4700,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4714,7 +4762,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4776,7 +4824,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4850,7 +4898,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4910,7 +4958,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d321a1a9-c69b-5099-8007-3aadac3e37ab",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4931,9 +4979,21 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4972,7 +5032,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:19a70003-f7c2-51f3-8b5f-7a1e98dc53cd",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4993,9 +5053,15 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5034,7 +5100,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:043cb5bd-7425-5394-9a69-d95d46756718",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5055,9 +5121,21 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5096,7 +5174,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:842f2c6d-6b1a-5d98-8851-e78b64cb28fe",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5117,9 +5195,15 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5158,7 +5242,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7558684b-59b7-53e7-8cda-997822c8e0d7",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5179,9 +5263,15 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5220,7 +5310,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ae2db3a0-f527-584c-b96b-653f2425441d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5241,9 +5331,15 @@
         "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5282,7 +5378,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0064ce6d-c3da-50ff-a67b-c514d303ec9c",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5303,9 +5399,21 @@
         "url": "https://www.olympics.com/ioc/prevention-competition-manipulation/intelligence-investigations",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5367,7 +5475,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5406,7 +5514,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:dec48f97-3af5-5da3-bc1b-270aca3008be",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5433,9 +5541,15 @@
         "url": "https://www.wada-ama.org/sites/default/files/resources/files/2021_wada_code.pdf",
         "publisher": "World Anti-Doping Agency",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5474,7 +5588,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:be8ac20d-571e-5975-bd0d-964cd76e2f0f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5495,9 +5609,21 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5559,7 +5685,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5621,7 +5747,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5660,7 +5786,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:aeca9809-aec6-5b7c-8339-a5313104a3c1",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5681,9 +5807,15 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5722,7 +5854,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7aa63798-fcd7-5967-a04e-a7b3e4dcb891",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5743,9 +5875,15 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5807,7 +5945,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5869,7 +6007,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5908,7 +6046,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:87a6385c-d3ac-53f6-b265-c4b7464938c7",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5929,9 +6067,15 @@
         "url": "https://www.specialolympics.de/sport/unified-sports/",
         "publisher": "Special Olympics Deutschland",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://specialolympics.de/berlin/mitmachen/fuer-unified-partnerinnen",
+        "publisher": "Special Olympics Deutschland in Berlin e.V.",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5993,7 +6137,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6055,7 +6199,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6094,7 +6238,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:484bc43c-fc1e-52a1-88cc-dce761e249dc",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6115,9 +6259,15 @@
         "url": "https://www.dosb.de/themen/mensch-und-sportverein/ehrenamt-und-engagement",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6156,7 +6306,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e69ee9f7-f5cb-56c5-abb4-877e7c541fdf",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6177,9 +6327,15 @@
         "url": "https://www.dsj.de/themen/kinderrechte",
         "publisher": "Deutsche Sportjugend",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6218,7 +6374,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bc2d9f18-a322-5e86-8db8-ca7b073a25a0",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6239,9 +6395,15 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/sport-und-demokratie",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6280,7 +6442,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:21b306bd-d845-5467-bf47-bac0c3eed8b5",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6301,9 +6463,15 @@
         "url": "https://www.dosb.de/ueber-uns/leitbild/good-governance",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6342,7 +6510,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a612f83c-b8e4-559b-8bc3-2db0855f7395",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6363,9 +6531,15 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6404,7 +6578,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ad47a8e6-f29c-5889-9b56-4100f821fc3b",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6425,9 +6599,15 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {

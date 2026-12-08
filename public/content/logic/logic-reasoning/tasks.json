@@ -19,7 +19,7 @@
       "Prüfe anschließend, was für alle Blumen gilt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -75,7 +75,7 @@
       "Wer ist langsamer als Ben?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Leon",
       "acceptedAnswers": [
@@ -123,7 +123,7 @@
       "Welche Getränke bleiben für Oskar noch übrig?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Tee",
       "acceptedAnswers": [
@@ -171,7 +171,7 @@
       "Welche Bedingung muss erfüllt sein, damit die Tür offen ist?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -227,7 +227,7 @@
       "Welche Kiste nennt Anna?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -283,7 +283,7 @@
       "Chris kommt erst nach Bea."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Alex",
       "acceptedAnswers": [
@@ -331,7 +331,7 @@
       "Streiche die beiden Farben, die ausgeschlossen wurden."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Blau",
       "acceptedAnswers": [
@@ -379,7 +379,7 @@
       "Nutze anschließend beide Bedingungen, die sich auf die Person vor Alex und die Person hinter dieser Person beziehen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Bea",
       "acceptedAnswers": [
@@ -427,7 +427,7 @@
       "Ella gehört ausdrücklich zum Chor."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -483,7 +483,7 @@
       "Vergleiche die beschriebene Kugel mit dieser vollständigen Farbliste."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Der rote Ball liegt nicht in der Kiste.",
       "acceptedAnswers": [
@@ -532,7 +532,7 @@
       "Frage dich, ob die Lampe auch aus einem anderen Grund leuchten könnte."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -588,7 +588,7 @@
       "Paul ist bereits im Raum."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -644,7 +644,7 @@
       "Welche davon ist gerade?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "4",
       "acceptedAnswers": [
@@ -692,7 +692,7 @@
       "Wer steht zwischen Lea und Nuri?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Tom",
       "acceptedAnswers": [
@@ -740,7 +740,7 @@
       "Welche der beiden übrigen Farben darf Anna nicht haben?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Gelb",
       "acceptedAnswers": [
@@ -788,7 +788,7 @@
       "Prüfe, welche Tiere für Noah und Leon übrig bleiben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -844,7 +844,7 @@
       "Wende nun die Einschränkungen für Lina und Sara gemeinsam an."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Wasser",
       "acceptedAnswers": [
@@ -892,7 +892,7 @@
       "Platz 1 ist für Mara ausgeschlossen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "3",
       "acceptedAnswers": [
@@ -940,7 +940,7 @@
       "Aylin muss das Abenteuerbuch haben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Weltraum",
       "acceptedAnswers": [
@@ -988,7 +988,7 @@
       "Gesucht ist der Fall mit genau einer wahren Aussage."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1044,7 +1044,7 @@
       "Prüfe danach: Was wäre, wenn Kim lügt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1100,7 +1100,7 @@
       "Zähle in jedem Fall, wie viele Aussagen wahr sind, und vergleiche das Ergebnis mit der Bedingung."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Das lässt sich nicht eindeutig bestimmen.",
       "acceptedAnswers": [
@@ -1148,7 +1148,7 @@
       "Prüfe, ob beide möglichen Räume die Bedingung erfüllen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1204,7 +1204,7 @@
       "Was folgt dann laut Satz?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1260,7 +1260,7 @@
       "Wessen Schuhe waren ausdrücklich trocken?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Karim",
       "acceptedAnswers": [
@@ -1308,7 +1308,7 @@
       "Das Fenster ist offen und der Ball passt hindurch."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1364,7 +1364,7 @@
       "Mehrere Erklärungen können zu den Aussagen passen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1420,7 +1420,7 @@
       "Bleiben danach noch mehrere Personen übrig?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1476,7 +1476,7 @@
       "Wer bleibt aus der Dreiergruppe übrig?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Sam",
       "acceptedAnswers": [
@@ -1524,7 +1524,7 @@
       "Gibt es eine Aussage, die das Nehmen des Apfels direkt belegt?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {

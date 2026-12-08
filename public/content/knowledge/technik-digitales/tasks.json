@@ -23,7 +23,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -85,7 +85,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -180,7 +180,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -242,7 +242,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -304,7 +304,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -366,7 +366,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -428,7 +428,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -561,7 +561,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -623,7 +623,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -685,7 +685,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "flüchtig",
       "acceptedAnswers": [
@@ -738,7 +738,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -800,7 +800,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -862,7 +862,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -986,7 +986,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1057,7 +1057,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1119,7 +1119,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1252,7 +1252,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1314,7 +1314,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1376,7 +1376,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1417,7 +1417,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1436,9 +1436,21 @@
         "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
         "publisher": "Harvard University, CS50",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "On-The-Go and Embedded Host Supplement to the USB Revision 3.0 Specification",
+        "url": "https://www.usb.org/sites/default/files/documents/usb_otg_and_eh_3-0_release_1_1_10may2012.pdf",
+        "publisher": "USB Implementers Forum (USB-IF)",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "label": "HDMI Technology: Specifications and Programs",
+        "url": "https://www.hdmi.org/spec/index",
+        "publisher": "HDMI Licensing Administrator, Inc.",
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1509,7 +1521,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1604,7 +1616,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -1664,7 +1676,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1705,7 +1717,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3ee9b9ba-abf2-5ae4-bde7-f014a4b77349",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1724,9 +1736,15 @@
         "url": "https://www.cisco.com/site/us/en/learn/topics/networking/what-is-computer-networking.html",
         "publisher": "Cisco",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1767,7 +1785,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c1850fbe-b502-5ad5-bb5b-c8fad0d17410",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1786,9 +1804,15 @@
         "url": "https://www.telekom.de/pdf/mein-persoenliches-telekom-kundenhandbuch",
         "publisher": "Deutsche Telekom",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "WLAN – Überblick",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
+        "publisher": "Bundesnetzagentur",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1838,7 +1862,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a7298c82-6521-5357-910c-0ef1023ef5d3",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1857,9 +1881,15 @@
         "url": "https://www.telekom.de/shop/geraete/wlan-und-router",
         "publisher": "Deutsche Telekom",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "WLAN – Überblick",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
+        "publisher": "Bundesnetzagentur",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1921,7 +1951,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1983,7 +2013,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2095,7 +2125,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:721838a4-65ca-5db3-9624-4877ceff5d88",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2114,9 +2144,15 @@
         "url": "https://www.telekom.de/shop/geraete/wlan-und-router",
         "publisher": "Deutsche Telekom",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2240,7 +2276,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2302,7 +2338,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2364,7 +2400,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2426,7 +2462,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2467,7 +2503,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:000a7460-3669-56fe-8459-a3a14e4894a2",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2486,9 +2522,15 @@
         "url": "https://www.cloudflare.com/en-gb/learning/dns/glossary/what-is-my-ip-address/",
         "publisher": "Cloudflare Learning Center",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "What is DNS?",
+        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2550,7 +2592,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2612,7 +2654,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2757,7 +2799,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2828,7 +2870,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2869,7 +2911,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cbff47dc-b21e-5356-ba4c-cef0efbe6a7c",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2888,9 +2930,15 @@
         "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
         "publisher": "WJEC",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2931,7 +2979,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:956e08d1-b4c0-5faa-a240-62844c02f810",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2950,9 +2998,15 @@
         "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
         "publisher": "WJEC",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2993,7 +3047,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8c90d4a6-362d-5723-8de6-c66d18a600cb",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3012,9 +3066,15 @@
         "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
         "publisher": "WJEC",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3159,7 +3219,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3292,7 +3352,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3354,7 +3414,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3425,7 +3485,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3549,7 +3609,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3644,7 +3704,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3706,7 +3766,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3768,7 +3828,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3863,7 +3923,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3925,7 +3985,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3966,7 +4026,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6363215e-f8a6-51a0-819e-f5494d1fa2a2",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3985,9 +4045,15 @@
         "url": "https://support.google.com/accessibility/android/answer/6006598?hl=en",
         "publisher": "Google Accessibility Help",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Integrierten Screenreader von Chromebook verwenden",
+        "url": "https://support.google.com/chromebook/answer/7031755?hl=de",
+        "publisher": "Google Chrome-Hilfe",
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4028,7 +4094,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e08a58a2-1c38-5f43-8f79-daf788aedb13",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4047,9 +4113,15 @@
         "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
         "publisher": "Microsoft Support",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4090,7 +4162,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:99759718-e7b4-53e0-a3da-f5b7c06f8e51",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4109,9 +4181,15 @@
         "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
         "publisher": "Microsoft Support",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4173,7 +4251,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c3a68ad2-7cb3-5181-87e7-cb83ceef75ec",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4192,9 +4270,15 @@
         "url": "https://support.google.com/docs/answer/46977?hl=en",
         "publisher": "Google Docs Editors Help",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4235,7 +4319,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:670abd5b-835f-552c-8161-ccec69801b1b",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4254,9 +4338,15 @@
         "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
         "publisher": "Microsoft Support",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4318,7 +4408,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4380,7 +4470,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4463,7 +4553,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4504,7 +4594,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7ee73412-3b45-50ce-99e8-8c8f1f3760aa",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4523,9 +4613,15 @@
         "url": "https://support.google.com/chromebook/answer/7021273?hl=en",
         "publisher": "Google Chromebook Help",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Informationen zu Chromebooks",
+        "url": "https://support.google.com/chromebook/answer/3265094?hl=de",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4587,7 +4683,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4649,7 +4745,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4711,7 +4807,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4773,7 +4869,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4835,7 +4931,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4930,7 +5026,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4992,7 +5088,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5054,7 +5150,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5116,7 +5212,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5178,7 +5274,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5240,7 +5336,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5302,7 +5398,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5385,7 +5481,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5456,7 +5552,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5518,7 +5614,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5580,7 +5676,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5642,7 +5738,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5713,7 +5809,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5775,7 +5871,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5837,7 +5933,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5899,7 +5995,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5961,7 +6057,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6023,7 +6119,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -6106,7 +6202,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6168,7 +6264,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6230,7 +6326,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6292,7 +6388,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6354,7 +6450,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6416,7 +6512,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6478,7 +6574,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -6549,7 +6645,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {

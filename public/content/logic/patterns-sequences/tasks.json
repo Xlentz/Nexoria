@@ -19,7 +19,7 @@
       "Die Zahl wächst jedes Mal um denselben Betrag."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -75,7 +75,7 @@
       "Übertrage diesen Abstand auf die letzte Zahl."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "17",
       "acceptedAnswers": [
@@ -123,7 +123,7 @@
       "Wie viel wird jedes Mal abgezogen?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -179,7 +179,7 @@
       "Welcher Abstand kommt nach +10?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "43",
       "acceptedAnswers": [
@@ -226,7 +226,7 @@
       "Gehe im Alphabet einen Platz weiter."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -281,7 +281,7 @@
       "Zähle die Alphabetplätze, nicht nur die sichtbaren Buchstaben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "I",
       "acceptedAnswers": [
@@ -328,7 +328,7 @@
       "Die Buchstaben bewegen sich im Alphabet zurück."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -384,7 +384,7 @@
       "Vergleiche die Abstände von B zu E, E zu H und H zu K."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "N",
       "acceptedAnswers": [
@@ -431,7 +431,7 @@
       "Beobachte, ob sich die Symbole abwechseln."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -486,7 +486,7 @@
       "Suche nach einer Gruppe, die sich wiederholt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -541,7 +541,7 @@
       "Achte auf die Anzahl jedes Symbols im wiederkehrenden Block."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Stern",
       "acceptedAnswers": [
@@ -590,7 +590,7 @@
       "Das bisherige Muster bleibt erhalten und wird um ein Symbol ergänzt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -646,7 +646,7 @@
       "Die Anzahl steigt jedes Mal um eins."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -701,7 +701,7 @@
       "Achte nur auf die Größe, nicht auf die Form."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -756,7 +756,7 @@
       "Stelle dir eine Kompassrose mit vier Richtungen vor."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "links",
       "acceptedAnswers": [
@@ -805,7 +805,7 @@
       "Die Seitenzahl steigt jeweils um eins; die Füllung wechselt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -861,7 +861,7 @@
       "Prüfe die Eigenschaft jeder Zahl der Reihe nach."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -916,7 +916,7 @@
       "Suche die kleinste Gruppe, die sich ständig wiederholt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "1,4",
       "acceptedAnswers": [
@@ -965,7 +965,7 @@
       "Es gibt zwei Schritte, die sich abwechseln."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1020,7 +1020,7 @@
       "Betrachte jeweils zwei Zahlen zusammen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "8",
       "acceptedAnswers": [
@@ -1068,7 +1068,7 @@
       "Nur ein Schritt darf nicht +2 sein."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1123,7 +1123,7 @@
       "Gehe die Reihe Schritt für Schritt durch."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "14",
       "acceptedAnswers": [
@@ -1171,7 +1171,7 @@
       "Vergleiche das zweite Auftreten mit dem ersten."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1226,7 +1226,7 @@
       "Zähle ab E zwei Plätze weiter."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "H",
       "acceptedAnswers": [
@@ -1274,7 +1274,7 @@
       "Es entstehen zwei eigene Folgen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1330,7 +1330,7 @@
       "Nach 5×5 kommt 6×6."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "36",
       "acceptedAnswers": [
@@ -1378,7 +1378,7 @@
       "Die Multiplikatoren steigen jeweils um eins."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1433,7 +1433,7 @@
       "Untersuche die Positionen 1, 4, 7 und danach 3, 6, 9."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "11",
       "acceptedAnswers": [

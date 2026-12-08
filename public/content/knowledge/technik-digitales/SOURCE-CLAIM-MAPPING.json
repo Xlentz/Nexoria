@@ -219,11 +219,11 @@
     {
       "taskId": "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
       "claim": "USB ist eine Schnittstelle zum Anschließen von Peripheriegeräten und unterstützt Datenkommunikation.",
-      "sourceId": "source:ieee-usb-overview",
-      "locator": "Abschnitt „What Is Universal Serial Bus?“; USB als standardisierte Schnittstelle für Peripheriegeräte und Datenkommunikation",
+      "sourceId": "source:usb-if-usb-interface",
+      "locator": "USB-IF, “On-The-Go and Embedded Host Supplement…”, §1.1 Overview, PDF-Seite 13 / Dokumentzeilen 317–323: USB als PC-Peripherie-Schnittstelle; Kommunikation zwischen Host und Peripheriegerät; unterstützte Datenflussarten.",
       "supportLevel": "direct",
-      "checkedAt": "2026-12-05",
-      "reviewNote": "Ergänzende Fachquelle ergänzt, da das ursprüngliche Mapping die USB-Funktion nicht ausreichend präzise belegte."
+      "checkedAt": "2026-12-08",
+      "reviewNote": "Die offizielle USB-IF-Primärquelle wurde geöffnet. Sie belegt die USB-Schnittstelle zwischen Host und Peripheriegeräten sowie die Datenkommunikation direkt."
     },
     {
       "taskId": "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
