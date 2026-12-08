@@ -12,11 +12,6 @@ import { DEFAULT_PROFILE, PAGE_META, type PageId, type UserProfile } from '../ty
 
 const validPages: PageId[] = ['start', 'wissen', 'denken', 'lernen', 'profil'];
 
-function isNexoriaTestMode() {
-  return new URLSearchParams(window.location.search).get('nexoriaTest') === '1';
-}
-
-function testModeQuery() { return isNexoriaTestMode() ? '?nexoriaTest=1' : ''; }
 
 function pageFromHash(): PageId {
   const hash = window.location.hash.replace(/^#\/?/, '');
@@ -92,7 +87,6 @@ export default function App() {
     setRouteRevision((revision) => revision + 1);
     const params = new URLSearchParams();
     params.set('repeat', 'wrong');
-    if (isNexoriaTestMode()) params.set('nexoriaTest', '1');
     window.history.pushState(null, '', `${window.location.pathname}?${params.toString()}#wissen`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
@@ -100,8 +94,8 @@ export default function App() {
   const navigate = useCallback((page: PageId) => {
     setActivePage(page);
     setRouteRevision((revision) => revision + 1);
-    // Navigation clears transient query modes but preserves the explicit test-mode flag.
-    window.history.pushState(null, '', `${window.location.pathname}${testModeQuery()}#${page}`);
+    // Navigation uses the canonical page hash and clears transient query parameters.
+    window.history.pushState(null, '', `${window.location.pathname}#${page}`);
     window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   }, []);
 
@@ -124,7 +118,7 @@ export default function App() {
     setProfile(DEFAULT_PROFILE);
     setActivePage('start');
     setRouteRevision((revision) => revision + 1);
-    window.history.replaceState(null, '', `${window.location.pathname}${testModeQuery()}#start`);
+    window.history.replaceState(null, '', `${window.location.pathname}#start`);
     window.scrollTo({ top: 0, behavior: 'auto' });
     if (learningResetError) {
       const detail = learningResetError instanceof Error ? learningResetError.message : 'Unbekannter Speicherfehler.';
@@ -157,7 +151,6 @@ export default function App() {
 
         <main className="main-content" id="main-content" tabIndex={-1} key={`${activePage}:${routeRevision}`}>
           <div className="mobile-page-label"><span className="mobile-page-symbol" />{pageTitle}</div>
-          {isNexoriaTestMode() && <div className="test-mode-banner" role="status"><strong>TECHNISCHER TESTMODUS</strong><span>Die angezeigten [TEST]-Aufgaben sind synthetische Testdaten, keine redaktionell freigegebenen Lerninhalte. Ergebnisse dienen ausschließlich der technischen Prüfung.</span></div>}
           {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} onRepeatWrong={startWrongAnswerReview} />}
           {activePage === 'wissen' && <KnowledgePage profile={profile} />}
           {activePage === 'denken' && <ThinkingPage />}

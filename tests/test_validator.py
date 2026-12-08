@@ -43,7 +43,7 @@ class ContentTests(unittest.TestCase):
         self.assertTrue(validate_record(x,self.validator,self.categories))
 
     def test_nature_environment_category_records(self):
-        records = load_json(BASE/"public/content/knowledge/natur-umwelt/tasks.json")
+        records = load_json(BASE/"content/knowledge/natur-umwelt/tasks.json")
         self.assertEqual(len(records), 98)
         ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
@@ -52,7 +52,7 @@ class ContentTests(unittest.TestCase):
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
 
     def test_numbers_mathematics_category_records(self):
-        records = load_json(BASE/"public/content/knowledge/zahlen-mathematik/tasks.json")
+        records = load_json(BASE/"content/knowledge/zahlen-mathematik/tasks.json")
         self.assertEqual(len(records), 100)
         ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
@@ -64,7 +64,7 @@ class ContentTests(unittest.TestCase):
 
 
     def test_thinking_logic_pilot_records(self):
-        records = load_json(BASE/"public/content/logic/logic-reasoning/tasks.json")
+        records = load_json(BASE/"content/logic/logic-reasoning/tasks.json")
         self.assertEqual(len(records), 30)
         self.assertEqual({record["domain"] for record in records}, {"thinking"})
         self.assertEqual({record["categoryId"] for record in records}, {"thinking.logic-reasoning"})

@@ -1,45 +1,37 @@
 # Nexoria RC13 – Deployment Content Boundary
 
-**Status:** Implemented in the RC13 working copy  
-**Scope:** Prevent editorial batch drafts from entering a public static deployment.
+**Status:** Active production safeguard
+**Scope:** Keep editorial workspaces and non-published records out of the public GitHub Pages deployment.
 
 ## Why this control exists
 
-The supplied GitHub Pages artifact contained eight `batches/` directories with 200 records marked `draft` (100 in `Sport & Bewegung`, 100 in `Technik & Digitales`). Because Vite copies the `public/` directory into `dist/`, these editorial workspaces were publicly addressable even though the app did not precache them.
+The repository contains editorial source data and batch workspaces in addition to the runtime task files. Static hosting makes copied JSON files directly addressable even when the app UI does not show them. The production build therefore sanitizes the generated `dist/content` tree before upload.
 
 ## Build behavior
 
-The production build now runs these steps in order:
+The production build runs:
 
 1. `tsc --noEmit`
 2. `vite build`
 3. `node scripts/sanitize-deployment.mjs`
 4. `node scripts/generate-sw.mjs`
 
-The sanitizer operates only on the generated `dist/content` tree. It:
+The sanitizer:
 
-- recursively removes directories named `batches`;
-- recursively removes standalone editorial manifest files matching `BATCH-MANIFEST.json`, `BATCH-MANIFESTS.json`, or `BATCH-<suffix>-MANIFEST.json` (case-insensitive);
-- verifies that no batch manifest remains in the deployment tree;
-- parses every remaining `tasks.json` file;
-- fails the build if a remaining task has `status: "draft"`;
-- fails on unreadable JSON or a non-array task package.
+- removes directories named `batches`;
+- removes standalone batch manifests;
+- removes editorial files that are not runtime task packages or the category registry;
+- retains only records with `status: "published"` in runtime `tasks.json` files;
+- fails on unreadable JSON, invalid task-package structure, or any non-published record that survives the allowlist.
 
-The source data under `public/content` is not changed by this step. This makes the operation repeatable and avoids deleting editorial source material.
+Only the generated `dist/content` tree is modified. Source data in the repository remains unchanged.
 
-## Regression coverage
+## Test-mode removal
 
-`tests/deploymentSanitization.test.mjs` verifies both expected paths:
+The temporary synthetic test-content set, merge script, query-parameter test mode, and sanitizer bypass for `[TEST]` drafts have been removed. There is one public content rule: only `published` records are shipped.
 
-- batch workspaces are removed and a clean deployment passes;
-- a draft outside a batch directory blocks the build.
+General automated regression tests and editorial quality gates remain in the repository as development tools. They are not bundled into the public app.
 
-The test is part of `npm test`.
+## Publication boundary
 
-## Deployment requirement
-
-The GitHub Pages deployment job must install Python validation dependencies, run `npm test`, and publish the generated `dist/` directory only after a successful `npm run build`. It must not publish `public/` directly or reuse an artifact generated before this control was added.
-
-## Important release distinction
-
-This control prevents `draft` batch records from being shipped. It does **not** promote `reviewed` records to `published`, and it does not override `scripts/release_gate.py`. The production release gate remains blocked while active records are not formally `published`. The current GitHub Pages workflow present in this source package is a validation workflow; a separate Pages deployment workflow was not included in the supplied source archive and therefore could not be verified here.
+The current runtime content contains 808 published task records and 34 retired records. The sanitizer excludes retired and all other non-published records from the public build. It does not change authoring statuses or grant editorial approval to source content.

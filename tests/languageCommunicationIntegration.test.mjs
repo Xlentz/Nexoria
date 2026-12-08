@@ -16,10 +16,10 @@ const latest = (results) => {
   return [...map.values()];
 };
 
-test('Sprache & Kommunikation: 100 Single-Choice-Draft-Aufgaben sind spielmechanisch verfügbar', () => {
+test('Sprache & Kommunikation: 100 Single-Choice-Datensätze sind veröffentlicht oder ausgemustert', () => {
   assert.equal(tasks.length, 100);
-  assert.ok(tasks.every((task) => task.contentType === 'single-choice' && ['reviewed', 'retired'].includes(task.status)));
-  assert.equal(tasks.filter((task) => task.status === 'reviewed').length, 97);
+  assert.ok(tasks.every((task) => task.contentType === 'single-choice' && ['published', 'retired'].includes(task.status)));
+  assert.equal(tasks.filter((task) => task.status === 'published').length, 97);
   assert.equal(tasks.filter((task) => task.status === 'retired').length, 3);
 });
 

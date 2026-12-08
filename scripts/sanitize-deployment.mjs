@@ -10,17 +10,6 @@ import { join, resolve, relative } from 'node:path';
  */
 const contentRoot = resolve(process.argv[2] ?? 'dist/content');
 
-const includeTestContent = process.env.NEXORIA_INCLUDE_TEST_CONTENT === 'true';
-const testManifestPath = resolve(process.env.NEXORIA_TEST_CONTENT_MANIFEST ?? 'test-content/manifest.json');
-let allowedTestTaskIds = new Set();
-if (includeTestContent) {
-  const manifest = JSON.parse(await readFile(testManifestPath, 'utf8'));
-  if (!Array.isArray(manifest.taskIds) || manifest.taskIds.length !== 10 || new Set(manifest.taskIds).size !== 10) {
-    throw new Error('Deployment blockiert: Test-Content-Manifest muss genau 10 eindeutige Test-IDs enthalten.');
-  }
-  allowedTestTaskIds = new Set(manifest.taskIds);
-}
-let retainedTestTaskIds = new Set();
 
 async function walk(directory) {
   let entries;
@@ -111,13 +100,9 @@ for (const path of taskFiles) {
   const published = [];
   records.forEach((record) => {
     const isPublished = record && typeof record === 'object' && record.status === 'published';
-    const isAllowedTestDraft = includeTestContent && record && typeof record === 'object' &&
-      record.status === 'draft' && allowedTestTaskIds.has(record.id) &&
-      typeof record.title === 'string' && record.title.startsWith('[TEST] ');
-    if (isPublished || isAllowedTestDraft) {
+    if (isPublished) {
       published.push(record);
-      if (isPublished) retainedPublishedRecords += 1;
-      if (isAllowedTestDraft) retainedTestTaskIds.add(record.id);
+      retainedPublishedRecords += 1;
     } else {
       removedUnpublishedRecords += 1;
     }
@@ -130,15 +115,9 @@ for (const path of taskFiles) {
 // Fail closed if any record outside the explicit runtime allowlist survived.
 for (const path of taskFiles) {
   const records = JSON.parse(await readFile(path, 'utf8'));
-  if (records.some((record) => !record || typeof record !== 'object' ||
-      !(record.status === 'published' || (includeTestContent && record.status === 'draft' &&
-        allowedTestTaskIds.has(record.id) && typeof record.title === 'string' && record.title.startsWith('[TEST] '))))) {
+  if (records.some((record) => !record || typeof record !== 'object' || record.status !== 'published')) {
     throw new Error(`Deployment blockiert: Nicht erlaubte Datensätze verbleiben in ${relative(contentRoot, path)}.`);
   }
-}
-if (includeTestContent) {
-  const missingTestIds = [...allowedTestTaskIds].filter((id) => !retainedTestTaskIds.has(id));
-  if (missingTestIds.length > 0) throw new Error(`Deployment blockiert: ${missingTestIds.length} erwartete Testaufgabe(n) fehlen: ${missingTestIds.join(', ')}`);
 }
 
 console.log(
@@ -146,6 +125,5 @@ console.log(
   `${removed.manifests} Batch-Manifest(e) entfernt; ${removedEditorialFiles} redaktionelle Zusatzdatei(en) entfernt; ` +
   `${taskFiles.length} tasks.json-Datei(en) geprüft; ` +
   `${removedUnpublishedRecords} nicht freigegebene Datensätze entfernt; ` +
-  `${retainedPublishedRecords} veröffentlichte Datensätze verbleiben; ` +
-  `${retainedTestTaskIds.size} ausdrücklich aktivierte Testaufgabe(n) verbleiben.`
+  `${retainedPublishedRecords} veröffentlichte Datensätze verbleiben.`
 );

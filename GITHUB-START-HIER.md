@@ -1,30 +1,29 @@
-# GitHub – Start hier (Nexoria RC13)
+# GitHub – Nexoria RC13
 
-## Vollständiger Repository-Austausch
+## Repository und Deployment
 
-1. ZIP vollständig entpacken.
-2. Den **Inhalt** des entpackten Ordners direkt in den Root des Repositorys `Xlentz/Nexoria` auf Branch `main` übernehmen. Nicht den umschließenden Ordner als Unterordner hochladen.
-3. Den vorhandenen Git-Verlauf (`.git/`) nicht löschen. Dieses ZIP enthält keinen Git-Verlauf.
-4. Sicherstellen, dass der versteckte Pfad `.github/workflows/deploy-pages.yml` mit übernommen wird.
-5. Den bisherigen Repository-Inhalt vollständig ersetzen, committen und nach `main` pushen.
+- Repository: `Xlentz/Nexoria`
+- Produktionsbranch: `main`
+- Aktiver Workflow: `.github/workflows/deploy-pages.yml`
+- Hosting: GitHub Pages
 
-## Workflow
+Ein Push auf `main` startet den Pages-Workflow automatisch. Ein manueller Start verwendet denselben Produktionsbuild; es gibt keine zusätzlichen Testmodus-Eingaben.
 
-Der Workflow `Deploy Nexoria to GitHub Pages` führt aus:
+## Deployment-Ablauf
 
-1. Python 3.12 und Node.js 22 einrichten
-2. Python-Validierungsabhängigkeiten und npm-Abhängigkeiten installieren
-3. `npm test` (119 Python- und 31 Node-Tests)
-4. `npm run build` (TypeScript, Vite, Deployment-Sanitizer, Service Worker)
-5. `dist/` auf GitHub Pages veröffentlichen
+1. Repository auschecken
+2. Node.js 22 einrichten
+3. `npm ci` ausführen
+4. `npm run build` ausführen (TypeScript, Vite, Deployment-Sanitizer und Service-Worker-Generierung)
+5. Das erzeugte Verzeichnis `dist/` auf GitHub Pages veröffentlichen
 
-Der Build wird bei jedem Push auf `main` und bei manuellem Workflow-Start ausgeführt.
+## Inhalte
 
-## Deployment-Modi
+- Der Runtime-Bestand enthält 808 Aufgaben mit Status `published`.
+- 34 Datensätze mit Status `retired` werden nicht ausgeliefert.
+- Nicht veröffentlichte Aufgaben und redaktionelle Batch-Arbeitsordner werden beim Build aus der Deployment-Kopie entfernt.
+- Die ursprünglichen Quelldaten und redaktionellen Statuswerte bleiben im Repository erhalten.
 
-- **Normalbetrieb:** nur `published`-Aufgaben werden ausgeliefert. Nicht freigegebene Datensätze bleiben im Repository, werden aber aus `dist/` entfernt. Da derzeit 0 Aufgaben `published` sind, enthält die Veröffentlichung nur die App-Shell.
-- **Temporärer Testbetrieb:** Workflow manuell starten und `include_test_content = true` wählen. Dann werden genau zehn mit `[TEST]` markierte Testaufgaben aus `test-content/` eingebunden. Nach dem Test erneut mit `false` deployen.
+## Aufräumstatus
 
-## Wichtige Grenze
-
-Ein grüner Workflow bestätigt den technischen Build und das Deployment, aber keine redaktionelle Freigabe. Die 808 `reviewed`-Datensätze werden nicht automatisch auf `published` gesetzt. Die 34 `retired`-Datensätze bleiben inaktiv.
+Die zehn synthetischen Testaufgaben, das Testcontent-Merge-Skript und der URL-basierte Testmodus wurden entfernt. Die allgemeinen Regressionstests und Content-Qualitätsprüfungen bleiben als Entwicklungswerkzeuge erhalten.

@@ -3,7 +3,7 @@ import pathlib
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-CONTENT = ROOT / "public/content/knowledge/technik-digitales"
+CONTENT = ROOT / "content/knowledge/technik-digitales"
 
 class TechnologyDigitalIntegrationTests(unittest.TestCase):
     def test_category_is_active_in_registry(self):

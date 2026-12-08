@@ -3,7 +3,7 @@ import pathlib
 import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-CONTENT = ROOT / "public/content/knowledge/sport-bewegung"
+CONTENT = ROOT / "content/knowledge/sport-bewegung"
 
 class SportMovementIntegrationTests(unittest.TestCase):
     def test_category_is_active_in_registry(self):

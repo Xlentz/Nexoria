@@ -6,7 +6,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-CONTENT = ROOT / 'public/content/knowledge/sprache-kommunikation'
+CONTENT = ROOT / 'content/knowledge/sprache-kommunikation'
 CATEGORY_ID = 'knowledge.language-communication'
 
 

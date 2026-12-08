@@ -1,7 +1,7 @@
 import json, unittest
 from pathlib import Path
 BASE=Path(__file__).resolve().parents[1]
-LOGIC=BASE/'public/content/logic'
+LOGIC=BASE/'content/logic'
 
 class ThinkingRC9QualityTests(unittest.TestCase):
     @classmethod

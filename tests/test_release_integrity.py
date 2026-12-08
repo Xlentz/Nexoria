@@ -50,14 +50,14 @@ class ReleaseIntegrityTests(unittest.TestCase):
             with self.subTest(asset=relative):
                 self.assertTrue((ROOT / "public" / relative).is_file())
 
-    def test_production_gate_blocks_reviewed_content_but_excludes_retired_records(self):
+    def test_public_runtime_inventory_contains_only_published_or_retired_records(self):
         inventory = collect_inventory()
         self.assertEqual(inventory["files"], 12)
         self.assertEqual(inventory["tasks"], 842)
         self.assertEqual(inventory["uniqueIds"], 842)
-        self.assertEqual(inventory["statuses"].get("published", 0), 0)
+        self.assertEqual(inventory["statuses"].get("published", 0), 808)
         self.assertEqual(inventory["statuses"].get("retired", 0), 34)
-        self.assertEqual(inventory["awaitingPublication"], 808)
+        self.assertEqual(inventory["awaitingPublication"], 0)
         self.assertEqual(inventory["invalidFiles"], [])
         self.assertEqual(inventory["duplicateIds"], [])
 

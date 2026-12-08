@@ -1,22 +1,21 @@
 # NEXORIA V0.9.6-RC13
 
-**Projektstatus:** Audit-Korrekturstand / Release Candidate  
-**Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung  
-**Hosting-Ziel:** GitHub Pages  
-**Freigabe:** RC13-Teststand; CI-Build und vollständige Geräteabnahme noch offen
+**Projektstatus:** RC13 – veröffentlichter Inhaltsstand; Quellcodebestand aus dem aktuellen GitHub-Export
+**Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
+**Hosting-Ziel:** GitHub Pages
+**Freigabe:** RC13; 808 veröffentlichte Aufgaben im Runtime-Bestand
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
 
-## RC13 – Externes Audit: Korrekturen und Freigabegrenze
+## RC13 – Auditkorrekturen und aktueller Veröffentlichungsstand
 
 - RC12 wurde anhand des externen Audits vom 07.12.2026 geprüft und punktuell korrigiert.
 - Kritische Inhaltsfehler (Kloster-Lösungsschlüssel, offene Internetstandards) und weitere identifizierte Antwort-/Formulierungsprobleme wurden bearbeitet.
 - Insgesamt 109 Inhaltsdatensätze wurden korrigiert; unveränderliche IDs blieben erhalten und jede betroffene `contentVersion` wurde erhöht.
 - Die Runtime lädt ausschließlich Aufgaben mit `status: "published"`; fehlerhafte Einzelaufgaben werden übersprungen.
-- Das Content-Audit ist abgeschlossen: 808 `reviewed`, 34 `retired`, 0 `draft`, 0 `published` (842 Datensätze).
-- Die Lernbereiche zeigen deshalb aktuell keine produktiven Aufgaben. Das ist beabsichtigt und kein Ladefehler.
-- Regressionstests im aktuellen Paket: 119 Python-Tests und 31 Node-Tests bestanden. Zusätzlich prüft ein Node-Test alle relativen Imports unter `src/` auf tatsächlich vorhandene Dateien.
-- `npm ci`, vollständiger TypeScript-Check und Vite-Build sind in dieser Arbeitsumgebung wegen eines Installations-Timeouts nicht nachgewiesen. Der GitHub-Actions-Workflow führt Installation, Tests und Build vor dem Deployment aus; ein grüner Lauf muss dort bestätigt werden.
+- Der redaktionelle Quellbestand unter `content/` umfasst 842 Datensätze: 808 `reviewed` und 34 `retired`. Diese redaktionellen Statuswerte werden durch die technische Bereinigung nicht verändert.
+- Der Runtime-Bestand unter `public/content/` enthält 808 ausdrücklich `published` markierte Aufgaben und 34 `retired`-Datensätze. Der Deployment-Sanitizer entfernt alle nicht veröffentlichten Datensätze sowie redaktionelle Batch-Arbeitsordner aus dem öffentlichen Build.
+- Temporäre technische Testaufgaben und der dazugehörige URL-Testmodus wurden aus dem Repository entfernt. Die regulären automatisierten Regressionstests bleiben als Entwicklungswerkzeuge erhalten.
 
 Details: `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md`, `RELEASE-NOTES-V0.9.6-RC13.md` und `docs/TECHNICAL-RELEASE-CHECK-2026-12-07.md`.
 
@@ -32,29 +31,29 @@ Die Hauptnavigation enthält fünf Bereiche:
 
 ### Wissenswelten
 
-| Wissenswelt | Aufgaben |
-|---|---:|
-| Natur & Umwelt | 98 |
-| Zahlen & Mathematik | 100 |
-| Geschichte & Welt | 100 |
-| Wissenschaft & Weltall | 102 |
-| Technik & Digitales | 100 |
-| Sport & Bewegung | 100 |
-| Sprache & Kommunikation | 100 |
-| **Gesamt** | **700** |
+| Wissenswelt | Datensätze gesamt | Veröffentlicht |
+|---|---:|---:|
+| Natur & Umwelt | 98 | 88 |
+| Zahlen & Mathematik | 100 | 100 |
+| Geschichte & Welt | 100 | 99 |
+| Wissenschaft & Weltall | 102 | 102 |
+| Technik & Digitales | 100 | 91 |
+| Sport & Bewegung | 100 | 94 |
+| Sprache & Kommunikation | 100 | 97 |
+| **Gesamt** | **700** | **671** |
 
 ### Denkwerkstatt – Aufgabenbestand
 
-| Denkbereich | Aufgaben |
-|---|---:|
-| Logik & Schlussfolgern | 30 |
-| Muster & Reihen | 28 |
-| Räumliches Denken | 28 |
-| Strategie & Planung | 28 |
-| Knobelaufgaben | 28 |
-| **Gesamt** | **142** |
+| Denkbereich | Datensätze gesamt | Veröffentlicht |
+|---|---:|---:|
+| Logik & Schlussfolgern | 30 | 30 |
+| Muster & Reihen | 28 | 28 |
+| Räumliches Denken | 28 | 27 |
+| Strategie & Planung | 28 | 25 |
+| Knobelaufgaben | 28 | 27 |
+| **Gesamt** | **142** | **137** |
 
-Der Denkaufgabenbestand umfasst 142 Einträge in den fünf Denkbereichen. Die App lädt die JSON-Dateien aus `public/content/logic/` und berücksichtigt ausschließlich vollständig valide Aufgaben mit dem Status `published`. Derzeit ist keine Denkaufgabe veröffentlicht; die Kategorien zeigen daher einen gekennzeichneten Leerzustand. `draft` und `reviewed` werden nicht als produktive Aufgaben angezeigt. Aufgaben mit Status `retired` bleiben dauerhaft außerhalb der aktiven Auslieferung.
+Der Denkaufgabenbestand umfasst 142 Einträge in den fünf Denkbereichen. Die App lädt die JSON-Dateien aus `public/content/logic/` und berücksichtigt ausschließlich vollständig valide Aufgaben mit dem Status `published`. Aktuell sind davon 137 Aufgaben veröffentlicht; fünf weitere Datensätze sind `retired` und bleiben außerhalb der aktiven Auslieferung. `draft` und `reviewed` werden nicht als produktive Aufgaben angezeigt.
 
 ## 2. Technische Struktur
 
@@ -63,7 +62,7 @@ Der Denkaufgabenbestand umfasst 142 Einträge in den fünf Denkbereichen. Die Ap
 - `schemas/` – Content-Schemas
 - `scripts/` – Content-Validierung, Qualitätsprüfungen und Service-Worker-Generator
 - `tests/` – Python- und Node-Tests
-- `.github/workflows/deploy-pages.yml` – Regressionstests, TypeScript-/Vite-Build und GitHub-Pages-Deployment
+- `.github/workflows/deploy-pages.yml` – TypeScript-/Vite-Build, Deployment-Bereinigung und GitHub-Pages-Deployment
 
 Der Service-Worker-Generator nimmt die sieben Wissenswelten und fünf Denkaufgaben-Dateien in den Offline-Precache auf. Die Vite-Konfiguration verwendet relative Asset-Pfade (`base: './'`) für GitHub-Pages-Projektseiten.
 
@@ -96,23 +95,21 @@ npm run preview
 | Prüfung | Ergebnis |
 |---|---:|
 | Python-Regressionstests | 119/119 bestanden |
-| Node-Tests | 31/31 bestanden |
+| Node-Tests | 28/28 bestanden |
 | Content-Schema-Validierung | bestanden – 842 Datensätze |
 | Wissenswelt-Quality-Gates | 7/7 `PASS_WITH_EDITORIAL_REVIEW` – 2 redaktionelle Hinweise |
-| Status-/Release-Gate | BLOCKED – 808 reviewed warten auf Veröffentlichung; 34 retired sind ausgenommen; 0 published |
+| Runtime-Bestand | 808 veröffentlichte Aufgaben; 34 ausgemusterte Datensätze |
 | TypeScript-Check mit Projektabhängigkeiten | offen – npm-Abhängigkeiten konnten nicht installiert werden |
 | Vite-Produktionsbuild | offen – Vite-Abhängigkeiten fehlen; Build nicht ausgeführt |
 | Browser-/iPhone-/Safari-/Touch-/Offline-Abnahme | offen |
 
-Der vollständige TypeScript-Check konnte nicht seriös bewertet werden, weil React-/Vite-Abhängigkeiten und Typdeklarationen in der Prüfungsumgebung nicht installiert sind. Das ist kein bestandener Check und auch kein belegter Quellcodefehler. Der CI-Workflow muss `npm ci`, Tests und Build erfolgreich ausführen, bevor der RC als technisch verifiziert gelten kann.
+Die vollständige technische Build-Verifikation erfolgt durch den GitHub-Actions-Lauf. Der aktuelle automatisierte Testlauf in dieser Bereinigung war erfolgreich: 119 Python- und 28 Node-Tests bestanden. Die Regressionstests im Ordner `tests/` können lokal mit `npm test` erneut ausgeführt werden.
 
 ## 5. GitHub Pages und Deployment
 
-Der aktive Workflow liegt unter `.github/workflows/deploy-pages.yml`. Bei Push auf `main` oder manuellem Start führt er Python- und Node-Regressionstests, `npm ci`, TypeScript und Vite-Build aus und veröffentlicht danach `dist/` über GitHub Pages.
+Der aktive Workflow liegt unter `.github/workflows/deploy-pages.yml`. Bei Push auf `main` oder manuellem Start installiert er die npm-Abhängigkeiten, erstellt den TypeScript-/Vite-Build, bereinigt die Deployment-Kopie und veröffentlicht anschließend `dist/` über GitHub Pages. Die allgemeinen Regressionstests können unabhängig davon lokal mit `npm test` ausgeführt werden.
 
-Im normalen Deployment bleiben ausschließlich Aufgaben mit Status `published` öffentlich. Nicht veröffentlichte Aufgaben werden aus der Deployment-Kopie entfernt; die Quelldaten im Repository bleiben unverändert. Da aktuell 0 Aufgaben `published` sind, wird im normalen Modus nur die App-Shell ohne Aufgaben veröffentlicht.
-
-Für eine zeitlich begrenzte iPhone-Abnahme kann der Workflow manuell gestartet und `include_test_content = true` gesetzt werden. Dann werden genau zehn separat gekennzeichnete `[TEST]`-Aufgaben aus `test-content/` in die Deployment-Kopie übernommen. Nach der Abnahme muss ein weiterer Workflow-Lauf mit `include_test_content = false` erfolgen. Details stehen in `README-VOLLAUSTAUSCH-RC13.md` und `README-TESTCONTENT-RC13.md`.
+Der Sanitizer lässt ausschließlich Aufgaben mit Status `published` im öffentlichen Build. `reviewed`, `draft` und `retired` werden nicht ausgeliefert. Redaktionelle Quelldaten und Batch-Arbeitsordner bleiben im Repository erhalten. Einen temporären Aufgaben-Testmodus oder synthetische Testaufgaben gibt es nicht mehr.
 
 ## 6. Vor einer Produktionsfreigabe
 

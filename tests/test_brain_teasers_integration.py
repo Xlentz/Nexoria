@@ -5,10 +5,10 @@ BASE=Path(__file__).resolve().parents[1]
 class BrainTeasersIntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.records=json.loads((BASE/'public/content/logic/brain-teasers/tasks.json').read_text(encoding='utf-8'))
+        cls.records=json.loads((BASE/'content/logic/brain-teasers/tasks.json').read_text(encoding='utf-8'))
         cls.existing=[]
         for path in ['logic-reasoning','patterns-sequences','spatial-thinking','strategy-planning']:
-            cls.existing += json.loads((BASE/f'public/content/logic/{path}/tasks.json').read_text(encoding='utf-8'))
+            cls.existing += json.loads((BASE/f'content/logic/{path}/tasks.json').read_text(encoding='utf-8'))
         cls.registry=json.loads((BASE/'public/content/registry/category-registry.json').read_text(encoding='utf-8'))
         cls.page=(BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
         cls.sw=(BASE/'scripts/generate-sw.mjs').read_text(encoding='utf-8')

@@ -32,3 +32,13 @@ Die Lernbereiche bleiben leer, bis Inhalte formal redaktionell freigegeben und a
 - iPhone-/Safari-, Touch-Drag-, PWA-Offline- und Update-Tests benötigen reale Geräte-/Browserausführung.
 - Mathematik- und Sport-Quality-Gates wurden erneut ausgeführt: beide `PASS_WITH_EDITORIAL_REVIEW`; Mathematik mit einem Hinweis, Sport ohne Hinweis. Der dokumentierte Gesamtstand der sieben Wissenswelt-Gates bleibt 7/7 `PASS_WITH_EDITORIAL_REVIEW`.
 - Kein manuelles menschliches Vier-Augen-Sign-off für sämtliche 842 Aufgaben wurde vorgetäuscht.
+
+## Bereinigung des aktuellen GitHub-Exports (08.12.2026)
+
+- Die zehn synthetischen `[TEST]`-Aufgaben und `test-content/` wurden entfernt.
+- Das ausschließlich dafür verwendete Merge-Skript, der Testmodus-Regressionstest und die veraltete Testcontent-Anleitung wurden entfernt.
+- URL-basierter Testmodus (`?nexoriaTest=1`), Testmodus-Banner und die Möglichkeit, `[TEST]`-Entwürfe im Runtime-Code zuzulassen, wurden aus App und Deployment-Sanitizer entfernt.
+- Der Sanitizer liefert ausschließlich `published`-Datensätze aus.
+- Die redaktionellen Quelldaten unter `content/` wurden nicht verändert. Der Runtime-Bestand unter `public/content/` enthält 808 `published`- und 34 `retired`-Datensätze; der Produktions-Sanitizer behält 808 veröffentlichte Aufgaben.
+- Allgemeine Regressionstests und Content-Qualitätsprüfungen bleiben als Entwicklungswerkzeuge erhalten.
+- Nach der Bereinigung: 119/119 Python-Tests, 28/28 Node-Tests und Content-Schema-Validierung erfolgreich.

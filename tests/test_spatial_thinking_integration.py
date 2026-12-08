@@ -5,9 +5,9 @@ BASE=Path(__file__).resolve().parents[1]
 class SpatialThinkingIntegrationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.records=json.loads((BASE/'public/content/logic/spatial-thinking/tasks.json').read_text(encoding='utf-8'))
-        cls.logic=json.loads((BASE/'public/content/logic/logic-reasoning/tasks.json').read_text(encoding='utf-8'))
-        cls.patterns=json.loads((BASE/'public/content/logic/patterns-sequences/tasks.json').read_text(encoding='utf-8'))
+        cls.records=json.loads((BASE/'content/logic/spatial-thinking/tasks.json').read_text(encoding='utf-8'))
+        cls.logic=json.loads((BASE/'content/logic/logic-reasoning/tasks.json').read_text(encoding='utf-8'))
+        cls.patterns=json.loads((BASE/'content/logic/patterns-sequences/tasks.json').read_text(encoding='utf-8'))
         cls.registry=json.loads((BASE/'public/content/registry/category-registry.json').read_text(encoding='utf-8'))
         cls.page=(BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
         cls.sw=(BASE/'scripts/generate-sw.mjs').read_text(encoding='utf-8')

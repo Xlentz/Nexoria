@@ -17,7 +17,7 @@ class ScienceSpaceIntegrationTests(unittest.TestCase):
         self.assertIn("content/knowledge/wissenschaft-welt/tasks.json", source)
 
     def test_all_science_tasks_are_reviewed_and_have_review_metadata(self):
-        tasks = json.loads((ROOT / "public/content/knowledge/wissenschaft-welt/tasks.json").read_text(encoding="utf-8"))
+        tasks = json.loads((ROOT / "content/knowledge/wissenschaft-welt/tasks.json").read_text(encoding="utf-8"))
         self.assertEqual(len(tasks), 102)
         self.assertEqual(len({x["id"] for x in tasks}), 102)
         from collections import Counter
@@ -31,8 +31,8 @@ class ScienceSpaceIntegrationTests(unittest.TestCase):
             self.assertNotEqual(task["hints"][0], "Achte auf die zentrale naturwissenschaftliche Eigenschaft oder den beschriebenen Zusammenhang.")
 
     def test_science_tasks_have_sources_and_claim_mapping(self):
-        tasks = json.loads((ROOT / "public/content/knowledge/wissenschaft-welt/tasks.json").read_text(encoding="utf-8"))
-        claims = json.loads((ROOT / "public/content/knowledge/wissenschaft-welt/SOURCE-CLAIM-MAPPING-V1.0.json").read_text(encoding="utf-8"))
+        tasks = json.loads((ROOT / "content/knowledge/wissenschaft-welt/tasks.json").read_text(encoding="utf-8"))
+        claims = json.loads((ROOT / "content/knowledge/wissenschaft-welt/SOURCE-CLAIM-MAPPING-V1.0.json").read_text(encoding="utf-8"))
         self.assertEqual(len(claims), 102)
         claim_ids = {x["contentId"] for x in claims}
         for task in tasks:
