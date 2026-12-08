@@ -1,30 +1,30 @@
-# GitHub Actions – Start hier (Nexoria V0.9.6-RC11)
+# GitHub – Start hier (Nexoria RC13)
 
-## Ziel
+## Vollständiger Repository-Austausch
 
-Dieses Paket enthält den vollständigen Quellstand der React-/Vite-App einschließlich sieben Wissenswelten und fünf Denkbereichen. Der Workflow validiert Inhalte, führt Tests aus und prüft TypeScript/Produktionsbuild. Er deployt nicht.
+1. ZIP vollständig entpacken.
+2. Den **Inhalt** des entpackten Ordners direkt in den Root des Repositorys `Xlentz/Nexoria` auf Branch `main` übernehmen. Nicht den umschließenden Ordner als Unterordner hochladen.
+3. Den vorhandenen Git-Verlauf (`.git/`) nicht löschen. Dieses ZIP enthält keinen Git-Verlauf.
+4. Sicherstellen, dass der versteckte Pfad `.github/workflows/deploy-pages.yml` mit übernommen wird.
+5. Den bisherigen Repository-Inhalt vollständig ersetzen, committen und nach `main` pushen.
 
-## Schritte
+## Workflow
 
-1. Bestehendes GitHub-Repository sichern oder einen Arbeitsbranch anlegen.
-2. Dieses ZIP entpacken.
-3. Den Inhalt des entpackten Projektordners direkt in den Repository-Root übernehmen. Den vorhandenen `.git/`-Ordner des Repositorys behalten; dieses ZIP enthält keinen Git-Verlauf.
-4. Änderungen committen und nach `main` pushen oder einen Pull Request gegen `main` öffnen.
-5. Im GitHub-Repository den Tab **Actions** öffnen.
-6. Den Workflow **Nexoria – technische Validierung (ohne Deployment)** auswählen.
-7. Prüfen, ob Content-Validierung, alle sieben Wissens-Quality-Gates, Tests und Build erfolgreich sind.
-8. `npm run release:gate` separat ausführen; dieser Produktions-Content-Gate muss bis zur Freigabe sämtlicher ausgelieferter Aufgaben blockieren.
+Der Workflow `Deploy Nexoria to GitHub Pages` führt aus:
 
-## Pipeline
+1. Python 3.12 und Node.js 22 einrichten
+2. Python-Validierungsabhängigkeiten und npm-Abhängigkeiten installieren
+3. `npm test` (119 Python- und 31 Node-Tests)
+4. `npm run build` (TypeScript, Vite, Deployment-Sanitizer, Service Worker)
+5. `dist/` auf GitHub Pages veröffentlichen
 
-- Content-Validierung aller sieben Wissenswelten und fünf Denkbereiche
-- Redaktionell-strukturelle Quality Gates für alle sieben Wissenswelten
-- `npm ci`
-- Python- und Node-Tests (`npm test`)
-- TypeScript-Check und Vite-Produktionsbuild (`npm run build`)
+Der Build wird bei jedem Push auf `main` und bei manuellem Workflow-Start ausgeführt.
 
-## Sicherheits- und Release-Grenze
+## Deployment-Modi
 
-Es ist kein aktiver GitHub-Pages-Deployment-Workflow enthalten. Der CI-Workflow besitzt nur `contents: read` und kann keine Veröffentlichung auslösen.
+- **Normalbetrieb:** nur `published`-Aufgaben werden ausgeliefert. Nicht freigegebene Datensätze bleiben im Repository, werden aber aus `dist/` entfernt. Da derzeit 0 Aufgaben `published` sind, enthält die Veröffentlichung nur die App-Shell.
+- **Temporärer Testbetrieb:** Workflow manuell starten und `include_test_content = true` wählen. Dann werden genau zehn mit `[TEST]` markierte Testaufgaben aus `test-content/` eingebunden. Nach dem Test erneut mit `false` deployen.
 
-RC11 ist eine integrierte Testversion. Die Denkaufgaben sind weiterhin `draft`; die 100 neuen Natur-&-Umwelt-Hinweise sind redaktionelle Entwürfe. Ein grüner CI-Lauf ersetzt weder die redaktionelle Freigabe noch Browser-, iPhone-, Barrierefreiheits- und Offline-Abnahme. Der Release-Content-Gate blockiert derzeit 842 unveröffentlichte Datensätze.
+## Wichtige Grenze
+
+Ein grüner Workflow bestätigt den technischen Build und das Deployment, aber keine redaktionelle Freigabe. Die 808 `reviewed`-Datensätze werden nicht automatisch auf `published` gesetzt. Die 34 `retired`-Datensätze bleiben inaktiv.

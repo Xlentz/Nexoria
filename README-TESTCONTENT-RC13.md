@@ -31,7 +31,7 @@ Nach Abschluss der Tests den Workflow erneut manuell ausführen und `include_tes
 - Nach dem Test ist ein normaler Build erforderlich, damit die Testaufgaben nicht mehr im öffentlichen Deployment liegen.
 
 ## Verifikation im Erstellungsstand
-- `npm test`: 119 Python-Tests und 30 Node-Tests bestanden (149/149).
+- `npm test`: 119 Python-Tests und 31 Node-Tests bestanden (149/149).
 - JSON-Schema-Validierung der 10 Testaufgaben: 10/10 bestanden.
 - Simulierter Test-Build: exakt 10 Test-Drafts bleiben erhalten; alle übrigen nicht freigegebenen Datensätze werden entfernt.
 - Simulierter Normal-Build: keine Testaufgabe bleibt im Deployment.

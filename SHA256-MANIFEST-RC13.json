@@ -1,24 +1,21 @@
 {
   "project": "Nexoria",
-  "version": "0.9.6-rc.13+variant2-deployment",
-  "generatedAt": "2026-12-07",
+  "version": "0.9.6-rc.13+clean-rebuild",
+  "generatedAt": "2026-12-08",
   "algorithm": "SHA-256",
-  "fileCount": 630,
+  "fileCount": 654,
   "exclusions": [
     "SHA256-MANIFEST-RC13.json itself",
     ".git/",
     "node_modules/",
     "dist/",
+    "coverage/",
     "__pycache__/",
     "*.pyc",
-    "*.pyo"
+    "*.pyo",
+    ".DS_Store"
   ],
   "files": [
-    {
-      "path": "",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sizeBytes": 0
-    },
     {
       "path": ".github/",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -31,13 +28,18 @@
     },
     {
       "path": ".github/workflows/deploy-pages.yml",
-      "sha256": "9c3d7d7df55cea8c0441880b16b5282e238c5e2a775f463dd5922d7daa74f442",
-      "sizeBytes": 1545
+      "sha256": "66a5919a00c044562bf9db9b67ce1752eda85247acb21abe2ec93544bca70ff6",
+      "sizeBytes": 2116
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "97af9cd3200ba070de32a7333fd4adb979d04b5b5562e08b0fcbe155ab72faa4",
+      "sizeBytes": 69
     },
     {
       "path": "GITHUB-START-HIER.md",
-      "sha256": "166ea7922968458b6c1f4fd4a3d724b991b2364e72a33a7a1f1e1a66ba046e0d",
-      "sizeBytes": 1902
+      "sha256": "ce3dba62a1bd6c42c65a21548fde71e5a2a64c9831948e4f7cc5b66875915209",
+      "sizeBytes": 1788
     },
     {
       "path": "NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md",
@@ -45,14 +47,19 @@
       "sizeBytes": 12400
     },
     {
-      "path": "README-VOLLAUSTAUSCH-VARIANTE2.md",
-      "sha256": "4c5aa7c1f057c878cdb1651c642d4d8b42d0787c732afd5a499e1ecff3f6b65d",
-      "sizeBytes": 3348
+      "path": "README-TESTCONTENT-RC13.md",
+      "sha256": "3c7e89b41225a3464b2e70ffa506285f5baa462c2e73712c958d9e939ad3304f",
+      "sizeBytes": 3522
+    },
+    {
+      "path": "README-VOLLAUSTAUSCH-RC13.md",
+      "sha256": "43d598ceadd91417b72135971189abe640bf6dc4d703d2b5b6b741db8d699057",
+      "sizeBytes": 2824
     },
     {
       "path": "README.md",
-      "sha256": "03c797664c61d1a8f714c91cdd414a34263c721e856a0b51a7cfcbc27d520fbe",
-      "sizeBytes": 8722
+      "sha256": "d413e09f3e52d968e4788529a95bf2b4b67942d219e6b9261c8f161d15be30e0",
+      "sizeBytes": 9053
     },
     {
       "path": "RELEASE-GATE-CHECKLIST.md",
@@ -63,21 +70,6 @@
       "path": "RELEASE-NOTES-V0.9.6-RC13.md",
       "sha256": "40a3e8e2cc298891748cd78aca7cea4fd7ad99c31205a0d7ea9358a347a14b83",
       "sizeBytes": 3186
-    },
-    {
-      "path": "assets/",
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "sizeBytes": 0
-    },
-    {
-      "path": "assets/index-D_b8aG1m.css",
-      "sha256": "f5ab8c9c5e14b91020127f57c681ccac0d555eadd5a631111ab3fcd23fdbaf8c",
-      "sizeBytes": 36152
-    },
-    {
-      "path": "assets/index-Dh0m6xCK.js",
-      "sha256": "294a5bc1d3846c35d9505ae66b38c71def3077caa6b58e7a3427f262d23136aa",
-      "sizeBytes": 214219
     },
     {
       "path": "content/",
@@ -576,8 +568,8 @@
     },
     {
       "path": "docs/DEPLOYMENT-CONTENT-BOUNDARY-RC13.md",
-      "sha256": "58b46e532a63d13975c91c3002aa2c12858e7d3c54d8068d56df9f5a8fa13969",
-      "sizeBytes": 3530
+      "sha256": "13af50ff1baf04fa390b00e8cfbada1b1ce1f822ac62434c249f0e49c2d228d8",
+      "sizeBytes": 2459
     },
     {
       "path": "docs/INTEGRATION-REPORT-V0.5.0.md",
@@ -1741,8 +1733,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "0b160c4ab2e1dc7614c42162afa6d91cc7ba5e487f9382bb9d22a8569df37dbb",
-      "sizeBytes": 1069
+      "sha256": "b6b53e5413b6f7ff89fc1d0bd7698ae40453438cb5a27a4f5a506fa0d0a2a765",
+      "sizeBytes": 971
     },
     {
       "path": "manifest.webmanifest",
@@ -1756,8 +1748,8 @@
     },
     {
       "path": "package.json",
-      "sha256": "abb022739694e84080f66a0daae6657e45a2f23880c9f7dc9a6666d964a51743",
-      "sizeBytes": 2010
+      "sha256": "da3d0f18d2a3114f78e6600eaddbd50501188cda2bbc122626d0b19b42634222",
+      "sizeBytes": 2070
     },
     {
       "path": "public/",
@@ -2790,6 +2782,11 @@
       "sizeBytes": 4251
     },
     {
+      "path": "scripts/merge-test-content.mjs",
+      "sha256": "b17da72043386133f5903b2fbc10fa100a769b9d38f2555045c74a68ac924217",
+      "sizeBytes": 3283
+    },
+    {
       "path": "scripts/quality_gate.py",
       "sha256": "5d8e8bf437fd10b470ac68aa21d1dd1b303253b784b9eb1fec599183dd2b6007",
       "sizeBytes": 6166
@@ -2801,8 +2798,8 @@
     },
     {
       "path": "scripts/sanitize-deployment.mjs",
-      "sha256": "249b52fdb03ee34a4d76784ab3f4ebaf401dfb4a2789ef80d4477e8c245315ef",
-      "sizeBytes": 4911
+      "sha256": "c07f2e685724063721ebc77cb63bb3fa9738bb59c66df51d665e7d794cc13564",
+      "sizeBytes": 6479
     },
     {
       "path": "scripts/sync-technology-digital.mjs",
@@ -2826,8 +2823,8 @@
     },
     {
       "path": "src/app/App.tsx",
-      "sha256": "b7ec5464947a7e0d963720451f8b383cb55d14e15253cd7cdb8f54b31db2b55d",
-      "sizeBytes": 7239
+      "sha256": "c681ca7a3017bdcf3e09251381281c8d3d320e35cdb5f17e6497d20c6f39be6b",
+      "sizeBytes": 7923
     },
     {
       "path": "src/components/",
@@ -2931,8 +2928,8 @@
     },
     {
       "path": "src/features/knowledge/KnowledgePage.tsx",
-      "sha256": "bf8167fe6017f6588977227c99e92b7679ec415a74a59bf227ea3d2b2ac8e69a",
-      "sizeBytes": 33020
+      "sha256": "51f6ed7aacea23149ff055cdc5846db50ca5d81419fe1e6e76ba43a608e70ddd",
+      "sizeBytes": 33783
     },
     {
       "path": "src/features/logic/",
@@ -2941,8 +2938,8 @@
     },
     {
       "path": "src/features/logic/ThinkingPage.tsx",
-      "sha256": "81eb3d9ca7468aeb35d42a0b41c6d75ff50ff5aa9d88f12c8af5d74a51222c7f",
-      "sizeBytes": 17467
+      "sha256": "3899dbb2adfb450e74db7e17916e31ecd7d235af6b0e654376a4303a35562034",
+      "sizeBytes": 18023
     },
     {
       "path": "src/features/profile/",
@@ -3016,8 +3013,8 @@
     },
     {
       "path": "src/styles/app.css",
-      "sha256": "764de39407f9bcb2fe4246f7e7a53b874b2e5be25a7c7e25352b0bc78934ca59",
-      "sizeBytes": 41811
+      "sha256": "5188eca2d4e5afbc3f166c0b9479adea318d93c81c029094e197243e6027d033",
+      "sizeBytes": 42215
     },
     {
       "path": "src/types.ts",
@@ -3045,9 +3042,124 @@
       "sizeBytes": 38
     },
     {
-      "path": "sw.js",
-      "sha256": "8f50363a401ebf94da249fe91e083845cf7baf56606d351acb90de14b76ff693",
-      "sizeBytes": 3434
+      "path": "test-content/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/geschichte-welt/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/geschichte-welt/tasks.json",
+      "sha256": "fc6165f7e9a87a4e93a5bf9eb4215d5f2334cd0cda297e5c7754bf899a01a1ef",
+      "sizeBytes": 1457
+    },
+    {
+      "path": "test-content/knowledge/natur-umwelt/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/natur-umwelt/tasks.json",
+      "sha256": "83b8a2302d27c1a13ded4e6cbd911ea084edf4909ff927add3a6ccbef9898c96",
+      "sizeBytes": 1479
+    },
+    {
+      "path": "test-content/knowledge/sport-bewegung/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/sport-bewegung/tasks.json",
+      "sha256": "daacc591a1d7b0c56e01c3edb6ce9c464474fab5995ba792b550da14c354d798",
+      "sizeBytes": 1483
+    },
+    {
+      "path": "test-content/knowledge/sprache-kommunikation/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/sprache-kommunikation/tasks.json",
+      "sha256": "675f9b3d77e1e8e65d1e62d5be133fe574ce9500410acd0e162f60b82b580806",
+      "sizeBytes": 1405
+    },
+    {
+      "path": "test-content/knowledge/technik-digitales/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/technik-digitales/tasks.json",
+      "sha256": "b303f1bf1404b7297b30bbf03de204dd2daac422f3bfa57540f2a58d2213e129",
+      "sizeBytes": 1439
+    },
+    {
+      "path": "test-content/knowledge/wissenschaft-welt/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/wissenschaft-welt/tasks.json",
+      "sha256": "33cc11dfde55c187520d828a1034f7ae57ad37b360ffed33bba7aa9523a28123",
+      "sizeBytes": 1393
+    },
+    {
+      "path": "test-content/knowledge/zahlen-mathematik/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/knowledge/zahlen-mathematik/tasks.json",
+      "sha256": "87ea55957c2ffb97c2a160f629a3e62a42fe2c493392f42e7c7e918b303b63de",
+      "sizeBytes": 1393
+    },
+    {
+      "path": "test-content/logic/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/logic/brain-teasers/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/logic/brain-teasers/tasks.json",
+      "sha256": "7b7897b1ea33587e0cf6973a4d90ee484cb89c0677b06ed3a8ccaa2d71177c56",
+      "sizeBytes": 1112
+    },
+    {
+      "path": "test-content/logic/logic-reasoning/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/logic/logic-reasoning/tasks.json",
+      "sha256": "f8ededcb8f8c12cbee3952051c075c9d710b043990dab3b2157a7a772b18a77e",
+      "sizeBytes": 1296
+    },
+    {
+      "path": "test-content/logic/patterns-sequences/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "test-content/logic/patterns-sequences/tasks.json",
+      "sha256": "394abb6a3e3955b38a8db4215e5d46a216e05ad9090e9087763d69d68e34c9ef",
+      "sizeBytes": 1189
+    },
+    {
+      "path": "test-content/manifest.json",
+      "sha256": "d8305f7e5c95c73db6b513e55df8ea68ad4360e682263518a06b3c15345959d5",
+      "sizeBytes": 2332
     },
     {
       "path": "tests/",
@@ -3061,8 +3173,8 @@
     },
     {
       "path": "tests/deploymentSanitization.test.mjs",
-      "sha256": "1d3a1f6904c3d65de99b8d675e7696cfc755eaaa9f4c722035e1e171ad661ad4",
-      "sizeBytes": 4505
+      "sha256": "920af9550d279020c09877ed3a0bbf3130beaa02712c167f5dc049a6ffbdbe4f",
+      "sizeBytes": 3788
     },
     {
       "path": "tests/languageCommunicationIntegration.test.mjs",
@@ -3070,9 +3182,19 @@
       "sizeBytes": 3014
     },
     {
+      "path": "tests/sourceImports.test.mjs",
+      "sha256": "0870082ea5df9a6b515aebac66d08213ea78d2e02a2f5635909668ca58066eeb",
+      "sizeBytes": 1651
+    },
+    {
       "path": "tests/taskSelection.test.mjs",
       "sha256": "9a001737ae4ebbba64a51d543c60a269677fd88447a15d586eef28292d477520",
       "sizeBytes": 4189
+    },
+    {
+      "path": "tests/testContentMode.test.mjs",
+      "sha256": "3325f179649c1d00bc1b823ad36855098a24caeeb7e10520d59e72143e99f665",
+      "sizeBytes": 4006
     },
     {
       "path": "tests/test_brain_teasers_integration.py",
@@ -3101,8 +3223,8 @@
     },
     {
       "path": "tests/test_rc13_audit_fixes.py",
-      "sha256": "bacc2fb207dc5cd5a91a258da6fc9bb89f790c88c63f0b13806bc3e1e45a1bcd",
-      "sizeBytes": 5310
+      "sha256": "c7180347ca1621b3a95e007803b0e367ed78f87682e79b5ffe69c24e876239f9",
+      "sizeBytes": 5539
     },
     {
       "path": "tests/test_release_integrity.py",
