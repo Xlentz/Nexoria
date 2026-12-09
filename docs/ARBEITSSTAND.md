@@ -1,6 +1,6 @@
 # Nexoria – Arbeitsstand und Übergabe
 
-**Stand:** 09.12.2026 · Version 0.9.6-rc.23
+**Stand:** 09.12.2026 · Version 0.9.6-rc.24
 
 Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claude. Sie fasst zusammen, wo das Projekt steht, was offen ist und wie Erweiterungen ablaufen. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Prüfablauf für Aufgaben in `docs/REDAKTIONSPROZESS.md`.
 
@@ -23,6 +23,7 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
   - Strategie & Planung
   - Knobelaufgaben
 - Tab „Lernen“ (seit RC22): eigenständige schulische Lerneinheiten nach dem Rahmenlehrplan Berlin-Brandenburg, ohne Bezug zu Wissenswelten und Denkraum.
+  - Aufbau (seit RC24): zuerst die Fächer, dann die Lerneinheiten des Fachs, gruppiert nach Klassenstufe, dann die Einheit. Adressen: `?fach=deutsch#lernen` für ein Fach, `?unit=<id>#lernen` für eine Einheit. Ein neues Fach erscheint automatisch, sobald eine Einheit mit diesem `subject` in `units.json` steht; das Symbol kommt aus `SUBJECT_ICONS` in `src/features/academy/LearningPage.tsx`.
   - Deutsch · Klasse 4 · Zeitformen des Verbs: 7 Erklärkarten, 73 Übungen (Niveaustufe C: Grundform und Personalform; 15 Präsens, 16 Präteritum, 19 Perfekt, 13 Futur, 10 Vergleich). Zeitliche Abfolgen („zuerst“, „zum Schluss“) sind bewusst nicht enthalten, weil sie nicht zu den Verbformen passen (Rückmeldung des Projektinhabers); sie können eine eigene Einheit werden.
   - Jede Einheit hat einen Erklärteil und Übungsrunden mit 10 Aufgaben. Noch nicht gelöste Aufgaben kommen zuerst; jede Runde zieht reihum aus allen Themen der Einheit (`topicId`), hier also aus allen Zeitformen. Falsche Aufgaben lassen sich direkt wiederholen.
   - Der Lernstand liegt getrennt von der Lernhistorie der Wissenswelten im Browser (`localStorage`, Schlüssel `nexoria.lernen.v1`). „Alle Daten zurücksetzen“ im Profil löscht ihn mit.
@@ -32,13 +33,13 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 - Antwortlängen sind ausgeglichen. Ein Test stellt sicher, dass die richtige Antwort nicht auffällig oft die längste ist.
 - Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core), Tastatur- und Fokustest sowie PWA-Manifest.
 - Quellen sind seit RC21 interner Rechercheleg: in jeder Aufgabe gespeichert, in der App nicht angezeigt. Stand der letzten Linkprüfung: 310 von 345 erreichbar, kein Link bekannt tot.
-- Die GitHub-Actions-Läufe für RC18 und RC19 waren erfolgreich.
-- Tab „Lernen“ auf dem iPhone online und offline getestet (09.12.2026, RC22). Befunde (eine unpassende Aufgabe, zu wenig Perfekt/Futur) in RC23 behoben.
+- Die GitHub-Actions-Läufe für RC18 bis RC23 waren erfolgreich.
+- Tab „Lernen“ auf dem iPhone online und offline getestet (09.12.2026, RC22). Befunde (eine unpassende Aufgabe, zu wenig Perfekt/Futur) in RC23 behoben. Nach dem Test von RC23: eine zu abstrakte Aufgabe und der Wunsch nach Gliederung nach Fächern, beides in RC24 umgesetzt.
 - Gerätetest auf dem iPhone am 09.12.2026 abgeschlossen: Safari, Home-Bildschirm-App und Offline-Betrieb funktionieren. Die beiden Befunde (Home-Bildschirm-App zeigte 404, Lernziel verriet die Lösung) sind in RC20 behoben.
 - Ein VoiceOver-Test ist nach Entscheidung des Projektinhabers nicht erforderlich. Die Tastatur- und Fokussteuerung ist automatisch geprüft.
 
 **Verlauf**
-Die Release-Notes RC13 bis RC23 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
+Die Release-Notes RC13 bis RC24 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
@@ -88,18 +89,19 @@ Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installatio
    - Kategorie `learning.<fach>-<klasse>-<thema>` in `public/content/registry/category-registry.json`.
    - Neue `tasks.json` in `validate:content` (`package.json`) eintragen.
 3. Sprache und Fachbegriffe an der Klassenstufe ausrichten; nur Fachbegriffe verwenden, die der Rahmenlehrplan für die Stufe vorsieht. Jede Übung muss erkennbar zum Titel der Einheit passen.
+   - Aufgaben konkret stellen: Das Kind bekommt einen echten Satz oder eine Form, die es selbst bestimmt oder bildet. Keine Fragen danach, wie eine unbekannte Person spricht oder was sie „meistens“ tut (Rückmeldung des Projektinhabers zu RC23).
    - Die Übungen über `topicId` in Themen gliedern (z. B. je Zeitform). Die Übungsrunden mischen reihum aus allen Themen; jedes Thema braucht genug Übungen (Richtwert: mindestens 12) und mehrere Aufgabentypen.
 4. Jede Übung wie oben redaktionell prüfen. Quellen: Rahmenlehrplan plus eine fachliche Quelle (bei Deutsch z. B. grammis des IDS).
 5. Kurzantworten höchstens zwei Wörter; Satzumformungen als Auswahlaufgabe mit typischen Fehlern als Ablenker.
 6. Den Mirror ergänzen (`content/learning/…`, gleiche Dateien wie in `public/content/learning/`) und `npm run check:content-mirror` ausführen.
-7. Im Browser prüfen: `docs/verification/RC23/werkzeuge/lernen-alle-loesbar.cjs` löst jede Übung mit der hinterlegten Lösung.
+7. Im Browser prüfen: `docs/verification/RC24/werkzeuge/lernen-alle-loesbar.cjs` löst jede Übung mit der hinterlegten Lösung.
 
-Die Erzeugung der ersten Einheit ist als Skript in `docs/verification/RC23/werkzeuge/build_learning_unit.py` festgehalten. Maßgeblich sind aber die JSON-Dateien; das Skript nicht erneut über geänderte Inhalte laufen lassen.
+Die Erzeugung der ersten Einheit ist als Skript in `docs/verification/RC24/werkzeuge/build_learning_unit.py` festgehalten. Maßgeblich sind aber die JSON-Dateien; das Skript nicht erneut über geänderte Inhalte laufen lassen.
 
 ### Neues Release
 
 1. Version in `package.json`, `package-lock.json` und `public/sw.js` (`CACHE_NAME`) erhöhen.
-2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC23/werkzeuge/`:
+2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC24/werkzeuge/`:
    - `geraete-und-offline-test.cjs`: Geräte-Emulation und Offline-Test, mit Playwright gegen `npm run preview`
    - `barrierefreiheit-axe.cjs`: WCAG-Prüfung mit axe-core
    - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen (gelegentliche Wartung, kein Release-Kriterium)

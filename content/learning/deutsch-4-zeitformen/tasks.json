@@ -1253,17 +1253,17 @@
   {
     "schemaVersion": "1.5",
     "id": "nexoria:learning:14dca30a-c749-5a12-8ab4-2cf798fd2363",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "learning",
     "categoryId": "learning.deutsch-4-zeitformen",
     "topicId": "deutsch.zeitformen.praeteritum",
     "competenceId": "deutsch.verb.zeitform-verwenden",
     "title": null,
-    "prompt": "„Es war einmal ein König, der hatte drei Töchter.“ In welcher Zeitform werden Märchen meistens erzählt?",
-    "explanation": "Märchen und viele andere Geschichten werden schriftlich im Präteritum erzählt: „war“, „hatte“.",
+    "prompt": "In welcher Zeitform steht dieser Märchenanfang? „Es war einmal ein König, der hatte drei Töchter.“",
+    "explanation": "„war“ und „hatte“ sind einteilige Vergangenheitsformen: Präteritum. Märchen und andere aufgeschriebene Geschichten stehen meistens im Präteritum.",
     "difficulty": "medium",
-    "learningObjective": "Wissen, dass schriftliche Erzählungen meist im Präteritum stehen.",
+    "learningObjective": "Das Präteritum in einer erzählten Geschichte erkennen.",
     "hints": [
       "Schau dir „war“ und „hatte“ an.",
       "Wie heißen die Formen von „sein“ und „haben“ in der Gegenwart?"
@@ -1322,20 +1322,20 @@
   {
     "schemaVersion": "1.5",
     "id": "nexoria:learning:ea94ad67-dcde-560d-bd27-8a03c79a6592",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "learning",
     "categoryId": "learning.deutsch-4-zeitformen",
     "topicId": "deutsch.zeitformen.perfekt",
     "competenceId": "deutsch.verb.zeitform-verwenden",
     "title": null,
-    "prompt": "Jonas erzählt seiner Freundin in der Pause von seinem Wochenende. Welche Zeitform benutzt er dabei meistens?",
-    "explanation": "Wenn wir mündlich von Vergangenem erzählen, benutzen wir meist das Perfekt: „Ich habe Fußball gespielt.“ In geschriebenen Geschichten steht meist das Präteritum.",
-    "difficulty": "hard",
-    "learningObjective": "Wissen, dass beim mündlichen Erzählen meist das Perfekt verwendet wird.",
+    "prompt": "In der Pause erzählst du: „Am Wochenende habe ich Fußball gespielt.“ In welcher Zeitform steht dein Satz?",
+    "explanation": "„habe … gespielt“ ist zweiteilig: eine Form von „haben“ und eine ge-Form. Das ist das Perfekt. Wenn wir mündlich von etwas Vergangenem erzählen, benutzen wir meistens das Perfekt.",
+    "difficulty": "medium",
+    "learningObjective": "Das Perfekt erkennen und wissen, dass man es beim mündlichen Erzählen oft benutzt.",
     "hints": [
-      "Wie erzählst du selbst von gestern? „Ich habe …“",
-      "Das Wochenende ist vorbei. Gesucht ist die Vergangenheitsform beim Sprechen."
+      "Wie viele Teile hat das Verb in diesem Satz?",
+      "„habe“ ist hier ein Hilfsverb."
     ],
     "sources": [
       {

@@ -1,0 +1,2 @@
+npm run check:content-mirror – RC24
+content/ entspricht public/content/.

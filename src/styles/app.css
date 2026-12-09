@@ -622,3 +622,5 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .learning-tip { padding: 11px 13px; border-left: 3px solid var(--gold); border-radius: 0 9px 9px 0; color: var(--muted); background: rgba(247, 189, 77, .06); }
 .learning-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 10px; }
 .learning-actions .primary-action, .learning-actions .secondary-action { margin-top: 0; }
+.learning-subject-heading { max-width: 1000px; margin: 0 0 14px; font-family: Manrope, sans-serif; font-size: calc(25px * var(--font-scale)); }
+.knowledge-world-copy h4.learning-unit-title { margin: 7px 0; font-family: Manrope, sans-serif; font-size: calc(21px * var(--font-scale)); letter-spacing: -.03em; }

@@ -1,0 +1,4 @@
+npm run validate:content – RC24
+OK public/content/learning/deutsch-4-zeitformen/tasks.json[76]
+OK public/content/learning/deutsch-4-zeitformen/tasks.json[77]
+Validierung erfolgreich.

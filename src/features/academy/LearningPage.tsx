@@ -8,18 +8,28 @@ import { getUnitProgress, loadLearningUnit, loadLearningUnits, pickRound, saveRo
 const ROUND_SIZE = 10;
 type View = 'erklaeren' | 'ueben';
 
-function readUrl(): { unitId: string | null; view: View } {
+type Route = { subject: string | null; unitId: string | null; view: View };
+
+function readUrl(): Route {
   const params = new URLSearchParams(window.location.search);
-  return { unitId: params.get('unit'), view: params.get('view') === 'ueben' ? 'ueben' : 'erklaeren' };
+  return { subject: params.get('fach'), unitId: params.get('unit'), view: params.get('view') === 'ueben' ? 'ueben' : 'erklaeren' };
 }
 
-function pushUrl(unitId: string | null, view: View = 'erklaeren') {
+function pushUrl({ subject, unitId, view }: Route) {
   const params = new URLSearchParams();
   if (unitId) params.set('unit', unitId);
+  else if (subject) params.set('fach', subject);
   if (unitId && view === 'ueben') params.set('view', 'ueben');
   const query = params.toString();
   window.history.pushState(null, '', `${window.location.pathname}${query ? `?${query}` : ''}#lernen`);
 }
+
+/** URL-taugliche Kennung eines Fachs, z. B. „Deutsch“ → „deutsch“, „Sachunterricht“ → „sachunterricht“. */
+export function subjectSlug(subject: string) {
+  return subject.toLocaleLowerCase('de-DE').replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+}
+
+const SUBJECT_ICONS: Record<string, string> = { deutsch: '📘', mathematik: '🔢', sachunterricht: '🌍', englisch: '💬', naturwissenschaften: '🔬', musik: '🎵', kunst: '🎨' };
 
 function solutionText(task: ContentTask): string {
   if (task.contentType === 'single-choice') return task.payload.options.filter((o) => task.payload.correctOptionIds.includes(o.id)).map((o) => o.text).join(', ');
@@ -45,12 +55,12 @@ function gradeLabel(unit: { subject: string; grade: number }) {
 }
 
 export function LearningPage() {
-  const [{ unitId, view }, setRoute] = useState(readUrl);
+  const [route, setRoute] = useState<Route>(readUrl);
   const [units, setUnits] = useState<LearningUnitSummary[] | null>(null);
   const [indexError, setIndexError] = useState('');
-  // Nach „Zurück zur Übersicht“ landet der Fokus auf der Karte der verlassenen Einheit.
-  const [returnedFrom, setReturnedFrom] = useState<string | null>(null);
-  useMoveFocus(returnedFrom ? `open-unit-${returnedFrom}` : 'main-content', unitId ? null : returnedFrom);
+  // Beim Zurückgehen landet der Fokus auf der Karte, von der man gekommen ist (Fach oder Lerneinheit).
+  const [focusTarget, setFocusTarget] = useState<string | null>(null);
+  useMoveFocus(focusTarget ?? 'main-content', focusTarget);
 
   useEffect(() => {
     let cancelled = false;
@@ -60,44 +70,95 @@ export function LearningPage() {
     return () => { cancelled = true; };
   }, []);
 
-  function go(nextUnit: string | null, nextView: View = 'erklaeren') {
-    setReturnedFrom(nextUnit === null ? unitId : null);
-    pushUrl(nextUnit, nextView);
-    setRoute({ unitId: nextUnit, view: nextView });
+  function go(next: Route, focus: string | null) {
+    setFocusTarget(focus);
+    pushUrl(next);
+    setRoute(next);
     window.scrollTo({ top: 0, behavior: 'auto' });
   }
 
-  const summary = units?.find((unit) => unit.id === unitId) ?? null;
+  const summary = units?.find((unit) => unit.id === route.unitId) ?? null;
+  const subjects = units ? [...new Set(units.map((unit) => unit.subject))] : [];
+  const activeSubject = summary?.subject ?? subjects.find((subject) => subjectSlug(subject) === route.subject) ?? null;
 
-  if (unitId && summary) return <UnitView summary={summary} view={view} onView={(next) => go(unitId, next)} onBack={() => go(null)} />;
+  if (summary) {
+    const slug = subjectSlug(summary.subject);
+    return <UnitView summary={summary} view={route.view}
+      onView={(view) => go({ subject: slug, unitId: summary.id, view }, null)}
+      onBack={() => go({ subject: slug, unitId: null, view: 'erklaeren' }, `open-unit-${summary.id}`)} />;
+  }
+
+  const status = (
+    <>
+      {indexError && <section className="panel pilot-panel" role="alert"><h2>Lerneinheiten konnten nicht geladen werden</h2><p>{indexError}</p><button className="secondary-action" onClick={() => window.location.reload()}>Erneut versuchen</button></section>}
+      {!indexError && units === null && <section className="panel pilot-panel"><p>Die Lerneinheiten werden geladen …</p></section>}
+      {(route.unitId || route.subject) && units && !activeSubject && <p className="field-hint" role="status">Diesen Bereich gibt es nicht mehr. Wähle ein Fach aus der Liste.</p>}
+    </>
+  );
+
+  if (activeSubject && units) {
+    const slug = subjectSlug(activeSubject);
+    const subjectUnits = units.filter((unit) => unit.subject === activeSubject).sort((a, b) => a.grade - b.grade || a.title.localeCompare(b.title, 'de'));
+    const grades = [...new Set(subjectUnits.map((unit) => unit.grade))];
+    return (
+      <>
+        <PageHeading page="lernen" />
+        <div className="pilot-topline">
+          <span className="pilot-status">{activeSubject.toLocaleUpperCase('de-DE')}</span>
+          <button className="text-action" onClick={() => go({ subject: null, unitId: null, view: 'erklaeren' }, `open-subject-${slug}`)}>Zurück zu den Fächern</button>
+        </div>
+        <h2 className="learning-subject-heading" id="learning-subject-title" tabIndex={-1}>{activeSubject}</h2>
+        {grades.map((grade) => (
+          <section key={grade} className="learning-subject" aria-labelledby={`grade-${grade}`}>
+            <h3 className="learning-subject-title" id={`grade-${grade}`}>Klasse {grade}</h3>
+            {subjectUnits.filter((unit) => unit.grade === grade).map((unit) => {
+              const solved = Math.min(getUnitProgress(unit.id).solved.length, unit.taskCount);
+              return (
+                <article className="knowledge-world-card" key={unit.id}>
+                  <div className="knowledge-world-symbol" aria-hidden="true">{SUBJECT_ICONS[slug] ?? '📚'}</div>
+                  <div className="knowledge-world-copy">
+                    <span className="card-overline">{gradeLabel(unit).toLocaleUpperCase('de-DE')}</span>
+                    <h4 className="learning-unit-title">{unit.title}</h4>
+                    <p>{unit.summary}</p>
+                    <div className="knowledge-world-meta"><span>{unit.lessonCount} Erklärkarten</span><span>{unit.taskCount} Übungen</span><span>{solved} von {unit.taskCount} schon richtig gelöst</span></div>
+                  </div>
+                  <button className="primary-action knowledge-open" id={`open-unit-${unit.id}`} type="button" onClick={() => go({ subject: slug, unitId: unit.id, view: 'erklaeren' }, null)}>Lerneinheit öffnen<span className="visually-hidden">: {unit.title}</span></button>
+                </article>
+              );
+            })}
+          </section>
+        ))}
+      </>
+    );
+  }
 
   return (
     <>
       <PageHeading page="lernen" />
-      {indexError && <section className="panel pilot-panel" role="alert"><h2>Lerneinheiten konnten nicht geladen werden</h2><p>{indexError}</p><button className="secondary-action" onClick={() => window.location.reload()}>Erneut versuchen</button></section>}
-      {!indexError && units === null && <section className="panel pilot-panel"><p>Die Lerneinheiten werden geladen …</p></section>}
-      {unitId && units && !summary && <p className="field-hint" role="status">Diese Lerneinheit gibt es nicht mehr. Wähle eine aus der Liste.</p>}
-      {units && [...new Set(units.map((unit) => unit.subject))].map((subject) => (
-        <section key={subject} className="learning-subject" aria-labelledby={`subject-${subject}`}>
-          <h2 className="learning-subject-title" id={`subject-${subject}`}>{subject}</h2>
-          {units.filter((unit) => unit.subject === subject).map((unit) => {
-            const progress = getUnitProgress(unit.id);
-            const solved = Math.min(progress.solved.length, unit.taskCount);
+      {status}
+      {units && (
+        <section className="learning-subject" aria-labelledby="learning-subjects-title">
+          <h2 className="learning-subject-title" id="learning-subjects-title">Wähle ein Fach</h2>
+          {subjects.map((subject) => {
+            const slug = subjectSlug(subject);
+            const subjectUnits = units.filter((unit) => unit.subject === subject);
+            const grades = [...new Set(subjectUnits.map((unit) => unit.grade))].sort((a, b) => a - b);
+            const tasks = subjectUnits.reduce((sum, unit) => sum + unit.taskCount, 0);
             return (
-              <article className="knowledge-world-card" key={unit.id}>
-                <div className="knowledge-world-symbol" aria-hidden="true">📘</div>
+              <article className="knowledge-world-card" key={subject}>
+                <div className="knowledge-world-symbol" aria-hidden="true">{SUBJECT_ICONS[slug] ?? '📚'}</div>
                 <div className="knowledge-world-copy">
-                  <span className="card-overline">{gradeLabel(unit).toLocaleUpperCase('de-DE')}</span>
-                  <h3>{unit.title}</h3>
-                  <p>{unit.summary}</p>
-                  <div className="knowledge-world-meta"><span>{unit.lessonCount} Erklärkarten</span><span>{unit.taskCount} Übungen</span><span>{solved} von {unit.taskCount} schon richtig gelöst</span></div>
+                  <span className="card-overline">FACH</span>
+                  <h3>{subject}</h3>
+                  <p>{subjectUnits.map((unit) => unit.title).join(' · ')}</p>
+                  <div className="knowledge-world-meta"><span>{subjectUnits.length} {subjectUnits.length === 1 ? 'Lerneinheit' : 'Lerneinheiten'}</span><span>{tasks} Übungen</span><span>Klasse {grades.join(', ')}</span></div>
                 </div>
-                <button className="primary-action knowledge-open" id={`open-unit-${unit.id}`} type="button" onClick={() => go(unit.id)}>Lerneinheit öffnen<span className="visually-hidden">: {unit.title}</span></button>
+                <button className="primary-action knowledge-open" id={`open-subject-${slug}`} type="button" onClick={() => go({ subject: slug, unitId: null, view: 'erklaeren' }, 'learning-subject-title')}>Fach öffnen<span className="visually-hidden">: {subject}</span></button>
               </article>
             );
           })}
         </section>
-      ))}
+      )}
       <div className="knowledge-note"><strong>Nach dem Rahmenlehrplan</strong><p>Die Lerneinheiten richten sich nach dem Rahmenlehrplan für die Jahrgangsstufen 1–10 der Länder Berlin und Brandenburg. Der Lernstand dieses Bereichs wird nur auf diesem Gerät gespeichert.</p></div>
     </>
   );
@@ -122,7 +183,7 @@ function UnitView({ summary, view, onView, onBack }: { summary: LearningUnitSumm
       <PageHeading page="lernen" />
       <div className="pilot-topline">
         <span className="pilot-status">{gradeLabel(summary).toLocaleUpperCase('de-DE')}</span>
-        <button className="text-action" onClick={onBack}>Zurück zur Übersicht</button>
+        <button className="text-action" onClick={onBack}>Zurück zu {summary.subject}</button>
       </div>
       {error && <section className="panel pilot-panel" role="alert"><h2>Lerneinheit konnte nicht geladen werden</h2><p>{error}</p><button className="secondary-action" onClick={() => window.location.reload()}>Erneut versuchen</button></section>}
       {!error && !data && <section className="panel pilot-panel"><p>Die Lerneinheit wird geladen …</p></section>}
