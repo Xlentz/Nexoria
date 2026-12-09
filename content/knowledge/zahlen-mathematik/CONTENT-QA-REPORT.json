@@ -4,9 +4,7 @@
   "uniqueIds": 100,
   "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",
   "blockingIssues": [],
-  "warnings": [
-    "92:nexoria:knowledge:66f100d5-db61-48b0-8e52-7f2b96672b23: lange Fragestellung – Lesbarkeit prüfen."
-  ],
+  "warnings": [],
   "notAutomated": [
     "Fachliche Richtigkeit jeder Aussage",
     "ob jede Quelle genau die Aussage belegt",
@@ -14,5 +12,5 @@
     "didaktische Qualität und echte Schwierigkeit",
     "Dubletten über andere Kategorien hinweg"
   ],
-  "releaseRule": "Automatisches PASS ist keine Produktionsfreigabe. Die fünf redaktionellen Prüfungen müssen pro Aufgabe dokumentiert sein."
+  "releaseRule": "Automatisches PASS ersetzt keine redaktionelle Prüfung. Jede veröffentlichte Aufgabe muss im review-Feld die fünf Prüfungen der Claude-Redaktionsprüfung dokumentieren (siehe docs/REDAKTIONSPROZESS.md)."
 }

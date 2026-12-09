@@ -4,6 +4,8 @@ import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from
 import { Icon } from '../../components/Icon';
 import { getOpenKnowledgeFailureCount } from '../../engine/taskSelection';
 import { useDialogAccessibility } from '../../utils/useDialogAccessibility';
+import { loadPublishedKnowledgeTaskIds } from '../knowledge/knowledgeContent';
+import { useTaskLabels } from '../taskLabels';
 
 interface StartPageProps {
   profile: UserProfile;
@@ -20,6 +22,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
   const [historyOpen, setHistoryOpen] = useState(false);
   const historyDialogRef = useRef<HTMLElement | null>(null);
   useDialogAccessibility(historyDialogRef, historyOpen, () => setHistoryOpen(false));
+  const taskLabels = useTaskLabels(historyOpen);
 
   useEffect(() => {
     if (!historyOpen) return;
@@ -55,12 +58,17 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
   useEffect(() => {
     let cancelled = false;
     getAllTaskResults()
-      .then((items) => {
+      .then(async (items) => {
         if (cancelled) return;
         const current = getLatestResultPerTask(items);
         setHistory(items);
         setCurrentResults(current);
-        setOpenIncorrectCount(getOpenKnowledgeFailureCount(items, getLatestResultPerTask));
+        // Only load content when there is something to count. Failures of tasks
+        // that are no longer published cannot be repeated and are not counted.
+        // If content cannot be loaded (offline), the unfiltered count is shown.
+        if (getOpenKnowledgeFailureCount(items, getLatestResultPerTask) === 0) { setOpenIncorrectCount(0); return; }
+        const publishedIds = await loadPublishedKnowledgeTaskIds();
+        if (!cancelled) setOpenIncorrectCount(getOpenKnowledgeFailureCount(items, getLatestResultPerTask, publishedIds));
       })
       .catch(() => { if (!cancelled) setHistoryError('Die lokale Lernhistorie konnte gerade nicht geladen werden.'); })
       .finally(() => { if (!cancelled) setHistoryLoaded(true); });
@@ -151,6 +159,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
                     <span className={`history-result-dot ${item.outcome === 'incorrect' ? 'is-incorrect' : item.outcome === 'correct_supported' ? 'is-supported' : 'is-correct'}`} aria-hidden="true" />
                     <span className="history-entry-copy">
                       <strong>{item.outcome === 'incorrect' ? 'Nicht richtig' : item.outcome === 'correct_supported' ? 'Richtig mit Hinweis' : 'Selbstständig richtig'}{item.retryOfResultId ? ' · Wiederholung' : ''}</strong>
+                      {taskLabels.get(item.taskId) && <span className="history-task-label">{taskLabels.get(item.taskId)}</span>}
                       <small>{new Date(item.completedAt).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })} · {item.difficulty === 'easy' ? 'Leicht' : item.difficulty === 'medium' ? 'Mittel' : 'Schwer'}</small>
                     </span>
                   </li>
@@ -180,7 +189,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong }: StartPageProps
           </button>
           <button className="discover-card" onClick={() => onNavigate('lernen')}>
             <span className="discover-icon learning"><Icon name="graduation" size={22} /></span>
-            <span className="discover-text"><strong>Lernen</strong><small>Kompetenzen aufbauen</small></span>
+            <span className="discover-text"><strong>Lernen</strong><small>Schulische Lernthemen</small></span>
             <Icon name="chevron" size={17} />
           </button>
         </div>

@@ -13,7 +13,7 @@ class SportMovementIntegrationTests(unittest.TestCase):
         self.assertEqual(category["label"], "Sport & Bewegung")
 
     def test_category_is_registered_in_knowledge_ui_and_precache(self):
-        source = (ROOT / "src/features/knowledge/KnowledgePage.tsx").read_text(encoding="utf-8")
+        source = (ROOT / "src/features/knowledge/knowledgeContent.ts").read_text(encoding="utf-8")
         self.assertIn("key: 'sport-movement'", source)
         self.assertIn("content/knowledge/sport-bewegung/tasks.json", source)
         sw = (ROOT / "scripts/generate-sw.mjs").read_text(encoding="utf-8")
@@ -24,10 +24,10 @@ class SportMovementIntegrationTests(unittest.TestCase):
         self.assertEqual(len(tasks), 100)
         self.assertEqual(len({x["id"] for x in tasks}), 100)
         from collections import Counter
-        self.assertEqual(Counter(task["status"] for task in tasks), {"reviewed": 94, "retired": 6})
+        self.assertEqual(Counter(task["status"] for task in tasks), {"published": 94, "retired": 6})  # RC15: content/ mirrors public/content/
         for task in tasks:
             self.assertEqual(task["categoryId"], "knowledge.sport-movement")
-            self.assertIn(task["status"], {"reviewed", "retired"})
+            self.assertIn(task["status"], {"published", "retired"})  # RC15: content/ mirrors public/content/
             self.assertTrue(task["topicId"])
             self.assertTrue(task["competenceId"])
             self.assertTrue(task["sources"])

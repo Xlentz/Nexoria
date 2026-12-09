@@ -1,0 +1,10 @@
+
+> nexoria@0.9.6-rc.18 quality:math
+> python scripts/quality_gate.py public/content/knowledge/zahlen-mathematik/tasks.json
+
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+
+> nexoria@0.9.6-rc.18 quality:sport
+> python scripts/quality_gate.py public/content/knowledge/sport-bewegung/tasks.json public/content/knowledge/sport-bewegung/CATEGORY-QA-REPORT.json
+
+Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW

@@ -3,112 +3,12 @@ import { PageHeading } from '../shared';
 import type { DifficultyLevel } from '../../storage/learning';
 import { saveTaskResult } from '../../storage/learning';
 import { orderThinkingTasks } from '../../engine/thinkingTaskOrder';
-
-type Option = { id: string; text: string };
-type TaskBase = {
-  schemaVersion: string;
-  id: string;
-  contentVersion: number;
-  locale: string;
-  domain: 'thinking';
-  categoryId: string;
-  topicId: string;
-  competenceId: string;
-  title: string | null;
-  prompt: string;
-  explanation: string;
-  difficulty: DifficultyLevel;
-  ageRange: { min: number; max: number };
-  learningObjective: string;
-  hints: string[];
-  status: 'draft' | 'reviewed' | 'published' | 'retired';
-};
-type SingleChoiceTask = TaskBase & {
-  contentType: 'single-choice';
-  payload: { options: Option[]; correctOptionIds: string[] };
-};
-type ShortAnswerTask = TaskBase & {
-  contentType: 'short-answer';
-  payload: { expectedAnswer: string; acceptedAnswers: string[]; normalization: string[] };
-};
-type ThinkingTask = SingleChoiceTask | ShortAnswerTask;
-
-const THINKING_CATEGORIES = [
-  { id: 'thinking.logic-reasoning', label: 'Logik & Schlussfolgern', description: 'Aussagen prüfen, Hinweise verknüpfen und zwingende Schlüsse ziehen.', path: 'content/logic/logic-reasoning/tasks.json' },
-  { id: 'thinking.patterns-sequences', label: 'Muster & Reihen', description: 'Regeln in Zahlen, Buchstaben, Symbolen und Formen entdecken.', path: 'content/logic/patterns-sequences/tasks.json' },
-  { id: 'thinking.spatial', label: 'Räumliches Denken', description: 'Formen drehen, Perspektiven wechseln und räumliche Beziehungen erkennen.', path: 'content/logic/spatial-thinking/tasks.json' },
-  { id: 'thinking.strategy-planning', label: 'Strategie & Planung', description: 'Vorausdenken, Wege planen, Ressourcen einsetzen und Entscheidungen abwägen.', path: 'content/logic/strategy-planning/tasks.json' },
-  { id: 'thinking.brain-teasers', label: 'Knobelaufgaben', description: 'Ungewöhnliche Probleme lösen, kombinieren und um die Ecke denken.', path: 'content/logic/brain-teasers/tasks.json' },
-] as const;
-
-function contentUrl(path: string) {
-  const appBase = new URL(import.meta.env.BASE_URL, document.baseURI);
-  return new URL(path, appBase).toString();
-}
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === 'object' && value !== null;
-}
-
-function normalizeAnswer(value: string, rules: string[]) {
-  let answer = value;
-  if (rules.includes('trim')) answer = answer.trim();
-  if (rules.includes('collapse-whitespace')) answer = answer.replace(/\s+/g, ' ');
-  if (rules.includes('case-insensitive')) answer = answer.toLocaleLowerCase('de-DE');
-  return answer;
-}
+import { isAcceptedAnswer } from '../../engine/answerMatching';
+import { shuffleArray } from '../../engine/shuffle';
+import { THINKING_CATEGORIES, loadPublishedThinkingTasks, type ThinkingTask } from './thinkingContent';
 
 function difficultyLabel(value: DifficultyLevel) {
   return value === 'easy' ? 'Leicht' : value === 'medium' ? 'Mittel' : 'Schwer';
-}
-
-function shuffleArray<T>(items: T[]): T[] {
-  const shuffled = [...items];
-  for (let index = shuffled.length - 1; index > 0; index -= 1) {
-    const target = Math.floor(Math.random() * (index + 1));
-    [shuffled[index], shuffled[target]] = [shuffled[target], shuffled[index]];
-  }
-  return shuffled;
-}
-
-function isNonEmptyString(value: unknown): value is string {
-  return typeof value === 'string' && value.trim().length > 0;
-}
-
-function hasUniqueThinkingOptionIds(value: unknown): value is Option[] {
-  if (!Array.isArray(value) || !value.every((option) => isRecord(option) &&
-      isNonEmptyString(option.id) && isNonEmptyString(option.text))) return false;
-  return new Set(value.map((option) => option.id)).size === value.length;
-}
-
-function isValidThinkingTask(item: unknown, categoryId: string): item is ThinkingTask {
-  if (!isRecord(item) || item.status !== 'published' || item.domain !== 'thinking' || item.categoryId !== categoryId) return false;
-  if (!isNonEmptyString(item.schemaVersion) || !isNonEmptyString(item.id) ||
-      !Number.isInteger(item.contentVersion) || Number(item.contentVersion) < 1 ||
-      !isNonEmptyString(item.locale) || !isNonEmptyString(item.topicId) || !isNonEmptyString(item.competenceId) ||
-      !isNonEmptyString(item.prompt) || !isNonEmptyString(item.explanation) || !isNonEmptyString(item.learningObjective) ||
-      !['easy', 'medium', 'hard'].includes(String(item.difficulty)) ||
-      !(item.title === null || typeof item.title === 'string') ||
-      !Array.isArray(item.hints) || !item.hints.every((hint) => typeof hint === 'string') ||
-      !Array.isArray(item.sources) || !item.sources.every((source) => isRecord(source) &&
-        isNonEmptyString(source.label) && isNonEmptyString(source.url) &&
-        /^https?:\/\//i.test(source.url) && isNonEmptyString(source.checkedAt)) ||
-      !isRecord(item.ageRange) || !Number.isInteger(item.ageRange.min) || !Number.isInteger(item.ageRange.max) ||
-      Number(item.ageRange.min) < 0 || Number(item.ageRange.min) > Number(item.ageRange.max) ||
-      !isRecord(item.payload)) return false;
-  if (item.contentType === 'single-choice') {
-    const options = item.payload.options;
-    const correctIds = item.payload.correctOptionIds;
-    return hasUniqueThinkingOptionIds(options) && options.length >= 2 &&
-      Array.isArray(correctIds) && correctIds.length === 1 &&
-      correctIds.every((id) => typeof id === 'string' && options.some((option) => option.id === id));
-  }
-  if (item.contentType === 'short-answer') {
-    return isNonEmptyString(item.payload.expectedAnswer) && Array.isArray(item.payload.acceptedAnswers) &&
-      item.payload.acceptedAnswers.length > 0 && item.payload.acceptedAnswers.every(isNonEmptyString) &&
-      Array.isArray(item.payload.normalization) && item.payload.normalization.every(isNonEmptyString);
-  }
-  return false;
 }
 
 export function ThinkingPage() {
@@ -138,14 +38,8 @@ export function ThinkingPage() {
     let cancelled = false;
     setLoading(true);
     setLoadError('');
-    fetch(contentUrl(selectedCategory.path), { cache: 'no-store' })
-      .then(async (response) => {
-        if (!response.ok) throw new Error(`Denkaufgaben konnten nicht geladen werden (${response.status}).`);
-        const data: unknown = await response.json();
-        if (!Array.isArray(data)) throw new Error('Die Denkaufgaben-Datei hat kein gültiges Listenformat.');
-        // Only editorially released content is shown. Drafts, reviewed and retired rows
-        // are intentionally ignored; one bad row must not invalidate the entire file.
-        const valid = data.filter((item): item is ThinkingTask => isValidThinkingTask(item, selectedCategory.id));
+    loadPublishedThinkingTasks(selectedCategory)
+      .then((valid) => {
         if (!cancelled) setTasks(orderThinkingTasks(valid));
       })
       .catch((error: unknown) => {
@@ -181,10 +75,7 @@ export function ThinkingPage() {
     if (task.contentType === 'single-choice') {
       correct = task.payload.correctOptionIds.includes(selectedOption);
     } else {
-      const normalized = normalizeAnswer(shortAnswer, task.payload.normalization);
-      correct = task.payload.acceptedAnswers.some(
-        (accepted) => normalizeAnswer(accepted, task.payload.normalization) === normalized
-      );
+      correct = isAcceptedAnswer(shortAnswer, task.payload.acceptedAnswers, task.payload.normalization);
     }
     setResult(correct);
     if (correct) setScore((current) => current + 1);
@@ -232,7 +123,9 @@ export function ThinkingPage() {
       <PageHeading page="denken" />
       {selectedCategory && <div className="pilot-topline">
         <span className="task-meta">DENKBEREICH · {selectedCategory.label.toLocaleUpperCase('de-DE')}</span>
-        <span className="pilot-status">{tasks.length} FREIGEGEBENE AUFGABEN</span>
+        {started && !finished
+          ? <button className="text-action" type="button" onClick={resetSession} disabled={saving}>Runde beenden</button>
+          : <span className="pilot-status">{tasks.length} FREIGEGEBENE AUFGABEN</span>}
       </div>}
 
       {loading && <section className="pilot-panel" aria-live="polite">Denkaufgaben werden geladen …</section>}
@@ -296,7 +189,7 @@ export function ThinkingPage() {
             <div className="answer-options" role="group" aria-label="Antwortmöglichkeiten">
               {shuffledOptions.map((option, index) => (
                 <button
-                  className={`answer-option${selectedOption === option.id ? ' selected' : ''}${result !== null && task.payload.correctOptionIds.includes(option.id) ? ' correct-answer' : ''}`}
+                  className={`answer-option${selectedOption === option.id ? ' selected' : ''}${result !== null && task.payload.correctOptionIds.includes(option.id) ? ' correct-answer' : ''}${result === false && selectedOption === option.id && !task.payload.correctOptionIds.includes(option.id) ? ' wrong-answer' : ''}`}
                   type="button"
                   key={option.id}
                   onClick={() => setSelectedOption(option.id)}
@@ -325,12 +218,14 @@ export function ThinkingPage() {
             </label>
           )}
 
-          {result === null && task.hints.length > 0 && (
+          {task.hints.length > 0 && (hintIndex > 0 || result === null) && (
             <div className="hint-area">
-              <button className="secondary-action" type="button" onClick={() => setHintIndex((current) => Math.min(current + 1, task.hints.length))} disabled={hintIndex >= task.hints.length}>
-                {hintIndex === 0 ? 'Hinweis anzeigen' : 'Nächsten Hinweis anzeigen'}
-              </button>
-              {hintIndex > 0 && <p>{task.hints[hintIndex - 1]}</p>}
+              {task.hints.slice(0, hintIndex).map((hint, index) => <p key={`${task.id}-hint-${index}`}><strong>Hinweis {index + 1}:</strong> {hint}</p>)}
+              {result === null && hintIndex < task.hints.length && (
+                <button className="secondary-action" type="button" onClick={() => setHintIndex((current) => Math.min(current + 1, task.hints.length))}>
+                  {hintIndex === 0 ? 'Hinweis anzeigen' : 'Nächsten Hinweis anzeigen'}
+                </button>
+              )}
             </div>
           )}
 

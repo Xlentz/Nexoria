@@ -1,10 +1,7 @@
 # Sport & Bewegung – App-Content
 
 - Kategorie-ID: `knowledge.sport-movement`
-- Umfang: 100 Aufgaben
-- Aufgabenstatus: ausschließlich `draft`
-- Redaktionelle Freigabe: offen
-- Live-Review: vorgesehen in der App durch den Nutzer
-- Vier vollständige Batch-Quellpakete liegen unter `batches/`.
-
-Die App lädt die Aufgaben als prüfbaren Entwurfsbestand. Es wurde kein Inhalt auf `reviewed` oder `published` hochgestuft.
+- App-Datei: `tasks.json` (maßgeblicher Stand, geladen durch die Wissenswelt)
+- Aufgabenstatus: `published` bzw. `retired`; aktuelle Zahlen in `RELEASE-NOTES-V0.9.6-RC16.md`
+- Redaktionelle Prüfung: durch Claude (KI-Redaktionsprüfung), dokumentiert im `review`-Feld jeder Aufgabe; Verfahren in `docs/REDAKTIONSPROZESS.md`
+- Unter `batches/` liegen die historischen Entwurfspakete der Erstellung. Sie werden nicht mehr in die App übernommen.

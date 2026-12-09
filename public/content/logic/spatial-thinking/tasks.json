@@ -21,8 +21,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -77,8 +77,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -114,7 +114,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:6fe66f4a-9ab1-4f79-aef8-c84c49bdd9fa",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -127,14 +127,14 @@
     "difficulty": "medium",
     "learningObjective": "Die Lage eines Bestandteils nach einer Vierteldrehung verfolgen.",
     "hints": [
-      "Drehe zuerst den waagerechten Zweierarm.",
-      "Das Feld oberhalb des linken Feldes wandert nach rechts."
+      "Stelle dir die acht Himmelsrichtungen auf einer Kompassrose vor.",
+      "Eine Vierteldrehung entspricht 90° – auf der achtteiligen Kompassrose sind das zwei Positionen."
     ],
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -170,7 +170,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2c2fc436-c37f-4bb6-a3c5-a1bcb03a6ed9",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -189,8 +189,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -202,7 +202,10 @@
     "payload": {
       "expectedAnswer": "Westen",
       "acceptedAnswers": [
-        "Westen"
+        "Westen",
+        "West",
+        "W",
+        "nach Westen"
       ],
       "normalization": [
         "trim",
@@ -237,8 +240,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -293,8 +296,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -330,7 +333,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b85af3b-f036-4aa4-b7dc-12e46699bf45",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -349,8 +352,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -362,7 +365,9 @@
     "payload": {
       "expectedAnswer": "8",
       "acceptedAnswers": [
-        "8"
+        "8",
+        "8 Würfel",
+        "8 kleine Würfel"
       ],
       "normalization": [
         "trim",
@@ -397,8 +402,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -434,7 +439,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b3b5bc1-9481-4ee9-972b-e92a2e3977a8",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -453,8 +458,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -466,7 +471,10 @@
     "payload": {
       "expectedAnswer": "-3",
       "acceptedAnswers": [
-        "-3"
+        "-3",
+        "minus 3",
+        "x = -3",
+        "x=-3"
       ],
       "normalization": [
         "trim",
@@ -501,8 +509,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -557,8 +565,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -594,7 +602,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:92730191-2508-4a14-8bfe-d14302dd137a",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -613,8 +621,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -626,7 +634,10 @@
     "payload": {
       "expectedAnswer": "-1",
       "acceptedAnswers": [
-        "-1"
+        "-1",
+        "minus 1",
+        "y = -1",
+        "y=-1"
       ],
       "normalization": [
         "trim",
@@ -661,8 +672,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -717,8 +728,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -821,8 +832,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -877,8 +888,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -933,8 +944,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -970,7 +981,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:8dbe0026-6e37-45ae-9986-a9d6d8e47130",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -989,8 +1000,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1002,7 +1013,12 @@
     "payload": {
       "expectedAnswer": "gleich lang",
       "acceptedAnswers": [
-        "gleich lang"
+        "gleich lang",
+        "gleich",
+        "beide gleich lang",
+        "weder länger noch kürzer",
+        "weder noch",
+        "gleich lang wie der andere"
       ],
       "normalization": [
         "trim",
@@ -1037,8 +1053,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1093,8 +1109,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1149,8 +1165,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1197,8 +1213,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1253,8 +1269,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1309,8 +1325,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1365,8 +1381,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1402,7 +1418,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:80a0634b-e8cb-4e64-829e-c5f3378e4caf",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -1421,8 +1437,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1434,7 +1450,8 @@
     "payload": {
       "expectedAnswer": "2",
       "acceptedAnswers": [
-        "2"
+        "2",
+        "2 Lagen"
       ],
       "normalization": [
         "trim",
@@ -1469,8 +1486,8 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

@@ -1,0 +1,2 @@
+# axe-core, WCAG 2.0/2.1/2.2 A+AA, alle Hauptseiten, hell/dunkel, Desktop/Mobil. Leeres Objekt = keine Verstöße.
+{}

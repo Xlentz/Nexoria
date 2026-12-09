@@ -12,7 +12,7 @@ class ScienceSpaceIntegrationTests(unittest.TestCase):
         self.assertEqual(category["label"], "Wissenschaft & Weltall")
 
     def test_category_is_registered_in_knowledge_ui(self):
-        source = (ROOT / "src/features/knowledge/KnowledgePage.tsx").read_text(encoding="utf-8")
+        source = (ROOT / "src/features/knowledge/knowledgeContent.ts").read_text(encoding="utf-8")
         self.assertIn("key: 'science-space'", source)
         self.assertIn("content/knowledge/wissenschaft-welt/tasks.json", source)
 
@@ -21,10 +21,11 @@ class ScienceSpaceIntegrationTests(unittest.TestCase):
         self.assertEqual(len(tasks), 102)
         self.assertEqual(len({x["id"] for x in tasks}), 102)
         from collections import Counter
-        self.assertEqual(Counter(x["review"]["checks"]["technical"] for x in tasks), {False: 100, True: 2})
+        # RC15: content/ mirrors public/content/; all records are published and technically checked.
+        self.assertEqual(Counter(x["review"]["checks"]["technical"] for x in tasks), {True: 102})
         for task in tasks:
             self.assertEqual(task["categoryId"], "knowledge.science-space")
-            self.assertEqual(task["status"], "reviewed")
+            self.assertEqual(task["status"], "published")
             self.assertEqual(task["review"]["checks"]["factual"], True)
             self.assertIn(task["review"]["checks"]["technical"], {True, False})
             self.assertEqual(len(task["hints"]), 1)

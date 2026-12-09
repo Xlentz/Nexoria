@@ -23,7 +23,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -50,8 +50,8 @@
     "topicId": "history-world.early-civilizations",
     "competenceId": "history-world.early-civilizations.ancient-egypt",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -85,7 +85,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -112,8 +112,8 @@
     "topicId": "history-world.early-civilizations",
     "competenceId": "history-world.early-civilizations.ancient-egypt",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -147,7 +147,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -174,8 +174,8 @@
     "topicId": "history-world.early-civilizations",
     "competenceId": "history-world.early-civilizations.writing-origins",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -209,7 +209,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -236,8 +236,8 @@
     "topicId": "history-world.ancient-mediterranean",
     "competenceId": "history-world.ancient-mediterranean.athens-democracy",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -271,7 +271,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -298,8 +298,8 @@
     "topicId": "history-world.ancient-mediterranean",
     "competenceId": "history-world.ancient-mediterranean.greek-polis",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -333,7 +333,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -360,8 +360,8 @@
     "topicId": "history-world.ancient-mediterranean",
     "competenceId": "history-world.ancient-mediterranean.roman-republic",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -395,7 +395,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -422,8 +422,8 @@
     "topicId": "history-world.ancient-mediterranean",
     "competenceId": "history-world.ancient-mediterranean.roman-transition",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -457,7 +457,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -484,8 +484,8 @@
     "topicId": "history-world.cultures",
     "competenceId": "history-world.cultures.inka-machu-picchu",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -519,7 +519,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -546,8 +546,8 @@
     "topicId": "history-world.geography",
     "competenceId": "history-world.geography.peru-andes",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -560,7 +560,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:212410ab-c2da-564c-8760-4c9f09c584d1",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -581,7 +581,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -590,15 +590,15 @@
         },
         {
           "id": "b",
-          "text": "Peru, Chile, Bolivien und Argentinien"
+          "text": "Peru, Bolivien, Ecuador sowie Teile von Chile und Kolumbien"
         },
         {
           "id": "c",
-          "text": "Ägypten, Sudan und Libyen"
+          "text": "Ägypten, Sudan, Libyen sowie Teile von Tschad und Äthiopien"
         },
         {
           "id": "d",
-          "text": "Griechenland, Italien und Türkei"
+          "text": "Kuba, Jamaika, Haiti, die Dominikanische Republik und Puerto Rico"
         }
       ],
       "correctOptionIds": [
@@ -608,8 +608,8 @@
     "topicId": "history-world.cultures",
     "competenceId": "history-world.cultures.maya-homeland",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -643,7 +643,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -670,8 +670,8 @@
     "topicId": "history-world.cultures",
     "competenceId": "history-world.cultures.maya-writing",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -705,7 +705,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -732,8 +732,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.middle-ages-period",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -767,7 +767,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -794,8 +794,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.feudalism",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -829,7 +829,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -856,8 +856,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.city-foundations",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -891,7 +891,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -918,8 +918,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.guilds",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -932,7 +932,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bdf90538-fb2c-5d22-9127-bdf6ff950b76",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -948,12 +948,12 @@
     "sources": [
       {
         "label": "Lübeck als Königin der Hanse",
-        "url": "https://cms.luebeck.de/de/stadtleben/tourismus/luebeck/geschichte/luebeck-als-koenigin-der-hanse.html",
+        "url": "https://www.luebeck.de/de/stadtleben/tourismus/luebeck/geschichte/luebeck-als-koenigin-der-hanse",
         "publisher": "Hansestadt Lübeck",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -980,8 +980,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.hanse",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1015,7 +1015,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1042,8 +1042,8 @@
     "topicId": "history-world.modern-history",
     "competenceId": "history-world.modern-history.french-revolution",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1077,7 +1077,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1104,8 +1104,8 @@
     "topicId": "history-world.modern-history",
     "competenceId": "history-world.modern-history.napoleonic-europe",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1139,7 +1139,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1166,8 +1166,8 @@
     "topicId": "history-world.modern-history",
     "competenceId": "history-world.modern-history.industrial-revolution",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1201,7 +1201,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1228,8 +1228,8 @@
     "topicId": "history-world.modern-history",
     "competenceId": "history-world.modern-history.industrialisation-effects",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1263,7 +1263,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1290,8 +1290,8 @@
     "topicId": "history-world.germany-europe",
     "competenceId": "history-world.germany-europe.berlin-wall-construction",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1325,7 +1325,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1352,8 +1352,8 @@
     "topicId": "history-world.germany-europe",
     "competenceId": "history-world.germany-europe.berlin-wall-fall",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1387,7 +1387,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1414,8 +1414,8 @@
     "topicId": "history-world.germany-europe",
     "competenceId": "history-world.germany-europe.reunification",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1449,7 +1449,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1476,8 +1476,8 @@
     "topicId": "history-world.geography",
     "competenceId": "history-world.geography.germany-capital",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1511,7 +1511,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1538,8 +1538,8 @@
     "topicId": "history-world.geography",
     "competenceId": "history-world.geography.spain-capital",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1573,7 +1573,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1600,8 +1600,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.timbuktu-learning",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1635,7 +1635,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1662,8 +1662,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.trans-saharan-trade",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1697,7 +1697,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1724,8 +1724,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.khmer-empire",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1759,7 +1759,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1786,8 +1786,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.angkor-location",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1800,7 +1800,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:321bb0ac-ebaf-592b-91aa-b2d6a99ef57d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -1821,7 +1821,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1830,11 +1830,11 @@
         },
         {
           "id": "b",
-          "text": "Sie dienten ausschließlich als Grabkammern."
+          "text": "Sie dienten ausschließlich als Grabkammern der Könige."
         },
         {
           "id": "c",
-          "text": "Sie waren Verteidigungsgräben gegen Seeschiffe."
+          "text": "Sie waren Verteidigungsgräben gegen angreifende Seeschiffe."
         },
         {
           "id": "d",
@@ -1848,8 +1848,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.angkor-water-management",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1883,7 +1883,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1910,8 +1910,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.great-zimbabwe-shona",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1945,7 +1945,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1972,8 +1972,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.great-zimbabwe-trade",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1986,45 +1986,45 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:749aaa0c-f4b4-5927-b15f-209079ef5934",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welches Reich errichtete die berühmte Bergstadt Machu Picchu?",
-    "explanation": "Machu Picchu ist ein bedeutendes bauliches und landschaftliches Zeugnis der Inka-Zivilisation. Die Anlage liegt in den peruanischen Anden.",
+    "prompt": "Welche Stadt war die Hauptstadt des Inka-Reiches?",
+    "explanation": "Cusco (auch Cuzco) im Hochland des heutigen Peru war die Hauptstadt des Inka-Reiches. Lima wurde erst 1535 von den Spaniern gegründet.",
     "difficulty": "easy",
-    "learningObjective": "Machu Picchu der Inka-Zivilisation zuordnen.",
+    "learningObjective": "Cusco als Hauptstadt des Inka-Reiches benennen.",
     "hints": [
-      "Das Reich lag in den Anden Südamerikas."
+      "Die Stadt liegt hoch in den Anden im Süden Perus."
     ],
     "sources": [
       {
-        "label": "Historic Sanctuary of Machu Picchu – UNESCO World Heritage Centre",
-        "url": "https://whc.unesco.org/en/list/274/",
-        "publisher": "UNESCO",
-        "checkedAt": "2026-12-07"
+        "label": "City of Cuzco",
+        "url": "https://whc.unesco.org/en/list/273",
+        "publisher": "UNESCO World Heritage Centre",
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Inka-Reich"
+          "text": "Cusco"
         },
         {
           "id": "b",
-          "text": "Aztekenreich"
+          "text": "Lima"
         },
         {
           "id": "c",
-          "text": "Mali-Reich"
+          "text": "Quito"
         },
         {
           "id": "d",
-          "text": "Khmer-Reich"
+          "text": "La Paz"
         }
       ],
       "correctOptionIds": [
@@ -2034,8 +2034,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.inca-civilization",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2069,7 +2069,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2096,8 +2096,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.machu-picchu-location",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2110,18 +2110,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:32c6a581-8beb-5070-a09a-b7993c0597c8",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Landschaft prägt die Lage von Machu Picchu besonders?",
+    "prompt": "In welcher ungefähren Höhe liegt Machu Picchu?",
     "explanation": "Machu Picchu liegt auf etwa 2.430 Metern Höhe in den peruanischen Anden, in einer tropischen Bergwaldlandschaft.",
     "difficulty": "medium",
-    "learningObjective": "Die Gebirgslandschaft von Machu Picchu benennen.",
+    "learningObjective": "Die Hochgebirgslage von Machu Picchu einordnen.",
     "hints": [
-      "Es handelt sich um das große Gebirge Südamerikas."
+      "Die Anlage liegt hoch im Gebirge, aber deutlich unterhalb der vergletscherten Gipfel."
     ],
     "sources": [
       {
@@ -2131,24 +2131,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Die Anden"
+          "text": "Etwa 2.400 Meter"
         },
         {
           "id": "b",
-          "text": "Die Alpen"
+          "text": "Etwa 400 Meter"
         },
         {
           "id": "c",
-          "text": "Das Atlasgebirge"
+          "text": "Etwa 1.000 Meter"
         },
         {
           "id": "d",
-          "text": "Der Himalaya"
+          "text": "Etwa 5.500 Meter"
         }
       ],
       "correctOptionIds": [
@@ -2158,8 +2158,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.andean-geography",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2172,7 +2172,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:38ca6139-0661-5755-a608-f849a486f906",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -2193,7 +2193,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2202,7 +2202,7 @@
         },
         {
           "id": "b",
-          "text": "Sie waren ausschließlich Handelsflotten."
+          "text": "Sie betrieben vor allem eigene Handelsflotten auf hoher See."
         },
         {
           "id": "c",
@@ -2210,7 +2210,7 @@
         },
         {
           "id": "d",
-          "text": "Sie dienten als Parlamente aller Einwohner."
+          "text": "Sie dienten als gewählte Parlamente aller Einwohner des Landes."
         }
       ],
       "correctOptionIds": [
@@ -2220,8 +2220,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.monastic-learning",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2234,7 +2234,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:fe0a5117-7edb-5b39-98b7-5f4f3d907fd6",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -2255,7 +2255,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2264,15 +2264,15 @@
         },
         {
           "id": "b",
-          "text": "Eine einzelne Straße nur innerhalb Chinas."
+          "text": "Eine einzelne gepflasterte Fernstraße, die nur innerhalb Chinas verlief."
         },
         {
           "id": "c",
-          "text": "Eine römische Militärstraße in Britannien."
+          "text": "Eine römische Militärstraße, die Truppen durch Britannien führte."
         },
         {
           "id": "d",
-          "text": "Eine Schiffsroute zwischen Südamerika und Afrika."
+          "text": "Eine Schiffsroute für den Seidenhandel zwischen Südamerika und Afrika."
         }
       ],
       "correctOptionIds": [
@@ -2282,8 +2282,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.silk-road-network",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2379,7 +2379,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2406,8 +2406,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.sahel-architecture",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2441,7 +2441,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2468,8 +2468,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.byzantine-capital",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2503,7 +2503,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2530,8 +2530,8 @@
     "topicId": "history-world.geography",
     "competenceId": "history-world.geography.constantinople-istanbul",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2565,7 +2565,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2592,8 +2592,8 @@
     "topicId": "history-world.cultures",
     "competenceId": "history-world.cultures.spread-of-islam",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2627,7 +2627,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2654,8 +2654,8 @@
     "topicId": "history-world.cultures",
     "competenceId": "history-world.cultures.medieval-latin",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2689,7 +2689,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2716,8 +2716,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.song-dynasty",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2730,18 +2730,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d97e2d94-e3ae-56de-9b1c-98eb7b1dd64c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Macht eroberte im 13. Jahrhundert große Gebiete in Asien und Osteuropa und bildete das Mongolische Reich?",
+    "prompt": "Welches Steppenvolk eroberte im 13. Jahrhundert große Gebiete in Asien und Osteuropa?",
     "explanation": "Unter Dschingis Khan und seinen Nachfolgern entstand im 13. Jahrhundert ein riesiges Reich, das weite Teile Asiens und Gebiete Osteuropas umfasste.",
     "difficulty": "medium",
     "learningObjective": "Die Entstehung des Mongolischen Reiches erkennen.",
     "hints": [
-      "Sein Ausgangsgebiet lag in der Steppe der heutigen Mongolei."
+      "Sein bekanntester Herrscher war Dschingis Khan."
     ],
     "sources": [
       {
@@ -2751,7 +2751,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2778,8 +2778,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.mongol-empire",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2792,13 +2792,13 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:fd66ec31-588d-5903-ab3d-864f9ede2c40",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "In welchem Jahr begann Mansa Musa seine berühmte Pilgerreise nach Mekka?",
+    "prompt": "Welcher Herrscher des Mali-Reiches brach 1324 zu einer berühmten Pilgerreise nach Mekka auf?",
     "explanation": "Mansa Musa begann seine berühmte Pilgerreise 1324. Die Reise über Kairo dauerte bis 1325 und machte den Reichtum des Mali-Reiches weit über Westafrika hinaus bekannt.",
     "difficulty": "hard",
     "learningObjective": "Mansa Musa als Herrscher des Mali-Reiches identifizieren.",
@@ -2811,9 +2811,15 @@
         "url": "https://www.metmuseum.org/toah/ht/07/afu.html",
         "publisher": "The Metropolitan Museum of Art",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Timbuktu – UNESCO World Heritage Centre",
+        "url": "https://whc.unesco.org/en/list/119/",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2830,7 +2836,7 @@
         },
         {
           "id": "d",
-          "text": "Kankan Ture"
+          "text": "Sonni Ali"
         }
       ],
       "correctOptionIds": [
@@ -2840,8 +2846,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.mansa-musa",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2875,7 +2881,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2902,8 +2908,8 @@
     "topicId": "history-world.medieval-europe",
     "competenceId": "history-world.medieval-europe.gothic-architecture",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2916,7 +2922,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:5e63a833-d715-55f3-831c-54a1c56d268d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -2937,7 +2943,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2954,7 +2960,7 @@
         },
         {
           "id": "d",
-          "text": "Elektrischer Telegraph"
+          "text": "Elektrischer Nadeltelegraf"
         }
       ],
       "correctOptionIds": [
@@ -2964,8 +2970,8 @@
     "topicId": "history-world.inventions",
     "competenceId": "history-world.inventions.printing-press",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2978,7 +2984,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3073afde-f14c-575b-a863-109960523b1c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -2999,7 +3005,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3008,7 +3014,7 @@
         },
         {
           "id": "b",
-          "text": "Er machte das Lesen überflüssig."
+          "text": "Er machte das Lesenlernen für die meisten Menschen überflüssig."
         },
         {
           "id": "c",
@@ -3016,7 +3022,7 @@
         },
         {
           "id": "d",
-          "text": "Er ermöglichte erstmals das Schreiben von Hand."
+          "text": "Er ermöglichte erstmals überhaupt das Schreiben von Texten mit der Hand."
         }
       ],
       "correctOptionIds": [
@@ -3026,8 +3032,8 @@
     "topicId": "history-world.inventions",
     "competenceId": "history-world.inventions.printing-impact",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3040,13 +3046,13 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a14b749a-b641-5703-8aeb-c30e82d8eab3",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche historische Stadt im heutigen Simbabwe gab einer bedeutenden mittelalterlichen Steinruinenanlage ihren Namen?",
+    "prompt": "Welche mittelalterliche Steinruinenanlage im südlichen Afrika gab einem heutigen Staat seinen Namen?",
     "explanation": "Great Zimbabwe ist eine große archäologische Anlage im heutigen Simbabwe. Ihre Steinbauten und Handelsbeziehungen belegen die Bedeutung afrikanischer Gesellschaften im Mittelalter.",
     "difficulty": "easy",
     "learningObjective": "Great Zimbabwe geografisch einordnen.",
@@ -3061,7 +3067,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3088,8 +3094,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.great-zimbabwe-place",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3102,7 +3108,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8eaee366-f35c-5b63-9ec7-626a3d27748e",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3123,12 +3129,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Afrikanische Gesellschaften entwickelten bedeutende Städte und Fernhandelsnetze."
+          "text": "Afrikanische Gesellschaften schufen bedeutende Städte und Fernhandel."
         },
         {
           "id": "b",
@@ -3140,7 +3146,7 @@
         },
         {
           "id": "d",
-          "text": "Steinarchitektur wurde erst im 19. Jahrhundert genutzt."
+          "text": "Steinarchitektur wurde dort erst im 19. Jahrhundert durch Europäer eingeführt."
         }
       ],
       "correctOptionIds": [
@@ -3150,8 +3156,8 @@
     "topicId": "history-world.medieval-global",
     "competenceId": "history-world.medieval-global.african-urban-history",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3185,7 +3191,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3212,8 +3218,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.reformation-wittenberg",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3247,7 +3253,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3274,8 +3280,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.reformation-print",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3309,7 +3315,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3336,8 +3342,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.renaissance-humanism",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3371,7 +3377,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3398,8 +3404,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.gutenberg-mainz",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3412,7 +3418,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c5fa5885-7664-5eee-bce7-d6c0e6ad6471",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3433,7 +3439,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3442,11 +3448,11 @@
         },
         {
           "id": "b",
-          "text": "Sie führte überall sofort zu stabilen Demokratien."
+          "text": "Sie führte in ganz Europa sofort zu stabilen, dauerhaften Demokratien."
         },
         {
           "id": "c",
-          "text": "Sie stellte das mittelalterliche Lehnswesen wieder her."
+          "text": "Sie stellte das mittelalterliche Lehnswesen in ganz Europa wieder her."
         },
         {
           "id": "d",
@@ -3460,8 +3466,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.french-revolution-impact",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3474,18 +3480,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ec9e8790-8c85-5bcc-86c2-a58e94f48d8e",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "In welchem Jahr begann die Französische Revolution mit dem Sturm auf die Bastille als bekanntem Symbolereignis?",
-    "explanation": "Der Sturm auf die Bastille am 14. Juli 1789 wurde zu einem Symbol der Französischen Revolution. Das Jahr 1789 markiert den Beginn des revolutionären Umbruchs.",
+    "prompt": "An welchem Tag stürmten Pariser Aufständische die Bastille?",
+    "explanation": "Der Sturm auf die Bastille am 14. Juli 1789 wurde zum Symbol der Französischen Revolution. Der 14. Juli ist heute französischer Nationalfeiertag.",
     "difficulty": "easy",
-    "learningObjective": "Das Jahr 1789 als Beginn der Französischen Revolution einordnen.",
+    "learningObjective": "Den Sturm auf die Bastille am 14. Juli 1789 als Auftakt der Französischen Revolution einordnen.",
     "hints": [
-      "Der französische Nationalfeiertag erinnert an den 14. Juli."
+      "Der französische Nationalfeiertag erinnert an dieses Ereignis."
     ],
     "sources": [
       {
@@ -3495,24 +3501,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "1789"
+          "text": "14. Juli 1789"
         },
         {
           "id": "b",
-          "text": "1648"
+          "text": "5. Mai 1789"
         },
         {
           "id": "c",
-          "text": "1815"
+          "text": "26. August 1789"
         },
         {
           "id": "d",
-          "text": "1848"
+          "text": "21. Januar 1793"
         }
       ],
       "correctOptionIds": [
@@ -3522,8 +3528,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.french-revolution-date",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3557,7 +3563,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3584,8 +3590,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.ancien-regime",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3598,7 +3604,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1be39530-506d-503d-a5c4-ac719ae139aa",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3619,16 +3625,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Die Niederlegung der Kaiserkrone durch Franz II."
+          "text": "Franz II. legte die Kaiserkrone nieder."
         },
         {
           "id": "b",
-          "text": "Die Gründung des Deutschen Kaiserreichs"
+          "text": "Die Gründung des Deutschen Kaiserreichs in Versailles"
         },
         {
           "id": "c",
@@ -3646,8 +3652,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.holy-roman-empire-end",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3681,7 +3687,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3708,8 +3714,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.congress-of-vienna",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3743,7 +3749,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3770,8 +3776,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.liberal-national-movement",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3784,7 +3790,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7f9e522f-87a4-586b-9f04-e6fd4b4e20f4",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3805,7 +3811,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3814,7 +3820,7 @@
         },
         {
           "id": "b",
-          "text": "Berliner Reichstag"
+          "text": "Reichstagsgebäude in Berlin"
         },
         {
           "id": "c",
@@ -3832,8 +3838,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.frankfurt-national-assembly",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3846,7 +3852,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a97c479d-d9d4-5f77-ab92-a27d8fba4fbc",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3865,9 +3871,15 @@
         "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/overview/fireandsteam/",
         "publisher": "UK Parliament",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3894,8 +3906,8 @@
     "topicId": "history-world.industrialization",
     "competenceId": "history-world.industrialization.steam-engine",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3908,18 +3920,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:941a2b44-29b6-51a4-9b7c-8176e94aa37c",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "In welchem Land begann die industrielle Revolution zuerst?",
-    "explanation": "Die industrielle Revolution setzte zuerst in Großbritannien ein. Dort trafen unter anderem Kapital, Rohstoffe, technische Innovationen und geeignete wirtschaftliche Bedingungen zusammen.",
+    "prompt": "Welcher Brennstoff war für die Dampfmaschinen der frühen Industrialisierung besonders wichtig?",
+    "explanation": "Dampfmaschinen wurden in der frühen Industrialisierung vor allem mit Steinkohle befeuert. Kohlereiche Regionen wie in Großbritannien und später im Ruhrgebiet wurden deshalb zu Industriezentren.",
     "difficulty": "medium",
-    "learningObjective": "Den Ausgangspunkt der industriellen Revolution bestimmen.",
+    "learningObjective": "Steinkohle als wichtigsten Energieträger der frühen Industrialisierung benennen.",
     "hints": [
-      "Die frühe Industrialisierung begann auf den britischen Inseln."
+      "Der Brennstoff wurde in Bergwerken abgebaut."
     ],
     "sources": [
       {
@@ -3927,26 +3939,32 @@
         "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/industrycommunity/overview/earlyindustry/",
         "publisher": "UK Parliament",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Großbritannien"
+          "text": "Steinkohle"
         },
         {
           "id": "b",
-          "text": "Portugal"
+          "text": "Erdöl"
         },
         {
           "id": "c",
-          "text": "Russland"
+          "text": "Erdgas"
         },
         {
           "id": "d",
-          "text": "Griechenland"
+          "text": "Uran"
         }
       ],
       "correctOptionIds": [
@@ -3956,8 +3974,8 @@
     "topicId": "history-world.industrialization",
     "competenceId": "history-world.industrialization.industrial-revolution-origin",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3970,7 +3988,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:375f2fad-6682-5532-b992-b3b552ff53b6",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -3989,9 +4007,15 @@
         "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/case-study/introduction/the-need-for-reform/",
         "publisher": "UK Parliament",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4018,8 +4042,8 @@
     "topicId": "history-world.industrialization",
     "competenceId": "history-world.industrialization.urbanization",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4032,7 +4056,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9ff78088-77ab-580f-b6b7-98511dc1af86",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4051,9 +4075,15 @@
         "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/kent-case-study/introduction/railways-in-early-nineteenth-century-britain/",
         "publisher": "UK Parliament",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Die Gründerzeit – LeMO",
+        "url": "https://www.dhm.de/lemo/kapitel/kaiserreich/industrie-und-wirtschaft/gruenderzeit",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4062,7 +4092,7 @@
         },
         {
           "id": "b",
-          "text": "Sie ersetzte die Landwirtschaft als Nahrungsquelle."
+          "text": "Sie ersetzte die Landwirtschaft als wichtigste Nahrungsquelle der Menschen."
         },
         {
           "id": "c",
@@ -4070,7 +4100,7 @@
         },
         {
           "id": "d",
-          "text": "Sie diente ausschließlich dem Personentransport von Königen."
+          "text": "Sie diente ausschließlich dem Personentransport von Königen und Adligen."
         }
       ],
       "correctOptionIds": [
@@ -4080,8 +4110,8 @@
     "topicId": "history-world.industrialization",
     "competenceId": "history-world.industrialization.railway-impact",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4115,7 +4145,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4142,8 +4172,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.us-declaration",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4177,7 +4207,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4204,8 +4234,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.philadelphia-1776",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4239,7 +4269,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4266,8 +4296,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.us-constitution-date",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4280,7 +4310,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:943fd3f4-e3f5-5a59-906a-8203aa803319",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4301,7 +4331,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4314,11 +4344,11 @@
         },
         {
           "id": "c",
-          "text": "Ein Friedensvertrag mit Großbritannien"
+          "text": "Ein Friedensvertrag mit Großbritannien nach dem Krieg"
         },
         {
           "id": "d",
-          "text": "Ein Gesetz zur Gründung der Bundesstaaten"
+          "text": "Ein Gesetz zur Gründung der ersten dreizehn Bundesstaaten"
         }
       ],
       "correctOptionIds": [
@@ -4328,8 +4358,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.us-bill-of-rights",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4342,7 +4372,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:99b5afc8-4bab-50bb-b6de-0e455dcac088",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4353,7 +4383,7 @@
     "difficulty": "hard",
     "learningObjective": "Die Haitianische Revolution als antikolonialen Umbruch einordnen.",
     "hints": [
-      "Er erklärte 1804 die Unabhängigkeit Haitis."
+      "Er war zuvor einer der wichtigsten Generäle unter Toussaint Louverture."
     ],
     "sources": [
       {
@@ -4363,7 +4393,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4390,8 +4420,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.haitian-revolution",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4404,14 +4434,14 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9c5ac1ee-94fb-5894-9a2f-b4e7ca0d0596",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
     "prompt": "Welche Aussage beschreibt die historische Bedeutung der Haitianischen Revolution am treffendsten?",
-    "explanation": "Die Haitianische Revolution war ein erfolgreicher antikolonialer und antisklavereilicher Umbruch. 1804 entstand Haiti als unabhängiger Staat.",
+    "explanation": "Die Haitianische Revolution war ein erfolgreicher Umbruch gegen Sklaverei und Kolonialherrschaft. 1804 entstand Haiti als unabhängiger Staat.",
     "difficulty": "hard",
     "learningObjective": "Die Bedeutung der Haitianischen Revolution erklären.",
     "hints": [
@@ -4425,24 +4455,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Versklavte und freie Menschen stürzten die Kolonialherrschaft und gründeten einen unabhängigen Staat."
+          "text": "Versklavte und Freie stürzten die Kolonialherrschaft und gründeten einen eigenen Staat."
         },
         {
           "id": "b",
-          "text": "Sie führte zur Gründung des Römischen Reiches."
+          "text": "Französische Truppen schlugen den Aufstand vollständig nieder und sicherten die Kolonie dauerhaft."
         },
         {
           "id": "c",
-          "text": "Sie stellte die französische Monarchie dauerhaft wieder her."
+          "text": "Sie stellte die französische Monarchie wieder her und stärkte die Sklaverei in der Karibik."
         },
         {
           "id": "d",
-          "text": "Sie war ein Aufstand gegen die Industrialisierung."
+          "text": "Sie war ein Aufstand von Fabrikarbeitern gegen die Einführung von Dampfmaschinen."
         }
       ],
       "correctOptionIds": [
@@ -4452,8 +4482,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.haiti-independence",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4466,7 +4496,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:54425171-f58e-54a5-a3e7-4bf761fd9367",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4485,9 +4515,15 @@
         "url": "https://www.metmuseum.org/toah/ht/08/eusi.html",
         "publisher": "The Metropolitan Museum of Art",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Chronology: Japan",
+        "url": "https://www.metmuseum.org/de/toah/chronology",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4514,8 +4550,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.portuguese-expansion",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4528,7 +4564,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7d527d80-3a6d-5256-bbef-f7dd23618858",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4547,9 +4583,15 @@
         "url": "https://www.loc.gov/exhibits/1492/eurocla.html",
         "publisher": "Library of Congress",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Mexico, 1000 B.C.–1 A.D.",
+        "url": "https://www.metmuseum.org/de/toah/ht/04/cam.html",
+        "publisher": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4558,15 +4600,15 @@
         },
         {
           "id": "b",
-          "text": "Eine sofortige Gleichstellung aller Bevölkerungsgruppen"
+          "text": "Eine rasche rechtliche Gleichstellung aller Bevölkerungsgruppen in den Kolonien"
         },
         {
           "id": "c",
-          "text": "Das Ende sämtlicher Handelskontakte"
+          "text": "Das vollständige Ende aller Handelskontakte zwischen Europa und Amerika"
         },
         {
           "id": "d",
-          "text": "Die vollständige Vermeidung von Gewalt und Zwang"
+          "text": "Ein friedlicher Austausch ohne Gewalt, Zwang oder Verlust von Land"
         }
       ],
       "correctOptionIds": [
@@ -4576,8 +4618,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.atlantic-conquest-impact",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4590,7 +4632,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3917012a-9cde-59bb-8413-7c0931f8bf8f",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4611,24 +4653,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Den gewaltsamen Transport versklavter Menschen über den Atlantik, vor allem aus Afrika nach Amerika."
+          "text": "Die gewaltsame Verschleppung versklavter Menschen vor allem aus Afrika nach Amerika."
         },
         {
           "id": "b",
-          "text": "Den Handel mit Seide zwischen China und Europa."
+          "text": "Den Handel mit Seide und Porzellan zwischen China und Europa über Land."
         },
         {
           "id": "c",
-          "text": "Die Auswanderung europäischer Kaufleute nach Asien."
+          "text": "Die freiwillige Auswanderung europäischer Kaufleute und Handwerker nach Asien und Indien."
         },
         {
           "id": "d",
-          "text": "Den Austausch von Gewürzen zwischen Mittelmeerhäfen."
+          "text": "Den Austausch von Gewürzen und Wein zwischen den Häfen des Mittelmeers."
         }
       ],
       "correctOptionIds": [
@@ -4638,8 +4680,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.transatlantic-slave-trade",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4652,7 +4694,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:43e3f807-a617-5c65-8a61-00c12b5e95e6",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4671,9 +4713,15 @@
         "url": "https://heritagecollections.parliament.uk/stories/the-transatlantic-slave-trade/",
         "publisher": "UK Parliament Heritage Collections",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "The Routes of Enslaved Peoples",
+        "url": "https://www.unesco.org/en/articles/routes-enslaved-peoples-30-years-dedicated-work-peace-and-social-justice?hub=66903",
+        "publisher": "UNESCO",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4700,8 +4748,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.abolitionism",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4714,7 +4762,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:54e5b37f-62e0-5e24-a290-3a6217fd46c8",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4733,9 +4781,15 @@
         "url": "https://www.dhm.de/lemo/jahreschronik/1815",
         "publisher": "Deutsches Historisches Museum",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Französische Revolution bis zum zweiten deutschen Kaiserreich",
+        "url": "https://www.dhm.de/ausstellungen/dauerausstellung/franzoesische-revolution-bis-zum-zweiten-deutschen-kaiserreich/",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4744,15 +4798,15 @@
         },
         {
           "id": "b",
-          "text": "Er gründete die Vereinten Nationen."
+          "text": "Er gründete die Vereinten Nationen als weltweites, dauerhaftes Friedensbündnis."
         },
         {
           "id": "c",
-          "text": "Er beendete den Ersten Weltkrieg."
+          "text": "Er beendete den Ersten Weltkrieg und legte neue Grenzen in Europa fest."
         },
         {
           "id": "d",
-          "text": "Er beschloss die deutsche Wiedervereinigung."
+          "text": "Er beschloss die Vereinigung aller deutschen Staaten zu einer gemeinsamen Republik."
         }
       ],
       "correctOptionIds": [
@@ -4762,8 +4816,8 @@
     "topicId": "history-world.early-modern",
     "competenceId": "history-world.early-modern.vienna-settlement",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4776,7 +4830,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3c955905-c18a-5b1b-a142-676da8be558c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -4787,7 +4841,7 @@
     "difficulty": "easy",
     "learningObjective": "Die Reichsgründung zeitlich einordnen.",
     "hints": [
-      "Sie folgte auf den Deutsch-Französischen Krieg."
+      "Die Gründung folgte auf den Deutsch-Französischen Krieg."
     ],
     "sources": [
       {
@@ -4797,7 +4851,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4824,8 +4878,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.german-empire-founded",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4859,7 +4913,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4886,8 +4940,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.wilhelm-first",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4921,7 +4975,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4948,8 +5002,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.german-empire-constitution",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4983,7 +5037,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5010,8 +5064,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.bismarck-chancellor",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5045,7 +5099,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5072,8 +5126,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.german-industrial-boom",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5086,7 +5140,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:893c757b-5b02-5dda-b5f2-6342373f934e",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5107,7 +5161,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5116,15 +5170,15 @@
         },
         {
           "id": "b",
-          "text": "Der Beginn der Weltwirtschaftskrise"
+          "text": "Der Zusammenbruch der Börse und der Beginn der Weltwirtschaftskrise"
         },
         {
           "id": "c",
-          "text": "Der Bau der Berliner Mauer"
+          "text": "Die Ermordung des russischen Zaren durch revolutionäre Gruppen"
         },
         {
           "id": "d",
-          "text": "Die Russische Revolution von 1917"
+          "text": "Der deutsche Einmarsch in Belgien nach der Kriegserklärung an Frankreich"
         }
       ],
       "correctOptionIds": [
@@ -5134,8 +5188,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.sarajevo-assassination",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5169,7 +5223,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5196,8 +5250,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.world-war-one-start",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5210,7 +5264,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b65ec4c3-b62d-530b-9e6f-871db4b71af1",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5221,7 +5275,7 @@
     "difficulty": "medium",
     "learningObjective": "Waffenstillstand und Friedensvertrag unterscheiden.",
     "hints": [
-      "Der Waffenstillstand trat im November 1918 in Kraft."
+      "Gesucht ist eine Vereinbarung über das Ende der Kämpfe, nicht der spätere Friedensvertrag."
     ],
     "sources": [
       {
@@ -5231,7 +5285,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5258,8 +5312,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.ww1-armistice",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5293,7 +5347,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5320,8 +5374,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.weimar-republic",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5355,7 +5409,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5382,8 +5436,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.great-depression-weimar",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5417,7 +5471,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5444,8 +5498,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.hitler-appointment",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5458,7 +5512,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:28b9a059-031c-5eea-92d1-b233c45e0ecc",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5479,7 +5533,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5488,15 +5542,15 @@
         },
         {
           "id": "b",
-          "text": "Der Angriff auf Pearl Harbor 1941"
+          "text": "Der japanische Angriff auf Pearl Harbor im Dezember 1941"
         },
         {
           "id": "c",
-          "text": "Die Landung in der Normandie 1944"
+          "text": "Der deutsche Einmarsch in die Sowjetunion im Juni 1941"
         },
         {
           "id": "d",
-          "text": "Die Kapitulation Deutschlands 1945"
+          "text": "Der Anschluss Österreichs an das Deutsche Reich im März 1938"
         }
       ],
       "correctOptionIds": [
@@ -5506,8 +5560,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.ww2-start-europe",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5520,7 +5574,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:18b652c7-7ae0-567f-841a-2df8a26143d5",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5541,7 +5595,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5550,15 +5604,15 @@
         },
         {
           "id": "b",
-          "text": "Ein Friedensvertrag nach dem Ersten Weltkrieg"
+          "text": "Ein Friedensvertrag, der nach dem Ersten Weltkrieg in Versailles geschlossen wurde"
         },
         {
           "id": "c",
-          "text": "Eine Wirtschaftskrise der Weimarer Republik"
+          "text": "Eine schwere Wirtschaftskrise mit Massenarbeitslosigkeit in der Weimarer Republik"
         },
         {
           "id": "d",
-          "text": "Ein Bündnis demokratischer Staaten"
+          "text": "Ein militärisches Bündnis demokratischer Staaten nach dem Zweiten Weltkrieg"
         }
       ],
       "correctOptionIds": [
@@ -5568,8 +5622,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.holocaust-definition",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5603,7 +5657,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5630,8 +5684,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.ww2-end-europe",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5644,7 +5698,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:932ca71d-62f5-5e21-8985-5ea75e5074d4",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5663,9 +5717,15 @@
         "url": "https://www.un.org/en/model-united-nations/history-united-nations",
         "publisher": "United Nations",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Milestones in the History of U.S. Foreign Relations",
+        "url": "https://history.state.gov/milestones/all",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5678,11 +5738,11 @@
         },
         {
           "id": "c",
-          "text": "Europäische Union"
+          "text": "Europäische Union (EU)"
         },
         {
           "id": "d",
-          "text": "Warschauer Pakt"
+          "text": "Warschauer Pakt (WP)"
         }
       ],
       "correctOptionIds": [
@@ -5692,8 +5752,8 @@
     "topicId": "history-world.international-order",
     "competenceId": "history-world.international-order.united-nations-foundation",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5706,7 +5766,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d614b882-1d57-5233-8980-6355c72a5a87",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5725,26 +5785,32 @@
         "url": "https://www.nato.int/fr/about-us/official-texts-and-resources/strategic-concepts?selectedLocale=en",
         "publisher": "NATO",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Milestones in the History of U.S. Foreign Relations",
+        "url": "https://history.state.gov/milestones/all",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Den politischen, militärischen und ideologischen Konflikt zwischen den USA und der Sowjetunion sowie ihren Bündnissen"
+          "text": "Den politischen und ideologischen Konflikt zwischen den USA und der Sowjetunion samt ihren Bündnissen"
         },
         {
           "id": "b",
-          "text": "Einen direkten Krieg zwischen Frankreich und Spanien im 18. Jahrhundert"
+          "text": "Einen langen, direkt geführten Krieg zwischen Frankreich und Spanien im 18. Jahrhundert um ihre Überseekolonien"
         },
         {
           "id": "c",
-          "text": "Den Ersten Weltkrieg"
+          "text": "Den Ersten Weltkrieg, der vor allem in den Wintermonaten an der Ostfront geführt wurde"
         },
         {
           "id": "d",
-          "text": "Den Konflikt zwischen Rom und Karthago"
+          "text": "Den Konflikt zwischen Rom und Karthago um die Vorherrschaft im westlichen Mittelmeer"
         }
       ],
       "correctOptionIds": [
@@ -5754,8 +5820,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.cold-war-definition",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5768,7 +5834,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4e000c3b-537e-5d99-920d-ced591520c83",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5787,9 +5853,15 @@
         "url": "https://www.berlin.de/geschichte/8481782-3689745-berlin-nach-1945-besetzung-spaltung-maue.html",
         "publisher": "Land Berlin",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "The Berlin Airlift, 1948–1949",
+        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5816,8 +5888,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.berlin-airlift",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5830,7 +5902,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ffdedf2f-4958-5e8e-956b-46fd7f1518b2",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5849,9 +5921,15 @@
         "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/volksaufstand/",
         "publisher": "Bundesarchiv",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "17. Juni 1953 – Volksaufstand in der DDR",
+        "url": "https://www.dhm.de/archiv/presseinfos/Pressemitteilung_2013_17_05.pdf#page=1",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5860,11 +5938,11 @@
         },
         {
           "id": "b",
-          "text": "Die Einführung der D-Mark in der Bundesrepublik"
+          "text": "Die Einführung der D-Mark in der Bundesrepublik Deutschland"
         },
         {
           "id": "c",
-          "text": "Die Öffnung der Berliner Mauer"
+          "text": "Die Öffnung der Berliner Mauer durch die DDR-Regierung"
         },
         {
           "id": "d",
@@ -5878,8 +5956,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.berlin-wall-construction",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5892,14 +5970,14 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:caace4b4-7a18-5bb1-a034-fded952f2231",
-    "contentVersion": 2,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
     "contentType": "single-choice",
     "title": null,
     "prompt": "Wie veränderten sich die Forderungen vieler Protestierender während des Volksaufstands vom 17. Juni 1953?",
-    "explanation": "Die Proteste begannen unter anderem mit Forderungen gegen die Normerhöhung. Sie weiteten sich aus und richteten sich zunehmend auch gegen die politischen Verhältnisse; gefordert wurden unter anderem freie Menschen und politische Freiheit.",
+    "explanation": "Die Proteste begannen mit Forderungen gegen die Normerhöhung. Sie weiteten sich aus und richteten sich zunehmend gegen die politischen Verhältnisse; gefordert wurden unter anderem freie Wahlen und politische Freiheit.",
     "difficulty": "hard",
     "learningObjective": "Die Ausweitung von Arbeitsprotesten zu politischen Forderungen 1953 erklären.",
     "hints": [
@@ -5911,26 +5989,32 @@
         "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/storys/volksaufstand/aufstand-in-den-bezirken/",
         "publisher": "Bundesarchiv",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "17. Juni 1953 – Volksaufstand in der DDR",
+        "url": "https://www.dhm.de/archiv/presseinfos/Pressemitteilung_2013_17_05.pdf#page=1",
+        "publisher": "Deutsches Historisches Museum",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Aus sozialen und betrieblichen Forderungen wurden auch Forderungen nach politischer Freiheit."
+          "text": "Aus sozialen Forderungen wurden auch Forderungen nach politischer Freiheit."
         },
         {
           "id": "b",
-          "text": "Sie beschränkten sich ausschließlich auf höhere Exportquoten."
+          "text": "Sie beschränkten sich bis zum Ende ausschließlich auf höhere Exportquoten der Betriebe."
         },
         {
           "id": "c",
-          "text": "Sie verlangten die Wiedereinführung der Monarchie."
+          "text": "Aus Lohnforderungen wurde der Ruf nach Wiedereinführung der Monarchie."
         },
         {
           "id": "d",
-          "text": "Sie forderten den Beitritt der DDR zur NATO."
+          "text": "Sie verlangten vor allem den sofortigen Beitritt der DDR zur NATO."
         }
       ],
       "correctOptionIds": [
@@ -5940,8 +6024,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.fall-of-wall",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5954,7 +6038,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:129f89d6-ddf3-5d58-93ab-4251a9190420",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -5973,9 +6057,15 @@
         "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/ueber-den-bezirk/gedenken/artikel.358187.php",
         "publisher": "Land Berlin",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "The Berlin Airlift, 1948–1949",
+        "url": "https://history.state.gov/milestones/1945-1952/berlin-airlift",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6002,8 +6092,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.german-reunification-date",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6037,7 +6127,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6064,8 +6154,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.bandung-conference",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6078,7 +6168,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:57427f11-41ee-59cb-b753-efc74e593e19",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -6099,7 +6189,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6108,7 +6198,7 @@
         },
         {
           "id": "b",
-          "text": "Die Wiederherstellung europäischer Kolonialherrschaft"
+          "text": "Die Wiederherstellung europäischer Kolonialherrschaft in Asien und Afrika"
         },
         {
           "id": "c",
@@ -6116,7 +6206,7 @@
         },
         {
           "id": "d",
-          "text": "Die Aufteilung Afrikas unter europäischen Staaten"
+          "text": "Die Aufteilung Afrikas unter den europäischen Großmächten"
         }
       ],
       "correctOptionIds": [
@@ -6126,8 +6216,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.bandung-principles",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6140,7 +6230,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:766e41b6-c868-5bb0-a6ca-03292c49f047",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.history-world",
@@ -6159,26 +6249,32 @@
         "url": "https://www.un.org/en/global-issues/decolonization",
         "publisher": "United Nations",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Milestones in the History of U.S. Foreign Relations",
+        "url": "https://history.state.gov/milestones/all",
+        "publisher": "U.S. Department of State, Office of the Historian",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Die Beendigung kolonialer Herrschaft und der Weg zu politischer Unabhängigkeit"
+          "text": "Das Ende kolonialer Herrschaft und der Weg zur politischen Unabhängigkeit"
         },
         {
           "id": "b",
-          "text": "Die Ausweitung europäischer Kolonien"
+          "text": "Die Ausweitung europäischer Kolonien auf weitere neue Gebiete in Afrika und Asien"
         },
         {
           "id": "c",
-          "text": "Die Zusammenlegung mittelalterlicher Fürstentümer"
+          "text": "Die Zusammenlegung mittelalterlicher Fürstentümer zu größeren Staaten"
         },
         {
           "id": "d",
-          "text": "Die Industrialisierung der Landwirtschaft"
+          "text": "Die Umstellung der Landwirtschaft auf Maschinen und Industrieproduktion"
         }
       ],
       "correctOptionIds": [
@@ -6188,8 +6284,8 @@
     "topicId": "history-world.modern-global",
     "competenceId": "history-world.modern-global.decolonization",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

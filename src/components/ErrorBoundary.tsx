@@ -1,6 +1,13 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react';
 
-type ErrorBoundaryProps = { children: ReactNode };
+type ErrorBoundaryProps = {
+  children: ReactNode;
+  /**
+   * 'page': a single page failed; navigation and app frame stay usable.
+   * 'app': the whole app failed (outermost fallback); there is no navigation.
+   */
+  scope?: 'page' | 'app';
+};
 type ErrorBoundaryState = { hasError: boolean };
 
 export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundaryState> {
@@ -15,17 +22,24 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
   }
 
   render() {
-    if (this.state.hasError) {
+    if (!this.state.hasError) return this.props.children;
+    if (this.props.scope === 'page') {
       return (
-        <main className="main-content" role="alert">
-          <section className="pilot-panel">
-            <h1>Diese Ansicht konnte nicht geladen werden.</h1>
-            <p>Die App bleibt geöffnet. Lade die Seite neu oder wechsle zu einem anderen Bereich.</p>
-            <button className="primary-action" type="button" onClick={() => window.location.reload()}>App neu laden</button>
-          </section>
-        </main>
+        <section className="pilot-panel" role="alert">
+          <h1>Diese Ansicht konnte nicht geladen werden.</h1>
+          <p>Du kannst über die Navigation in einen anderen Bereich wechseln oder die App neu laden.</p>
+          <button className="primary-action" type="button" onClick={() => window.location.reload()}>App neu laden</button>
+        </section>
       );
     }
-    return this.props.children;
+    return (
+      <main className="main-content" role="alert">
+        <section className="pilot-panel">
+          <h1>Nexoria konnte nicht geladen werden.</h1>
+          <p>Bitte lade die App neu. Deine Lerndaten bleiben auf diesem Gerät gespeichert.</p>
+          <button className="primary-action" type="button" onClick={() => window.location.reload()}>App neu laden</button>
+        </section>
+      </main>
+    );
   }
 }

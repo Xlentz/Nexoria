@@ -10,7 +10,7 @@ class StrategyPlanningIntegrationTests(unittest.TestCase):
         for path in ['logic-reasoning','patterns-sequences','spatial-thinking']:
             cls.existing += json.loads((BASE/f'content/logic/{path}/tasks.json').read_text(encoding='utf-8'))
         cls.registry = json.loads((BASE/'public/content/registry/category-registry.json').read_text(encoding='utf-8'))
-        cls.page = (BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
+        cls.page = '\n'.join((BASE/'src/features/logic/{}'.format(name)).read_text(encoding='utf-8') for name in ('ThinkingPage.tsx', 'thinkingContent.ts'))  # RC15: catalogue moved to thinkingContent.ts
         cls.sw = (BASE/'scripts/generate-sw.mjs').read_text(encoding='utf-8')
         cls.package = json.loads((BASE/'package.json').read_text(encoding='utf-8'))
     def test_category_registered_and_active(self):
@@ -42,7 +42,7 @@ class StrategyPlanningIntegrationTests(unittest.TestCase):
                 self.assertLessEqual(len(p['expectedAnswer'].split()),5,task['title'])
     def test_reviewed_records_have_valid_review_flags(self):
         for x in self.records:
-            self.assertIn(x['status'], {'reviewed', 'retired'})
+            self.assertIn(x['status'], {'published', 'retired'})  # RC15: content/ mirrors public/content/
             self.assertTrue(x['review']['checks']['factual'])
             self.assertTrue(x['review']['checks']['answerLogic'])
             self.assertTrue(x['review']['checks']['technical'])

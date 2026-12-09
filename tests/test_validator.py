@@ -57,7 +57,7 @@ class ContentTests(unittest.TestCase):
         ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))
         self.assertEqual({record["categoryId"] for record in records}, {"knowledge.numbers-mathematics"})
-        self.assertEqual({record["status"] for record in records}, {"reviewed"})
+        self.assertEqual({record["status"] for record in records}, {"published"})  # RC15: content/ mirrors public/content/
         self.assertEqual({record["contentType"] for record in records}, {"single-choice", "short-answer"})
         for record in records:
             self.assertEqual(validate_record(record, self.validator, self.categories), [], record["id"])
@@ -68,7 +68,7 @@ class ContentTests(unittest.TestCase):
         self.assertEqual(len(records), 30)
         self.assertEqual({record["domain"] for record in records}, {"thinking"})
         self.assertEqual({record["categoryId"] for record in records}, {"thinking.logic-reasoning"})
-        self.assertEqual({record["status"] for record in records}, {"reviewed"})
+        self.assertEqual({record["status"] for record in records}, {"published"})  # RC15: content/ mirrors public/content/
         self.assertEqual({record["contentType"] for record in records}, {"single-choice", "short-answer"})
         ids = [record["id"] for record in records]
         self.assertEqual(len(ids), len(set(ids)))

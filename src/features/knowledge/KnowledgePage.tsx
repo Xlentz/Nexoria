@@ -1,130 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { EmptyPanel, PageHeading } from '../shared';
 import type { UserProfile } from '../../types';
-import type { DifficultyLevel } from '../../storage/learning';
-import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, saveTaskResult } from '../../storage/learning';
+import { KNOWLEDGE_WORLDS, loadPublishedWorldTasks, loadWorldSummaries, type ContentTask, type Difficulty, type KnowledgeWorld, type MatchingPayload, type Option, type OrderingPayload, type ShortAnswerPayload, type SingleChoicePayload } from './knowledgeContent';
+import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, saveTaskResult, type StoredTaskResult } from '../../storage/learning';
 import { orderTasksByTopicPreference } from '../../engine/difficultyPreference';
 import { prioritizeLearningTasks } from '../../engine/taskSelection';
-
-type KnowledgeWorld = { key: 'nature' | 'math' | 'history-world' | 'science-space' | 'technology-digital' | 'sport-movement' | 'language-communication'; categoryId: string; label: string; path: string; icon: string; description: string };
-const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [
-  { key: 'nature', categoryId: 'knowledge.nature-environment', label: 'Natur & Umwelt', path: 'content/knowledge/natur-umwelt/tasks.json', icon: '🌿', description: 'Entdecke Zusammenhänge in Natur, Klima und Umwelt.' },
-  { key: 'math', categoryId: 'knowledge.numbers-mathematics', label: 'Zahlen & Mathematik', path: 'content/knowledge/zahlen-mathematik/tasks.json', icon: '🔢', description: 'Trainiere Rechnen, Größen, Geometrie, Algebra sowie Daten und Zufall.' },
-  { key: 'history-world', categoryId: 'knowledge.history-world', label: 'Geschichte & Welt', path: 'content/knowledge/geschichte-welt/tasks.json', icon: '🏛️', description: 'Entdecke historische Epochen, Kulturen und wichtige Entwicklungen der Weltgeschichte.' },
-  { key: 'science-space', categoryId: 'knowledge.science-space', label: 'Wissenschaft & Weltall', path: 'content/knowledge/wissenschaft-welt/tasks.json', icon: '🔬', description: 'Entdecke Astronomie, Physik, Chemie und wissenschaftliche Methoden.' },
-  { key: 'technology-digital', categoryId: 'knowledge.technology-digital', label: 'Technik & Digitales', path: 'content/knowledge/technik-digitales/tasks.json', icon: '💻', description: 'Verstehe Computer, Betriebssysteme, Netzwerke, Programmierung und digitale Daten.' },
-  { key: 'sport-movement', categoryId: 'knowledge.sport-movement', label: 'Sport & Bewegung', path: 'content/knowledge/sport-bewegung/tasks.json', icon: '🏃', description: 'Entdecke Körper & Bewegung, Training, Sportgeschichte, Fair Play und Inklusion.' },
-  { key: 'language-communication', categoryId: 'knowledge.language-communication', label: 'Sprache & Kommunikation', path: 'content/knowledge/sprache-kommunikation/tasks.json', icon: '🗣️', description: 'Trainiere Sprache, Grammatik, Textverständnis, Kommunikation und Englisch im Alltag.' },
-];
-function getContentUrl(path: string) {
-  // Resolve against the deployed app base (e.g. /Nexoria/), not the current query/hash URL.
-  const appBase = new URL(import.meta.env.BASE_URL, document.baseURI);
-  return new URL(path, appBase).toString();
-}
-
-type Difficulty = DifficultyLevel;
-type Option = { id: string; text: string };
-type Source = { label: string; url: string; publisher?: string | null; checkedAt: string };
-type SingleChoicePayload = { options: Option[]; correctOptionIds: string[] };
-type ShortAnswerPayload = { expectedAnswer: string; acceptedAnswers: string[]; normalization: string[] };
-type OrderingPayload = { items: Option[]; correctOrderIds: string[] };
-type MatchingPayload = { leftItems: Option[]; rightItems: Option[]; correctPairs: { leftId: string; rightId: string }[] };
-type ContentTaskBase = {
-  schemaVersion: string;
-  id: string;
-  contentVersion: number;
-  locale: string;
-  domain: 'knowledge';
-  categoryId: string;
-  topicId: string;
-  competenceId: string;
-  title: string | null;
-  prompt: string;
-  explanation: string;
-  difficulty: Difficulty;
-  learningObjective: string;
-  hints: string[];
-  sources: Source[];
-  status: 'draft' | 'reviewed' | 'published' | 'retired';
-};
-type ContentTask =
-  | (ContentTaskBase & { contentType: 'single-choice'; payload: SingleChoicePayload })
-  | (ContentTaskBase & { contentType: 'short-answer'; payload: ShortAnswerPayload })
-  | (ContentTaskBase & { contentType: 'ordering'; payload: OrderingPayload })
-  | (ContentTaskBase & { contentType: 'matching'; payload: MatchingPayload });
-
-function isRecord(value: unknown): value is Record<string, unknown> {
-  return typeof value === 'object' && value !== null;
-}
-
-function isNonEmptyString(value: unknown): value is string {
-  return typeof value === 'string' && value.trim().length > 0;
-}
-
-function isOption(value: unknown): value is Option {
-  return isRecord(value) && isNonEmptyString(value.id) && isNonEmptyString(value.text);
-}
-
-function hasUniqueIds(items: unknown[]): items is Option[] {
-  if (!items.every(isOption)) return false;
-  return new Set(items.map((item) => item.id)).size === items.length;
-}
-
-function isSource(value: unknown): value is Source {
-  return isRecord(value) && isNonEmptyString(value.label) && isNonEmptyString(value.url) &&
-    /^https?:\/\//i.test(value.url) && isNonEmptyString(value.checkedAt) &&
-    (value.publisher === undefined || value.publisher === null || typeof value.publisher === 'string');
-}
-
-function isPublishedKnowledgeTask(item: unknown, categoryId: string): item is ContentTask {
-  if (!isRecord(item) || item.status !== 'published' || item.domain !== 'knowledge' || item.categoryId !== categoryId) return false;
-  if (!isNonEmptyString(item.schemaVersion) || !isNonEmptyString(item.id) ||
-      !Number.isInteger(item.contentVersion) || Number(item.contentVersion) < 1 ||
-      !isNonEmptyString(item.locale) || !isNonEmptyString(item.topicId) || !isNonEmptyString(item.competenceId) ||
-      !isNonEmptyString(item.prompt) || !isNonEmptyString(item.explanation) ||
-      !isNonEmptyString(item.learningObjective) || !['easy', 'medium', 'hard'].includes(String(item.difficulty)) ||
-      !(item.title === null || typeof item.title === 'string') ||
-      !Array.isArray(item.hints) || !item.hints.every((hint) => typeof hint === 'string') ||
-      !Array.isArray(item.sources) || !item.sources.every(isSource) || !isRecord(item.payload)) return false;
-
-  const payload = item.payload;
-  if (item.contentType === 'single-choice') {
-    const options = payload.options;
-    const correctIds = payload.correctOptionIds;
-    return Array.isArray(options) && options.length >= 2 && hasUniqueIds(options) &&
-      Array.isArray(correctIds) && correctIds.length === 1 &&
-      correctIds.every((id) => typeof id === 'string' && options.some((option) => option.id === id));
-  }
-  if (item.contentType === 'short-answer') {
-    return isNonEmptyString(payload.expectedAnswer) && Array.isArray(payload.acceptedAnswers) &&
-      payload.acceptedAnswers.length > 0 && payload.acceptedAnswers.every(isNonEmptyString) &&
-      Array.isArray(payload.normalization) && payload.normalization.every((rule) => isNonEmptyString(rule));
-  }
-  if (item.contentType === 'ordering') {
-    const items = payload.items;
-    const correctIds = payload.correctOrderIds;
-    if (!Array.isArray(items) || items.length < 2 || !hasUniqueIds(items) ||
-        !Array.isArray(correctIds) || correctIds.length !== items.length ||
-        !correctIds.every((id) => typeof id === 'string')) return false;
-    return new Set(correctIds).size === items.length && items.every((entry) => correctIds.includes(entry.id));
-  }
-  if (item.contentType === 'matching') {
-    const leftItems = payload.leftItems;
-    const rightItems = payload.rightItems;
-    const pairs = payload.correctPairs;
-    if (!Array.isArray(leftItems) || leftItems.length === 0 || !hasUniqueIds(leftItems) ||
-        !Array.isArray(rightItems) || rightItems.length === 0 || !hasUniqueIds(rightItems) ||
-        !Array.isArray(pairs) || pairs.length !== leftItems.length || !pairs.every((pair) =>
-          isRecord(pair) && isNonEmptyString(pair.leftId) && isNonEmptyString(pair.rightId))) return false;
-    const leftIds = new Set(leftItems.map((entry) => entry.id));
-    const rightIds = new Set(rightItems.map((entry) => entry.id));
-    const pairLeftIds = pairs.map((pair) => (pair as Record<string, unknown>).leftId as string);
-    const pairRightIds = pairs.map((pair) => (pair as Record<string, unknown>).rightId as string);
-    return pairLeftIds.every((id) => leftIds.has(id)) && pairRightIds.every((id) => rightIds.has(id)) &&
-      new Set(pairLeftIds).size === pairLeftIds.length;
-  }
-  return false;
-}
+import { isAcceptedAnswer } from '../../engine/answerMatching';
+import { shuffleArray, shuffleAwayFromSolution } from '../../engine/shuffle';
 
 function correctAnswerText(task: ContentTask): string {
   if (task.contentType === 'single-choice') {
@@ -138,23 +20,6 @@ function correctAnswerText(task: ContentTask): string {
   const left = new Map(task.payload.leftItems.map((item) => [item.id, item.text]));
   const right = new Map(task.payload.rightItems.map((item) => [item.id, item.text]));
   return task.payload.correctPairs.map((pair) => `${left.get(pair.leftId) ?? pair.leftId} → ${right.get(pair.rightId) ?? pair.rightId}`).join('; ');
-}
-
-function normalizeAnswer(value: string, rules: string[]) {
-  let normalized = value;
-  if (rules.includes('trim')) normalized = normalized.trim();
-  if (rules.includes('collapse-whitespace')) normalized = normalized.replace(/\s+/g, ' ');
-  if (rules.includes('case-insensitive')) normalized = normalized.toLocaleLowerCase('de-DE');
-  return normalized;
-}
-
-function shuffleArray<T>(items: T[]): T[] {
-  const shuffled = [...items];
-  for (let index = shuffled.length - 1; index > 0; index -= 1) {
-    const target = Math.floor(Math.random() * (index + 1));
-    [shuffled[index], shuffled[target]] = [shuffled[target], shuffled[index]];
-  }
-  return shuffled;
 }
 
 function shuffleMove<T>(items: T[], from: number, to: number) {
@@ -192,57 +57,55 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   const [score, setScore] = useState(0);
   const [finished, setFinished] = useState(false);
   const [learningStorageWarning, setLearningStorageWarning] = useState('');
+  const [storageUnavailableNotice, setStorageUnavailableNotice] = useState('');
   const [savingResult, setSavingResult] = useState(false);
   const [selectionNotice, setSelectionNotice] = useState('');
 
-  // Karten-Metadaten aller integrierten Wissenswelten werden aus ihren Content-Dateien gelesen.
+  // Karten-Metadaten: aus dem kleinen Build-Katalog, ohne Katalog aus den Inhaltsdateien.
   useEffect(() => {
     let cancelled = false;
-    Promise.all(KNOWLEDGE_WORLDS.map(async (world) => {
-      try {
-        const response = await fetch(getContentUrl(world.path), { cache: 'no-store' });
-        if (!response.ok) throw new Error(`Inhaltsdatei konnte nicht geladen werden (${response.status}).`);
-        const data: unknown = await response.json();
-        if (!Array.isArray(data)) throw new Error('Ungültiges Aufgabenformat.');
-        const valid = data.filter((item): item is ContentTask => isPublishedKnowledgeTask(item, world.categoryId));
-        return [world.key, { count: valid.length, types: new Set(valid.map((item) => item.contentType)).size, difficulties: new Set(valid.map((item) => item.difficulty)).size }] as const;
-      } catch {
-        return [world.key, { count: 0, types: 0, difficulties: 0 }] as const;
-      }
-    })).then((entries) => { if (!cancelled) setCatalogStats(Object.fromEntries(entries)); });
+    loadWorldSummaries().then((summaries) => { if (!cancelled) setCatalogStats(summaries); });
     return () => { cancelled = true; };
   }, []);
 
   useEffect(() => {
     if (!learningMode) return;
     let cancelled = false;
+    const isRetry = new URLSearchParams(window.location.search).get('repeat') === 'wrong';
+    const worldsToLoad = isRetry ? KNOWLEDGE_WORLDS : [selectedWorld];
+    // Reset synchronously when a new load starts. A superseded load must never
+    // touch the state again (see the cancelled checks below).
     setLoading(true);
     setLoadError('');
-    const worldsToLoad = new URLSearchParams(window.location.search).get('repeat') === 'wrong'
-      ? KNOWLEDGE_WORLDS
-      : [selectedWorld];
-    Promise.all(worldsToLoad.map(async (world) => {
-      try {
-        const response = await fetch(getContentUrl(world.path), { cache: 'no-store' });
-        if (!response.ok) throw new Error(`Inhaltsdatei für ${world.label} konnte nicht geladen werden (${response.status}).`);
-        const data: unknown = await response.json();
-        if (!Array.isArray(data)) throw new Error(`Die Inhaltsdatei für ${world.label} hat kein gültiges Listenformat.`);
-        // Unpublished, retired or malformed rows are skipped individually. They never
-        // invalidate an otherwise usable content package and are not rendered.
-        return data.filter((item): item is ContentTask => isPublishedKnowledgeTask(item, world.categoryId));
-      } catch (error) {
-        if (worldsToLoad.length === 1) throw error;
-        return [] as ContentTask[];
-      }
-    })).then(async (worldData) => {
+    setSelectionNotice('');
+    setStorageUnavailableNotice('');
+    setTaskIndex(0); setScore(0); setFinished(false); setTasks([]);
+
+    async function load() {
+      const worldData = await Promise.all(worldsToLoad.map(async (world) => {
+        try {
+          return await loadPublishedWorldTasks(world);
+        } catch (error) {
+          if (worldsToLoad.length === 1) throw error;
+          return [] as ContentTask[];
+        }
+      }));
+      if (cancelled) return;
       const valid = worldData.flat();
-      setTaskIndex(0); setScore(0); setFinished(false); setTasks([]);
-      if (new URLSearchParams(window.location.search).get('repeat') === 'wrong') {
+
+      if (isRetry) {
         if (valid.length === 0) {
-          if (!cancelled) setLoadError('Es sind derzeit keine veröffentlichten Wissensaufgaben für eine Wiederholung verfügbar.');
+          setLoadError('Es sind derzeit keine veröffentlichten Wissensaufgaben für eine Wiederholung verfügbar.');
           return;
         }
-        const allResults = await getAllTaskResults();
+        let allResults: StoredTaskResult[];
+        try {
+          allResults = await getAllTaskResults();
+        } catch {
+          if (!cancelled) setLoadError('Der lokale Lernspeicher ist nicht verfügbar. Ohne gespeicherte Ergebnisse kann keine Wiederholung zusammengestellt werden.');
+          return;
+        }
+        if (cancelled) return;
         const openFailures = getLatestResultPerTask(allResults).filter((item) => item.outcome === 'incorrect');
         const taskById = new Map(valid.map((item) => [item.id, item]));
         const retryTasks = openFailures.map((failure) => taskById.get(failure.taskId)).filter((item): item is ContentTask => Boolean(item));
@@ -250,34 +113,35 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
         for (const failure of openFailures) {
           if (taskById.has(failure.taskId)) originMap[failure.taskId] = failure.id;
         }
-        if (!cancelled) {
-          setRetryMode(true);
-          setRetryOrigins(originMap);
-          setTasks(shuffleArray(retryTasks));
-          if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten, veröffentlichten Aufgaben.');
-        }
+        setRetryMode(true);
+        setRetryOrigins(originMap);
+        setTasks(shuffleArray(retryTasks));
+        if (retryTasks.length === 0) setLoadError('Es gibt aktuell keine offenen falsch beantworteten, veröffentlichten Aufgaben.');
         return;
       }
+
+      setRetryMode(false);
+      setRetryOrigins({});
       if (valid.length === 0) {
-        if (!cancelled) {
-          setRetryMode(false);
-          setRetryOrigins({});
-          setTasks([]);
-          setSelectionNotice('Für diese Wissenswelt sind aktuell noch keine redaktionell freigegebenen Aufgaben veröffentlicht.');
-        }
+        setSelectionNotice('Für diese Wissenswelt sind aktuell noch keine redaktionell freigegebenen Aufgaben veröffentlicht.');
         return;
       }
-      const topics = [...new Set(valid.map((item) => item.topicId))];
-      const topicResults = await Promise.all(topics.map(async (topicId) => getAllTaskResultsByTopic(topicId)));
-      const allResults = topicResults.flat();
-      if (!cancelled) {
-        setRetryMode(false); setRetryOrigins({});
-        setSelectionNotice('');
-        const preferredPool = orderTasksByTopicPreference(valid, profile.difficultyPreference);
-        const selectedTasks = prioritizeLearningTasks(preferredPool, allResults, getLatestResultPerTask);
-        setTasks(selectedTasks);
+      // The learning history only prioritizes tasks. If IndexedDB is unavailable
+      // (private mode, blocked by another tab, disabled storage), the world still
+      // starts with the full published pool in preference order.
+      let allResults: StoredTaskResult[] = [];
+      try {
+        const topics = [...new Set(valid.map((item) => item.topicId))];
+        allResults = (await Promise.all(topics.map((topicId) => getAllTaskResultsByTopic(topicId)))).flat();
+      } catch {
+        if (!cancelled) setStorageUnavailableNotice('Der lokale Lernspeicher ist nicht verfügbar. Die Aufgaben werden ohne Lernpriorisierung angezeigt; Ergebnisse können nicht gespeichert werden.');
       }
-    })
+      if (cancelled) return;
+      const preferredPool = orderTasksByTopicPreference(valid, profile.difficultyPreference);
+      setTasks(prioritizeLearningTasks(preferredPool, allResults, getLatestResultPerTask));
+    }
+
+    load()
       .catch((error: unknown) => {
         if (!cancelled) setLoadError(error instanceof Error ? error.message : 'Unbekannter Ladefehler.');
       })
@@ -309,7 +173,8 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
   }, [task]);
 
   useEffect(() => {
-    if (task?.contentType === 'ordering') setOrdering(shuffleArray(orderedItems));
+    // Ordering tasks never start in the solved order (would be solvable without thinking).
+    if (task?.contentType === 'ordering') setOrdering(shuffleAwayFromSolution(orderedItems, (task.payload as OrderingPayload).correctOrderIds));
     else setOrdering([]);
     draggingIndexRef.current = null;
     setDraggingIndex(null);
@@ -333,8 +198,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
       correct = payload.correctOptionIds.includes(selectedOption);
     } else if (task.contentType === 'short-answer') {
       const payload = currentPayload as ShortAnswerPayload;
-      const answer = normalizeAnswer(shortAnswer, payload.normalization);
-      correct = payload.acceptedAnswers.some((accepted) => normalizeAnswer(accepted, payload.normalization) === answer);
+      correct = isAcceptedAnswer(shortAnswer, payload.acceptedAnswers, payload.normalization);
     } else if (task.contentType === 'ordering') {
       const payload = currentPayload as OrderingPayload;
       correct = ordering.length === payload.correctOrderIds.length && ordering.every((item, index) => item.id === payload.correctOrderIds[index]);
@@ -371,6 +235,7 @@ function exitLearningMode() {
     window.history.pushState(null, '', `${window.location.pathname}#wissen`);
     setLearningMode(false);
     setLearningStorageWarning('');
+    setStorageUnavailableNotice('');
     setSelectionNotice('');
     setTaskIndex(0);
     setScore(0);
@@ -390,7 +255,8 @@ function exitLearningMode() {
         </div>
         {loading && <section className="panel pilot-panel"><p>Die Aufgaben werden geladen …</p></section>}
         {loadError && <section className="panel pilot-panel" role="alert"><h2>Inhalt konnte nicht geladen werden</h2><p>{loadError}</p><button className="secondary-action" onClick={() => window.location.reload()}>Erneut versuchen</button></section>}
-        {learningStorageWarning && <p className="field-hint" role="status">{learningStorageWarning}</p>}
+        {storageUnavailableNotice && <p className="field-hint" role="status">{storageUnavailableNotice}</p>}
+        {learningStorageWarning && !storageUnavailableNotice && <p className="field-hint" role="status">{learningStorageWarning}</p>}
         {!loading && !loadError && tasks.length === 0 && !finished && <section className="panel pilot-panel" role="status"><h2>Noch keine Aufgaben veröffentlicht</h2><p>{selectionNotice || 'Für diesen Bereich stehen aktuell keine redaktionell freigegebenen Aufgaben bereit.'}</p><button className="secondary-action" onClick={exitLearningMode}>Zurück zu den Wissenswelten</button></section>}
         {!loading && !loadError && tasks.length > 0 && !finished && task && (
           <section className="pilot-panel" aria-labelledby="pilot-task-title">

@@ -59,3 +59,13 @@ test('competence history filters by competenceId before selecting latest task re
   const selected = getLatestResultsForCompetence(results, 'competence-a', latestPerTask);
   assert.deepEqual(selected.map((item) => item.id), ['a-new']);
 });
+
+test('knowledge retry count ignores failures of tasks that are no longer published', () => {
+  const results = [
+    richerResult('live', 'k1', 'knowledge.nature', 'knowledge.nature-environment', 'incorrect', '1'),
+    richerResult('retired', 'k2', 'knowledge.nature', 'knowledge.nature-environment', 'incorrect', '2'),
+  ];
+  assert.equal(getOpenKnowledgeFailureCount(results, latestPerTask), 2);
+  assert.equal(getOpenKnowledgeFailureCount(results, latestPerTask, new Set(['k1'])), 1);
+  assert.equal(getOpenKnowledgeFailureCount(results, latestPerTask, null), 2);
+});

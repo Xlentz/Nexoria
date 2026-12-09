@@ -9,7 +9,7 @@ class SpatialThinkingIntegrationTests(unittest.TestCase):
         cls.logic=json.loads((BASE/'content/logic/logic-reasoning/tasks.json').read_text(encoding='utf-8'))
         cls.patterns=json.loads((BASE/'content/logic/patterns-sequences/tasks.json').read_text(encoding='utf-8'))
         cls.registry=json.loads((BASE/'public/content/registry/category-registry.json').read_text(encoding='utf-8'))
-        cls.page=(BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
+        cls.page='\n'.join((BASE/'src/features/logic/{}'.format(name)).read_text(encoding='utf-8') for name in ('ThinkingPage.tsx', 'thinkingContent.ts'))  # RC15: catalogue moved to thinkingContent.ts
         cls.sw=(BASE/'scripts/generate-sw.mjs').read_text(encoding='utf-8')
     def test_category_registered_and_active(self):
         c=next(x for x in self.registry['categories'] if x['id']=='thinking.spatial')
@@ -37,7 +37,7 @@ class SpatialThinkingIntegrationTests(unittest.TestCase):
                 self.assertEqual(p['normalization'],['trim','case-insensitive','collapse-whitespace'])
     def test_all_draft_and_technical_check_false(self):
         for x in self.records:
-            self.assertIn(x['status'], {'reviewed', 'retired'})
+            self.assertIn(x['status'], {'published', 'retired'})  # RC15: content/ mirrors public/content/ (published = editorially released)
             self.assertTrue(x['review']['checks']['technical'])
     def test_selectable_and_offline_precached(self):
         self.assertIn("thinking.spatial",self.page)
@@ -58,9 +58,11 @@ class SpatialThinkingIntegrationTests(unittest.TestCase):
         self.assertIn('x = 0', origin['prompt'])
         self.assertIn('y = 2', shifted['prompt'])
         self.assertEqual(shifted['payload']['expectedAnswer'], '-1')
-        self.assertEqual(shifted['payload']['acceptedAnswers'], ['-1'])
+        # RC15: further spellings ("minus 1", "y = -1") are accepted; -1 must stay the first form.
+        self.assertEqual(shifted['payload']['acceptedAnswers'][0], '-1')
+        self.assertNotIn('1', shifted['payload']['acceptedAnswers'])
         self.assertIn('2 − 3 = −1', shifted['explanation'])
-        self.assertEqual(shifted['contentVersion'], 4)
+        self.assertGreaterEqual(shifted['contentVersion'], 5)  # RC15: answer variants added
     def test_difficulty_distribution_is_recorded(self):
         counts=Counter(x['difficulty'] for x in self.records)
         self.assertEqual(sum(counts.values()),28)

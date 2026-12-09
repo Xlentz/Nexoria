@@ -84,7 +84,7 @@ def main():
             "automatedGate":"BLOCKED" if issues else "PASS_WITH_EDITORIAL_REVIEW",
             "blockingIssues":issues,"warnings":warnings,
             "notAutomated":["Fachliche Richtigkeit jeder Aussage","ob jede Quelle genau die Aussage belegt","semantische Eindeutigkeit der Frage","didaktische Qualität und echte Schwierigkeit","Dubletten über andere Kategorien hinweg"],
-            "releaseRule":"Automatisches PASS ist keine Produktionsfreigabe. Die fünf redaktionellen Prüfungen müssen pro Aufgabe dokumentiert sein."}
+            "releaseRule":"Automatisches PASS ersetzt keine redaktionelle Prüfung. Jede veröffentlichte Aufgabe muss im review-Feld die fünf Prüfungen der Claude-Redaktionsprüfung dokumentieren (siehe docs/REDAKTIONSPROZESS.md)."}
     out=Path(sys.argv[2]) if len(sys.argv)>2 else path.with_name("CONTENT-QA-REPORT.json")
     out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(f"Aufgaben: {len(tasks)} | IDs: {report['uniqueIds']} | Blocker: {len(issues)} | Hinweise: {len(warnings)} | Gate: {report['automatedGate']}")

@@ -19,10 +19,10 @@
       "Bei drei aufeinanderfolgenden Zahlen liegt die mittlere genau im Durchschnitt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -79,10 +79,10 @@
       "Beide Ziffern zusammen müssen 11 ergeben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -127,10 +127,10 @@
       "Multipliziere diesen Einzelpreis mit drei."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -187,10 +187,10 @@
       "Ordne die beiden übrigen Ziffern danach absteigend an."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -235,10 +235,10 @@
       "Plane die erste Wägung so, dass jedes mögliche Ergebnis die Zahl der Kandidaten deutlich verkleinert."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -278,7 +278,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:319731be-ff5f-41c4-8f9c-4a1c1f1fe54f",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -295,10 +295,10 @@
       "Zähle die nicht gewogenen Kugeln."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -310,7 +310,8 @@
     "payload": {
       "expectedAnswer": "2",
       "acceptedAnswers": [
-        "2"
+        "2",
+        "2 Kugeln"
       ],
       "normalization": [
         "trim",
@@ -343,10 +344,10 @@
       "Die Kandidatengruppe muss nach jeder Wägung so klein sein, dass noch zwei weitere Wägungen genügen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -386,7 +387,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:e45ce0c4-4f10-404c-a199-0d990b138ddd",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -394,19 +395,19 @@
     "competenceId": "thinking.brainteasers.twelve-object-balance",
     "contentType": "short-answer",
     "title": "K08 – Zwölf Münzen",
-    "prompt": "Unter zwölf äußerlich gleichen Münzen ist genau eine schwerer. Du weißt sicher, dass sie schwerer und nicht leichter ist. Du hast höchstens drei Wägungen. Wie viele Münzen legst du beim ersten Wiegen auf jede Seite?",
-    "explanation": "Wiege zuerst vier Münzen gegen vier. Bei Gleichgewicht liegt die schwerere Münze unter den vier nicht gewogenen Münzen. Ist eine Seite schwerer, liegt sie unter den vier Münzen auf dieser Seite. Wiege aus der verdächtigen Vierergruppe zwei gegen zwei. Ist eine Seite schwerer, liegt die gesuchte Münze unter diesen beiden. Bei Gleichgewicht liegt sie unter den zwei nicht gewogenen Münzen dieser Gruppe. Wiege zuletzt eine der beiden verdächtigen Münzen gegen die andere. Die schwerere Münze ist die gesuchte. Da sicher bekannt ist, dass sie schwerer und nicht leichter ist, genügt diese Strategie in höchstens drei Wägungen.",
+    "prompt": "Unter zwölf äußerlich gleichen Münzen ist genau eine schwerer. Du weißt sicher, dass sie schwerer und nicht leichter ist. Wie viele Wägungen mit einer Balkenwaage brauchst du mindestens, um die Münze in jedem Fall sicher zu finden?",
+    "explanation": "Jede Wägung hat drei mögliche Ergebnisse: links schwerer, rechts schwerer oder Gleichgewicht. Zwei Wägungen unterscheiden höchstens 3 · 3 = 9 Fälle – für 12 Münzen reicht das nicht. Drei Wägungen genügen, zum Beispiel so: 4 gegen 4, dann aus der verdächtigen Vierergruppe 1 gegen 1 (bei Gleichgewicht bleiben 2 Münzen), zuletzt 1 gegen 1.",
     "difficulty": "medium",
-    "learningObjective": "Eine bekannte Abweichungsrichtung beim Wiegen nutzen und Kandidaten gruppieren.",
+    "learningObjective": "Die Mindestzahl von Wägungen über Dreiteilung der Kandidaten bestimmen.",
     "hints": [
-      "Nutze die Information, dass die gesuchte Münze sicher schwerer und nicht leichter ist.",
-      "Teile die jeweils verdächtigen Münzen bei jeder Wägung möglichst gleichmäßig auf."
+      "Eine Balkenwaage liefert drei mögliche Ergebnisse.",
+      "Wie viele Fälle lassen sich mit zwei Wägungen höchstens unterscheiden?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -416,11 +417,12 @@
       }
     },
     "payload": {
-      "expectedAnswer": "4 gegen 4",
+      "expectedAnswer": "3",
       "acceptedAnswers": [
-        "4 gegen 4",
-        "4 zu 4",
-        "4:4"
+        "3",
+        "3 Wägungen",
+        "drei",
+        "drei Wägungen"
       ],
       "normalization": [
         "trim",
@@ -453,10 +455,10 @@
       "Der kleinste Haufen muss gleichzeitig um eins wachsen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -492,7 +494,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d69e8244-956b-4e01-b3cb-64ba39c40968",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -509,10 +511,10 @@
       "Suche die beiden Haufen, deren Abweichungen sich mit genau einem Streichholz ausgleichen lassen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -525,7 +527,12 @@
       "expectedAnswer": "B nach A",
       "acceptedAnswers": [
         "B nach A",
-        "von B nach A"
+        "von B nach A",
+        "B zu A",
+        "B auf A",
+        "von B zu A",
+        "B → A",
+        "B->A"
       ],
       "normalization": [
         "trim",
@@ -614,10 +621,10 @@
       "Ein Zug verändert nur zwei der vier Haufen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -662,10 +669,10 @@
       "Schalter B ist gerade eingeschaltet."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -718,10 +725,10 @@
       "Wenn beide Enden des zweiten Seils brennen, halbiert sich seine verbleibende Brenndauer."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -768,10 +775,10 @@
       "Das Boot muss nach der Fahrt des Erwachsenen wieder zu den Kindern zurück."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -828,10 +835,10 @@
       "Berechne den Abstand zwischen 8:07 und dieser Zeit."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -878,10 +885,10 @@
       "Die Kiste mit der Aufschrift „Gemischt“ kann nicht gemischt sein."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -917,7 +924,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:bea0da4b-4634-45c6-b0cc-f925f3762a40",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -934,10 +941,10 @@
       "Gesucht sind die Tiere, die nicht weglaufen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -949,7 +956,8 @@
     "payload": {
       "expectedAnswer": "9",
       "acceptedAnswers": [
-        "9"
+        "9",
+        "9 Schafe"
       ],
       "normalization": [
         "trim",
@@ -982,10 +990,10 @@
       "Du nimmst den Platz der Person ein, an der du vorbeiläufst."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1021,7 +1029,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:7fd0ad6c-ee9c-42ec-98a9-c4fab84860b1",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1038,10 +1046,10 @@
       "Bei der dritten Socke gibt es nur noch zwei mögliche Farben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1053,7 +1061,8 @@
     "payload": {
       "expectedAnswer": "3",
       "acceptedAnswers": [
-        "3"
+        "3",
+        "3 Socken"
       ],
       "normalization": [
         "trim",
@@ -1086,10 +1095,10 @@
       "Verdopple erst das Ergebnis nach dem Abziehen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1129,7 +1138,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:47ef46e7-c69f-446f-a775-283d876ab6f3",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1146,10 +1155,10 @@
       "Ermittle danach die Murmelzahl und ziehe sieben ab."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1161,7 +1170,8 @@
     "payload": {
       "expectedAnswer": "53",
       "acceptedAnswers": [
-        "53"
+        "53",
+        "53 Murmeln"
       ],
       "normalization": [
         "trim",
@@ -1194,10 +1204,10 @@
       "Die drei Ziffern müssen zusammen 16 ergeben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1237,7 +1247,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:62736729-a26d-4400-8e62-fa1acc3e4d05",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1254,10 +1264,10 @@
       "Die Hälfte bezieht sich auf den Rest, nicht auf die ursprünglichen 36."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1269,7 +1279,8 @@
     "payload": {
       "expectedAnswer": "16",
       "acceptedAnswers": [
-        "16"
+        "16",
+        "16 Aufkleber"
       ],
       "normalization": [
         "trim",
@@ -1302,10 +1313,10 @@
       "Prüfe, ob auch Monate mit 30 oder 31 Tagen dazugehören."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1362,10 +1373,10 @@
       "Der Stundenzeiger bewegt sich in einer Stunde um 30 Grad."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1413,10 +1424,10 @@
       "Es gibt zwei Zeitabstände von jeweils 30 Minuten."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1456,7 +1467,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:f57cc26c-5f74-4b34-ac5a-cfd1b6472ab1",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
@@ -1473,10 +1484,10 @@
       "Denke an drei Generationen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1490,7 +1501,8 @@
       "acceptedAnswers": [
         "3 Personen",
         "drei Personen",
-        "3"
+        "3",
+        "drei"
       ],
       "normalization": [
         "trim",

@@ -1,19 +1,64 @@
-# NEXORIA V0.9.6-RC13
+# NEXORIA V0.9.6-RC18
 
-**Projektstatus:** RC13 – veröffentlichter Inhaltsstand; Quellcodebestand aus dem aktuellen GitHub-Export
+**Projektstatus:** RC18 – Quellenlinks geprüft und tote Links ersetzt; Geräte-/Offline-/Barrierefreiheitstests (Emulation) bestanden
 **Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
 **Hosting-Ziel:** GitHub Pages
-**Freigabe:** RC13; 808 veröffentlichte Aufgaben im Runtime-Bestand
+**Freigabe:** RC18; 808 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
 
-## RC13 – Auditkorrekturen und aktueller Veröffentlichungsstand
+## RC18 – Quellenlinks geprüft
+
+- Alle 345 Quellen-URLs geprüft: 296 erreichbar, 49 wegen Bot-Schutz der Websites nicht automatisch prüfbar.
+- 6 tote oder fehlerhafte Links in 16 Aufgaben ersetzt; jede neue Quelle abgerufen und inhaltlich abgeglichen.
+
+Details: `RELEASE-NOTES-V0.9.6-RC18.md`.
+
+## RC17 – Offene Punkte aus RC16
+
+- Antwortlängen in 183 Auswahlaufgaben ausgeglichen: Die richtige Antwort ist nur noch in 22 % der Fälle die längste (vorher 44 %, Zufall ≈ 27 %).
+- Geräte-Emulation (iPhone, iPad) und Offline-Test bestanden; automatische WCAG-2.2-AA-Prüfung: 0 Verstöße nach Kontrast- und Beschriftungskorrekturen.
+- Quellenlinks konnten wegen der Netzwerkregeln der Cloud-Umgebung nicht geprüft werden (in RC18 nachgeholt).
+
+Details: `RELEASE-NOTES-V0.9.6-RC17.md`.
+
+## RC16 – Redaktionsprüfung und Redaktionsprozess
+
+- Alle 808 veröffentlichten Aufgaben einzeln geprüft; 95 korrigiert, darunter 2 echte Lösungsfehler (Nebenwinkel-Aufgabe, 12-Münzen-Rätsel) und 13 Dubletten.
+- Markierung „Vier-Augen-Prüfung ausstehend“ entfernt; es gibt keine nachgelagerte menschliche Freigabe mehr.
+- Neue und geänderte Aufgaben werden bei der Erstellung von Claude geprüft (`docs/REDAKTIONSPROZESS.md`, `CLAUDE.md`); der Release-Gate lehnt offene oder unvollständige Prüfvermerke ab.
+- Tab „Lernen“ wieder Platzhalter für eigenständige schulische Lernthemen.
+
+Details: `RELEASE-NOTES-V0.9.6-RC16.md`.
+
+## RC15 – Restliche Audit-Punkte
+
+- Auswahlaufgaben: falsche Antworten in 98 Aufgaben neu formuliert, damit die richtige Antwort nicht mehr an der Länge erkennbar ist.
+- Kurzantworten: toleranter Antwortvergleich (Artikel, Bindestriche, Umlaute, Zahlwörter) und 27 ergänzte Varianten.
+- Sortieraufgaben starten nie gelöst; alle Zuordnungen haben mindestens 3 Paare.
+- `content/` ist ein exakter Spiegel von `public/content/` (im Workflow geprüft).
+- Wissen-Übersicht und Startseite lesen einen kleinen Build-Katalog; Inhalte werden nur bei Änderung neu übertragen.
+- Denkwerkstatt mit „Runde beenden“, Hinweisverlauf und Rot-Markierung, Aufgabentitel in der Lernhistorie, Fehlerseite mit Navigation, kein dunkles Aufflackern im hellen Design.
+
+Details: `RELEASE-NOTES-V0.9.6-RC15.md`.
+
+## RC14 – Korrekturen aus dem Audit vom 08.12.2026
+
+- Zwei veröffentlichte Aufgaben korrigiert: Mansa-Musa-Frage (Frage nach Jahr, Antworten waren Namen) und Gleichgewicht-Frage (Lösung stand in der Frage).
+- Wiederholen-Zähler auf der Startseite zählt nur noch veröffentlichte Aufgaben.
+- Wissenswelten starten auch ohne verfügbaren Lernspeicher (IndexedDB).
+- Kein fälschlich leerer Aufgabenbereich mehr nach schnellem Wechsel zwischen Welten.
+- GitHub-Workflow führt vor dem Build Content-Validierung, alle Tests und den Release-Gate aus.
+
+Details und offene Punkte: `RELEASE-NOTES-V0.9.6-RC14.md`.
+
+## RC13 – Auditkorrekturen und Veröffentlichungsstand
 
 - RC12 wurde anhand des externen Audits vom 07.12.2026 geprüft und punktuell korrigiert.
 - Kritische Inhaltsfehler (Kloster-Lösungsschlüssel, offene Internetstandards) und weitere identifizierte Antwort-/Formulierungsprobleme wurden bearbeitet.
 - Insgesamt 109 Inhaltsdatensätze wurden korrigiert; unveränderliche IDs blieben erhalten und jede betroffene `contentVersion` wurde erhöht.
 - Die Runtime lädt ausschließlich Aufgaben mit `status: "published"`; fehlerhafte Einzelaufgaben werden übersprungen.
-- Der redaktionelle Quellbestand unter `content/` umfasst 842 Datensätze: 808 `reviewed` und 34 `retired`. Diese redaktionellen Statuswerte werden durch die technische Bereinigung nicht verändert.
+- Seit RC15 ist `public/content/` der maßgebliche Inhaltsstand. `content/` ist ein exakter Spiegel ausgewählter Dateien daraus (`npm run sync:content`, Prüfung mit `npm run check:content-mirror`, auch im Workflow). Bis RC14 enthielt `content/` einen veralteten Stand mit Status `reviewed`.
 - Der Runtime-Bestand unter `public/content/` enthält 808 ausdrücklich `published` markierte Aufgaben und 34 `retired`-Datensätze. Der Deployment-Sanitizer entfernt alle nicht veröffentlichten Datensätze sowie redaktionelle Batch-Arbeitsordner aus dem öffentlichen Build.
 - Temporäre technische Testaufgaben und der dazugehörige URL-Testmodus wurden aus dem Repository entfernt. Die regulären automatisierten Regressionstests bleiben als Entwicklungswerkzeuge erhalten.
 
@@ -90,26 +135,31 @@ npm run preview
 
 `npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild, die Deployment-Bereinigung und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-### Zuletzt durchgeführte RC13-Prüfungen
+### Zuletzt durchgeführte Prüfungen (RC18)
 
 | Prüfung | Ergebnis |
 |---|---:|
-| Python-Regressionstests | 119/119 bestanden |
-| Node-Tests | 28/28 bestanden |
+| Python-Regressionstests | 153/153 bestanden |
+| Node-Tests | 35/35 bestanden |
 | Content-Schema-Validierung | bestanden – 842 Datensätze |
-| Wissenswelt-Quality-Gates | 7/7 `PASS_WITH_EDITORIAL_REVIEW` – 2 redaktionelle Hinweise |
+| Wissenswelt-Quality-Gates | 7/7 `PASS_WITH_EDITORIAL_REVIEW`, 0 Blocker, 0 Hinweise |
 | Runtime-Bestand | 808 veröffentlichte Aufgaben; 34 ausgemusterte Datensätze |
-| TypeScript-Check mit Projektabhängigkeiten | offen – npm-Abhängigkeiten konnten nicht installiert werden |
-| Vite-Produktionsbuild | offen – Vite-Abhängigkeiten fehlen; Build nicht ausgeführt |
-| Browser-/iPhone-/Safari-/Touch-/Offline-Abnahme | offen |
+| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC18/typecheck.txt`) |
+| Vite-Produktionsbuild | bestanden (`docs/verification/RC18/build.txt`) |
+| Spiegel `content/` = `public/content/` | bestanden |
+| Produktions-Gate | PASS – published=808, retired=34, alle Prüfvermerke vollständig |
+| Geräte-Emulation iPhone/iPad, Offline (Chromium) | bestanden |
+| WCAG-2.2-AA automatisch (axe-core) | 0 Verstöße |
+| Quellenlinks (345 URLs) | 296 erreichbar, 0 bekannt tot, 49 wegen Bot-Schutz nicht automatisch prüfbar |
+| Echte Geräte mit Safari, PWA-Installation, Screenreader | offen |
 
-Die vollständige technische Build-Verifikation erfolgt durch den GitHub-Actions-Lauf. Der aktuelle automatisierte Testlauf in dieser Bereinigung war erfolgreich: 119 Python- und 28 Node-Tests bestanden. Die Regressionstests im Ordner `tests/` können lokal mit `npm test` erneut ausgeführt werden.
+Die Regressionstests im Ordner `tests/` können lokal mit `npm test` erneut ausgeführt werden.
 
 ## 5. GitHub Pages und Deployment
 
 Der aktive Workflow liegt unter `.github/workflows/deploy-pages.yml`. Bei Push auf `main` oder manuellem Start installiert er die npm-Abhängigkeiten, erstellt den TypeScript-/Vite-Build, bereinigt die Deployment-Kopie und veröffentlicht anschließend `dist/` über GitHub Pages. Die allgemeinen Regressionstests können unabhängig davon lokal mit `npm test` ausgeführt werden.
 
-Der Sanitizer lässt ausschließlich Aufgaben mit Status `published` im öffentlichen Build. `reviewed`, `draft` und `retired` werden nicht ausgeliefert. Redaktionelle Quelldaten und Batch-Arbeitsordner bleiben im Repository erhalten. Einen temporären Aufgaben-Testmodus oder synthetische Testaufgaben gibt es nicht mehr.
+Der Sanitizer lässt ausschließlich Aufgaben mit Status `published` im öffentlichen Build. `reviewed`, `draft` und `retired` werden nicht ausgeliefert. Der Spiegel `content/` und die Batch-Arbeitsordner bleiben im Repository erhalten. Die Batch-Ordner sind historische Arbeitsstände und nicht mit dem aktuellen Bestand abgeglichen. Einen temporären Aufgaben-Testmodus oder synthetische Testaufgaben gibt es nicht mehr.
 
 ## 6. Vor einer Produktionsfreigabe
 
@@ -117,9 +167,8 @@ Der Sanitizer lässt ausschließlich Aufgaben mit Status `published` im öffentl
 - Browser-Smoke-Test aller fünf Denkbereiche und sieben Wissenswelten
 - iPhone/Safari-Test: Navigation, Aufgabenladen, Antwortprüfung, Hinweise und Lernpersistenz
 - Offline-Test nach erstmaligem Laden, einschließlich Service Worker und aller Aufgaben-JSON-Dateien
-- Vollständige redaktionelle Prüfung der Aufgaben auf Antwortlängen-Bias, Redundanz, Schwierigkeit und Zielgruppenangemessenheit
-- Quellenlinks auf Erreichbarkeit und inhaltliche Belegkraft prüfen
-- Redaktionelle Freigabe der Denkaufgaben und der übrigen Inhalte gemäß jeweiligem Produktionsstatus
+- Die 49 automatisch nicht prüfbaren Quellenlinks einmal im Browser öffnen (`docs/verification/RC18/quellenlinks.txt`)
+- Redaktionelle Prüfung neuer Inhalte erfolgt bei der Erstellung durch Claude (`docs/REDAKTIONSPROZESS.md`); eine separate menschliche Freigabe ist nicht vorgesehen
 
 ## 7. Datenschutz und Grenzen
 
@@ -132,11 +181,24 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 
 ## 9. Dokumentation und Prüfberichte
 
-- `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – aktueller Umsetzungsbericht zum RC12-Audit
+- `RELEASE-NOTES-V0.9.6-RC18.md` – RC18-Änderungsübersicht (Quellenlinks)
+- `RELEASE-NOTES-V0.9.6-RC17.md` – RC17-Änderungsübersicht (Antwortlängen, Geräte-, Offline- und Barrierefreiheitstests)
+- `RELEASE-NOTES-V0.9.6-RC16.md` – RC16-Änderungsübersicht (Redaktionsprüfung, Prozess, Lernen-Platzhalter)
+- `docs/REDAKTIONSPROZESS.md` – verbindlicher Redaktionsprozess für Aufgaben
+- `docs/ARBEITSSTAND.md` – aktueller Stand, offene Punkte und Ablauf für Erweiterungen (Einstieg für neue Sitzungen)
+- `CLAUDE.md` – Arbeitsregeln für Claude in diesem Projekt
+- `RELEASE-NOTES-V0.9.6-RC15.md` – RC15-Änderungsübersicht (restliche Audit-Punkte)
+- `RELEASE-NOTES-V0.9.6-RC14.md` – RC14-Änderungsübersicht (Audit-Korrekturen vom 08.12.2026, offene Punkte)
+- `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – Umsetzungsbericht zum RC12-Audit
 - `RELEASE-NOTES-V0.9.6-RC13.md` – RC13-Änderungsübersicht
 - `RELEASE-GATE-CHECKLIST.md` – Produktions-Checkliste
-- `docs/verification/RC13/` – aktuelle Prüfprotokolle
-- `SHA256-MANIFEST-RC13.json` – SHA-256-Prüfsummen des RC13-Paketinhalts (ohne das Manifest selbst)
+- `docs/verification/RC18/` – aktuelle Prüfprotokolle und Testskripte (inkl. Quellenlink-Prüfung)
+- `docs/verification/RC17/` – Prüfprotokolle RC17
+- `docs/verification/RC16/` – Prüfprotokolle RC16
+- `docs/verification/RC15/` – Prüfprotokolle RC15
+- `docs/verification/RC14/` – Prüfprotokolle RC14
+- `docs/verification/RC13/` – Prüfprotokolle RC13
+- `SHA256-MANIFEST-RC18.json` – SHA-256-Prüfsummen des RC18-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC13 bleibt ein Release Candidate. Der Build muss nach dem Repository-Austausch in GitHub Actions erfolgreich bestätigt werden. Die redaktionelle Freigabe der Lerninhalte sowie die vollständige Geräte-, Offline- und Barrierefreiheitsabnahme bleiben davon getrennte Prüfpunkte.
+RC18 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der Lauf in GitHub Actions muss nach dem Repository-Austausch bestätigt werden. Die Lerninhalte sind redaktionell durch Claude geprüft; offen sind der Test auf echten Geräten mit Safari, eine manuelle Screenreader-Prüfung und ein Browser-Check der 49 automatisch nicht prüfbaren Quellenlinks.

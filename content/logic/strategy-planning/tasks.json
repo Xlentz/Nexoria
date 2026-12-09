@@ -2,7 +2,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:15a2c3be-b89e-4457-b8cc-bebe05db16d0",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -19,10 +19,10 @@
       "Ziehe zuerst den Bedarf des Spiels ab."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -34,7 +34,10 @@
     "payload": {
       "expectedAnswer": "1",
       "acceptedAnswers": [
-        "1"
+        "1",
+        "1 Murmel",
+        "eine Murmel",
+        "höchstens 1"
       ],
       "normalization": [
         "trim",
@@ -50,7 +53,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d077b83d-dbd5-4be4-8db9-d1aa35b65a49",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -67,10 +70,10 @@
       "Der Drachen darf nicht ungesichert steigen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -91,7 +94,7 @@
         },
         {
           "id": "s02-opt-c",
-          "text": "Dem Wind hinterherlaufen"
+          "text": "Mit dem Drachen dem Wind hinterherlaufen"
         }
       ],
       "correctOptionIds": [
@@ -123,10 +126,10 @@
       "Zerlege 3 in zwei erlaubte Zugweiten."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -179,10 +182,10 @@
       "Addiere zuerst Aufräumen und Vorzeigen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -228,10 +231,10 @@
       "Du brauchst zwei Schritte je Richtung."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -277,10 +280,10 @@
       "Weiche eine Zeile nach oben oder unten aus."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -333,10 +336,10 @@
       "Du bist sowohl östlich als auch südlich."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -389,10 +392,10 @@
       "Ziehe die Gesamtzeit von 20 ab."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -421,7 +424,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:dcd2873a-bbd5-4163-b018-bfd6dc96a0d1",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -438,10 +441,10 @@
       "Welche Handlung steht direkt davor?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -462,7 +465,7 @@
         },
         {
           "id": "s09-opt-c",
-          "text": "Glas wegräumen"
+          "text": "Das Glas wieder wegräumen"
         }
       ],
       "correctOptionIds": [
@@ -477,7 +480,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:8e6bc7dc-7a13-4780-8d96-e0e3d8a99009",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -494,10 +497,10 @@
       "A vor B, B vor C."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -512,7 +515,12 @@
         "A-B-C",
         "A, B, C",
         "A B C",
-        "A,B,C"
+        "A,B,C",
+        "ABC",
+        "A → B → C",
+        "A–B–C",
+        "A - B - C",
+        "A dann B dann C"
       ],
       "normalization": [
         "trim",
@@ -545,10 +553,10 @@
       "Warte auf die längere der beiden Aufgaben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -594,10 +602,10 @@
       "Addiere alle drei Zeitangaben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -643,10 +651,10 @@
       "18 geteilt durch 3."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -692,10 +700,10 @@
       "Ziehe die Summe vom Budget ab."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -741,10 +749,10 @@
       "Keine Kombination darf mehr als 14 Stäbe brauchen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -780,7 +788,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:5015a459-7329-4280-9e56-940dd49c8d68",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -797,10 +805,10 @@
       "Zähle nur vollständige Runden."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -815,7 +823,13 @@
         "5 runden 2 übrig",
         "5 runden und 2 übrig",
         "5 und 2",
-        "5 Runden, 2 übrig"
+        "5 Runden, 2 übrig",
+        "5 Runden und 2 Marken übrig",
+        "5 Runden, 2 Marken übrig",
+        "5 Runden 2 Marken",
+        "5, 2",
+        "5 Runden 2 Rest",
+        "5 Runden, Rest 2"
       ],
       "normalization": [
         "trim",
@@ -848,10 +862,10 @@
       "Welcher Weg schützt den Gegenstand besser?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -904,10 +918,10 @@
       "Passt seine Dauer in die 9 Minuten?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -960,10 +974,10 @@
       "Welche Option bringt zusätzlich den Bonus?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1065,10 +1079,10 @@
       "Wie weit ist es von Feld 1 bis Feld 3?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1121,10 +1135,10 @@
       "Berechne 5 minus 3."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1216,7 +1230,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a84adaed-f5dd-4b6e-b59e-82a364cf8184",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1233,10 +1247,10 @@
       "Zähle bis Zug 7."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1248,7 +1262,8 @@
     "payload": {
       "expectedAnswer": "A",
       "acceptedAnswers": [
-        "A"
+        "A",
+        "Person A"
       ],
       "normalization": [
         "trim",
@@ -1281,10 +1296,10 @@
       "Vergleiche die Punktzahlen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1386,10 +1401,10 @@
       "Vergleiche die drei Zweierkombinationen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1425,7 +1440,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2d3d6e48-76da-4148-8cfc-9b0f2a623732",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -1433,7 +1448,7 @@
     "competenceId": "thinking.strategy.optimization.minimum-maximum",
     "contentType": "short-answer",
     "title": "S28 – Wenigste Schritte",
-    "prompt": "Du musst 17 Karten in Stapel zu je 4 Karten sortieren. Wie viele Stapel brauchst du mindestens, damit alle Karten einsortiert sind?",
+    "prompt": "Du sortierst 17 Karten in Stapel. Jeder Stapel darf höchstens 4 Karten enthalten. Wie viele Stapel brauchst du mindestens, damit alle Karten einsortiert sind?",
     "explanation": "Vier volle Stapel enthalten 16 Karten. Eine Karte bleibt übrig und braucht einen fünften Stapel.",
     "difficulty": "medium",
     "learningObjective": "Die minimale Anzahl von Behältern bei begrenzter Kapazität bestimmen.",
@@ -1442,10 +1457,10 @@
       "Auch die übrige Karte braucht Platz."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

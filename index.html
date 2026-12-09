@@ -13,6 +13,24 @@
     <link rel="icon" type="image/svg+xml" href="./icons/nexoria-app-icon.svg" />
     <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
     <title>Nexoria – Wissen, Denken, Lernen, Entdecken</title>
+    <script>
+      // Apply the saved theme and text size before the first paint, so the light
+      // theme does not flash dark while the app is starting. Mirrors App.tsx.
+      (function () {
+        try {
+          var profile = JSON.parse(localStorage.getItem('nexoria.profile.v1') || '{}') || {};
+          var pref = profile.theme === 'light' || profile.theme === 'system' ? profile.theme : 'dark';
+          var theme = pref === 'system' ? (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark') : pref;
+          var root = document.documentElement;
+          root.dataset.theme = theme;
+          if (profile.textScale === 'large' || profile.textScale === 'largest') root.dataset.textScale = profile.textScale;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'light' ? '#f2f6f9' : '#071a31');
+        } catch (error) {
+          // Storage unavailable: keep the default dark theme.
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

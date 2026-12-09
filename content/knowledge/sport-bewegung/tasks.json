@@ -25,7 +25,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -50,8 +50,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -87,7 +87,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -112,8 +112,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -126,7 +126,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6d023671-24b6-510b-bb21-cfde43890989",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -144,12 +144,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -162,7 +162,7 @@
         },
         {
           "id": "c",
-          "text": "Ausschließlich die Regeln einer Sportart"
+          "text": "Ausschließlich die Regeln und Wettkampfformen einer Sportart"
         },
         {
           "id": "d",
@@ -174,8 +174,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -188,7 +188,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:480bbcbb-d7fe-5210-af08-ef67aa47d50d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -206,12 +206,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -236,8 +236,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -250,7 +250,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:49c4be34-a063-52a7-ad5e-56b2481f5b2d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -268,12 +268,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -298,8 +298,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -335,7 +335,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -360,8 +360,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -374,7 +374,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:804ad69e-003a-5910-ae66-31632d590d91",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -392,12 +392,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -422,8 +422,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -436,7 +436,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:42bbe2b5-f59e-5995-9dc4-b63ff052c398",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -454,12 +454,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -484,8 +484,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -498,7 +498,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:22f8c446-6d5d-5c44-a267-6c04aa2333fd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -516,12 +516,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -546,8 +546,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -560,7 +560,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -568,7 +568,7 @@
     "competenceId": "sport.movement-body.motor-skills",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Fähigkeit hilft dabei, auf einem Bein stehen zu bleiben, ohne das Gleichgewicht zu verlieren?",
+    "prompt": "Welche Fähigkeit wird vor allem trainiert, wenn man mit geschlossenen Augen auf einem Bein steht oder über einen schmalen Balken läuft?",
     "explanation": "Gleichgewichtsfähigkeit unterstützt das Halten oder Wiederherstellen einer stabilen Körperposition. Im MoMo-Bericht wird Balancieren als Beispiel einer entsprechenden Testaufgabe genannt.",
     "difficulty": "medium",
     "learningObjective": "Gleichgewicht als Fähigkeit zur Stabilisierung des Körpers erkennen.",
@@ -578,12 +578,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -600,7 +600,7 @@
         },
         {
           "id": "d",
-          "text": "Kraft"
+          "text": "Beweglichkeit"
         }
       ],
       "correctOptionIds": [
@@ -608,8 +608,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -622,7 +622,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c4d40081-82a9-5243-b768-5e46570594f7",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -640,12 +640,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -662,7 +662,7 @@
         },
         {
           "id": "d",
-          "text": "Kraftausdauer"
+          "text": "Orientierungsfähigkeit"
         }
       ],
       "correctOptionIds": [
@@ -670,8 +670,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -684,7 +684,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:37238d71-9f72-5203-be86-cb245940d193",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -702,12 +702,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -730,7 +730,7 @@
         },
         {
           "id": "y",
-          "text": "Mit beiden Füßen vom Boden abheben"
+          "text": "Sich vom Boden abdrücken und kurz in der Luft sein"
         },
         {
           "id": "z",
@@ -753,8 +753,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -767,7 +767,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e5e3a3cd-dc47-5f4f-ace2-d15f572cb361",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -785,12 +785,12 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
-        "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
-        "checkedAt": "2026-12-07"
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "publisher": "BMBFSFJ / Universität Karlsruhe / Robert Koch-Institut",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -799,7 +799,7 @@
         },
         {
           "id": "b",
-          "text": "Ein einzelner Schritt beim Gehen"
+          "text": "Ein einzelner Schritt beim langsamen Gehen"
         },
         {
           "id": "c",
@@ -807,7 +807,7 @@
         },
         {
           "id": "d",
-          "text": "Stillstehen mit geschlossenen Augen"
+          "text": "Ruhiges Stillstehen mit geschlossenen Augen"
         }
       ],
       "correctOptionIds": [
@@ -815,8 +815,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -829,7 +829,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:676c583c-bbb1-564e-b5ef-9a993b036878",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -852,7 +852,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -869,7 +869,7 @@
         },
         {
           "id": "d",
-          "text": "Sie verbinden ausschließlich die Schädelknochen."
+          "text": "Sie verbinden ausschließlich die einzelnen Schädelknochen miteinander."
         }
       ],
       "correctOptionIds": [
@@ -877,8 +877,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -891,7 +891,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9c58c840-db61-5c01-afff-f898883a2db0",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -912,9 +912,15 @@
         "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
         "publisher": "OpenStax",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "7.1 Divisions of the Skeletal System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -960,8 +966,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -974,7 +980,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e9a7def6-32da-5871-ac0c-1b0cc31f0a34",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -997,7 +1003,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1006,11 +1012,11 @@
         },
         {
           "id": "b",
-          "text": "Es transportiert Sauerstoff aus der Lunge."
+          "text": "Es transportiert Sauerstoff aus der Lunge zu den Muskeln."
         },
         {
           "id": "c",
-          "text": "Es steuert allein alle Bewegungen."
+          "text": "Es steuert ohne Muskeln allein alle Bewegungen."
         },
         {
           "id": "d",
@@ -1022,8 +1028,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1036,7 +1042,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8917a550-aea5-55ef-b2c5-b2afed0e112b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1059,7 +1065,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1068,15 +1074,15 @@
         },
         {
           "id": "b",
-          "text": "Alle Gelenke sind völlig unbeweglich."
+          "text": "Alle Gelenke sind völlig unbeweglich und dienen nur der Stabilität."
         },
         {
           "id": "c",
-          "text": "Gelenke befinden sich nur in den Händen."
+          "text": "Gelenke befinden sich nur in den Händen und Füßen, nicht im Rumpf."
         },
         {
           "id": "d",
-          "text": "Gelenke bestehen ausschließlich aus Muskeln."
+          "text": "Gelenke bestehen ausschließlich aus Muskeln und enthalten keinen Knorpel."
         }
       ],
       "correctOptionIds": [
@@ -1084,8 +1090,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1098,7 +1104,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6facc221-2481-5b5c-b0c3-f374b87bc9bc",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1121,7 +1127,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1138,7 +1144,7 @@
         },
         {
           "id": "d",
-          "text": "Der Knochen verkürzt sich selbst und zieht den Muskel mit."
+          "text": "Der Knochen verkürzt sich selbst und zieht dabei den Muskel mit."
         }
       ],
       "correctOptionIds": [
@@ -1146,8 +1152,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1183,7 +1189,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1208,8 +1214,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1245,7 +1251,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1270,8 +1276,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1284,7 +1290,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6bf62389-4156-5370-88cc-ea9a1b01af0f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1305,9 +1311,27 @@
         "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-1-heart-anatomy",
         "publisher": "OpenStax",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "10.2 Skeletal Muscle",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "7.1 Divisions of the Skeletal System",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "label": "22.4 Gas Exchange",
+        "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+        "publisher": "OpenStax",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1365,8 +1389,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1379,7 +1403,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f9af849e-b248-5a0b-a5e0-f64e718c1cfa",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1402,7 +1426,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1411,7 +1435,7 @@
         },
         {
           "id": "b",
-          "text": "Im Bus sitzen und fahren"
+          "text": "Im Bus sitzen und zur Schule fahren"
         },
         {
           "id": "c",
@@ -1419,7 +1443,7 @@
         },
         {
           "id": "d",
-          "text": "Still am Schreibtisch sitzen"
+          "text": "Still am Schreibtisch sitzen und lesen"
         }
       ],
       "correctOptionIds": [
@@ -1427,8 +1451,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1464,7 +1488,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1489,8 +1513,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1503,7 +1527,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bede3938-ad70-5994-a63a-1263721d2278",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1526,7 +1550,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1535,7 +1559,7 @@
         },
         {
           "id": "b",
-          "text": "Den Körper vor der Bewegung vollständig ruhigstellen"
+          "text": "Den Körper vor der Bewegung möglichst vollständig ruhigstellen"
         },
         {
           "id": "c",
@@ -1543,7 +1567,7 @@
         },
         {
           "id": "d",
-          "text": "Die Atmung während der gesamten Einheit anhalten"
+          "text": "Die Atmung während der gesamten Einheit bewusst anhalten"
         }
       ],
       "correctOptionIds": [
@@ -1551,8 +1575,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1588,7 +1612,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1613,8 +1637,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1627,7 +1651,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:86c558f1-c2af-517d-ba24-30bf04ecaba4",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1650,7 +1674,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1659,15 +1683,15 @@
         },
         {
           "id": "b",
-          "text": "Irgendwie sportlicher werden."
+          "text": "Ich möchte irgendwann einfach etwas sportlicher werden."
         },
         {
           "id": "c",
-          "text": "Ab und zu vielleicht trainieren."
+          "text": "Ab und zu, wenn ich Lust habe, vielleicht trainieren."
         },
         {
           "id": "d",
-          "text": "Immer besser sein als alle anderen."
+          "text": "Ab sofort immer und überall besser sein als alle anderen."
         }
       ],
       "correctOptionIds": [
@@ -1675,8 +1699,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1712,7 +1736,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1737,8 +1761,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1774,7 +1798,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1799,8 +1823,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1875,7 +1899,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3ebf04c4-837e-59b8-8dee-6ae1048a79ed",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -1898,7 +1922,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1907,11 +1931,11 @@
         },
         {
           "id": "b",
-          "text": "Die Bewegung findet ausschließlich im Wasser statt."
+          "text": "Die Bewegung findet ausschließlich im Wasser oder in der Luft statt."
         },
         {
           "id": "c",
-          "text": "Die Muskeln arbeiten dabei grundsätzlich ohne Energie."
+          "text": "Die Muskeln arbeiten dabei grundsätzlich ganz ohne Energiezufuhr."
         },
         {
           "id": "d",
@@ -1923,8 +1947,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1954,13 +1978,13 @@
     ],
     "sources": [
       {
-        "label": "Measuring Physical Activity Intensity",
+        "label": "How to Measure Physical Activity Intensity",
         "url": "https://www.cdc.gov/physical-activity-basics/measuring/",
         "publisher": "Centers for Disease Control and Prevention",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2006,8 +2030,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2043,7 +2067,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2101,8 +2125,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2138,7 +2162,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2163,8 +2187,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2177,7 +2201,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1affa2db-1085-55f6-9c2b-a7b77d335199",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2200,12 +2224,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weil die relative Intensität von den individuellen Voraussetzungen und der körperlichen Reaktion abhängt."
+          "text": "Weil die relative Intensität von den individuellen Voraussetzungen abhängt."
         },
         {
           "id": "b",
@@ -2213,7 +2237,7 @@
         },
         {
           "id": "c",
-          "text": "Weil die Intensität ausschließlich von der Kleidung abhängt."
+          "text": "Weil die empfundene Intensität ausschließlich von der Kleidung abhängt."
         },
         {
           "id": "d",
@@ -2225,8 +2249,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2268,7 +2292,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2293,8 +2317,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2336,7 +2360,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2361,8 +2385,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2375,7 +2399,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3ec601b9-6994-56d1-b879-37d20bf7ccce",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2398,7 +2422,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2407,7 +2431,7 @@
         },
         {
           "id": "b",
-          "text": "Jede Trainingsanpassung bleibt lebenslang unverändert bestehen."
+          "text": "Jede Trainingsanpassung bleibt auch ohne Training lebenslang unverändert bestehen."
         },
         {
           "id": "c",
@@ -2415,7 +2439,7 @@
         },
         {
           "id": "d",
-          "text": "Das Prinzip bedeutet, dass Training immer rückwärts ausgeführt wird."
+          "text": "Das Prinzip bedeutet, dass jede Übung im Training rückwärts ausgeführt wird."
         }
       ],
       "correctOptionIds": [
@@ -2423,8 +2447,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2437,7 +2461,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:06ecf180-caf4-56fd-a519-1e46d905a7fb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2460,7 +2484,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2469,15 +2493,15 @@
         },
         {
           "id": "b",
-          "text": "Weil Pausen jede Trainingsanpassung verhindern."
+          "text": "Weil Pausen grundsätzlich jede Trainingsanpassung verhindern."
         },
         {
           "id": "c",
-          "text": "Weil Erholung nur für Profisportler wichtig ist."
+          "text": "Weil Erholung nur für Profisportler im Wettkampf wichtig ist."
         },
         {
           "id": "d",
-          "text": "Weil man während einer Pause automatisch fitter wird."
+          "text": "Weil man während einer langen Pause automatisch immer fitter wird."
         }
       ],
       "correctOptionIds": [
@@ -2485,8 +2509,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2499,7 +2523,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3b273fae-e5ff-58d1-bd99-cef4181b5f0c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2522,7 +2546,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2531,15 +2555,15 @@
         },
         {
           "id": "b",
-          "text": "Schlaf ist ein Belastungsreiz; eine Laufeinheit ist Erholung."
+          "text": "Schlaf ist ein Belastungsreiz; eine fordernde Laufeinheit dient vor allem der Erholung."
         },
         {
           "id": "c",
-          "text": "Laufen und Schlafen sind beide ausschließlich Belastungsreize."
+          "text": "Laufen und Schlafen sind beide Belastungsreize; Erholung entsteht nur durch Essen."
         },
         {
           "id": "d",
-          "text": "Pausen sind Belastungsreize und Training ist immer Erholung."
+          "text": "Pausen sind Belastungsreize; jedes Training ist automatisch eine Form der Erholung."
         }
       ],
       "correctOptionIds": [
@@ -2547,8 +2571,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2561,7 +2585,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e012cca0-f52a-5e5e-bc4e-92f7e5823977",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2584,7 +2608,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2593,15 +2617,15 @@
         },
         {
           "id": "b",
-          "text": "Schlaf macht jede Trainingsbelastung sofort wirkungslos."
+          "text": "Schlaf macht jede vorherige Trainingsbelastung sofort wirkungslos."
         },
         {
           "id": "c",
-          "text": "Schlaf ist nur vor Wettkämpfen wichtig."
+          "text": "Schlaf ist nur in der Nacht vor Wettkämpfen wichtig."
         },
         {
           "id": "d",
-          "text": "Schlaf kann jede Verletzung selbstständig heilen."
+          "text": "Schlaf kann jede Sportverletzung selbstständig und vollständig heilen."
         }
       ],
       "correctOptionIds": [
@@ -2609,8 +2633,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2646,7 +2670,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2671,8 +2695,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2708,7 +2732,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2733,8 +2757,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2747,7 +2771,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8e3692c1-696b-5c6d-94fe-5c88be6df871",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2770,24 +2794,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weitere Fortschritte können ausbleiben, weil der Reiz nicht mehr ausreichend herausfordert."
+          "text": "Weitere Fortschritte können ausbleiben, weil der Reiz nicht mehr herausfordert."
         },
         {
           "id": "b",
-          "text": "Die Leistung steigt zwangsläufig unbegrenzt weiter."
+          "text": "Die Leistung steigt zwangsläufig immer weiter, auch ohne neue Trainingsreize."
         },
         {
           "id": "c",
-          "text": "Der Körper verliert sofort jede erworbene Fähigkeit."
+          "text": "Der Körper verliert sofort jede erworbene Fähigkeit, obwohl weiter trainiert wird."
         },
         {
           "id": "d",
-          "text": "Jede Trainingseinheit wird automatisch gefährlich."
+          "text": "Jede weitere Trainingseinheit wird dadurch automatisch gesundheitlich gefährlich."
         }
       ],
       "correctOptionIds": [
@@ -2795,8 +2819,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2809,7 +2833,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:54759199-da4c-5256-831b-6780b7072b7b",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2830,9 +2854,15 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2857,8 +2887,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2871,7 +2901,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0f54a600-86e0-572b-996c-d98c6e64287d",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2892,9 +2922,15 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2903,15 +2939,15 @@
         },
         {
           "id": "b",
-          "text": "60 Minuten moderat an jedem Tag ohne Ausnahme."
+          "text": "60 Minuten moderat an jedem einzelnen Tag ohne jede Ausnahme."
         },
         {
           "id": "c",
-          "text": "150 Minuten intensive Aktivität an jedem Tag."
+          "text": "150 Minuten intensive Aktivität an jedem Tag der Woche."
         },
         {
           "id": "d",
-          "text": "30 Minuten Bewegung pro Monat."
+          "text": "30 Minuten leichte Bewegung pro Monat reichen aus."
         }
       ],
       "correctOptionIds": [
@@ -2919,8 +2955,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2933,7 +2969,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:74505bb3-4464-5c21-bc4a-73252f48a4aa",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -2954,9 +2990,15 @@
         "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
         "publisher": "World Health Organization",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Physical activity",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+        "publisher": "World Health Organization, Regional Office for Europe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2981,8 +3023,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3018,7 +3060,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3043,8 +3085,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3057,7 +3099,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:47f46e10-05f7-5a74-af00-ba694877edce",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -3080,7 +3122,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3089,15 +3131,15 @@
         },
         {
           "id": "b",
-          "text": "Nur die Farbe der Sportkleidung."
+          "text": "Nur die Farbe und Marke der getragenen Sportkleidung."
         },
         {
           "id": "c",
-          "text": "Ausschließlich die Zahl der Zuschauer."
+          "text": "Ausschließlich die Zahl der Zuschauer beim Training."
         },
         {
           "id": "d",
-          "text": "Nur die Musik, die während des Trainings lief."
+          "text": "Nur die Musik, die während des Trainings im Hintergrund lief."
         }
       ],
       "correctOptionIds": [
@@ -3105,8 +3147,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3142,7 +3184,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3167,8 +3209,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3204,7 +3246,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3262,8 +3304,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3293,13 +3335,13 @@
     ],
     "sources": [
       {
-        "label": "History of the IOC / Origin of the Olympic Games",
-        "url": "https://www.olympics.com/ioc/history",
+        "label": "What is the origin of the Olympic Games?",
+        "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3324,8 +3366,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3338,7 +3380,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:546a94f5-237a-5b20-8fef-67a85f9b047a",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -3355,13 +3397,13 @@
     ],
     "sources": [
       {
-        "label": "History of the IOC / Origin of the Olympic Games",
-        "url": "https://www.olympics.com/ioc/history",
+        "label": "What is the origin of the Olympic Games?",
+        "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3370,15 +3412,15 @@
         },
         {
           "id": "b",
-          "text": "Die Spiele begannen nachweislich exakt 776 v. Chr."
+          "text": "Die Spiele begannen nachweislich exakt im Jahr 776 v. Chr. an einem bekannten Tag."
         },
         {
           "id": "c",
-          "text": "Die Spiele wurden erst im Jahr 1896 erfunden."
+          "text": "Die Spiele wurden erst 1896 in Athen erfunden und später auf die Antike zurückdatiert."
         },
         {
           "id": "d",
-          "text": "Die Spiele begannen nachweislich im Mittelalter."
+          "text": "Die Spiele begannen nachweislich im Mittelalter als Wettkämpfe zwischen Rittern."
         }
       ],
       "correctOptionIds": [
@@ -3386,8 +3428,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3488,13 +3530,13 @@
     ],
     "sources": [
       {
-        "label": "History of the IOC / Origin of the Olympic Games",
-        "url": "https://www.olympics.com/ioc/history",
+        "label": "Who was Pierre de Coubertin?",
+        "url": "https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/who-was-pierre-de-coubertin",
         "publisher": "International Olympic Committee",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3519,8 +3561,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3556,7 +3598,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3581,8 +3623,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3618,7 +3660,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3643,8 +3685,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3680,7 +3722,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3705,8 +3747,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3719,7 +3761,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:49cfec80-259d-54f7-baec-91f369c8e3b3",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -3742,16 +3784,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Es koordiniert Zusammenarbeit und ist die höchste Autorität der Olympischen Bewegung."
+          "text": "Es ist die höchste Autorität der Olympischen Bewegung und koordiniert sie."
         },
         {
           "id": "b",
-          "text": "Es legt allein die lokalen Trainingszeiten aller Vereine fest."
+          "text": "Es legt allein die lokalen Trainingszeiten aller Sportvereine weltweit fest."
         },
         {
           "id": "c",
@@ -3767,8 +3809,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3804,7 +3846,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3850,8 +3892,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4050,7 +4092,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:52c2060c-32ba-5e38-852f-ccc7a2c3d279",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4071,9 +4113,15 @@
         "url": "https://www.olympics.com/ioc/1921-founding-of-the-ioc-executive-board",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "The Olympic Movement – Factsheet",
+        "url": "https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4098,8 +4146,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4135,7 +4183,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4160,8 +4208,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4174,7 +4222,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ce400095-9237-503a-bf26-76fcbf9d1f1f",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4197,24 +4245,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Er eröffnete 1944 das Zentrum in Stoke Mandeville und förderte die Entwicklung des Sports."
+          "text": "Er eröffnete 1944 das Zentrum in Stoke Mandeville und förderte dort den Sport."
         },
         {
           "id": "b",
-          "text": "Er gründete 1894 das IOC in Paris."
+          "text": "Er gründete 1894 in Paris das Internationale Olympische Komitee (IOC)."
         },
         {
           "id": "c",
-          "text": "Er war der erste Präsident des IPC ab 1960."
+          "text": "Er wurde 1960 der erste Präsident des Internationalen Paralympischen Komitees."
         },
         {
           "id": "d",
-          "text": "Er entwickelte die UNESCO-Sportcharta von 2015."
+          "text": "Er entwickelte die internationale Sportcharta der UNESCO aus dem Jahr 2015."
         }
       ],
       "correctOptionIds": [
@@ -4222,8 +4270,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4259,7 +4307,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4284,8 +4332,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4321,7 +4369,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4346,8 +4394,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4466,7 +4514,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4491,8 +4539,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4505,7 +4553,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:dbefb641-d77b-5442-bc52-97ff5c48a7d5",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4513,7 +4561,7 @@
     "competenceId": "sport-movement.sport-history.interpret-historical-context",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Aussage zur frühen Geschichte des Sports für gehörlose Menschen nennt das IPC?",
+    "prompt": "Wann und wo gab es laut IPC bereits erste Sportvereine für gehörlose Menschen?",
     "explanation": "Das IPC weist darauf hin, dass erste Sportvereine für gehörlose Menschen bereits 1888 in Berlin bestanden. Das zeigt, dass organisierter Sport für Menschen mit Behinderungen eine längere Geschichte hat als die spätere Paralympische Bewegung.",
     "difficulty": "medium",
     "learningObjective": "Einen frühen historischen Beleg für organisierten Sport gehörloser Menschen erkennen.",
@@ -4528,7 +4576,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4553,8 +4601,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4590,7 +4638,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4615,8 +4663,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4629,7 +4677,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:af39f7e7-60ca-50f0-bbb4-44014081a717",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4652,16 +4700,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sport und Bewegung sollen ein grundlegendes Recht für alle ohne Diskriminierung sein."
+          "text": "Sport und Bewegung sind ein Grundrecht für alle ohne Diskriminierung."
         },
         {
           "id": "b",
-          "text": "Sport soll ausschließlich für Leistungssportler zugänglich sein."
+          "text": "Sport soll ausschließlich für Leistungssportlerinnen und Leistungssportler zugänglich sein."
         },
         {
           "id": "c",
@@ -4677,8 +4725,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4691,7 +4739,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c4a4b48b-bacd-5153-be2e-602f0eed7176",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4714,7 +4762,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4723,7 +4771,7 @@
         },
         {
           "id": "b",
-          "text": "Sportangebote sollen nur für Menschen ohne Behinderung gestaltet werden."
+          "text": "Sportangebote sollen nur für Menschen ohne Behinderung gestaltet und angeboten werden."
         },
         {
           "id": "c",
@@ -4739,8 +4787,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4753,7 +4801,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cfc78469-1ce7-577d-ab45-9ce9a2c43e0c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4776,16 +4824,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie ist ein normativer Referenzrahmen; die tatsächliche Umsetzung kann davon abweichen."
+          "text": "Sie ist ein normativer Rahmen; die tatsächliche Umsetzung kann abweichen."
         },
         {
           "id": "b",
-          "text": "Sie beweist, dass weltweit alle Menschen denselben Zugang zu Sport haben."
+          "text": "Sie beweist, dass weltweit alle Menschen bereits denselben Zugang zu Sport haben."
         },
         {
           "id": "c",
@@ -4801,8 +4849,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4850,7 +4898,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4896,8 +4944,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4910,7 +4958,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d321a1a9-c69b-5099-8007-3aadac3e37ab",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4931,9 +4979,21 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4958,8 +5018,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4972,7 +5032,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:19a70003-f7c2-51f3-8b5f-7a1e98dc53cd",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4993,9 +5053,15 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5020,8 +5086,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5034,7 +5100,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:043cb5bd-7425-5394-9a69-d95d46756718",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5055,9 +5121,21 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5066,15 +5144,15 @@
         },
         {
           "id": "b",
-          "text": "Alles Erlaubte ist automatisch fair."
+          "text": "Alles, was das Regelwerk erlaubt, ist automatisch fair."
         },
         {
           "id": "c",
-          "text": "Fair Play betrifft nur die Zuschauer."
+          "text": "Fair Play betrifft nur das Verhalten der Zuschauer."
         },
         {
           "id": "d",
-          "text": "Fairness spielt nur bei Punktgleichstand eine Rolle."
+          "text": "Fairness spielt nur bei Punktgleichstand am Spielende eine Rolle."
         }
       ],
       "correctOptionIds": [
@@ -5082,8 +5160,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5096,7 +5174,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:842f2c6d-6b1a-5d98-8851-e78b64cb28fe",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5104,7 +5182,7 @@
     "competenceId": "sport-movement.fair-play.handle-dispute",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Nach einer strittigen Entscheidung wird ein Spieler laut und beleidigt den Schiedsrichter. Welche Reaktion ist am ehesten angemessen?",
+    "prompt": "Ein Spieler ärgert sich über eine strittige Entscheidung des Schiedsrichters. Wie sollte er reagieren?",
     "explanation": "Respekt und Würde gelten auch gegenüber Offiziellen. Strittige Entscheidungen sollten über die vorgesehenen sportlichen Verfahren geklärt werden.",
     "difficulty": "medium",
     "learningObjective": "Sachlichen Umgang mit strittigen Entscheidungen auswählen.",
@@ -5117,9 +5195,15 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5128,11 +5212,11 @@
         },
         {
           "id": "b",
-          "text": "Den Schiedsrichter einschüchtern, bis er die Entscheidung ändert."
+          "text": "Den Schiedsrichter beschimpfen, bis er die Entscheidung ändert."
         },
         {
           "id": "c",
-          "text": "Die Beleidigungen der Zuschauer verstärken."
+          "text": "Die Zuschauer gegen den Schiedsrichter aufbringen."
         },
         {
           "id": "d",
@@ -5144,8 +5228,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5158,7 +5242,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7558684b-59b7-53e7-8cda-997822c8e0d7",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5179,9 +5263,15 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5190,7 +5280,7 @@
         },
         {
           "id": "b",
-          "text": "Schweigen, damit die Mannschaft keinen Nachteil hat."
+          "text": "Schweigen, damit die eigene Mannschaft keinen sportlichen Nachteil hat."
         },
         {
           "id": "c",
@@ -5198,7 +5288,7 @@
         },
         {
           "id": "d",
-          "text": "Den Gegner auffordern, die Beleidigungen zu ignorieren."
+          "text": "Den Gegner auffordern, die Beleidigungen einfach zu ignorieren."
         }
       ],
       "correctOptionIds": [
@@ -5206,8 +5296,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5220,7 +5310,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ae2db3a0-f527-584c-b96b-653f2425441d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5241,9 +5331,15 @@
         "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5268,8 +5364,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5282,7 +5378,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0064ce6d-c3da-50ff-a67b-c514d303ec9c",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5303,9 +5399,21 @@
         "url": "https://www.olympics.com/ioc/prevention-competition-manipulation/intelligence-investigations",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5330,8 +5438,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5344,7 +5452,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9b3e4d82-75b6-5b60-9ae7-9682478906e1",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5367,7 +5475,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5376,15 +5484,15 @@
         },
         {
           "id": "b",
-          "text": "Die Verbindung verschweigen, weil sie privat ist."
+          "text": "Die familiäre Verbindung verschweigen, weil sie eine private Angelegenheit ist."
         },
         {
           "id": "c",
-          "text": "Die Entscheidung allein treffen, damit es schneller geht."
+          "text": "Die Entscheidung allein und ohne Rücksprache treffen, damit es schneller geht."
         },
         {
           "id": "d",
-          "text": "Die Vergabe ohne Dokumentation durchführen."
+          "text": "Den Auftrag ohne Dokumentation vergeben, um Verwaltungsaufwand zu sparen."
         }
       ],
       "correctOptionIds": [
@@ -5392,8 +5500,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5406,7 +5514,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:dec48f97-3af5-5da3-bc1b-270aca3008be",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5433,9 +5541,15 @@
         "url": "https://www.wada-ama.org/sites/default/files/resources/files/2021_wada_code.pdf",
         "publisher": "World Anti-Doping Agency",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.olympics.com/ioc/integrity",
+        "publisher": "International Olympic Committee",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5444,15 +5558,15 @@
         },
         {
           "id": "b",
-          "text": "Weil dadurch jede sportliche Leistung automatisch ungültig wird."
+          "text": "Weil dadurch jede sportliche Leistung aller Beteiligten automatisch ungültig wird."
         },
         {
           "id": "c",
-          "text": "Weil es ausschließlich ein Problem der Zuschauer ist."
+          "text": "Weil es ausschließlich die Zuschauer betrifft und nicht die Sportlerinnen und Sportler."
         },
         {
           "id": "d",
-          "text": "Weil es nur die Gestaltung von Sportkleidung betrifft."
+          "text": "Weil es nur Fragen der Sportkleidung und der Ausrüstung von Mannschaften betrifft."
         }
       ],
       "correctOptionIds": [
@@ -5460,8 +5574,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5474,7 +5588,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:be8ac20d-571e-5975-bd0d-964cd76e2f0f",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5495,26 +5609,38 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Das ist diskriminierendes und respektverletzendes Verhalten; es sollte angesprochen und zuständigen Stellen gemeldet werden."
+          "text": "Das ist diskriminierendes Verhalten; es sollte angesprochen und den zuständigen Stellen gemeldet werden."
         },
         {
           "id": "b",
-          "text": "Das ist unproblematisch, solange es als Scherz gemeint ist."
+          "text": "Das ist unproblematisch, solange der Trainer es als Scherz meint, die Gruppe lacht und sich niemand beschwert."
         },
         {
           "id": "c",
-          "text": "Das gehört grundsätzlich zur Motivation im Leistungssport."
+          "text": "Das gehört im Leistungssport grundsätzlich zur Motivation und sollte hingenommen werden."
         },
         {
           "id": "d",
-          "text": "Das ist nur relevant, wenn ein Wettkampf verloren wird."
+          "text": "Das ist nur dann relevant, wenn die Mannschaft deswegen einen Wettkampf verliert."
         }
       ],
       "correctOptionIds": [
@@ -5522,8 +5648,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5536,7 +5662,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0e1008cc-3525-5c10-8196-2c77bf6bd422",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5559,24 +5685,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Er bietet Sportorganisationen eine Vorlage, die sie an ihre eigenen Strukturen anpassen und verbindlich einführen müssen."
+          "text": "Er ist eine Vorlage, die Sportorganisationen an ihre Strukturen anpassen und verbindlich einführen müssen."
         },
         {
           "id": "b",
-          "text": "Er gilt automatisch und unverändert für jeden Sportverein in Deutschland."
+          "text": "Er gilt automatisch und unverändert für jeden Sportverein in Deutschland, ohne dass dieser etwas tun muss."
         },
         {
           "id": "c",
-          "text": "Er ersetzt sämtliche Präventionsmaßnahmen."
+          "text": "Er ersetzt sämtliche anderen Präventionsmaßnahmen, sodass Vereine keine weiteren Schritte brauchen."
         },
         {
           "id": "d",
-          "text": "Er regelt ausschließlich Verstöße während eines Wettkampfs."
+          "text": "Er regelt ausschließlich Regelverstöße während eines Wettkampfs, nicht das Vereinsleben."
         }
       ],
       "correctOptionIds": [
@@ -5584,8 +5710,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5598,7 +5724,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7e8c36f0-4bc4-5caa-8e20-e0ff5e57cd23",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5621,7 +5747,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5630,11 +5756,11 @@
         },
         {
           "id": "b",
-          "text": "Der Code macht Präventionsarbeit überflüssig."
+          "text": "Der Code macht jede weitere Präventionsarbeit im Verein überflüssig."
         },
         {
           "id": "c",
-          "text": "Ein Schutzkonzept ist nur nötig, wenn bereits ein Vorfall bekannt ist."
+          "text": "Ein Schutzkonzept ist nur nötig, wenn im Verein bereits ein Vorfall bekannt ist."
         },
         {
           "id": "d",
@@ -5646,8 +5772,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5660,7 +5786,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:aeca9809-aec6-5b7c-8339-a5313104a3c1",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5681,26 +5807,32 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Eine vertrauenswürdige Ansprechperson oder die benannte Meldestelle des Vereins/Verbands kontaktieren."
+          "text": "Eine Vertrauensperson oder die Meldestelle des Vereins oder Verbands kontaktieren."
         },
         {
           "id": "b",
-          "text": "Den Vorfall ausschließlich öffentlich in sozialen Medien schildern."
+          "text": "Den Vorfall zuerst und ausschließlich öffentlich in sozialen Medien schildern."
         },
         {
           "id": "c",
-          "text": "Den Vorfall als normalen Teil des Sports hinnehmen."
+          "text": "Den Vorfall als normalen Teil des Sports hinnehmen und niemandem davon erzählen."
         },
         {
           "id": "d",
-          "text": "Allein eine Sanktion gegen die beschuldigte Person festlegen."
+          "text": "Selbst eine Strafe gegen die beschuldigte Person festlegen und durchsetzen."
         }
       ],
       "correctOptionIds": [
@@ -5708,8 +5840,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5722,7 +5854,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7aa63798-fcd7-5967-a04e-a7b3e4dcb891",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5743,9 +5875,15 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5770,8 +5908,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5784,7 +5922,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8a38eece-1066-5247-9551-720bdd37d5ce",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5807,7 +5945,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5816,15 +5954,15 @@
         },
         {
           "id": "b",
-          "text": "Alle Menschen müssen exakt dieselbe Aufgabe ohne Anpassung ausführen."
+          "text": "Alle Menschen führen exakt dieselbe Aufgabe aus, ohne dass Angebote angepasst werden."
         },
         {
           "id": "c",
-          "text": "Menschen mit Behinderungen nehmen nur an gesonderten Veranstaltungen teil."
+          "text": "Menschen mit Behinderungen nehmen ausschließlich an gesonderten Veranstaltungen teil, damit der übrige Vereinsbetrieb unverändert bleibt."
         },
         {
           "id": "d",
-          "text": "Inklusion bedeutet ausschließlich, dass eine Sportstätte eine Rampe besitzt."
+          "text": "Inklusion ist erreicht, sobald eine Sportstätte eine Rampe am Eingang besitzt."
         }
       ],
       "correctOptionIds": [
@@ -5832,8 +5970,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5846,7 +5984,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:79f38c10-8c67-5c19-b43a-379cbbfe812e",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5869,24 +6007,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Staaten sollen geeignete Maßnahmen treffen, damit Menschen mit Behinderungen gleichberechtigt an Sport- und Freizeitaktivitäten teilnehmen können."
+          "text": "Staaten sollen Menschen mit Behinderungen die gleichberechtigte Teilnahme an Sport und Freizeit ermöglichen."
         },
         {
           "id": "b",
-          "text": "Sportangebote für Menschen mit Behinderungen sollen grundsätzlich verboten werden."
+          "text": "Staaten sollen Sportangebote für Menschen mit Behinderungen aus Sicherheitsgründen grundsätzlich stark einschränken."
         },
         {
           "id": "c",
-          "text": "Nur Spitzensport ist ausdrücklich erfasst."
+          "text": "Staaten sollen ausschließlich den Spitzensport fördern; Freizeitsport ist von der Regelung ausgenommen."
         },
         {
           "id": "d",
-          "text": "Zugang zu Sportstätten ist ausdrücklich ausgeschlossen."
+          "text": "Staaten müssen den Zugang zu Sportstätten nicht regeln; das bleibt allein den Vereinen überlassen."
         }
       ],
       "correctOptionIds": [
@@ -5894,8 +6032,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5908,7 +6046,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:87a6385c-d3ac-53f6-b265-c4b7464938c7",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5925,13 +6063,19 @@
     ],
     "sources": [
       {
-        "label": "Unified Sports – gemeinsamer Sport mit und ohne geistige Beeinträchtigung",
-        "url": "https://www.specialolympics.de/sport/unified-sports/",
+        "label": "Special Olympics Unified Sports® – Gemeinsam stark",
+        "url": "https://specialolympics.de/informieren/unified-sports",
         "publisher": "Special Olympics Deutschland",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://specialolympics.de/berlin/mitmachen/fuer-unified-partnerinnen",
+        "publisher": "Special Olympics Deutschland in Berlin e.V.",
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5956,8 +6100,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5970,7 +6114,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d841ae64-a403-56e8-a0dc-e12afc85d6f2",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5993,24 +6137,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie soll den Einfluss einer Beeinträchtigung auf das Wettkampfergebnis möglichst begrenzen, damit sportliche Faktoren stärker entscheiden."
+          "text": "Sie soll den Einfluss der Beeinträchtigung auf das Ergebnis begrenzen, damit sportliche Leistung entscheidet."
         },
         {
           "id": "b",
-          "text": "Sie ordnet Athletinnen und Athleten ausschließlich nach ihrer bisherigen Medaillenzahl."
+          "text": "Sie ordnet Athletinnen und Athleten nach ihrer bisherigen Zahl gewonnener Medaillen in Leistungsgruppen ein."
         },
         {
           "id": "c",
-          "text": "Sie ersetzt die Regeln der jeweiligen Sportart."
+          "text": "Sie ersetzt die Regeln der jeweiligen Sportart durch ein einheitliches Regelwerk für alle Para-Sportarten."
         },
         {
           "id": "d",
-          "text": "Sie legt fest, welche Person am sympathischsten wirkt."
+          "text": "Sie legt fest, welche Athletinnen und Athleten von den Zuschauern am meisten Unterstützung bekommen."
         }
       ],
       "correctOptionIds": [
@@ -6018,8 +6162,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6032,7 +6176,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8869d2ef-0885-5ff1-829b-9be38fb04a53",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6055,16 +6199,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weil eine Beeinträchtigung die für verschiedene Sportarten wichtigen Aktivitäten unterschiedlich beeinflussen kann."
+          "text": "Weil eine Beeinträchtigung sich je nach Sportart unterschiedlich stark auswirken kann."
         },
         {
           "id": "b",
-          "text": "Weil alle Sportarten dieselben Bewegungsanforderungen haben."
+          "text": "Weil alle Sportarten genau dieselben Bewegungsanforderungen an den Körper stellen."
         },
         {
           "id": "c",
@@ -6080,8 +6224,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6094,7 +6238,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:484bc43c-fc1e-52a1-88cc-dce761e249dc",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6115,18 +6259,24 @@
         "url": "https://www.dosb.de/themen/mensch-und-sportverein/ehrenamt-und-engagement",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Freiwillig Engagierte übernehmen wichtige Aufgaben, die Vereinsangebote und den Sportbetrieb ermöglichen."
+          "text": "Freiwillig Engagierte übernehmen Aufgaben, die den Sportbetrieb im Verein ermöglichen."
         },
         {
           "id": "b",
-          "text": "Ehrenamtliche dürfen grundsätzlich keine organisatorischen Aufgaben übernehmen."
+          "text": "Ehrenamtliche dürfen im Verein grundsätzlich keine organisatorischen Aufgaben übernehmen."
         },
         {
           "id": "c",
@@ -6142,8 +6292,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6156,7 +6306,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e69ee9f7-f5cb-56c5-abb4-877e7c541fdf",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6177,26 +6327,32 @@
         "url": "https://www.dsj.de/themen/kinderrechte",
         "publisher": "Deutsche Sportjugend",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Jugendliche werden bei passenden Vereinsentscheidungen angehört und können sich in Jugendvertretungen einbringen."
+          "text": "Jugendliche werden bei Vereinsentscheidungen angehört und wirken in Jugendvertretungen mit."
         },
         {
           "id": "b",
-          "text": "Entscheidungen werden grundsätzlich ohne Beteiligung der Jugendlichen getroffen."
+          "text": "Entscheidungen werden grundsätzlich vom Vorstand getroffen, ohne Jugendliche vorher anzuhören."
         },
         {
           "id": "c",
-          "text": "Jugendliche dürfen nur teilnehmen, aber keine Vorschläge machen."
+          "text": "Jugendliche dürfen am Training teilnehmen, aber keine eigenen Vorschläge einbringen."
         },
         {
           "id": "d",
-          "text": "Mitbestimmung ist ausschließlich bei Profivereinen möglich."
+          "text": "Mitbestimmung ist nur in Profivereinen vorgesehen, nicht im Breitensport."
         }
       ],
       "correctOptionIds": [
@@ -6204,8 +6360,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6218,7 +6374,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bc2d9f18-a322-5e86-8db8-ca7b073a25a0",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6239,9 +6395,15 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/sport-und-demokratie",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6266,8 +6428,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6280,7 +6442,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:21b306bd-d845-5467-bf47-bac0c3eed8b5",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6301,9 +6463,15 @@
         "url": "https://www.dosb.de/ueber-uns/leitbild/good-governance",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6312,7 +6480,7 @@
         },
         {
           "id": "b",
-          "text": "Die Regeln ohne Information und Zuständigkeit spontan ändern."
+          "text": "Die Regeln ohne Information der Mitglieder und ohne Zuständigkeit spontan ändern."
         },
         {
           "id": "c",
@@ -6320,7 +6488,7 @@
         },
         {
           "id": "d",
-          "text": "Die Regeln geheim halten, damit niemand widerspricht."
+          "text": "Die neuen Regeln geheim halten, damit niemand im Verein widerspricht."
         }
       ],
       "correctOptionIds": [
@@ -6328,8 +6496,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6342,7 +6510,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a612f83c-b8e4-559b-8bc3-2db0855f7395",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6363,26 +6531,32 @@
         "url": "https://www.dosb.de/ueber-uns/grundlagen-unserer-arbeit/satzung-und-grundsatzpapiere",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Respektvoll bleiben und die verantwortlichen Vereins- oder Veranstaltungsansprechpersonen informieren."
+          "text": "Respektvoll bleiben und die Verantwortlichen des Vereins oder der Veranstaltung informieren."
         },
         {
           "id": "b",
-          "text": "Die Kinder noch lauter kritisieren, damit sie daraus lernen."
+          "text": "Die Kinder noch lauter kritisieren, damit sie aus ihrem Fehler schneller lernen."
         },
         {
           "id": "c",
-          "text": "Die Beschimpfungen filmen und zur Unterhaltung verbreiten."
+          "text": "Die Beschimpfungen filmen und das Video zur Unterhaltung im Internet verbreiten."
         },
         {
           "id": "d",
-          "text": "Andere Zuschauer zum Mitmachen auffordern."
+          "text": "Andere Zuschauer auffordern, sich den Beschimpfungen anzuschließen."
         }
       ],
       "correctOptionIds": [
@@ -6390,8 +6564,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6404,7 +6578,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ad47a8e6-f29c-5889-9b56-4100f821fc3b",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6425,9 +6599,15 @@
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
+        "publisher": "Deutscher Olympischer Sportbund",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6452,8 +6632,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

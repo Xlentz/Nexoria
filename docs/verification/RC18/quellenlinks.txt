@@ -1,0 +1,54 @@
+345 eindeutige Quellen-URLs: 200: 292, 403: 22, ERR TimeoutError: 19, 429: 6, ERR URLError: 5, 401: 1
+403 https://bjsm.bmj.com/content/55/7/356
+403 https://heritagecollections.parliament.uk/stories/the-transatlantic-slave-trade/
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-4-starting-finishing-emails
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-5-making-arrangements
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/business/english-emails/unit-7-organising-your-writing
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/question-forms
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/can-could
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/requests-offers-invitations
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/reading/a2
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/speaking/a1/checking-understanding
+ERR TimeoutError https://learnenglish.britishcouncil.org/free-resources/speaking/b1/agreeing-disagreeing
+ERR TimeoutError https://learnenglish.britishcouncil.org/level/understand-your-level/a1-elementary
+ERR TimeoutError https://learnenglish.britishcouncil.org/sites/podcasts/files/learnenglish-podcasts-elementary-01-02-support-pack_0.pdf
+403 https://maya.nmai.si.edu/calendar/reading-calendar-glyphs
+403 https://maya.nmai.si.edu/the-maya/maya-world
+ERR TimeoutError https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf
+ERR URLError https://www.ardalpha.de/lernen/alpha-lernen/faecher/deutsch/5-kommentar-journalistische-formen-100.html
+ERR URLError https://www.ardalpha.de/lernen/alpha-lernen/faecher/deutsch/sprachliche-stilmittel-100.html
+ERR URLError https://www.ardalpha.de/lernen/schulfernsehen/fotosynthese-energie-sonnenlicht100.html
+403 https://www.cdc.gov/physical-activity-basics/measuring/
+403 https://www.cisco.com/site/us/en/learn/topics/networking/what-is-computer-networking.html
+403 https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-network-switch/
+403 https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/
+403 https://www.cloudflare.com/en-gb/learning/dns/glossary/what-is-my-ip-address/
+403 https://www.cloudflare.com/learning/dns/what-is-dns/
+403 https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/
+403 https://www.coe.int/en/web/common-european-framework-reference-languages/mediation
+403 https://www.coe.int/en/web/common-european-framework-reference-languages/phonological-competence
+403 https://www.college.police.uk/guidance/conflict-management/conflict-management-skills
+403 https://www.intel.com/content/www/us/en/education/k12/the-journey-inside/explore-the-curriculum/intro-to-computers.html
+ERR URLError https://www.luebeck.de/de/stadtleben/tourismus/luebeck/geschichte/luebeck-als-koenigin-der-hanse
+429 https://www.metmuseum.org/de/toah/chronology
+429 https://www.metmuseum.org/de/toah/ht/02/afe
+429 https://www.metmuseum.org/de/toah/ht/04/cam.html
+429 https://www.metmuseum.org/de/toah/ht/04/eusb
+429 https://www.metmuseum.org/toah/ht/07/afu.html
+429 https://www.metmuseum.org/toah/ht/08/eusi.html
+401 https://www.nationalpark-wattenmeer.de/wissen/pflanzen/
+ERR TimeoutError https://www.olympics.com/ioc/1921-founding-of-the-ioc-executive-board
+ERR TimeoutError https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games
+ERR TimeoutError https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/who-was-pierre-de-coubertin
+ERR TimeoutError https://www.olympics.com/ioc/integrity
+ERR TimeoutError https://www.olympics.com/ioc/integrity/prevention-competition-manipulation
+ERR TimeoutError https://www.olympics.com/ioc/prevention-competition-manipulation/intelligence-investigations
+403 https://www.open.edu/openlearn/digital-computing/simple-coding/
+403 https://www.open.edu/openlearn/mod/oucontent/view.php?id=159219&section=_glossary
+403 https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/case-study/introduction/the-need-for-reform/
+403 https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/industrycommunity/overview/earlyindustry/
+403 https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/kent-case-study/introduction/railways-in-early-nineteenth-century-britain/
+403 https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/overview/fireandsteam/
+ERR TimeoutError https://www.teachingenglish.org.uk/professional-development/teachers/managing-lesson/checking-comprehension
+ERR URLError https://www.telekom.de/shop/geraete/wlan-und-router
+403 https://www.umweltbundesamt.de/umweltatlas/reaktiver-stickstoff/einfuehrung/gestatten-reaktiver-stickstoff/wie-veraendert-der-mensch-den-natuerlichen

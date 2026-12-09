@@ -7,6 +7,7 @@ import { ThinkingPage } from '../features/logic/ThinkingPage';
 import { LearningPage } from '../features/academy/LearningPage';
 import { ProfilePage } from '../features/profile/ProfilePage';
 import { loadProfile, saveProfile } from '../storage/profile';
+import { ErrorBoundary } from '../components/ErrorBoundary';
 import { resetAllLearningData } from '../storage/learning';
 import { DEFAULT_PROFILE, PAGE_META, type PageId, type UserProfile } from '../types';
 
@@ -151,13 +152,16 @@ export default function App() {
 
         <main className="main-content" id="main-content" tabIndex={-1} key={`${activePage}:${routeRevision}`}>
           <div className="mobile-page-label"><span className="mobile-page-symbol" />{pageTitle}</div>
-          {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} onRepeatWrong={startWrongAnswerReview} />}
-          {activePage === 'wissen' && <KnowledgePage profile={profile} />}
-          {activePage === 'denken' && <ThinkingPage />}
-          {activePage === 'lernen' && <LearningPage />}
-          {activePage === 'profil' && (
-            <ProfilePage profile={profile} onChange={updateProfile} storageAvailable={storageAvailable} onResetAll={resetEverything} />
-          )}
+          {/* Each page has its own error boundary, so navigation stays usable if one page fails. */}
+          <ErrorBoundary scope="page">
+            {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} onRepeatWrong={startWrongAnswerReview} />}
+            {activePage === 'wissen' && <KnowledgePage profile={profile} />}
+            {activePage === 'denken' && <ThinkingPage />}
+            {activePage === 'lernen' && <LearningPage />}
+            {activePage === 'profil' && (
+              <ProfilePage profile={profile} onChange={updateProfile} storageAvailable={storageAvailable} onResetAll={resetEverything} />
+            )}
+          </ErrorBoundary>
         </main>
 
         <footer className="app-footer">

@@ -12,5 +12,5 @@
     "didaktische Qualität und echte Schwierigkeit",
     "Dubletten über andere Kategorien hinweg"
   ],
-  "releaseRule": "Automatisches PASS ist keine Produktionsfreigabe. Die fünf redaktionellen Prüfungen müssen pro Aufgabe dokumentiert sein."
+  "releaseRule": "Automatisches PASS ersetzt keine redaktionelle Prüfung. Jede veröffentlichte Aufgabe muss im review-Feld die fünf Prüfungen der Claude-Redaktionsprüfung dokumentieren (siehe docs/REDAKTIONSPROZESS.md)."
 }

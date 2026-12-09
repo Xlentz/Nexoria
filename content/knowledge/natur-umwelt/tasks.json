@@ -2,7 +2,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:101c9b4a-95fc-4006-a315-f66e0f28f8e2",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -10,12 +10,12 @@
     "competenceId": "nature.animals.classification",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche der folgenden Gruppen führt das Bundesamt für Naturschutz in seinen Artenportraits ausdrücklich als Artengruppe auf?",
-    "explanation": "Das Bundesamt für Naturschutz führt Amphibien als eigene Artengruppe in seinen Artenportraits auf.",
+    "prompt": "Welche Tiergruppe atmet als Larve meist über Kiemen und als erwachsenes Tier über Lunge und Haut?",
+    "explanation": "Amphibien wie Frösche, Kröten und Molche entwickeln sich meist im Wasser. Ihre Larven atmen über Kiemen, erwachsene Tiere über Lunge und Haut.",
     "difficulty": "easy",
-    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "learningObjective": "Amphibien an ihrer Atmung in Larven- und Erwachsenenstadium erkennen.",
     "hints": [
-      "Achte darauf, welche Tiergruppen in den Artenportraits des BfN als eigene Rubrik geführt werden."
+      "Denke an Kaulquappen, die später an Land gehen."
     ],
     "sources": [
       {
@@ -25,7 +25,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -34,11 +34,11 @@
         },
         {
           "id": "b",
-          "text": "Warmblüter"
+          "text": "Reptilien"
         },
         {
           "id": "c",
-          "text": "Wirbeltiere"
+          "text": "Vögel"
         }
       ],
       "correctOptionIds": [
@@ -46,8 +46,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -60,7 +60,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cadb1624-8ab6-4a8c-9423-d18d24246311",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -83,11 +83,13 @@
         "publisher": "Bundesumweltministerium"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Insekten",
       "acceptedAnswers": [
-        "Insekten"
+        "Insekten",
+        "Insekt",
+        "Kerbtiere"
       ],
       "normalization": [
         "trim",
@@ -96,8 +98,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -133,7 +135,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Wurzeln",
       "acceptedAnswers": [
@@ -147,8 +149,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -161,7 +163,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6d65f702-3ccc-4d66-bf5d-f003661b70dd",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -184,7 +186,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -193,11 +195,11 @@
         },
         {
           "id": "b",
-          "text": "Mit Lichtsignalen, die sie selbst erzeugen"
+          "text": "Mit Lichtsignalen, die sie mit ihrem Körper selbst erzeugen"
         },
         {
           "id": "c",
-          "text": "Ausschließlich mit ihrem Geruchssinn"
+          "text": "Ausschließlich mit ihrem sehr feinen Geruchssinn"
         }
       ],
       "correctOptionIds": [
@@ -205,8 +207,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -219,7 +221,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8463b15d-3b70-4285-9582-1e63a3fc0e44",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -242,12 +244,12 @@
         "publisher": "WWF Deutschland"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Es hilft, Wärme zu speichern."
+          "text": "Es verringert den Wärmeverlust."
         },
         {
           "id": "b",
@@ -263,8 +265,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -277,7 +279,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ca365029-5640-4e70-a866-bf3a8d1ff3a3",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -300,7 +302,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -309,11 +311,11 @@
         },
         {
           "id": "b",
-          "text": "Sie dienen zum Klettern an Bäumen."
+          "text": "Sie geben beim Klettern an Bäumen besseren Halt."
         },
         {
           "id": "c",
-          "text": "Sie halten die Federn trocken."
+          "text": "Sie halten die Federn beim Schwimmen trocken."
         }
       ],
       "correctOptionIds": [
@@ -321,8 +323,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -358,7 +360,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -379,8 +381,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -393,7 +395,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:439bec0c-ca4a-4d54-b27c-a18b42180aaf",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -410,13 +412,13 @@
     ],
     "sources": [
       {
-        "label": "Nahrungsaufnahme der Tiere – Pflanzenfresser",
-        "url": "https://lamap.physik.fu-berlin.de/dokumentation/wiss/biologie/weiter/nahrungsaufnahme.html",
-        "checkedAt": "2026-12-07",
-        "publisher": "Freie Universität Berlin – La main à la pâte"
+        "label": "Energiekreislauf im Wald – Erstverbraucher sind Pflanzenfresser",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-im-wald/hintergrund-energiekreislauf-110.html",
+        "publisher": "Planet Schule (SWR/WDR)",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Pflanzen",
       "acceptedAnswers": [
@@ -435,8 +437,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -472,7 +474,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -493,8 +495,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -580,7 +582,7 @@
         "publisher": "NABU"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -601,8 +603,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -688,7 +690,7 @@
         "publisher": "NABU"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -709,8 +711,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -723,7 +725,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d01b5ea7-f5d2-4123-a4b3-35a9090b06b0",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -746,7 +748,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -755,11 +757,11 @@
         },
         {
           "id": "b",
-          "text": "Sie verhindern jede Form von Wetter."
+          "text": "Sie schützen Vögel vollständig vor Wind und jedem Wetter."
         },
         {
           "id": "c",
-          "text": "Sie ersetzen alle Feuchtgebiete."
+          "text": "Sie ersetzen Feuchtgebiete als Lebensraum vollständig."
         }
       ],
       "correctOptionIds": [
@@ -767,8 +769,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -804,7 +806,7 @@
         "publisher": "NABU"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -825,8 +827,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -839,7 +841,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1593b6cf-d661-4c73-b0da-5e8f11e2dc8b",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -847,7 +849,7 @@
     "competenceId": "nature.animals.human-relations-welfare",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche drei Pflichten nennt § 2 Nr. 1 des Tierschutzgesetzes für die Tierhaltung?",
+    "prompt": "Was verlangt § 2 Nr. 1 des Tierschutzgesetzes von jemandem, der ein Tier hält?",
     "explanation": "§ 2 des Tierschutzgesetzes verlangt eine angemessene Ernährung und Pflege sowie eine verhaltensgerechte Unterbringung, die den Bedürfnissen der Tierart entspricht.",
     "difficulty": "easy",
     "learningObjective": "Mensch-Tier-Beziehungen und Tierwohl beurteilen",
@@ -862,20 +864,20 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Es muss angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden."
+          "text": "Das Tier muss angemessen ernährt, gepflegt und verhaltensgerecht untergebracht werden."
         },
         {
           "id": "b",
-          "text": "Es muss unabhängig von seiner Art immer allein gehalten werden."
+          "text": "Das Tier muss unabhängig von seiner Art immer allein gehalten werden."
         },
         {
           "id": "c",
-          "text": "Seine Bewegungsmöglichkeiten dürfen grundsätzlich vollständig eingeschränkt werden."
+          "text": "Die Bewegungsmöglichkeit des Tieres darf grundsätzlich vollständig eingeschränkt werden."
         }
       ],
       "correctOptionIds": [
@@ -883,8 +885,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -920,7 +922,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -941,8 +943,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -978,7 +980,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Spaltöffnungen",
       "acceptedAnswers": [
@@ -992,8 +994,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1029,7 +1031,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1050,8 +1052,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1064,7 +1066,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c027c025-b0ea-43a3-b525-4480bd860bd0",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1087,7 +1089,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1096,11 +1098,11 @@
         },
         {
           "id": "b",
-          "text": "Nur Sauerstoff und Zucker"
+          "text": "Nur Sauerstoff, Zucker und Wärme"
         },
         {
           "id": "c",
-          "text": "Nur Erde und Dunkelheit"
+          "text": "Nur Erde, Dunkelheit und Stickstoff"
         }
       ],
       "correctOptionIds": [
@@ -1108,8 +1110,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1122,7 +1124,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1e767fab-cb1e-4f1a-bfe7-45fd8f8c092a",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1145,11 +1147,13 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Sauerstoff",
       "acceptedAnswers": [
-        "Sauerstoff"
+        "Sauerstoff",
+        "O2",
+        "O₂"
       ],
       "normalization": [
         "trim",
@@ -1158,8 +1162,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1172,7 +1176,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:210b4fd2-f306-4a32-ac85-687e93d0b823",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1195,7 +1199,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1204,11 +1208,11 @@
         },
         {
           "id": "b",
-          "text": "Nur Sauerstoff aus der Luft"
+          "text": "Nur Sauerstoff aus der Luft und Licht über ihre Wurzeln im Boden"
         },
         {
           "id": "c",
-          "text": "Nur Zucker aus dem Boden"
+          "text": "Fertigen Zucker aus dem Boden sowie reinen Stickstoff aus der Luft"
         }
       ],
       "correctOptionIds": [
@@ -1216,8 +1220,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1230,7 +1234,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:eacb051b-5322-4ecd-8022-c4b3f1b3e76e",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1253,7 +1257,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1262,11 +1266,11 @@
         },
         {
           "id": "b",
-          "text": "Sie fressen andere Tiere"
+          "text": "Sie ernähren sich vor allem von kleineren Tieren und Insekten"
         },
         {
           "id": "c",
-          "text": "Sie zersetzen tote Tiere"
+          "text": "Sie zersetzen tote Tiere und nehmen deren Stoffe vollständig auf"
         }
       ],
       "correctOptionIds": [
@@ -1274,8 +1278,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1288,7 +1292,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ed99e227-23ef-4b27-9df4-53e7239eadfd",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1311,7 +1315,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1320,11 +1324,11 @@
         },
         {
           "id": "b",
-          "text": "Zu den Nadelbäumen"
+          "text": "Zu den Nadelbäumen und Sträuchern"
         },
         {
           "id": "c",
-          "text": "Zu den Moosen"
+          "text": "Zu den Moosen und Flechten"
         }
       ],
       "correctOptionIds": [
@@ -1332,8 +1336,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1346,7 +1350,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1a963177-eb48-4a04-a116-6d9f720bb235",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1369,11 +1373,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Moosschicht",
       "acceptedAnswers": [
-        "Moosschicht"
+        "Moosschicht",
+        "Bodenschicht"
       ],
       "normalization": [
         "trim",
@@ -1382,8 +1387,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1396,7 +1401,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f70306b6-6d19-4dad-878d-0bccbd1375f3",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1419,7 +1424,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1428,11 +1433,11 @@
         },
         {
           "id": "b",
-          "text": "Es enthält grundsätzlich keine Lebewesen."
+          "text": "Es enthält grundsätzlich keine Lebewesen mehr."
         },
         {
           "id": "c",
-          "text": "Es verhindert die Bodenbildung."
+          "text": "Es verhindert dauerhaft die Bildung von neuem Boden."
         }
       ],
       "correctOptionIds": [
@@ -1440,8 +1445,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1454,7 +1459,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:74f12888-0fa4-47c2-9a97-fb2bc364cb5c",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1477,7 +1482,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1486,11 +1491,11 @@
         },
         {
           "id": "b",
-          "text": "Alle heimischen Laubbäume"
+          "text": "Die meisten heimischen Laubbäume, zum Beispiel Buchen und Eichen"
         },
         {
           "id": "c",
-          "text": "Einjährige Kräuter"
+          "text": "Einjährige Kräuter, zum Beispiel Kamille und Klatschmohn"
         }
       ],
       "correctOptionIds": [
@@ -1498,8 +1503,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1570,7 +1575,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:2e17f6d2-082b-4d80-97b2-ca4b245348c7",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1593,7 +1598,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1602,11 +1607,11 @@
         },
         {
           "id": "b",
-          "text": "Sie erhöht automatisch die Zahl aller Blütenpflanzen."
+          "text": "Sie erhöht automatisch die Zahl aller blühenden Pflanzenarten auf der Wiese."
         },
         {
           "id": "c",
-          "text": "Sie verhindert jede Konkurrenz zwischen Pflanzen."
+          "text": "Sie verhindert jede Konkurrenz zwischen den Pflanzen der Wiese."
         }
       ],
       "correctOptionIds": [
@@ -1614,8 +1619,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1628,7 +1633,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6d0b5cff-aeb9-4ff0-8426-e9df207c916d",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1651,7 +1656,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1660,11 +1665,11 @@
         },
         {
           "id": "b",
-          "text": "Ein trockener Sandstrand ohne Pflanzen."
+          "text": "Ein trockener, sandiger Lebensraum, in dem kaum noch Pflanzen wachsen."
         },
         {
           "id": "c",
-          "text": "Ein künstlicher See ohne Boden."
+          "text": "Ein künstlich angelegter See mit einem befestigten Boden aus Beton."
         }
       ],
       "correctOptionIds": [
@@ -1672,8 +1677,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1686,7 +1691,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:5b43648e-a140-4343-a24b-0ede0b6d157f",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1709,7 +1714,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1718,11 +1723,11 @@
         },
         {
           "id": "b",
-          "text": "Entwässerung friert Torf dauerhaft ein."
+          "text": "Durch die Entwässerung gefriert der Torf im Boden und bleibt dauerhaft erhalten."
         },
         {
           "id": "c",
-          "text": "Torf besteht ausschließlich aus mineralischem Gestein."
+          "text": "Torf besteht nur aus mineralischem Gestein, das beim Trocknen zerfällt."
         }
       ],
       "correctOptionIds": [
@@ -1730,8 +1735,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1767,7 +1772,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1788,8 +1793,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1802,7 +1807,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d253bf19-47d1-4f8e-b693-b61899caa15b",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1825,7 +1830,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1834,11 +1839,11 @@
         },
         {
           "id": "b",
-          "text": "Sie wachsen ausschließlich in Süßwasser."
+          "text": "Sie wachsen ausschließlich in Süßwasser und vertragen überhaupt kein Salz."
         },
         {
           "id": "c",
-          "text": "Sie sind immer vor Überflutung geschützt."
+          "text": "Sie sind durch hohe Deiche immer vollständig vor jeder Überflutung geschützt."
         }
       ],
       "correctOptionIds": [
@@ -1846,8 +1851,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1860,7 +1865,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:5eb53890-1d46-405d-ae10-0c27b0dfc1ef",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1883,7 +1888,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1892,11 +1897,11 @@
         },
         {
           "id": "b",
-          "text": "Nur alle Tiere eines Waldes"
+          "text": "Nur alle Tiere und Pilze eines Waldes"
         },
         {
           "id": "c",
-          "text": "Nur das Wetter eines Ortes"
+          "text": "Nur das Wetter und Klima eines Ortes"
         }
       ],
       "correctOptionIds": [
@@ -1904,8 +1909,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1918,7 +1923,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4ed069a6-ce1b-487c-b155-3fb894ff68e8",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1935,13 +1940,13 @@
     ],
     "sources": [
       {
-        "label": "Biodiversitätsstrategie – Begriffsdefinition Biotop",
-        "url": "https://www.umweltbundesamt.de/sites/default/files/medien/1410/publikationen/texte_33_2012_glante_biodiversitaetsstrategie_abschlussbericht_neu.pdf",
+        "label": "Glossar: Biotop",
+        "url": "https://www.umweltbundesamt.de/service/glossar/biotop",
         "publisher": "Umweltbundesamt",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1950,11 +1955,11 @@
         },
         {
           "id": "b",
-          "text": "Ein einzelnes Tier einer Art."
+          "text": "Ein einzelnes Tier, das stellvertretend für seine Art steht."
         },
         {
           "id": "c",
-          "text": "Eine Nahrungskette."
+          "text": "Die Abfolge, in der Lebewesen einander als Nahrung dienen."
         }
       ],
       "correctOptionIds": [
@@ -1962,8 +1967,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1976,7 +1981,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bf18d476-c164-4d24-9ac6-f5513f82c530",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -1999,20 +2004,20 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie zersetzen tote organische Reste und führen Nährstoffe in den Kreislauf zurück"
+          "text": "Sie zersetzen tote Reste und führen Nährstoffe in den Kreislauf zurück"
         },
         {
           "id": "b",
-          "text": "Sie erzeugen Sonnenlicht"
+          "text": "Sie erzeugen mithilfe von Sonnenlicht Zucker für die Pflanzenfresser im Wald"
         },
         {
           "id": "c",
-          "text": "Sie verhindern jede Form von Zersetzung"
+          "text": "Sie verhindern, dass tote Reste zersetzt werden und Nährstoffe frei werden"
         }
       ],
       "correctOptionIds": [
@@ -2020,8 +2025,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2034,7 +2039,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:faf40897-98f6-40d6-baf1-2ddd193a856a",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2058,12 +2063,12 @@
       },
       {
         "label": "Nahrungskette im Teich – Konsumenten und Destruenten",
-        "url": "https://live-origin.planet-schule.de/schwerpunkt/lebensraeume-gewaesser/nahrungskette-im-teich-animation-100.html",
+        "url": "https://www.planet-schule.de/schwerpunkt/lebensraeume-gewaesser/nahrungskette-im-teich-animation-100.html",
         "publisher": "Planet Schule (SWR/WDR)",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2072,11 +2077,11 @@
         },
         {
           "id": "b",
-          "text": "Nur Greifvögel"
+          "text": "Greifvögel, Füchse, Wölfe und Luchse"
         },
         {
           "id": "c",
-          "text": "Nur Blütenpflanzen"
+          "text": "Blütenpflanzen, Gräser, Farne und Moose"
         }
       ],
       "correctOptionIds": [
@@ -2084,8 +2089,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2098,7 +2103,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f8da97d6-13f7-477a-8e4c-669d6b8f7c52",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2121,7 +2126,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2130,11 +2135,11 @@
         },
         {
           "id": "b",
-          "text": "Nur die Zahl großer Säugetiere"
+          "text": "Säugetiervielfalt, Vogelvielfalt und Pflanzenvielfalt"
         },
         {
           "id": "c",
-          "text": "Wetter, Klima und Jahreszeiten"
+          "text": "Wettervielfalt, Klimavielfalt und Jahreszeitenvielfalt"
         }
       ],
       "correctOptionIds": [
@@ -2142,8 +2147,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2156,7 +2161,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:fe6d24d8-79ea-424c-b4e5-acbf26f6d638",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2164,12 +2169,12 @@
     "competenceId": "nature.biodiversity.levels",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Was bedeutet genetische Vielfalt innerhalb einer Art?",
-    "explanation": "Genetische Vielfalt ist einer der drei Bereiche der Biodiversität und betrifft die Vielfalt innerhalb einer Art.",
-    "difficulty": "hard",
-    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "prompt": "Welches Beispiel beschreibt die Vielfalt der Ökosysteme?",
+    "explanation": "Ökosystemvielfalt beschreibt unterschiedliche Lebensräume wie Wald, Moor oder See. Varianten innerhalb einer Sorte oder Art gehören zur genetischen Vielfalt, viele Arten an einem Ort zur Artenvielfalt.",
+    "difficulty": "medium",
+    "learningObjective": "Die Ebene der Ökosystemvielfalt von genetischer und Artenvielfalt unterscheiden.",
     "hints": [
-      "Hier geht es um Unterschiede im Erbgut von Individuen, die derselben Art angehören."
+      "Gesucht ist die Ebene, die ganze Lebensräume vergleicht."
     ],
     "sources": [
       {
@@ -2179,20 +2184,20 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Unterschiede im Erbgut zwischen Individuen derselben Art"
+          "text": "Eine Region umfasst Wälder, Moore, Wiesen und Seen."
         },
         {
           "id": "b",
-          "text": "Die Zahl verschiedener Lebensräume"
+          "text": "Eine Apfelsorte kommt in vielen Farb- und Geschmacksvarianten vor."
         },
         {
           "id": "c",
-          "text": "Die Anzahl der Wolkenarten"
+          "text": "In einem Teich leben zwanzig verschiedene Libellenarten."
         }
       ],
       "correctOptionIds": [
@@ -2200,8 +2205,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2272,7 +2277,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b610b765-c9ae-48df-8091-6e4b2c554941",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2295,7 +2300,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2304,11 +2309,11 @@
         },
         {
           "id": "b",
-          "text": "Sie sorgt dafür, dass alle Individuen gleich sind."
+          "text": "Sie sorgt dafür, dass alle Individuen einer Population genetisch völlig gleich sind."
         },
         {
           "id": "c",
-          "text": "Sie verhindert Mutationen grundsätzlich."
+          "text": "Sie verhindert, dass im Erbgut jemals Mutationen entstehen."
         }
       ],
       "correctOptionIds": [
@@ -2316,8 +2321,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2353,7 +2358,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2374,8 +2379,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2446,7 +2451,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:893adb70-9fa2-4366-bf3b-ec13f3e8c22e",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2469,20 +2474,20 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Eine signifikante und nachhaltige Verringerung ihrer Größe oder ihres Fortpflanzungserfolgs"
+          "text": "Eine deutliche, anhaltende Abnahme ihrer Größe oder ihres Fortpflanzungserfolgs"
         },
         {
           "id": "b",
-          "text": "Eine einzelne kurzfristige Wetteränderung ohne Folgen"
+          "text": "Eine einzelne kurzfristige Wetteränderung, die ohne Folgen für die Population bleibt"
         },
         {
           "id": "c",
-          "text": "Eine Änderung der Tageslänge"
+          "text": "Die übliche jahreszeitliche Änderung der Tageslänge im Lebensraum der Population"
         }
       ],
       "correctOptionIds": [
@@ -2490,8 +2495,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2504,7 +2509,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:be8f0890-fbbd-4ea1-96ec-f3251d1f3e46",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2527,20 +2532,20 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie können mit heimischen Arten konkurrieren oder sie als Fressfeinde gefährden"
+          "text": "Sie können heimische Arten verdrängen oder als Fressfeinde gefährden"
         },
         {
           "id": "b",
-          "text": "Sie stoppen automatisch alle Stoffkreisläufe"
+          "text": "Sie stoppen sofort und automatisch alle Stoffkreisläufe im betroffenen Gebiet"
         },
         {
           "id": "c",
-          "text": "Sie verändern die Erdachse"
+          "text": "Sie verändern das Klima, indem sie die Neigung der Erdachse beeinflussen"
         }
       ],
       "correctOptionIds": [
@@ -2548,8 +2553,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2562,7 +2567,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e1947ecb-3c4c-4ca8-aa59-dcb387e911dd",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2585,7 +2590,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2594,11 +2599,11 @@
         },
         {
           "id": "b",
-          "text": "Weil es weltweit nur wenige Arten gibt"
+          "text": "Weil es weltweit nur wenige hundert verschiedene Arten gibt"
         },
         {
           "id": "c",
-          "text": "Weil Arten nicht voneinander unterschieden werden können"
+          "text": "Weil Arten grundsätzlich nicht voneinander unterschieden werden können"
         }
       ],
       "correctOptionIds": [
@@ -2606,8 +2611,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2736,7 +2741,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:338cc408-e424-4fce-84bf-f400dd1387c7",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -2759,11 +2764,12 @@
         "publisher": "Deutscher Wetterdienst"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Luftdruck",
       "acceptedAnswers": [
-        "Luftdruck"
+        "Luftdruck",
+        "Atmosphärendruck"
       ],
       "normalization": [
         "trim",
@@ -2772,8 +2778,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2815,7 +2821,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2836,8 +2842,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2873,7 +2879,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Wetter",
       "acceptedAnswers": [
@@ -2886,8 +2892,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2923,7 +2929,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2944,8 +2950,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2981,7 +2987,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "30 Jahre",
       "acceptedAnswers": [
@@ -2995,8 +3001,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3009,7 +3015,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a7357242-1488-46e5-876e-3738516463d8",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3038,11 +3044,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Lufttemperatur",
       "acceptedAnswers": [
-        "Lufttemperatur"
+        "Lufttemperatur",
+        "Temperatur"
       ],
       "normalization": [
         "trim",
@@ -3051,8 +3058,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3065,7 +3072,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1ff50561-189d-4ad1-b571-8a381a077e4d",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3088,7 +3095,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3097,11 +3104,11 @@
         },
         {
           "id": "b",
-          "text": "Städte haben grundsätzlich keine Wärmequellen."
+          "text": "Städte haben grundsätzlich keine eigenen Wärmequellen wie Verkehr oder Gebäude."
         },
         {
           "id": "c",
-          "text": "Pflanzen geben nachts immer mehr Wärme ab als Beton."
+          "text": "Pflanzen geben nachts immer mehr Wärme ab als Beton und Asphalt."
         }
       ],
       "correctOptionIds": [
@@ -3109,8 +3116,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3123,7 +3130,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d2ef8889-add2-4853-8467-1ea8b8c5f247",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3144,22 +3151,28 @@
         "url": "https://www.umweltbundesamt.de/umweltatlas/reaktiver-stickstoff/einfuehrung/gestatten-reaktiver-stickstoff/wie-veraendert-der-mensch-den-natuerlichen",
         "publisher": "Umweltbundesamt",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Bakterien: Symbiosen mit Pflanzen – Knöllchenbakterien binden Luftstickstoff",
+        "url": "https://www.planet-wissen.de/natur/mikroorganismen/bakterien_urkeime_helfer_erreger/symbiose-bakterien-pflanzen-100.html",
+        "publisher": "Planet Wissen (WDR/SWR/BR)",
+        "checkedAt": "2026-12-09"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weil Luftstickstoff sehr reaktionsträge ist und erst von spezialisierten Organismen umgewandelt werden muss."
+          "text": "Weil Luftstickstoff sehr reaktionsträge ist und erst von Mikroorganismen umgewandelt werden muss."
         },
         {
           "id": "b",
-          "text": "Weil Pflanzen Stickstoff ausschließlich über ihre Blätter aufnehmen können."
+          "text": "Weil Pflanzen Stickstoff ausschließlich über ihre Blätter und nur nachts aufnehmen können."
         },
         {
           "id": "c",
-          "text": "Weil Stickstoff nur in Gesteinen vorkommt und nicht in der Luft."
+          "text": "Weil Stickstoff nur in Gesteinen vorkommt und in der Luft praktisch nicht enthalten ist."
         }
       ],
       "correctOptionIds": [
@@ -3167,8 +3180,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3181,7 +3194,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d0b888b6-be9d-4ab1-b9c8-0a62e433e295",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3204,7 +3217,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3213,11 +3226,11 @@
         },
         {
           "id": "b",
-          "text": "Nur reiner Sand."
+          "text": "Sand, Kies, Steine und Felsbrocken in unterschiedlicher Größe."
         },
         {
           "id": "c",
-          "text": "Ausschließlich lebende Wurzeln."
+          "text": "Lebende Wurzeln, Blätter, Blüten und Samen von Pflanzen."
         }
       ],
       "correctOptionIds": [
@@ -3225,8 +3238,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3239,7 +3252,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:47fedf6c-59df-4943-844f-c3537d132da4",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3268,7 +3281,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3277,11 +3290,11 @@
         },
         {
           "id": "b",
-          "text": "Torf"
+          "text": "Sedimentgestein"
         },
         {
           "id": "c",
-          "text": "Humus"
+          "text": "Umwandlungsgestein"
         }
       ],
       "correctOptionIds": [
@@ -3289,8 +3302,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3303,7 +3316,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7d3b9945-89a9-4645-b5f1-561284cb6620",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3332,7 +3345,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3341,11 +3354,11 @@
         },
         {
           "id": "b",
-          "text": "Lava kühlt unmittelbar an der Luft ab."
+          "text": "Gestein wird unter hohem Druck und hoher Temperatur umgewandelt, ohne zu schmelzen."
         },
         {
           "id": "c",
-          "text": "Pflanzen nehmen es durch Fotosynthese auf."
+          "text": "Magma kühlt ab und erstarrt."
         }
       ],
       "correctOptionIds": [
@@ -3353,8 +3366,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3367,7 +3380,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:238aa240-0c9d-47d7-bd15-fef7741f4770",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3377,7 +3390,7 @@
     "title": null,
     "prompt": "Welche beiden Elemente können durch Zersetzung organischer Stoffe wieder für den Stoffkreislauf verfügbar werden?",
     "explanation": "Bei der Zersetzung werden gebundene Nährstoffe wieder freigesetzt. Die Quelle nennt unter anderem Stickstoff und Phosphor.",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
     "hints": [
       "Gesucht sind zwei wichtige Nährstoffe, die in organischer Substanz gebunden sein können."
@@ -3390,7 +3403,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3399,11 +3412,11 @@
         },
         {
           "id": "b",
-          "text": "Gold und Silber"
+          "text": "Gold und Silber im Gestein"
         },
         {
           "id": "c",
-          "text": "Helium und Neon"
+          "text": "Helium und Neon aus der Luft"
         }
       ],
       "correctOptionIds": [
@@ -3411,8 +3424,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3489,7 +3502,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a2a89f49-4b01-4f99-a0cf-07427dd3ba32",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3512,7 +3525,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3521,11 +3534,11 @@
         },
         {
           "id": "b",
-          "text": "Wasser bleibt immer im selben See."
+          "text": "Wasser bleibt immer im selben See und verdunstet nur dort wieder in die Luft."
         },
         {
           "id": "c",
-          "text": "Verdunstung findet nur im Meer statt."
+          "text": "Verdunstung findet nur über dem Meer statt, nie über dem Land."
         }
       ],
       "correctOptionIds": [
@@ -3533,8 +3546,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3547,7 +3560,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:30239cca-91a4-492f-94b4-26a9b7f787e9",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3582,7 +3595,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3591,11 +3604,11 @@
         },
         {
           "id": "b",
-          "text": "Nur in Wolken."
+          "text": "In Wolken, die tief über dem Erdboden hängen."
         },
         {
           "id": "c",
-          "text": "Ausschließlich in Flaschen."
+          "text": "In offenen Seen und Flüssen an der Oberfläche."
         }
       ],
       "correctOptionIds": [
@@ -3603,8 +3616,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3617,7 +3630,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:76e850f6-475a-4c72-88ba-56734adaabcc",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3646,7 +3659,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3655,11 +3668,11 @@
         },
         {
           "id": "b",
-          "text": "Es besteht immer aus reinem Meerwasser."
+          "text": "Es besteht immer aus salzhaltigem, reinem Meerwasser."
         },
         {
           "id": "c",
-          "text": "Es kann nicht durch Schadstoffe beeinflusst werden."
+          "text": "Es kann grundsätzlich nicht durch Schadstoffe belastet werden."
         }
       ],
       "correctOptionIds": [
@@ -3667,8 +3680,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3681,7 +3694,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4a944241-e5a5-4a00-881e-28646e84ce7e",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3710,7 +3723,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3719,11 +3732,11 @@
         },
         {
           "id": "b",
-          "text": "Geschmolzenes Gestein."
+          "text": "Geschmolzenes Gestein aus dem Erdinneren."
         },
         {
           "id": "c",
-          "text": "Reines Salzwasser."
+          "text": "Feiner Sand, der vom Wind abgelagert wurde."
         }
       ],
       "correctOptionIds": [
@@ -3731,8 +3744,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3745,7 +3758,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:21e2dd4d-ba5e-40b6-8229-41acca4adc32",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3768,7 +3781,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3777,11 +3790,11 @@
         },
         {
           "id": "b",
-          "text": "Humus macht alle Bodenporen luftdicht."
+          "text": "Humus macht alle Bodenporen luftdicht und hält so das Wasser fest."
         },
         {
           "id": "c",
-          "text": "Humus verhindert jede Versickerung."
+          "text": "Humus verhindert, dass Regenwasser überhaupt in den Boden einsickert."
         }
       ],
       "correctOptionIds": [
@@ -3789,8 +3802,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3803,7 +3816,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1e44ca4a-c791-4855-b135-848934bd6744",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3811,7 +3824,7 @@
     "competenceId": "nature.soil.formation-properties",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Warum kann sandiger Boden Wasser meist schneller durchleiten als schluffreicher Boden?",
+    "prompt": "Warum kann sandiger Boden Wasser meist schneller durchleiten als tonreicher Boden?",
     "explanation": "Die Porengröße und Porenverteilung beeinflussen Wassertransport und Speicherung. Sandige Böden leiten Wasser meist schneller weiter.",
     "difficulty": "hard",
     "learningObjective": "Bodenbestandteile und Bodenfunktionen erklären",
@@ -3826,7 +3839,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3835,11 +3848,11 @@
         },
         {
           "id": "b",
-          "text": "Sand besteht ausschließlich aus organischer Substanz."
+          "text": "Sand besteht ausschließlich aus organischer Substanz wie Humus."
         },
         {
           "id": "c",
-          "text": "Ton enthält keine Poren."
+          "text": "Ton enthält überhaupt keine Poren, in denen Wasser fließt."
         }
       ],
       "correctOptionIds": [
@@ -3847,8 +3860,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3861,20 +3874,20 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:88518da3-bae6-464a-804e-3bb689eb2a96",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
-    "topicId": "nature.earth-water-cycles",
-    "competenceId": "nature.water.cycle-states",
+    "topicId": "nature.ecosystems-biodiversity",
+    "competenceId": "nature.ecosystems.food-webs",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Rolle haben Pflanzen am Anfang einer Nahrungskette?",
-    "explanation": "Pflanzen stellen durch Fotosynthese organische Stoffe her. Als Produzenten bilden sie die Grundlage vieler Nahrungsketten.",
+    "prompt": "Wie heißen Tiere, die sich von Pflanzenfressern ernähren, in einer Nahrungskette?",
+    "explanation": "Pflanzen sind Produzenten, Pflanzenfresser sind Konsumenten erster Ordnung. Tiere, die Pflanzenfresser fressen, heißen Konsumenten zweiter Ordnung.",
     "difficulty": "medium",
-    "learningObjective": "Naturkundliche Informationen aus verlässlichen Quellen entnehmen",
+    "learningObjective": "Konsumenten zweiter Ordnung in einer Nahrungskette benennen.",
     "hints": [
-      "Pflanzen übernehmen in der Nahrungskette eine aufbauende Rolle, weil sie Lichtenergie nutzen."
+      "Zähle die Stufen ab den Pflanzen: Wer frisst wen?"
     ],
     "sources": [
       {
@@ -3884,20 +3897,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie bauen mit Fotosynthese organische Stoffe auf"
+          "text": "Konsumenten zweiter Ordnung"
         },
         {
           "id": "b",
-          "text": "Sie zersetzen ausschließlich tote Tiere"
+          "text": "Konsumenten erster Ordnung"
         },
         {
           "id": "c",
-          "text": "Sie entziehen der Luft allen Sauerstoff"
+          "text": "Produzenten"
+        },
+        {
+          "id": "d",
+          "text": "Destruenten"
         }
       ],
       "correctOptionIds": [
@@ -3905,8 +3922,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3919,7 +3936,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:de539eb1-7578-45c1-a288-ab8ca4eea60f",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -3942,20 +3959,20 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie können organischen Kohlenstoff speichern und bei Abbauprozessen wieder freisetzen."
+          "text": "Sie speichern organischen Kohlenstoff und setzen ihn beim Abbau wieder frei."
         },
         {
           "id": "b",
-          "text": "Sie enthalten grundsätzlich keinen Kohlenstoff."
+          "text": "Sie enthalten grundsätzlich keinen Kohlenstoff und sind daran nicht beteiligt."
         },
         {
           "id": "c",
-          "text": "Sie wandeln Kohlenstoff dauerhaft in Sauerstoff um."
+          "text": "Sie wandeln Kohlenstoff dauerhaft in Sauerstoff um und geben ihn an die Luft ab."
         }
       ],
       "correctOptionIds": [
@@ -3963,8 +3980,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4000,7 +4017,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4021,8 +4038,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4035,7 +4052,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:80385647-08ab-4116-b5cf-17e6aea2b68a",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4058,7 +4075,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4067,11 +4084,11 @@
         },
         {
           "id": "b",
-          "text": "Versiegelte Flächen speichern immer mehr Wasser im Boden."
+          "text": "Versiegelte Flächen speichern immer mehr Wasser im Boden darunter."
         },
         {
           "id": "c",
-          "text": "Versiegelung vergrößert die natürliche Bodenporosität."
+          "text": "Versiegelung vergrößert die natürliche Porosität des Bodens deutlich."
         }
       ],
       "correctOptionIds": [
@@ -4079,8 +4096,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4116,7 +4133,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4137,8 +4154,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4151,7 +4168,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b7940b61-9958-4cda-8694-7574deafffe0",
-    "contentVersion": 5,
+    "contentVersion": 7,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4174,7 +4191,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4183,11 +4200,11 @@
         },
         {
           "id": "b",
-          "text": "Sie verhindert jede Bewegung von Tieren."
+          "text": "Sie soll verhindern, dass Tiere zwischen verschiedenen Lebensräumen wandern."
         },
         {
           "id": "c",
-          "text": "Sie macht Lebensräume voneinander unabhängig."
+          "text": "Sie macht einzelne Lebensräume völlig unabhängig voneinander."
         }
       ],
       "correctOptionIds": [
@@ -4195,8 +4212,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4209,7 +4226,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:de824f5c-bbd2-451e-9198-f14991301bff",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4238,16 +4255,16 @@
         "publisher": "Bundesministerium für Umwelt, Klimaschutz, Naturschutz und nukleare Sicherheit"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Natürliche Prozesse sollen sich auf großen Flächen möglichst ungestört entwickeln können."
+          "text": "Natürliche Prozesse sollen auf großen Flächen möglichst ungestört ablaufen."
         },
         {
           "id": "b",
-          "text": "Die Flächen sollen vorrangig für intensive Landwirtschaft genutzt werden."
+          "text": "Die Flächen sollen vorrangig für intensive Land- und Forstwirtschaft genutzt werden."
         },
         {
           "id": "c",
@@ -4259,8 +4276,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4273,7 +4290,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6b08ecd0-9692-482e-95e0-6a4c072d7f20",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4302,7 +4319,7 @@
         "publisher": "Bundesministerium der Justiz"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4311,11 +4328,11 @@
         },
         {
           "id": "b",
-          "text": "Ein Gegenstand wird verbrannt."
+          "text": "Ein Gegenstand wird in einer Anlage verbrannt, um Energie zu gewinnen."
         },
         {
           "id": "c",
-          "text": "Ein Gegenstand wird immer in kleine Teile zerschnitten."
+          "text": "Ein Gegenstand wird immer in kleine Teile zerschnitten und entsorgt."
         }
       ],
       "correctOptionIds": [
@@ -4323,8 +4340,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4337,7 +4354,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f8fd23f6-fe31-48c7-9a7f-425258466924",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4360,20 +4377,20 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Materialien möglichst lange nutzen und Abfälle sowie Ressourcenverbrauch verringern."
+          "text": "Materialien lange nutzen und Abfälle sowie Ressourcenverbrauch verringern."
         },
         {
           "id": "b",
-          "text": "Alle Produkte nach einmaliger Nutzung entsorgen."
+          "text": "Produkte nach einmaliger Nutzung möglichst schnell entsorgen und gleich neu kaufen."
         },
         {
           "id": "c",
-          "text": "Rohstoffe grundsätzlich nur einmal verwenden."
+          "text": "Rohstoffe grundsätzlich nur einmal verwenden und danach verbrennen."
         }
       ],
       "correctOptionIds": [
@@ -4381,8 +4398,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4418,7 +4435,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4439,8 +4456,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4453,7 +4470,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:be1ffa5e-77ed-4b5b-b9cf-640ba6bff850",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4476,7 +4493,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4485,11 +4502,11 @@
         },
         {
           "id": "b",
-          "text": "Sie bestehen immer aus Kunststoff."
+          "text": "Sie bestehen in der Regel aus Kunststoff und gehören deshalb in den Gelben Sack."
         },
         {
           "id": "c",
-          "text": "Sie lösen sich im Altglas vollständig auf."
+          "text": "Sie lösen sich im Altglascontainer auf und verschmutzen das übrige Glas."
         }
       ],
       "correctOptionIds": [
@@ -4497,8 +4514,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4511,7 +4528,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bc2c3c78-81a8-4cb5-b105-a0d0f4cbefbf",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4534,20 +4551,20 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weniger Energiebedarf kann die erforderliche Energieerzeugung und deren Auswirkungen verringern."
+          "text": "Weniger Energiebedarf verringert die nötige Energieerzeugung und ihre Folgen."
         },
         {
           "id": "b",
-          "text": "Energieverbrauch hat grundsätzlich keine Umweltwirkungen."
+          "text": "Energieverbrauch hat grundsätzlich keinerlei Auswirkungen auf Umwelt oder Klima."
         },
         {
           "id": "c",
-          "text": "Energiesparen erhöht immer den Rohstoffverbrauch."
+          "text": "Energiesparen erhöht immer den Rohstoffverbrauch und damit die Umweltbelastung."
         }
       ],
       "correctOptionIds": [
@@ -4555,8 +4572,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4569,7 +4586,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:69b636b4-1c3e-45fe-9f52-db9e5017e695",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4592,7 +4609,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4601,11 +4618,11 @@
         },
         {
           "id": "b",
-          "text": "Sie machen jedes Gewässer automatisch klarer."
+          "text": "Sie machen jedes Gewässer automatisch klarer und sauberer."
         },
         {
           "id": "c",
-          "text": "Sie verhindern die Zersetzung organischer Stoffe."
+          "text": "Sie verhindern vollständig die Zersetzung organischer Stoffe."
         }
       ],
       "correctOptionIds": [
@@ -4613,8 +4630,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4627,7 +4644,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8db2607a-8495-4399-835b-809f0ab89cbb",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4650,7 +4667,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4659,11 +4676,11 @@
         },
         {
           "id": "b",
-          "text": "Alle Blüten regelmäßig entfernen."
+          "text": "Alle Blüten regelmäßig entfernen und den Rasen ständig sehr kurz halten."
         },
         {
           "id": "c",
-          "text": "Jede offene Bodenstelle versiegeln."
+          "text": "Offene Bodenstellen versiegeln und Totholz vollständig entfernen."
         }
       ],
       "correctOptionIds": [
@@ -4671,8 +4688,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4708,7 +4725,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4729,8 +4746,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4743,7 +4760,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ca8ca297-54ad-432a-bcdf-c76f83a6ed28",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4752,7 +4769,7 @@
     "contentType": "single-choice",
     "title": null,
     "prompt": "Warum ist eine pauschale Empfehlung zur Entsorgung für ganz Deutschland manchmal ungenau?",
-    "explanation": "Kommunale Sammelsysteme und örtliche Hinweise können variieren; Aufgaben müssen den Geltungsbereich nennen.",
+    "explanation": "Kommunale Sammelsysteme und örtliche Hinweise können sich unterscheiden. Für die konkrete Entsorgung gelten deshalb die Regeln der eigenen Gemeinde.",
     "difficulty": "medium",
     "learningObjective": "Kommunale Zuständigkeiten und örtliche Entsorgungsregeln einordnen",
     "hints": [
@@ -4772,7 +4789,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4781,11 +4798,11 @@
         },
         {
           "id": "b",
-          "text": "Alle Kommunen verwenden zwingend dieselben Behälterregeln."
+          "text": "Alle Kommunen verwenden zwingend dieselben Behälter- und Trennregeln."
         },
         {
           "id": "c",
-          "text": "Abfälle werden überall identisch behandelt."
+          "text": "Abfälle werden in allen Gemeinden völlig identisch behandelt."
         }
       ],
       "correctOptionIds": [
@@ -4793,8 +4810,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4830,7 +4847,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4851,8 +4868,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4865,7 +4882,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:11ec9383-0477-41fd-81ec-934b25fc13d4",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -4888,7 +4905,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4897,11 +4914,11 @@
         },
         {
           "id": "b",
-          "text": "Lebensmittelproduktion hat keinerlei Auswirkungen auf Ökosysteme."
+          "text": "Lebensmittelproduktion hat keinerlei Auswirkungen auf die Ökosysteme."
         },
         {
           "id": "c",
-          "text": "Biodiversität wird ausschließlich durch Meeresströmungen bestimmt."
+          "text": "Biodiversität wird ausschließlich durch globale Meeresströmungen bestimmt."
         }
       ],
       "correctOptionIds": [
@@ -4909,8 +4926,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4946,7 +4963,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4967,8 +4984,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5004,7 +5021,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5025,8 +5042,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5039,7 +5056,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a5aa8cda-512e-4a6b-9ea7-97214aa1d6a6",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -5068,7 +5085,7 @@
         "publisher": "NABU"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5077,11 +5094,11 @@
         },
         {
           "id": "b",
-          "text": "Sie produzieren Sonnenlicht."
+          "text": "Sie fressen vor allem Pflanzenwurzeln."
         },
         {
           "id": "c",
-          "text": "Sie verwandeln Sand in Glas."
+          "text": "Sie verwandeln Sand im Boden in Gestein."
         }
       ],
       "correctOptionIds": [
@@ -5089,8 +5106,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5126,7 +5143,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5147,8 +5164,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5184,7 +5201,7 @@
         "publisher": "SWR – planet schule"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -5212,8 +5229,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5307,7 +5324,7 @@
         "publisher": "Deutscher Wetterdienst"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -5335,8 +5352,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5372,7 +5389,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5430,8 +5447,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5467,7 +5484,7 @@
         "publisher": "Umweltbundesamt"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -5500,8 +5517,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5537,7 +5554,7 @@
         "publisher": "Bundesministerium der Justiz"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5595,8 +5612,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5638,7 +5655,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -5666,8 +5683,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5680,7 +5697,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7c793cbe-8262-4202-9d4d-8a2d5472f55a",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.nature-environment",
@@ -5703,7 +5720,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5712,11 +5729,11 @@
         },
         {
           "id": "b",
-          "text": "Nur die Farbe des Himmels"
+          "text": "Die Farbe des Himmels und die Form der Wolken über dem Lebensraum"
         },
         {
           "id": "c",
-          "text": "Ausschließlich die Mondphase"
+          "text": "Ausschließlich die Mondphase und die Helligkeit der Sterne in der Nacht"
         }
       ],
       "correctOptionIds": [
@@ -5724,8 +5741,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

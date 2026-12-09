@@ -1,0 +1,390 @@
+
+> nexoria@0.9.6-rc.18 test
+> npm run test:content && npm run test:adaptive
+
+
+> nexoria@0.9.6-rc.18 test:content
+> python -m unittest discover -s tests -p "test_*.py" -v
+
+test_28_tasks_across_seven_subtopics (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_28_tasks_across_seven_subtopics) ... ok
+test_audit_status_and_review_flags (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_audit_status_and_review_flags) ... ok
+test_category_registered_and_active (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_category_registered_and_active) ... ok
+test_difficulty_distribution (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_difficulty_distribution) ... ok
+test_ids_unique_and_non_overlapping (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_ids_unique_and_non_overlapping) ... ok
+test_selectable_precached_and_validated (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_selectable_precached_and_validated) ... ok
+test_selected_answer_keys (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_selected_answer_keys) ... ok
+test_supported_types_and_answer_references (test_brain_teasers_integration.BrainTeasersIntegrationTests.test_supported_types_and_answer_references) ... ok
+test_all_tasks_belong_to_the_language_category (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_all_tasks_belong_to_the_language_category) ... ok
+test_all_tasks_pass_exact_canonical_schema_1_4 (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_all_tasks_pass_exact_canonical_schema_1_4) ... ok
+test_all_tasks_remain_draft_and_schema_1_4 (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_all_tasks_remain_draft_and_schema_1_4) ... ok
+test_category_registry_entry_is_active_and_unique (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_category_registry_entry_is_active_and_unique) ... ok
+test_claim_mapping_covers_all_tasks_and_source_refs_resolve (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_claim_mapping_covers_all_tasks_and_source_refs_resolve) ... ok
+test_competence_references_resolve (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_competence_references_resolve) ... ok
+test_difficulty_distribution_and_expert_challenge (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_difficulty_distribution_and_expert_challenge) ... ok
+test_exactly_100_tasks_and_unique_ids (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_exactly_100_tasks_and_unique_ids) ... ok
+test_global_wrong_answer_review_uses_all_seven_worlds (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_global_wrong_answer_review_uses_all_seven_worlds) ... ok
+test_knowledge_catalog_has_seven_unique_worlds (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_knowledge_catalog_has_seven_unique_worlds) ... ok
+test_no_age_or_difficulty_relabeling (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_no_age_or_difficulty_relabeling) ... ok
+test_no_duplicate_ids_across_existing_knowledge_worlds (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_no_duplicate_ids_across_existing_knowledge_worlds) ... ok
+test_profile_progress_area_is_registered_exactly_once (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_profile_progress_area_is_registered_exactly_once) ... ok
+test_react_knowledge_world_is_registered_exactly_once (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_react_knowledge_world_is_registered_exactly_once) ... ok
+test_service_worker_precaches_language_tasks_exactly_once (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_service_worker_precaches_language_tasks_exactly_once) ... ok
+test_source_task_file_matches_v0510_sha256 (test_language_communication_integration.LanguageCommunicationIntegrationTests.test_source_task_file_matches_v0510_sha256) ... ok
+test_all_nature_tasks_have_at_least_one_hint (test_nature_hints_rc11.NatureHintsRC11Tests.test_all_nature_tasks_have_at_least_one_hint) ... ok
+test_hints_do_not_repeat_full_correct_option_or_expected_answer (test_nature_hints_rc11.NatureHintsRC11Tests.test_hints_do_not_repeat_full_correct_option_or_expected_answer) ... ok
+test_task_ids_remain_unique (test_nature_hints_rc11.NatureHintsRC11Tests.test_task_ids_remain_unique) ... ok
+test_category_is_registered_and_active (test_patterns_integration.PatternsSequencesIntegrationTests.test_category_is_registered_and_active) ... ok
+test_ids_are_unique_and_do_not_overlap_logic_package (test_patterns_integration.PatternsSequencesIntegrationTests.test_ids_are_unique_and_do_not_overlap_logic_package) ... ok
+test_only_supported_task_types_and_difficulty_levels_are_used (test_patterns_integration.PatternsSequencesIntegrationTests.test_only_supported_task_types_and_difficulty_levels_are_used) ... ok
+test_package_has_28_tasks_and_seven_balanced_subtopics (test_patterns_integration.PatternsSequencesIntegrationTests.test_package_has_28_tasks_and_seven_balanced_subtopics) ... ok
+test_patterns_category_is_selectable_and_offline_precached (test_patterns_integration.PatternsSequencesIntegrationTests.test_patterns_category_is_selectable_and_offline_precached) ... ok
+test_reviewed_records_have_valid_review_flags (test_patterns_integration.PatternsSequencesIntegrationTests.test_reviewed_records_have_valid_review_flags) ... ok
+test_rule_examples_have_expected_solutions (test_patterns_integration.PatternsSequencesIntegrationTests.test_rule_examples_have_expected_solutions) ... ok
+test_short_answers_fit_the_ui_input_limit (test_patterns_integration.PatternsSequencesIntegrationTests.test_short_answers_fit_the_ui_input_limit) ... ok
+test_single_choice_references_are_valid_and_distractors_are_distinct (test_patterns_integration.PatternsSequencesIntegrationTests.test_single_choice_references_are_valid_and_distractors_are_distinct) ... ok
+test_imperative_prompt_with_period_is_not_warned_for_missing_question_mark (test_quality_gate.QualityGateTests.test_imperative_prompt_with_period_is_not_warned_for_missing_question_mark) ... ok
+test_normalization_trims_and_folds_case (test_quality_gate.QualityGateTests.test_normalization_trims_and_folds_case) ... ok
+test_quoted_question_with_terminal_period_is_not_warned (test_quality_gate.QualityGateTests.test_quoted_question_with_terminal_period_is_not_warned) ... ok
+test_short_answer_expected_in_answer_set (test_quality_gate.QualityGateTests.test_short_answer_expected_in_answer_set) ... ok
+test_short_answer_expected_must_be_accepted (test_quality_gate.QualityGateTests.test_short_answer_expected_must_be_accepted) ... ok
+test_single_word_answer_options_are_not_automatically_warned (test_quality_gate.QualityGateTests.test_single_word_answer_options_are_not_automatically_warned) ... ok
+test_ambiguous_admission_task_now_states_actual_entry (test_rc13_audit_fixes.RC13AuditFixesTests.test_ambiguous_admission_task_now_states_actual_entry) ... ok
+test_every_content_id_is_unique (test_rc13_audit_fixes.RC13AuditFixesTests.test_every_content_id_is_unique) ... ok
+test_external_source_links_are_identified_as_external (test_rc13_audit_fixes.RC13AuditFixesTests.test_external_source_links_are_identified_as_external) ... ok
+test_kloster_answer_key_matches_explanation (test_rc13_audit_fixes.RC13AuditFixesTests.test_kloster_answer_key_matches_explanation) ... ok
+test_navigation_uses_canonical_page_hash_without_test_query_mode (test_rc13_audit_fixes.RC13AuditFixesTests.test_navigation_uses_canonical_page_hash_without_test_query_mode) ... ok
+test_open_standards_question_is_about_interoperability (test_rc13_audit_fixes.RC13AuditFixesTests.test_open_standards_question_is_about_interoperability) ... ok
+test_release_statuses_are_not_promoted_by_audit_fixes (test_rc13_audit_fixes.RC13AuditFixesTests.test_release_statuses_are_not_promoted_by_audit_fixes) ... ok
+test_runtime_accepts_only_published_tasks (test_rc13_audit_fixes.RC13AuditFixesTests.test_runtime_accepts_only_published_tasks) ... ok
+test_service_worker_uses_network_first_for_content_and_scoped_cache_cleanup (test_rc13_audit_fixes.RC13AuditFixesTests.test_service_worker_uses_network_first_for_content_and_scoped_cache_cleanup) ... ok
+test_short_answer_normalization_and_variants (test_rc13_audit_fixes.RC13AuditFixesTests.test_short_answer_normalization_and_variants) ... ok
+test_source_names_no_longer_replace_subject_knowledge_in_prompts (test_rc13_audit_fixes.RC13AuditFixesTests.test_source_names_no_longer_replace_subject_knowledge_in_prompts) ... ok
+test_balance_question_does_not_contain_its_answer (test_rc14_audit_fixes.RC14ContentFixesTests.test_balance_question_does_not_contain_its_answer) ... ok
+test_corrected_tasks_have_bumped_content_versions (test_rc14_audit_fixes.RC14ContentFixesTests.test_corrected_tasks_have_bumped_content_versions) ... ok
+test_editorial_copy_carries_the_same_corrections (test_rc14_audit_fixes.RC14ContentFixesTests.test_editorial_copy_carries_the_same_corrections) ... ok
+test_mansa_musa_question_asks_for_a_person_not_a_year (test_rc14_audit_fixes.RC14ContentFixesTests.test_mansa_musa_question_asks_for_a_person_not_a_year) ... ok
+test_deploy_workflow_runs_quality_checks_before_build (test_rc14_audit_fixes.RC14RuntimeFixesTests.test_deploy_workflow_runs_quality_checks_before_build) ... ok
+test_learning_history_failure_does_not_block_knowledge_worlds (test_rc14_audit_fixes.RC14RuntimeFixesTests.test_learning_history_failure_does_not_block_knowledge_worlds) ... ok
+test_single_shared_world_catalogue (test_rc14_audit_fixes.RC14RuntimeFixesTests.test_single_shared_world_catalogue) ... ok
+test_start_page_counts_only_published_failures (test_rc14_audit_fixes.RC14RuntimeFixesTests.test_start_page_counts_only_published_failures) ... ok
+test_superseded_load_does_not_reset_state (test_rc14_audit_fixes.RC14RuntimeFixesTests.test_superseded_load_does_not_reset_state) ... ok
+test_correct_answer_is_never_clearly_the_longest (test_rc15_open_points.ContentTests.test_correct_answer_is_never_clearly_the_longest) ... ok
+test_editorial_mirror_is_identical_to_runtime_content (test_rc15_open_points.ContentTests.test_editorial_mirror_is_identical_to_runtime_content) ... ok
+test_matching_tasks_have_at_least_three_pairs (test_rc15_open_points.ContentTests.test_matching_tasks_have_at_least_three_pairs) ... ok
+test_noticeable_length_bias_stays_low (test_rc15_open_points.ContentTests.test_noticeable_length_bias_stays_low) ... ok
+test_ordering_tasks_have_at_least_three_items (test_rc15_open_points.ContentTests.test_ordering_tasks_have_at_least_three_items) ... ok
+test_selected_short_answers_accept_variants (test_rc15_open_points.ContentTests.test_selected_short_answers_accept_variants) ... ok
+test_both_task_pages_use_shared_tolerant_matching (test_rc15_open_points.RuntimeTests.test_both_task_pages_use_shared_tolerant_matching) ... ok
+test_content_is_revalidated_not_redownloaded (test_rc15_open_points.RuntimeTests.test_content_is_revalidated_not_redownloaded) ... ok
+test_history_shows_task_labels (test_rc15_open_points.RuntimeTests.test_history_shows_task_labels) ... ok
+test_learning_tab_stays_independent_placeholder (test_rc15_open_points.RuntimeTests.test_learning_tab_stays_independent_placeholder) ... ok
+test_ordering_never_starts_solved (test_rc15_open_points.RuntimeTests.test_ordering_never_starts_solved) ... ok
+test_page_errors_keep_navigation (test_rc15_open_points.RuntimeTests.test_page_errors_keep_navigation) ... ok
+test_theme_is_applied_before_first_paint (test_rc15_open_points.RuntimeTests.test_theme_is_applied_before_first_paint) ... ok
+test_thinking_round_has_exit_hints_and_wrong_marking (test_rc15_open_points.RuntimeTests.test_thinking_round_has_exit_hints_and_wrong_marking) ... ok
+test_workflow_checks_content_mirror (test_rc15_open_points.RuntimeTests.test_workflow_checks_content_mirror) ... ok
+test_correct_answer_is_longest_no_more_often_than_chance (test_rc16_editorial_review.AnswerLengthBalanceTests.test_correct_answer_is_longest_no_more_often_than_chance) ... ok
+test_correct_answer_is_not_systematically_shortest (test_rc16_editorial_review.AnswerLengthBalanceTests.test_correct_answer_is_not_systematically_shortest) ... ok
+test_editorial_process_is_documented_for_future_content (test_rc16_editorial_review.EditorialReviewTests.test_editorial_process_is_documented_for_future_content) ... ok
+test_every_published_task_has_complete_review (test_rc16_editorial_review.EditorialReviewTests.test_every_published_task_has_complete_review) ... ok
+test_no_pending_review_markers_in_task_files (test_rc16_editorial_review.EditorialReviewTests.test_no_pending_review_markers_in_task_files) ... ok
+test_release_gate_rejects_pending_or_incomplete_review (test_rc16_editorial_review.EditorialReviewTests.test_release_gate_rejects_pending_or_incomplete_review) ... ok
+test_technology_batch_sync_cannot_overwrite_reviewed_tasks (test_rc16_editorial_review.EditorialReviewTests.test_technology_batch_sync_cannot_overwrite_reviewed_tasks) ... ok
+test_neighbouring_angle_prompt_matches_answer (test_rc16_editorial_review.ReviewFindingsTests.test_neighbouring_angle_prompt_matches_answer) ... ok
+test_no_exact_duplicate_prompts_within_a_world (test_rc16_editorial_review.ReviewFindingsTests.test_no_exact_duplicate_prompts_within_a_world) ... ok
+test_twelve_coin_task_has_unique_answer (test_rc16_editorial_review.ReviewFindingsTests.test_twelve_coin_task_has_unique_answer) ... ok
+test_all_fixed_service_worker_assets_exist (test_release_integrity.ReleaseIntegrityTests.test_all_fixed_service_worker_assets_exist) ... ok
+test_all_twelve_task_packages_are_present_in_service_worker_precache (test_release_integrity.ReleaseIntegrityTests.test_all_twelve_task_packages_are_present_in_service_worker_precache) ... ok
+test_manifest_icons_exist (test_release_integrity.ReleaseIntegrityTests.test_manifest_icons_exist) ... ok
+test_public_runtime_inventory_contains_only_published_or_retired_records (test_release_integrity.ReleaseIntegrityTests.test_public_runtime_inventory_contains_only_published_or_retired_records) ... ok
+test_all_science_tasks_are_reviewed_and_have_review_metadata (test_science_space_integration.ScienceSpaceIntegrationTests.test_all_science_tasks_are_reviewed_and_have_review_metadata) ... ok
+test_category_is_active_in_registry (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui (test_science_space_integration.ScienceSpaceIntegrationTests.test_category_is_registered_in_knowledge_ui) ... ok
+test_science_tasks_have_sources_and_claim_mapping (test_science_space_integration.ScienceSpaceIntegrationTests.test_science_tasks_have_sources_and_claim_mapping) ... ok
+test_28_tasks_across_seven_subtopics (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_28_tasks_across_seven_subtopics) ... ok
+test_all_draft_and_technical_check_false (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_all_draft_and_technical_check_false) ... ok
+test_category_registered_and_active (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_category_registered_and_active) ... ok
+test_difficulty_distribution_is_recorded (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_difficulty_distribution_is_recorded) ... ok
+test_ids_unique_and_do_not_overlap_existing_thinking_content (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_ids_unique_and_do_not_overlap_existing_thinking_content) ... ok
+test_key_spatial_calculations (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_key_spatial_calculations) ... ok
+test_mirror_tasks_cover_origin_and_shifted_axes (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_mirror_tasks_cover_origin_and_shifted_axes) ... ok
+test_selectable_and_offline_precached (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_selectable_and_offline_precached) ... ok
+test_supported_task_types_and_answer_references (test_spatial_thinking_integration.SpatialThinkingIntegrationTests.test_supported_task_types_and_answer_references) ... ok
+test_all_100_tasks_are_available_and_audited (test_sport_movement_integration.SportMovementIntegrationTests.test_all_100_tasks_are_available_and_audited) ... ok
+test_category_is_active_in_registry (test_sport_movement_integration.SportMovementIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui_and_precache (test_sport_movement_integration.SportMovementIntegrationTests.test_category_is_registered_in_knowledge_ui_and_precache) ... ok
+test_claim_mapping_covers_every_task (test_sport_movement_integration.SportMovementIntegrationTests.test_claim_mapping_covers_every_task) ... ok
+test_28_tasks_across_seven_balanced_subtopics (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_28_tasks_across_seven_balanced_subtopics) ... ok
+test_category_registered_and_active (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_category_registered_and_active) ... ok
+test_difficulty_distribution (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_difficulty_distribution) ... ok
+test_ids_unique_and_non_overlapping (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_ids_unique_and_non_overlapping) ... ok
+test_key_solutions (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_key_solutions) ... ok
+test_reviewed_records_have_valid_review_flags (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_reviewed_records_have_valid_review_flags) ... ok
+test_selectable_and_offline_precached_and_validator_includes_file (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_selectable_and_offline_precached_and_validator_includes_file) ... ok
+test_supported_types_and_answer_references (test_strategy_planning_integration.StrategyPlanningIntegrationTests.test_supported_types_and_answer_references) ... ok
+test_all_100_tasks_are_available_and_audited (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_all_100_tasks_are_available_and_audited) ... ok
+test_category_is_active_in_registry (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_active_in_registry) ... ok
+test_category_is_registered_in_knowledge_ui_and_precache (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_category_is_registered_in_knowledge_ui_and_precache) ... ok
+test_claim_mapping_covers_every_task (test_technology_digital_integration.TechnologyDigitalIntegrationTests.test_claim_mapping_covers_every_task) ... ok
+test_all_five_modules_have_six_tasks (test_thinking_integration.ThinkingIntegrationTests.test_all_five_modules_have_six_tasks) ... ok
+test_answer_references_and_short_answer_acceptance_are_consistent (test_thinking_integration.ThinkingIntegrationTests.test_answer_references_and_short_answer_acceptance_are_consistent) ... ok
+test_category_exists_and_is_active (test_thinking_integration.ThinkingIntegrationTests.test_category_exists_and_is_active) ... ok
+test_contradictory_pet_assignment_is_detected (test_thinking_integration.ThinkingIntegrationTests.test_contradictory_pet_assignment_is_detected) ... ok
+test_cookie_statements_do_not_identify_a_unique_taker (test_thinking_integration.ThinkingIntegrationTests.test_cookie_statements_do_not_identify_a_unique_taker) ... ok
+test_difficulty_distribution_is_balanced (test_thinking_integration.ThinkingIntegrationTests.test_difficulty_distribution_is_balanced) ... ok
+test_ids_are_unique_and_stable_uuid_records (test_thinking_integration.ThinkingIntegrationTests.test_ids_are_unique_and_stable_uuid_records) ... ok
+test_learning_results_use_existing_local_storage_service (test_thinking_integration.ThinkingIntegrationTests.test_learning_results_use_existing_local_storage_service) ... ok
+test_payload_types_are_supported_by_the_thinking_ui (test_thinking_integration.ThinkingIntegrationTests.test_payload_types_are_supported_by_the_thinking_ui) ... ok
+test_pilot_contains_thirty_validly_routed_tasks (test_thinking_integration.ThinkingIntegrationTests.test_pilot_contains_thirty_validly_routed_tasks) ... ok
+test_pilot_content_is_precached_for_offline_use (test_thinking_integration.ThinkingIntegrationTests.test_pilot_content_is_precached_for_offline_use) ... ok
+test_three_box_truth_puzzle_has_unique_solution (test_thinking_integration.ThinkingIntegrationTests.test_three_box_truth_puzzle_has_unique_solution) ... ok
+test_all_142_tasks_have_schema_14_and_calibrated_age_ranges (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_all_142_tasks_have_schema_14_and_calibrated_age_ranges) ... ok
+test_all_five_categories_have_age_range (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_all_five_categories_have_age_range) ... ok
+test_correct_answer_text_is_not_repeated_verbatim_in_hints (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_correct_answer_text_is_not_repeated_verbatim_in_hints) ... ok
+test_logic_puzzle_closes_the_person_set (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_logic_puzzle_closes_the_person_set) ... ok
+test_pattern_block_has_fixed_start_and_no_cyclic_shift (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_pattern_block_has_fixed_start_and_no_cyclic_shift) ... ok
+test_seating_task_requires_actual_spatial_inference (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_seating_task_requires_actual_spatial_inference) ... ok
+test_short_answer_values_fit_input_length (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_short_answer_values_fit_input_length) ... ok
+test_symbol_block_has_one_unique_incorrect_option (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_symbol_block_has_one_unique_incorrect_option) ... ok
+test_ui_does_not_enforce_two_word_answer_limit (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_ui_does_not_enforce_two_word_answer_limit) ... ok
+test_ui_orders_tasks_by_increasing_difficulty (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_ui_orders_tasks_by_increasing_difficulty) ... ok
+test_weighing_explanations_cover_all_branches (test_thinking_rc9_quality.ThinkingRC9QualityTests.test_weighing_explanations_cover_all_branches) ... ok
+test_domain_mismatch (test_validator.ContentTests.test_domain_mismatch) ... ok
+test_duplicate_option_ids (test_validator.ContentTests.test_duplicate_option_ids) ... ok
+test_knowledge_registry_is_active (test_validator.ContentTests.test_knowledge_registry_is_active) ... ok
+test_nature_environment_category_records (test_validator.ContentTests.test_nature_environment_category_records) ... ok
+test_numbers_mathematics_category_records (test_validator.ContentTests.test_numbers_mathematics_category_records) ... ok
+test_published_with_failed_check (test_validator.ContentTests.test_published_with_failed_check) ... ok
+test_published_without_review (test_validator.ContentTests.test_published_without_review) ... ok
+test_thinking_logic_pilot_records (test_validator.ContentTests.test_thinking_logic_pilot_records) ... ok
+test_unknown_category (test_validator.ContentTests.test_unknown_category) ... ok
+test_valid_draft (test_validator.ContentTests.test_valid_draft) ... ok
+
+----------------------------------------------------------------------
+Ran 153 tests in 0.811s
+
+OK
+
+> nexoria@0.9.6-rc.18 test:adaptive
+> node --test tests/adaptiveDifficulty.test.mjs tests/taskSelection.test.mjs tests/languageCommunicationIntegration.test.mjs tests/thinkingTaskOrder.test.mjs tests/deploymentSanitization.test.mjs tests/sourceImports.test.mjs tests/answerMatching.test.mjs tests/contentCatalog.test.mjs
+
+TAP version 13
+# Subtest: easy preference keeps every task and ranks selected difficulty first
+ok 1 - easy preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 1.764482
+  type: 'test'
+  ...
+# Subtest: medium preference keeps every task and ranks selected difficulty first
+ok 2 - medium preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 0.114563
+  type: 'test'
+  ...
+# Subtest: hard preference keeps every task and ranks selected difficulty first
+ok 3 - hard preference keeps every task and ranks selected difficulty first
+  ---
+  duration_ms: 0.157968
+  type: 'test'
+  ...
+# Subtest: unknown and legacy adaptive preferences safely map to medium
+ok 4 - unknown and legacy adaptive preferences safely map to medium
+  ---
+  duration_ms: 0.102512
+  type: 'test'
+  ...
+# Subtest: difficulty ranking never filters out a level
+ok 5 - difficulty ranking never filters out a level
+  ---
+  duration_ms: 0.954396
+  type: 'test'
+  ...
+# Subtest: declared rules still work
+ok 6 - declared rules still work
+  ---
+  duration_ms: 1.254044
+  type: 'test'
+  ...
+# Subtest: leading articles, punctuation, hyphens and umlauts are tolerated
+ok 7 - leading articles, punctuation, hyphens and umlauts are tolerated
+  ---
+  duration_ms: 1.769563
+  type: 'test'
+  ...
+# Subtest: number words map to digits
+ok 8 - number words map to digits
+  ---
+  duration_ms: 1.759584
+  type: 'test'
+  ...
+# Subtest: different answers stay different
+ok 9 - different answers stay different
+  ---
+  duration_ms: 0.449837
+  type: 'test'
+  ...
+# Subtest: ordering never starts in the solved order
+ok 10 - ordering never starts in the solved order
+  ---
+  duration_ms: 2.99671
+  type: 'test'
+  ...
+# Subtest: catalog lists only published knowledge tasks per world
+ok 11 - catalog lists only published knowledge tasks per world
+  ---
+  duration_ms: 6.255636
+  type: 'test'
+  ...
+# Subtest: removes editorial batches and excludes every non-published task from deployment
+ok 12 - removes editorial batches and excludes every non-published task from deployment
+  ---
+  duration_ms: 57.650587
+  type: 'test'
+  ...
+# Subtest: removes a draft outside a batch directory in production mode
+ok 13 - removes a draft outside a batch directory in production mode
+  ---
+  duration_ms: 66.221783
+  type: 'test'
+  ...
+# Subtest: removes standalone batch manifests and editorial manifests from deployment
+ok 14 - removes standalone batch manifests and editorial manifests from deployment
+  ---
+  duration_ms: 66.714878
+  type: 'test'
+  ...
+# Subtest: Sprache & Kommunikation: 100 Single-Choice-Datensätze sind veröffentlicht oder ausgemustert
+ok 15 - Sprache & Kommunikation: 100 Single-Choice-Datensätze sind veröffentlicht oder ausgemustert
+  ---
+  duration_ms: 0.986688
+  type: 'test'
+  ...
+# Subtest: Wissenskatalog enthält sieben eindeutige Wissenswelten
+ok 16 - Wissenskatalog enthält sieben eindeutige Wissenswelten
+  ---
+  duration_ms: 0.315392
+  type: 'test'
+  ...
+# Subtest: Wissenswelt ist in der App genau einmal registriert
+ok 17 - Wissenswelt ist in der App genau einmal registriert
+  ---
+  duration_ms: 0.172621
+  type: 'test'
+  ...
+# Subtest: Offline-Precache enthält die Sprachaufgaben-Datei genau einmal
+ok 18 - Offline-Precache enthält die Sprachaufgaben-Datei genau einmal
+  ---
+  duration_ms: 0.225949
+  type: 'test'
+  ...
+# Subtest: easy-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 19 - easy-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 2.671912
+  type: 'test'
+  ...
+# Subtest: medium-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 20 - medium-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 0.240752
+  type: 'test'
+  ...
+# Subtest: hard-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+ok 21 - hard-Präferenz sortiert Sprache-Aufgaben, ohne Aufgaben zu entfernen
+  ---
+  duration_ms: 0.243558
+  type: 'test'
+  ...
+# Subtest: Lernpriorisierung erhält die vollständige 100-Aufgaben-Menge
+ok 22 - Lernpriorisierung erhält die vollständige 100-Aufgaben-Menge
+  ---
+  duration_ms: 0.28048
+  type: 'test'
+  ...
+# Subtest: all relative source imports resolve to files in the repository
+ok 23 - all relative source imports resolve to files in the repository
+  ---
+  duration_ms: 34.647413
+  type: 'test'
+  ...
+# Subtest: unseen tasks are prioritized, but answered tasks remain in the pool
+ok 24 - unseen tasks are prioritized, but answered tasks remain in the pool
+  ---
+  duration_ms: 1.400127
+  type: 'test'
+  ...
+# Subtest: open failures precede previously answered tasks after all have been attempted
+ok 25 - open failures precede previously answered tasks after all have been attempted
+  ---
+  duration_ms: 0.176651
+  type: 'test'
+  ...
+# Subtest: a completed cycle keeps the full task pool available
+ok 26 - a completed cycle keeps the full task pool available
+  ---
+  duration_ms: 1.199248
+  type: 'test'
+  ...
+# Subtest: latest attempt determines whether a task is an open failure
+ok 27 - latest attempt determines whether a task is an open failure
+  ---
+  duration_ms: 0.360917
+  type: 'test'
+  ...
+# Subtest: 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+ok 28 - 22 correct and 3 incorrect tasks do not collapse selection to 3 tasks
+  ---
+  duration_ms: 0.28687
+  type: 'test'
+  ...
+# Subtest: knowledge retry count excludes thinking failures and resolved knowledge tasks
+ok 29 - knowledge retry count excludes thinking failures and resolved knowledge tasks
+  ---
+  duration_ms: 0.185353
+  type: 'test'
+  ...
+# Subtest: knowledge retry count still recognizes legacy nature results without categoryId
+ok 30 - knowledge retry count still recognizes legacy nature results without categoryId
+  ---
+  duration_ms: 0.203293
+  type: 'test'
+  ...
+# Subtest: competence history filters by competenceId before selecting latest task results
+ok 31 - competence history filters by competenceId before selecting latest task results
+  ---
+  duration_ms: 0.133353
+  type: 'test'
+  ...
+# Subtest: knowledge retry count ignores failures of tasks that are no longer published
+ok 32 - knowledge retry count ignores failures of tasks that are no longer published
+  ---
+  duration_ms: 0.259988
+  type: 'test'
+  ...
+# Subtest: thinking tasks are ordered easy, medium, hard
+ok 33 - thinking tasks are ordered easy, medium, hard
+  ---
+  duration_ms: 1.367129
+  type: 'test'
+  ...
+# Subtest: difficulty ordering preserves authored order within each level
+ok 34 - difficulty ordering preserves authored order within each level
+  ---
+  duration_ms: 0.201087
+  type: 'test'
+  ...
+# Subtest: ordering does not mutate the source array
+ok 35 - ordering does not mutate the source array
+  ---
+  duration_ms: 0.141233
+  type: 'test'
+  ...
+1..35
+# tests 35
+# suites 0
+# pass 35
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 298.780646

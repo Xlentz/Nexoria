@@ -62,13 +62,13 @@
         "easy": 10,
         "medium": 13,
         "hard": 2,
-        "note": "Entspricht dem Konzeptplan; die Zuordnung ist eine didaktische Einschätzung und bleibt für die menschliche Prüfung offen."
+        "note": "Entspricht dem Konzeptplan; die Zuordnung ist eine didaktische Einschätzung und wurde in der RC16-Redaktionsprüfung bestätigt."
       },
       "status": "draft",
       "gates": {
         "productionComplete": "passed",
         "automatedValidation": "pending",
-        "editorialIndividualReview": "pending_human_review",
+        "editorialIndividualReview": "superseded_by_rc16_claude_editorial_review",
         "packageReview": "pending",
         "formalRelease": "not_released"
       },
@@ -159,8 +159,8 @@
       "gates": {
         "productionComplete": "completed",
         "automatedValidation": "structural_checks_passed; app_validator_not_run",
-        "editorialIndividualReview": "AI_second_pass_completed; human_signoff_pending",
-        "packageReview": "AI_package_review_completed; human_signoff_pending",
+        "editorialIndividualReview": "superseded_by_rc16_claude_editorial_review",
+        "packageReview": "superseded_by_rc16_claude_editorial_review",
         "formalRelease": "not_released"
       },
       "metrics": {

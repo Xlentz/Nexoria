@@ -19,7 +19,7 @@
       "Prüfe anschließend, was für alle Blumen gilt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -40,8 +40,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -75,7 +75,7 @@
       "Wer ist langsamer als Ben?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Leon",
       "acceptedAnswers": [
@@ -88,8 +88,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -123,7 +123,7 @@
       "Welche Getränke bleiben für Oskar noch übrig?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Tee",
       "acceptedAnswers": [
@@ -136,8 +136,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -171,7 +171,7 @@
       "Welche Bedingung muss erfüllt sein, damit die Tür offen ist?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -192,8 +192,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -210,7 +210,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:39420222-056b-4048-9cdd-520349bac035",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -218,7 +218,7 @@
     "competenceId": "thinking.logic.truth-lies.consistency",
     "contentType": "single-choice",
     "title": "L05 – Die drei Kisten",
-    "prompt": "Anna sagt immer die Wahrheit. Ben lügt immer. Anna sagt: „Der Schatz liegt in der roten Kiste.“ Ben sagt: „Der Schatz liegt nicht in der roten Kiste.“ In welcher Kiste liegt der Schatz?",
+    "prompt": "Es gibt eine rote, eine blaue und eine grüne Kiste. Anna sagt immer die Wahrheit. Ben lügt immer. Anna sagt: „Der Schatz liegt in der roten Kiste.“ Ben sagt: „Der Schatz liegt nicht in der roten Kiste.“ In welcher Kiste liegt der Schatz?",
     "explanation": "Anna sagt immer die Wahrheit. Ihre Aussage ist daher richtig: Der Schatz liegt in der roten Kiste. Bens gegenteilige Aussage ist falsch.",
     "difficulty": "medium",
     "learningObjective": "Aussagen anhand bekannter Wahrheitsbedingungen bewerten.",
@@ -227,7 +227,7 @@
       "Welche Kiste nennt Anna?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -248,8 +248,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -283,7 +283,7 @@
       "Chris kommt erst nach Bea."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Alex",
       "acceptedAnswers": [
@@ -296,8 +296,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -331,7 +331,7 @@
       "Streiche die beiden Farben, die ausgeschlossen wurden."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Blau",
       "acceptedAnswers": [
@@ -344,8 +344,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -379,7 +379,7 @@
       "Nutze anschließend beide Bedingungen, die sich auf die Person vor Alex und die Person hinter dieser Person beziehen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Bea",
       "acceptedAnswers": [
@@ -392,8 +392,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -427,7 +427,7 @@
       "Ella gehört ausdrücklich zum Chor."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -448,8 +448,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -466,7 +466,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a7d6a602-d004-4af9-92b7-8abab0c22673",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -483,12 +483,19 @@
       "Vergleiche die beschriebene Kugel mit dieser vollständigen Farbliste."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Der rote Ball liegt nicht in der Kiste.",
       "acceptedAnswers": [
         "Der rote Ball liegt nicht in der Kiste.",
-        "Der rote Ball liegt nicht in der Kiste"
+        "Der rote Ball liegt nicht in der Kiste",
+        "nicht in der Kiste",
+        "liegt nicht in der Kiste",
+        "Er liegt nicht in der Kiste",
+        "Er ist nicht in der Kiste",
+        "Der Ball ist nicht in der Kiste",
+        "Der rote Ball ist nicht in der Kiste",
+        "Er gehört nicht in die Kiste"
       ],
       "normalization": [
         "trim",
@@ -497,8 +504,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -532,7 +539,7 @@
       "Frage dich, ob die Lampe auch aus einem anderen Grund leuchten könnte."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -553,8 +560,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -588,7 +595,7 @@
       "Paul ist bereits im Raum."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -609,8 +616,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -644,7 +651,7 @@
       "Welche davon ist gerade?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "4",
       "acceptedAnswers": [
@@ -657,8 +664,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -692,7 +699,7 @@
       "Wer steht zwischen Lea und Nuri?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Tom",
       "acceptedAnswers": [
@@ -705,8 +712,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -740,7 +747,7 @@
       "Welche der beiden übrigen Farben darf Anna nicht haben?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Gelb",
       "acceptedAnswers": [
@@ -753,8 +760,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -771,7 +778,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:b2ffbe41-a141-4e6b-b1fc-081a5dd0d180",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -788,16 +795,16 @@
       "Prüfe, welche Tiere für Noah und Leon übrig bleiben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l16-opt-a",
-          "text": "Den Hund."
+          "text": "Den Hund, weil Noah ihn nicht hat."
         },
         {
           "id": "l16-opt-b",
-          "text": "Den Fisch."
+          "text": "Den Fisch, weil Mia schon die Katze hat."
         },
         {
           "id": "l16-opt-c",
@@ -809,8 +816,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -844,7 +851,7 @@
       "Wende nun die Einschränkungen für Lina und Sara gemeinsam an."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Wasser",
       "acceptedAnswers": [
@@ -857,8 +864,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -892,7 +899,7 @@
       "Platz 1 ist für Mara ausgeschlossen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "3",
       "acceptedAnswers": [
@@ -905,8 +912,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -940,7 +947,7 @@
       "Aylin muss das Abenteuerbuch haben."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Weltraum",
       "acceptedAnswers": [
@@ -953,8 +960,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -988,7 +995,7 @@
       "Gesucht ist der Fall mit genau einer wahren Aussage."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1009,8 +1016,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1027,7 +1034,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:3d66b203-3d66-45a9-ade4-6656330ecf83",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1044,16 +1051,16 @@
       "Prüfe danach: Was wäre, wenn Kim lügt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l21-opt-a",
-          "text": "Ja, Kim ist ehrlich."
+          "text": "Ja, Kim ist ehrlich und gibt es zu."
         },
         {
           "id": "l21-opt-b",
-          "text": "Ja, Kim ist ein Schwindler."
+          "text": "Ja, Kim ist ein Schwindler, wie er sagt."
         },
         {
           "id": "l21-opt-c",
@@ -1065,8 +1072,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1083,7 +1090,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:620e90d2-4b33-402c-b05f-40e33edbbf28",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1100,11 +1107,19 @@
       "Zähle in jedem Fall, wie viele Aussagen wahr sind, und vergleiche das Ergebnis mit der Bedingung."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Das lässt sich nicht eindeutig bestimmen.",
       "acceptedAnswers": [
-        "Das lässt sich nicht eindeutig bestimmen."
+        "Das lässt sich nicht eindeutig bestimmen.",
+        "nicht eindeutig",
+        "nicht eindeutig bestimmbar",
+        "nicht bestimmbar",
+        "das lässt sich nicht bestimmen",
+        "kann man nicht sagen",
+        "man kann es nicht wissen",
+        "unklar",
+        "unbestimmt"
       ],
       "normalization": [
         "trim",
@@ -1113,8 +1128,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1131,7 +1146,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:57d72060-1460-4c38-aa44-50863a079d99",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1148,16 +1163,16 @@
       "Prüfe, ob beide möglichen Räume die Bedingung erfüllen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l23-opt-a",
-          "text": "Er liegt im roten Raum."
+          "text": "Er liegt sicher im roten Raum."
         },
         {
           "id": "l23-opt-b",
-          "text": "Er liegt im blauen Raum."
+          "text": "Er liegt sicher im blauen Raum."
         },
         {
           "id": "l23-opt-c",
@@ -1169,8 +1184,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1187,7 +1202,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:88a2c46e-7f46-428b-812e-539a50e32a0f",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1204,16 +1219,16 @@
       "Was folgt dann laut Satz?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l24-opt-a",
-          "text": "Der Satz ist eindeutig wahr."
+          "text": "Der Satz ist eindeutig und immer wahr."
         },
         {
           "id": "l24-opt-b",
-          "text": "Der Satz ist eindeutig falsch."
+          "text": "Der Satz ist eindeutig und immer falsch."
         },
         {
           "id": "l24-opt-c",
@@ -1225,8 +1240,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1260,7 +1275,7 @@
       "Wessen Schuhe waren ausdrücklich trocken?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Karim",
       "acceptedAnswers": [
@@ -1273,8 +1288,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1291,7 +1306,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b5ef89f-0405-4d42-8079-1f5b5e502d16",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1308,12 +1323,12 @@
       "Das Fenster ist offen und der Ball passt hindurch."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l26-opt-a",
-          "text": "Der Hausmeister hat ihn gebracht."
+          "text": "Der Hausmeister hat ihn durch die Tür gebracht."
         },
         {
           "id": "l26-opt-b",
@@ -1321,7 +1336,7 @@
         },
         {
           "id": "l26-opt-c",
-          "text": "Ein Schüler muss die Tür geöffnet haben."
+          "text": "Ein Schüler muss vorher die Tür geöffnet haben."
         }
       ],
       "correctOptionIds": [
@@ -1329,8 +1344,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1347,7 +1362,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:049b2a8c-c78c-4046-a88c-bf2c33a9c86b",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1364,16 +1379,16 @@
       "Mehrere Erklärungen können zu den Aussagen passen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l27-opt-a",
-          "text": "Nia war es."
+          "text": "Nia war es, denn Omar hat sie beobachtet und beschuldigt."
         },
         {
           "id": "l27-opt-b",
-          "text": "Omar war es."
+          "text": "Omar war es, denn Pia will ihn mit ihrer Aussage nur schützen."
         },
         {
           "id": "l27-opt-c",
@@ -1385,8 +1400,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1403,7 +1418,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:3c512c89-d2a1-409a-893b-24b3d2b24ccb",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1420,16 +1435,16 @@
       "Bleiben danach noch mehrere Personen übrig?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l28-opt-a",
-          "text": "Ava nahm den Schlüssel."
+          "text": "Ava nahm den Schlüssel sicher."
         },
         {
           "id": "l28-opt-b",
-          "text": "Ben nahm den Schlüssel."
+          "text": "Ben nahm den Schlüssel sicher."
         },
         {
           "id": "l28-opt-c",
@@ -1441,8 +1456,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1476,7 +1491,7 @@
       "Wer bleibt aus der Dreiergruppe übrig?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Sam",
       "acceptedAnswers": [
@@ -1489,8 +1504,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1507,7 +1522,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:79b190fc-528b-42a1-b552-fa4b50b3d938",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
@@ -1524,20 +1539,20 @@
       "Gibt es eine Aussage, die das Nehmen des Apfels direkt belegt?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "l30-opt-a",
-          "text": "Lina."
+          "text": "Lina, weil ihre Aussage über Tom falsch sein muss."
         },
         {
           "id": "l30-opt-b",
-          "text": "Tom."
+          "text": "Tom, weil er als Einziger in der Küche war."
         },
         {
           "id": "l30-opt-c",
-          "text": "Mira."
+          "text": "Mira, weil sie Lina ablenken wollte."
         },
         {
           "id": "l30-opt-d",
@@ -1549,8 +1564,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

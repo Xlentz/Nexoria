@@ -10,7 +10,7 @@ class BrainTeasersIntegrationTests(unittest.TestCase):
         for path in ['logic-reasoning','patterns-sequences','spatial-thinking','strategy-planning']:
             cls.existing += json.loads((BASE/f'content/logic/{path}/tasks.json').read_text(encoding='utf-8'))
         cls.registry=json.loads((BASE/'public/content/registry/category-registry.json').read_text(encoding='utf-8'))
-        cls.page=(BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
+        cls.page='\n'.join((BASE/'src/features/logic/{}'.format(name)).read_text(encoding='utf-8') for name in ('ThinkingPage.tsx', 'thinkingContent.ts'))  # RC15: catalogue moved to thinkingContent.ts
         cls.sw=(BASE/'scripts/generate-sw.mjs').read_text(encoding='utf-8')
         cls.package=json.loads((BASE/'package.json').read_text(encoding='utf-8'))
     def test_category_registered_and_active(self):
@@ -37,9 +37,9 @@ class BrainTeasersIntegrationTests(unittest.TestCase):
                 self.assertEqual(p['normalization'],['trim','case-insensitive','collapse-whitespace'])
     def test_audit_status_and_review_flags(self):
         for x in self.records:
-            self.assertIn(x['status'], {'reviewed', 'retired'}); self.assertTrue(x['review']['checks']['factual'])
+            self.assertIn(x['status'], {'published', 'retired'}); self.assertTrue(x['review']['checks']['factual'])  # RC15: content/ mirrors public/content/ (published = editorially released)
             self.assertTrue(x['review']['checks']['didactic']); self.assertTrue(x['review']['checks']['answerLogic'])
-            self.assertEqual(x['review']['checks']['duplicates'], x['status'] == 'reviewed'); self.assertTrue(x['review']['checks']['technical'])
+            self.assertEqual(x['review']['checks']['duplicates'], x['status'] == 'published'); self.assertTrue(x['review']['checks']['technical'])
     def test_difficulty_distribution(self):
         self.assertEqual(Counter(x['difficulty'] for x in self.records),{'easy':8,'medium':14,'hard':6})
     def test_selectable_precached_and_validated(self):

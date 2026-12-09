@@ -72,19 +72,19 @@
       "limitations": "Unternehmens-Fachinformation; für Grundlagen genutzt, nicht für strittige oder detailreiche Leistungsversprechen."
     },
     {
-      "sourceId": "source:ieee-usb-overview",
-      "title": "Universal Serial Bus (USB)",
-      "publisher": "IEEE Technology Navigator",
-      "url": "https://technav.ieee.org/topic/universal-serial-bus-usb/",
-      "sourceType": "specialist",
+      "sourceId": "source:usb-if-usb-interface",
+      "title": "On-The-Go and Embedded Host Supplement to the USB Revision 3.0 Specification",
+      "publisher": "USB Implementers Forum (USB-IF)",
+      "url": "https://www.usb.org/sites/default/files/documents/usb_otg_and_eh_3-0_release_1_1_10may2012.pdf",
+      "sourceType": "official",
       "topicIds": [
         "technology-digital.hardware.io"
       ],
       "publishedAt": null,
-      "lastCheckedAt": "2026-12-05",
+      "lastCheckedAt": "2026-12-08",
       "suitabilityStatus": "approved_reference",
-      "limitations": "Fachlicher Überblick; für die Aufgabe werden nur die stabilen Grundfunktionen als Schnittstelle zur Verbindung von Peripheriegeräten und Datenkommunikation verwendet. Keine Versions- oder Leistungsangaben übernehmen.",
-      "availabilityStatus": "accessible_search_result"
+      "limitations": "USB-IF-Primärdokument; Abschnitt 1.1 beschreibt USB ausdrücklich als Schnittstelle zwischen PCs und Peripheriegeräten sowie die Host-Peripheriegerät-Kommunikation und Datenflussarten.",
+      "availabilityStatus": "accessible"
     },
     {
       "sourceId": "source:hdmi-licensing-overview",
@@ -96,10 +96,10 @@
         "technology-digital.hardware.io"
       ],
       "publishedAt": null,
-      "lastCheckedAt": "2026-12-05",
+      "lastCheckedAt": "2026-12-08",
       "suitabilityStatus": "approved_reference",
       "limitations": "Quelle des HDMI-Lizenzverwalters; belegt den grundlegenden Audio-/Video-Interface-Einsatz. Keine Aussagen zu sämtlichen Geräten, Standards oder Versionen ableiten.",
-      "availabilityStatus": "accessible_search_result"
+      "availabilityStatus": "accessible"
     },
     {
       "sourceId": "source:internet-society-how-internet-works",
@@ -305,13 +305,13 @@
       "sourceId": "source:google-chromevox-screenreader",
       "title": "Integrierten Screenreader von Chromebook verwenden",
       "publisher": "Google Chrome-Hilfe",
-      "url": "https://support.google.com/chrome/answer/7031755?hl=de_ALL",
+      "url": "https://support.google.com/chromebook/answer/7031755?hl=de",
       "sourceType": "specialist",
       "topicIds": [
         "technology-digital.operating-systems"
       ],
       "publishedAt": null,
-      "lastCheckedAt": "2026-12-05",
+      "lastCheckedAt": "2026-12-08",
       "suitabilityStatus": "approved_reference",
       "availabilityStatus": "accessible_search_result",
       "limitations": "Belegt ChromeVox auf ChromeOS als konkretes Screenreader-Beispiel, keine plattformübergreifende Verfügbarkeit."
@@ -326,9 +326,9 @@
         "technology-digital.applications"
       ],
       "publishedAt": null,
-      "lastCheckedAt": "2026-12-05",
+      "lastCheckedAt": "2026-12-08",
       "suitabilityStatus": "approved_reference",
-      "availabilityStatus": "accessible_search_result",
+      "availabilityStatus": "accessible",
       "limitations": "MDN-Seite ist automatisch aus dem Englischen übersetzt; hier nur die klare Browserdefinition verwenden."
     },
     {
@@ -341,9 +341,9 @@
         "technology-digital.files-folders"
       ],
       "publishedAt": null,
-      "lastCheckedAt": "2026-12-05",
+      "lastCheckedAt": "2026-12-08",
       "suitabilityStatus": "approved_reference",
-      "availabilityStatus": "accessible_search_result",
+      "availabilityStatus": "accessible",
       "limitations": "Belegt Windows-Dateiendungen und warnt ausdrücklich, dass Umbenennen keine Formatkonvertierung ist; Windows-spezifischer Kontext."
     },
     {

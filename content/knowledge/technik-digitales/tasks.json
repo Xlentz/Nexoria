@@ -2,7 +2,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1b4a09bc-474d-56c6-bba1-6ee0d5cfdf32",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -23,7 +23,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -32,7 +32,7 @@
         },
         {
           "id": "b",
-          "text": "Ein Schreibprogramm und ein Computerspiel"
+          "text": "Ein Schreibprogramm und ein installiertes Computerspiel"
         },
         {
           "id": "c",
@@ -50,8 +50,8 @@
     "topicId": "technology-digital.hardware.fundamentals",
     "competenceId": "technology-digital.hardware.hardware-software",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -85,7 +85,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -145,8 +145,8 @@
     "topicId": "technology-digital.hardware.fundamentals",
     "competenceId": "technology-digital.hardware.processing-cycle",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -159,7 +159,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e00a6bf8-4cdd-5a27-b96e-97e3c718fcb2",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -180,7 +180,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -189,15 +189,15 @@
         },
         {
           "id": "b",
-          "text": "Sie zeigt Bilder und Texte an"
+          "text": "Sie zeigt Bilder, Texte und Programme auf dem Display an"
         },
         {
           "id": "c",
-          "text": "Sie druckt Dokumente auf Papier"
+          "text": "Sie druckt Dokumente und Fotos auf Papier aus"
         },
         {
           "id": "d",
-          "text": "Sie kühlt den Prozessor"
+          "text": "Sie kühlt den Prozessor und führt Wärme nach außen ab"
         }
       ],
       "correctOptionIds": [
@@ -207,8 +207,8 @@
     "topicId": "technology-digital.hardware.io",
     "competenceId": "technology-digital.hardware.keyboard-input",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -221,7 +221,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:01cca6ae-608e-566f-b4ee-316083380edd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -242,7 +242,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -251,7 +251,7 @@
         },
         {
           "id": "b",
-          "text": "Zum Anzeigen von Bildern"
+          "text": "Zum Anzeigen von Bildern und Videos"
         },
         {
           "id": "c",
@@ -259,7 +259,7 @@
         },
         {
           "id": "d",
-          "text": "Zum dauerhaften Speichern von Dateien"
+          "text": "Zum dauerhaften Speichern von Dateien und Fotos"
         }
       ],
       "correctOptionIds": [
@@ -269,8 +269,8 @@
     "topicId": "technology-digital.hardware.io",
     "competenceId": "technology-digital.hardware.microphone-input",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -304,7 +304,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -331,8 +331,8 @@
     "topicId": "technology-digital.hardware.io",
     "competenceId": "technology-digital.hardware.monitor-output",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -366,7 +366,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -393,8 +393,8 @@
     "topicId": "technology-digital.hardware.io",
     "competenceId": "technology-digital.hardware.touchscreen-dual",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -428,7 +428,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -455,8 +455,8 @@
     "topicId": "technology-digital.hardware.cpu",
     "competenceId": "technology-digital.hardware.cpu-function",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -540,7 +540,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d7797abe-7f56-5834-9bd6-fb68ce857e29",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -561,7 +561,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -570,7 +570,7 @@
         },
         {
           "id": "b",
-          "text": "Mehrere Kerne können parallel arbeiten; der Geschwindigkeitsgewinn hängt von der Aufgabe ab"
+          "text": "Mehrere Kerne arbeiten parallel; der Gewinn hängt von der Aufgabe ab"
         },
         {
           "id": "c",
@@ -588,8 +588,8 @@
     "topicId": "technology-digital.hardware.cpu",
     "competenceId": "technology-digital.hardware.multi-core-limits",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -602,7 +602,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:5a681cec-811b-53ac-98dc-6924f0e7841b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -623,7 +623,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -632,7 +632,7 @@
         },
         {
           "id": "b",
-          "text": "Zum dauerhaften Archivieren aller Fotos"
+          "text": "Zum dauerhaften Archivieren aller Fotos und Videos"
         },
         {
           "id": "c",
@@ -640,7 +640,7 @@
         },
         {
           "id": "d",
-          "text": "Zur Stromversorgung der Hauptplatine"
+          "text": "Zur Stromversorgung der Hauptplatine und Lüfter"
         }
       ],
       "correctOptionIds": [
@@ -650,8 +650,8 @@
     "topicId": "technology-digital.hardware.memory",
     "competenceId": "technology-digital.hardware.ram-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -685,7 +685,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "flüchtig",
       "acceptedAnswers": [
@@ -703,8 +703,8 @@
     "topicId": "technology-digital.hardware.memory",
     "competenceId": "technology-digital.hardware.memory.volatile-memory",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -738,7 +738,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -765,8 +765,8 @@
     "topicId": "technology-digital.hardware.memory",
     "competenceId": "technology-digital.hardware.ram-vs-storage-scenario",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -779,7 +779,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:40351df2-4c58-559a-9288-64d378c02008",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -800,7 +800,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -817,7 +817,7 @@
         },
         {
           "id": "d",
-          "text": "Es führt allein alle Programmanweisungen aus"
+          "text": "Es führt allein und ohne Prozessor alle Programmanweisungen aus"
         }
       ],
       "correctOptionIds": [
@@ -827,8 +827,8 @@
     "topicId": "technology-digital.hardware.storage",
     "competenceId": "technology-digital.hardware.persistent-storage-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -862,7 +862,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -889,8 +889,8 @@
     "topicId": "technology-digital.hardware.storage",
     "competenceId": "technology-digital.hardware.hdd-principle",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -965,18 +965,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:2aa23c2b-e551-55d7-859e-6efa8d6e9188",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
-    "prompt": "Ordne HDD und SSD den passenden grundlegenden Merkmalen zu.",
-    "explanation": "Eine HDD nutzt rotierende magnetische Platten. Eine SSD nutzt Flash-Speicher ohne bewegliche Platten. Daraus werden hier keine pauschalen Aussagen über jede Leistungs- oder Lebensdauersituation abgeleitet.",
+    "prompt": "Ordne HDD, SSD und RAM den passenden grundlegenden Merkmalen zu.",
+    "explanation": "Eine HDD nutzt rotierende magnetische Platten. Eine SSD nutzt Flash-Speicher ohne bewegliche Platten. Daraus werden hier keine pauschalen Aussagen über jede Leistungs- oder Lebensdauersituation abgeleitet. RAM ist der Arbeitsspeicher: Er ist flüchtig und verliert seinen Inhalt, wenn der Strom abgeschaltet wird.",
     "difficulty": "medium",
     "learningObjective": "HDD und SSD anhand ihres grundlegenden Aufbaus unterscheiden.",
     "hints": [
-      "Achte auf rotierende Platten gegenüber Flash-Speicher."
+      "Achte auf rotierende Platten, Flash-Speicher und darauf, ob der Inhalt ohne Strom erhalten bleibt."
     ],
     "sources": [
       {
@@ -986,7 +986,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -996,6 +996,10 @@
         {
           "id": "ssd",
           "text": "SSD"
+        },
+        {
+          "id": "ram",
+          "text": "RAM"
         }
       ],
       "rightItems": [
@@ -1006,6 +1010,10 @@
         {
           "id": "ssd",
           "text": "Nichtflüchtiger Flash-Speicher ohne rotierende Platten"
+        },
+        {
+          "id": "ram",
+          "text": "Flüchtiger Arbeitsspeicher, dessen Inhalt beim Ausschalten verloren geht"
         }
       ],
       "correctPairs": [
@@ -1016,14 +1024,18 @@
         {
           "leftId": "ssd",
           "rightId": "ssd"
+        },
+        {
+          "leftId": "ram",
+          "rightId": "ram"
         }
       ]
     },
     "topicId": "technology-digital.hardware.storage",
     "competenceId": "technology-digital.hardware.hdd-ssd-compare",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1057,7 +1069,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1084,8 +1096,8 @@
     "topicId": "technology-digital.hardware.components",
     "competenceId": "technology-digital.hardware.motherboard-role",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1119,7 +1131,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1146,8 +1158,8 @@
     "topicId": "technology-digital.hardware.components",
     "competenceId": "technology-digital.hardware.gpu-function",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1231,7 +1243,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f27af4be-26be-5f1e-9131-480e800f6b16",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1252,12 +1264,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Es stellt den internen Komponenten nutzbare elektrische Energie bereit"
+          "text": "Es versorgt die Bauteile mit nutzbarer elektrischer Energie"
         },
         {
           "id": "b",
@@ -1269,7 +1281,7 @@
         },
         {
           "id": "d",
-          "text": "Es kühlt den Prozessor ausschließlich durch Software"
+          "text": "Es kühlt den Prozessor ausschließlich durch spezielle Software"
         }
       ],
       "correctOptionIds": [
@@ -1279,8 +1291,8 @@
     "topicId": "technology-digital.hardware.components",
     "competenceId": "technology-digital.hardware.power-supply-role",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1293,7 +1305,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8209fc20-ac84-5fe6-ba37-a4b532b20beb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1314,7 +1326,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1323,7 +1335,7 @@
         },
         {
           "id": "b",
-          "text": "Sie speichern Daten bei ausgeschaltetem Computer"
+          "text": "Sie speichern Daten, solange der Computer ausgeschaltet ist"
         },
         {
           "id": "c",
@@ -1331,7 +1343,7 @@
         },
         {
           "id": "d",
-          "text": "Sie ersetzen den Arbeitsspeicher"
+          "text": "Sie ersetzen bei Bedarf den Arbeitsspeicher"
         }
       ],
       "correctOptionIds": [
@@ -1341,8 +1353,8 @@
     "topicId": "technology-digital.hardware.components",
     "competenceId": "technology-digital.hardware.cooling-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1376,7 +1388,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1403,8 +1415,8 @@
     "topicId": "technology-digital.hardware.io",
     "competenceId": "technology-digital.hardware.ports-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1417,18 +1429,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d42a1dfb-cee2-51b0-b411-78de8b237f8d",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
-    "prompt": "Ordne USB und HDMI ihren typischen Einsatzbereichen zu.",
-    "explanation": "USB wird häufig zum Anschließen von Peripheriegeräten und zur Datenübertragung genutzt. HDMI wird typischerweise zur Übertragung von Bild und Ton an ein Display verwendet. Die konkreten Fähigkeiten hängen von Gerät und Standard ab.",
+    "prompt": "Ordne USB, HDMI und Ethernet ihren typischen Einsatzbereichen zu.",
+    "explanation": "USB wird häufig zum Anschließen von Peripheriegeräten und zur Datenübertragung genutzt. HDMI wird typischerweise zur Übertragung von Bild und Ton an ein Display verwendet. Die konkreten Fähigkeiten hängen von Gerät und Standard ab. Ethernet verbindet ein Gerät per LAN-Kabel mit einem Netzwerk, etwa mit dem Router.",
     "difficulty": "medium",
     "learningObjective": "Typische Einsatzbereiche von USB und HDMI unterscheiden.",
     "hints": [
-      "Denke an Maus oder Speicherstick einerseits und Monitor oder Fernseher andererseits."
+      "Denke an Maus oder Speicherstick, an Monitor oder Fernseher und an den Anschluss zum Router."
     ],
     "sources": [
       {
@@ -1436,9 +1448,21 @@
         "url": "https://cs50.harvard.edu/ap/2025/curriculum/technology/references/how_computers_work.pdf",
         "publisher": "Harvard University, CS50",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "On-The-Go and Embedded Host Supplement to the USB Revision 3.0 Specification",
+        "url": "https://www.usb.org/sites/default/files/documents/usb_otg_and_eh_3-0_release_1_1_10may2012.pdf",
+        "publisher": "USB Implementers Forum (USB-IF)",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "label": "HDMI Technology: Specifications and Programs",
+        "url": "https://www.hdmi.org/spec/index",
+        "publisher": "HDMI Licensing Administrator, Inc.",
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1448,6 +1472,10 @@
         {
           "id": "hdmi",
           "text": "HDMI"
+        },
+        {
+          "id": "lan",
+          "text": "Ethernet (LAN-Kabel)"
         }
       ],
       "rightItems": [
@@ -1458,6 +1486,10 @@
         {
           "id": "hdmi",
           "text": "Typischerweise zur Übertragung von Bild und Ton an ein Display"
+        },
+        {
+          "id": "lan",
+          "text": "Kabelgebundene Verbindung eines Geräts mit einem Netzwerk"
         }
       ],
       "correctPairs": [
@@ -1468,14 +1500,18 @@
         {
           "leftId": "hdmi",
           "rightId": "hdmi"
+        },
+        {
+          "leftId": "lan",
+          "rightId": "lan"
         }
       ]
     },
     "topicId": "technology-digital.hardware.io",
     "competenceId": "technology-digital.hardware.usb-hdmi-use",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1509,7 +1545,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1569,8 +1605,8 @@
     "topicId": "technology-digital.hardware.io",
     "competenceId": "technology-digital.hardware.peripheral-functions",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1604,7 +1640,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -1629,8 +1665,8 @@
     "topicId": "technology-digital.hardware.fundamentals",
     "competenceId": "technology-digital.hardware.fundamentals.input-process-output",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1643,7 +1679,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:2b2db5fb-a057-543e-a0ba-46e4e40bfbbb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1654,7 +1690,7 @@
     "difficulty": "easy",
     "learningObjective": "Den grundlegenden Zweck eines Computernetzwerks erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Denke daran, was zwischen verbundenen Geräten hin- und hergeht."
     ],
     "sources": [
       {
@@ -1664,7 +1700,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1691,8 +1727,8 @@
     "topicId": "technology-digital.networks",
     "competenceId": "technology-digital.networks.network-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1705,7 +1741,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3ee9b9ba-abf2-5ae4-bde7-f014a4b77349",
-    "contentVersion": 2,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1716,7 +1752,7 @@
     "difficulty": "easy",
     "learningObjective": "Ein LAN als Netzwerk in einem begrenzten Bereich einordnen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Das „L“ steht für „Local“, also örtlich begrenzt."
     ],
     "sources": [
       {
@@ -1724,26 +1760,32 @@
         "url": "https://www.cisco.com/site/us/en/learn/topics/networking/what-is-computer-networking.html",
         "publisher": "Cisco",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Ein Netzwerk in einem begrenzten Bereich, zum Beispiel zu Hause oder in einer Schule"
+          "text": "Ein Netzwerk in einem begrenzten Bereich, etwa zu Hause oder in der Schule"
         },
         {
           "id": "b",
-          "text": "Das gesamte weltweite Internet"
+          "text": "Das gesamte weltweite Internet mit allen daran verbundenen Rechnern"
         },
         {
           "id": "c",
-          "text": "Ein einzelnes Computerprogramm"
+          "text": "Ein einzelnes Computerprogramm, das auf einem Rechner läuft"
         },
         {
           "id": "d",
-          "text": "Eine Funkfrequenz für Radio"
+          "text": "Eine bestimmte Funkfrequenz, über die Radiosender senden"
         }
       ],
       "correctOptionIds": [
@@ -1753,8 +1795,8 @@
     "topicId": "technology-digital.networks",
     "competenceId": "technology-digital.networks.lan",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1767,18 +1809,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c1850fbe-b502-5ad5-bb5b-c8fad0d17410",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
     "prompt": "Ordne die Verbindungsart ihrer Beschreibung zu.",
-    "explanation": "Bei einer kabelgebundenen Verbindung werden Daten über ein Netzwerkkabel übertragen. WLAN verbindet Geräte drahtlos per Funk.",
+    "explanation": "Bei einer kabelgebundenen Verbindung werden Daten über ein Netzwerkkabel übertragen. WLAN verbindet Geräte drahtlos per Funk. Bluetooth verbindet zwei Geräte direkt per Funk über kurze Entfernungen, zum Beispiel ein Handy mit Kopfhörern.",
     "difficulty": "easy",
     "learningObjective": "Kabelgebundene und drahtlose Netzwerkverbindungen unterscheiden.",
     "hints": [
-      "Ordne jeder Beschreibung die passende Funktion zu."
+      "Kabel oder Funk? Und bei Funk: über einen Router ins Netzwerk oder direkt von Gerät zu Gerät?"
     ],
     "sources": [
       {
@@ -1786,9 +1828,15 @@
         "url": "https://www.telekom.de/pdf/mein-persoenliches-telekom-kundenhandbuch",
         "publisher": "Deutsche Telekom",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "WLAN – Überblick",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
+        "publisher": "Bundesnetzagentur",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1798,6 +1846,10 @@
         {
           "id": "w",
           "text": "WLAN"
+        },
+        {
+          "id": "b",
+          "text": "Bluetooth"
         }
       ],
       "rightItems": [
@@ -1807,7 +1859,11 @@
         },
         {
           "id": "w2",
-          "text": "Datenübertragung über Funk"
+          "text": "Drahtloses Funknetz, das Geräte über einen Router mit dem Netzwerk verbindet"
+        },
+        {
+          "id": "b2",
+          "text": "Funkverbindung mit kurzer Reichweite direkt zwischen zwei Geräten, etwa Handy und Kopfhörer"
         }
       ],
       "correctPairs": [
@@ -1818,14 +1874,18 @@
         {
           "leftId": "w",
           "rightId": "w2"
+        },
+        {
+          "leftId": "b",
+          "rightId": "b2"
         }
       ]
     },
     "topicId": "technology-digital.networks",
     "competenceId": "technology-digital.networks.network-media",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1838,7 +1898,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a7298c82-6521-5357-910c-0ef1023ef5d3",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1857,26 +1917,32 @@
         "url": "https://www.telekom.de/shop/geraete/wlan-und-router",
         "publisher": "Deutsche Telekom",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "WLAN – Überblick",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/FAQs/DE/start.html",
+        "publisher": "Bundesnetzagentur",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "WLAN verbindet Geräte drahtlos; ein Internetzugang ist eine zusätzliche Verbindung"
+          "text": "WLAN verbindet Geräte drahtlos; Internet ist eine weitere Verbindung"
         },
         {
           "id": "b",
-          "text": "WLAN und Internet bedeuten genau dasselbe"
+          "text": "WLAN und Internet bedeuten genau dasselbe; WLAN ist das Internet"
         },
         {
           "id": "c",
-          "text": "WLAN funktioniert ausschließlich mit einem Netzwerkkabel"
+          "text": "WLAN funktioniert ausschließlich mit einem angeschlossenen Netzwerkkabel"
         },
         {
           "id": "d",
-          "text": "Jedes WLAN ist automatisch weltweit erreichbar"
+          "text": "Jedes WLAN ist automatisch von überall auf der Welt aus direkt erreichbar"
         }
       ],
       "correctOptionIds": [
@@ -1886,8 +1952,8 @@
     "topicId": "technology-digital.networks",
     "competenceId": "technology-digital.networks.wlan",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1900,7 +1966,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9004c024-204c-5117-98fe-31ab6552fcd4",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1911,7 +1977,7 @@
     "difficulty": "medium",
     "learningObjective": "Die grundlegende Weiterleitungsfunktion eines Routers erklären.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Im Heimnetz verbindet er das eigene Netzwerk mit dem Netz des Internetanbieters."
     ],
     "sources": [
       {
@@ -1921,7 +1987,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1948,8 +2014,8 @@
     "topicId": "technology-digital.networks",
     "competenceId": "technology-digital.networks.router",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1962,7 +2028,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:2dd567fc-6bfe-5fb9-bc7b-b0129e0c0cfd",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -1973,7 +2039,7 @@
     "difficulty": "medium",
     "learningObjective": "Die Grundfunktion eines Switches im lokalen Netzwerk erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Er hat viele Netzwerkanschlüsse und verbindet Geräte im selben Netzwerk."
     ],
     "sources": [
       {
@@ -1983,7 +2049,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2010,8 +2076,8 @@
     "topicId": "technology-digital.networks",
     "competenceId": "technology-digital.networks.switch",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2095,7 +2161,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:721838a4-65ca-5db3-9624-4877ceff5d88",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2106,7 +2172,7 @@
     "difficulty": "medium",
     "learningObjective": "Die Rolle eines Modems von der Routerfunktion unterscheiden.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Das Gerät sitzt am Übergang zur Leitung des Internetanbieters, etwa am DSL- oder Kabelanschluss."
     ],
     "sources": [
       {
@@ -2114,9 +2180,15 @@
         "url": "https://www.telekom.de/shop/geraete/wlan-und-router",
         "publisher": "Deutsche Telekom",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Was ist ein Router?",
+        "url": "https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2125,15 +2197,15 @@
         },
         {
           "id": "b",
-          "text": "Es verbindet ausschließlich Tastatur und Maus"
+          "text": "Es verbindet ausschließlich Tastatur, Maus und andere Eingabegeräte mit dem Computer"
         },
         {
           "id": "c",
-          "text": "Es ist ein anderes Wort für Domainname"
+          "text": "Es ist ein anderes Wort für den Domainnamen, unter dem eine Website erreichbar ist"
         },
         {
           "id": "d",
-          "text": "Es speichert die Webseiten eines Nutzers dauerhaft"
+          "text": "Es speichert alle besuchten Webseiten eines Nutzers dauerhaft auf einer Festplatte, damit sie später auch ohne Internet abrufbar sind"
         }
       ],
       "correctOptionIds": [
@@ -2143,8 +2215,8 @@
     "topicId": "technology-digital.networks",
     "competenceId": "technology-digital.networks.modem-access",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2219,7 +2291,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1791c59b-7c36-5ad4-bb2c-380ecc6f42c8",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2230,7 +2302,7 @@
     "difficulty": "easy",
     "learningObjective": "Das Internet als Netzwerk aus vielen Netzwerken beschreiben.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Der Name kommt von „interconnected networks“ – verbundene Netzwerke."
     ],
     "sources": [
       {
@@ -2240,7 +2312,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2249,15 +2321,15 @@
         },
         {
           "id": "b",
-          "text": "Ein einzelner Computer in einem Rechenzentrum"
+          "text": "Ein einzelner sehr großer Computer in einem Rechenzentrum"
         },
         {
           "id": "c",
-          "text": "Ein bestimmtes soziales Netzwerk"
+          "text": "Ein bestimmtes soziales Netzwerk mit sehr vielen Mitgliedern"
         },
         {
           "id": "d",
-          "text": "Ein Programm zum Schreiben von Texten"
+          "text": "Ein Programm zum Schreiben und Versenden von Texten"
         }
       ],
       "correctOptionIds": [
@@ -2267,8 +2339,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.network-of-networks",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2281,7 +2353,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e85bc211-32af-5246-82da-fbd9997f081d",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2292,7 +2364,7 @@
     "difficulty": "hard",
     "learningObjective": "Die verteilte Struktur des Internets verstehen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Frage dich, ob irgendeine einzelne Stelle das ganze Netz besitzt oder steuert."
     ],
     "sources": [
       {
@@ -2302,24 +2374,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Viele unabhängige Netzwerke und Organisationen wirken zusammen; es gibt keinen einzelnen zentralen Betreiber des gesamten Internets"
+          "text": "Viele unabhängige Netzwerke wirken zusammen; es gibt keinen zentralen Betreiber des gesamten Internets"
         },
         {
           "id": "b",
-          "text": "Ein einziger Zentralcomputer steuert jede Verbindung weltweit"
+          "text": "Ein einziger Zentralcomputer steuert jede Verbindung weltweit und vergibt alle Adressen allein"
         },
         {
           "id": "c",
-          "text": "Eine einzige Firma besitzt sämtliche Internetleitungen und Server"
+          "text": "Eine einzige Firma besitzt sämtliche Internetleitungen und Server und betreibt das ganze Netz"
         },
         {
           "id": "d",
-          "text": "Jedes Land betreibt ein vollständig getrenntes Internet ohne Verbindungen"
+          "text": "Jedes Land betreibt ein vollständig getrenntes Internet, das nicht mit anderen verbunden ist"
         }
       ],
       "correctOptionIds": [
@@ -2329,8 +2401,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.network-of-networks",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2343,7 +2415,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4db43b39-6fbf-5f5d-b953-1333ce7c803b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2354,7 +2426,7 @@
     "difficulty": "medium",
     "learningObjective": "Datenpakete als grundlegendes Prinzip der Internetübertragung erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Große Datenmengen werden nicht am Stück, sondern in kleinen Einheiten verschickt."
     ],
     "sources": [
       {
@@ -2364,7 +2436,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2391,8 +2463,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.packets",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2405,7 +2477,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:90f4ad8a-afc7-5ae1-8f9e-8f383871a3fc",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2416,7 +2488,7 @@
     "difficulty": "medium",
     "learningObjective": "Netzwerkprotokolle als gemeinsame Kommunikationsregeln verstehen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Auch Menschen brauchen gemeinsame Regeln, um sich zu verständigen."
     ],
     "sources": [
       {
@@ -2426,7 +2498,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2435,7 +2507,7 @@
         },
         {
           "id": "b",
-          "text": "Ein Gerät zum Ausdrucken von Webseiten"
+          "text": "Ein Gerät zum Ausdrucken von Webseiten auf Papier"
         },
         {
           "id": "c",
@@ -2443,7 +2515,7 @@
         },
         {
           "id": "d",
-          "text": "Ein Ordner zum Speichern von Fotos"
+          "text": "Ein Ordner zum Speichern von Fotos und Videos"
         }
       ],
       "correctOptionIds": [
@@ -2453,8 +2525,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.protocols",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2467,7 +2539,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:000a7460-3669-56fe-8459-a3a14e4894a2",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2486,26 +2558,32 @@
         "url": "https://www.cloudflare.com/en-gb/learning/dns/glossary/what-is-my-ip-address/",
         "publisher": "Cloudflare Learning Center",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "What is DNS?",
+        "url": "https://www.cloudflare.com/learning/dns/what-is-dns/",
+        "publisher": "Cloudflare Learning Center",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie dient dazu, ein Ziel bzw. eine Netzwerkschnittstelle in einem IP-Netz zu adressieren"
+          "text": "Sie adressiert ein Ziel bzw. eine Netzwerkschnittstelle in einem IP-Netz"
         },
         {
           "id": "b",
-          "text": "Sie ist der lesbare Name eines Textdokuments"
+          "text": "Sie ist der lesbare Name, unter dem ein Textdokument auf dem Gerät gespeichert wird"
         },
         {
           "id": "c",
-          "text": "Sie ist immer die dauerhafte Kennnummer einer Person"
+          "text": "Sie ist immer die dauerhafte, persönliche Kennnummer einer Person"
         },
         {
           "id": "d",
-          "text": "Sie gibt die Bildschirmgröße eines Geräts an"
+          "text": "Sie gibt die Bildschirmgröße und Auflösung eines Geräts an"
         }
       ],
       "correctOptionIds": [
@@ -2515,8 +2593,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.ip-address",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2529,7 +2607,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:268c5ddf-4bea-5585-b235-1ae22ae6a918",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2540,7 +2618,7 @@
     "difficulty": "easy",
     "learningObjective": "Domainnamen als lesbare Namen für Internetdienste erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Namen sind für Menschen leichter zu merken als Zahlenfolgen."
     ],
     "sources": [
       {
@@ -2550,24 +2628,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Er bietet einen lesbaren Namen für einen Internetdienst oder eine Website"
+          "text": "Er ist ein lesbarer Name für einen Internetdienst oder eine Website"
         },
         {
           "id": "b",
-          "text": "Er ist ein Netzwerkkabel"
+          "text": "Er bezeichnet ein bestimmtes Netzwerkkabel für besonders schnelle Verbindungen"
         },
         {
           "id": "c",
-          "text": "Er ist ein Gerät zum Verteilen von Strom"
+          "text": "Er ist ein Gerät, das Strom an mehrere Computer verteilt"
         },
         {
           "id": "d",
-          "text": "Er ist ein Dateiformat für Musik"
+          "text": "Er ist ein Dateiformat, in dem Musik gespeichert wird"
         }
       ],
       "correctOptionIds": [
@@ -2577,8 +2655,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.domain-name",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2591,7 +2669,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b10342a1-06a0-5f2e-bc45-44ca5a9b5c39",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2602,7 +2680,7 @@
     "difficulty": "medium",
     "learningObjective": "Die grundlegende Aufgabe von DNS erklären.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Es funktioniert ähnlich wie ein Telefonbuch für das Internet."
     ],
     "sources": [
       {
@@ -2612,7 +2690,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2639,8 +2717,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.dns",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2736,18 +2814,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:73f6a9b2-06fa-5756-9c74-a8baf1ecb087",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
-    "prompt": "Ordne Client und Server in einer einfachen Anfrage-Situation zu.",
-    "explanation": "Ein Client fordert einen Dienst oder Inhalt an. Ein Server stellt den Dienst bereit und antwortet auf die Anfrage. Nicht jeder Internetdienst muss ausschließlich diesem Modell folgen.",
+    "prompt": "Ordne Client, Server und Router ihrer Rolle in einer einfachen Anfrage-Situation zu.",
+    "explanation": "Ein Client fordert einen Dienst oder Inhalt an. Ein Server stellt den Dienst bereit und antwortet auf die Anfrage. Nicht jeder Internetdienst muss ausschließlich diesem Modell folgen. Ein Router leitet die Datenpakete zwischen dem Heimnetz und anderen Netzwerken weiter, ohne den Dienst selbst anzubieten.",
     "difficulty": "medium",
     "learningObjective": "Client und Server in einer typischen Anfrage-Antwort-Situation unterscheiden.",
     "hints": [
-      "Ordne jeder Beschreibung die passende Funktion zu."
+      "Wer fragt an, wer antwortet, und wer transportiert die Daten nur weiter?"
     ],
     "sources": [
       {
@@ -2757,7 +2835,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2767,6 +2845,10 @@
         {
           "id": "s",
           "text": "Server"
+        },
+        {
+          "id": "r",
+          "text": "Router"
         }
       ],
       "rightItems": [
@@ -2777,6 +2859,10 @@
         {
           "id": "s2",
           "text": "Stellt einen Dienst bereit und beantwortet Anfragen"
+        },
+        {
+          "id": "r2",
+          "text": "Leitet Datenpakete zwischen verschiedenen Netzwerken weiter"
         }
       ],
       "correctPairs": [
@@ -2787,14 +2873,18 @@
         {
           "leftId": "s",
           "rightId": "s2"
+        },
+        {
+          "leftId": "r",
+          "rightId": "r2"
         }
       ]
     },
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.client-server",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2828,7 +2918,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2855,8 +2945,8 @@
     "topicId": "technology-digital.internet",
     "competenceId": "technology-digital.internet.open-standards",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2869,7 +2959,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cbff47dc-b21e-5356-ba4c-cef0efbe6a7c",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2880,7 +2970,7 @@
     "difficulty": "easy",
     "learningObjective": "E-Mail als typischerweise asynchrone Kommunikation erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Muss der Empfänger online sein, wenn die E-Mail abgeschickt wird?"
     ],
     "sources": [
       {
@@ -2888,9 +2978,15 @@
         "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
         "publisher": "WJEC",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2899,7 +2995,7 @@
         },
         {
           "id": "b",
-          "text": "Sender und Empfänger müssen immer gleichzeitig sprechen"
+          "text": "Sender und Empfänger müssen immer gleichzeitig online sein und sprechen"
         },
         {
           "id": "c",
@@ -2917,8 +3013,8 @@
     "topicId": "technology-digital.digital-communication",
     "competenceId": "technology-digital.digital-communication.email",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2931,7 +3027,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:956e08d1-b4c0-5faa-a240-62844c02f810",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -2942,7 +3038,7 @@
     "difficulty": "easy",
     "learningObjective": "Instant Messaging als digitale Nachrichtenkommunikation einordnen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Denke an Chat-Apps auf dem Smartphone."
     ],
     "sources": [
       {
@@ -2950,9 +3046,15 @@
         "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
         "publisher": "WJEC",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2961,7 +3063,7 @@
         },
         {
           "id": "b",
-          "text": "Das Verbinden eines Monitors mit einem Stromkabel"
+          "text": "Das Verbinden eines Monitors mit einem passenden Stromkabel"
         },
         {
           "id": "c",
@@ -2969,7 +3071,7 @@
         },
         {
           "id": "d",
-          "text": "Das Speichern eines Betriebssystems im Arbeitsspeicher"
+          "text": "Das dauerhafte Speichern eines Betriebssystems im Arbeitsspeicher"
         }
       ],
       "correctOptionIds": [
@@ -2979,8 +3081,8 @@
     "topicId": "technology-digital.digital-communication",
     "competenceId": "technology-digital.digital-communication.messaging",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2993,7 +3095,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8c90d4a6-362d-5723-8de6-c66d18a600cb",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3004,7 +3106,7 @@
     "difficulty": "easy",
     "learningObjective": "Videotelefonie als typischerweise synchrone Kommunikation mit Bild und Ton erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Alle Beteiligten sind zur gleichen Zeit verbunden und sehen sich."
     ],
     "sources": [
       {
@@ -3012,9 +3114,15 @@
         "url": "https://blended-learning.resources.wjec.co.uk/en/mfw25-26_22-3/0/1",
         "publisher": "WJEC",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Digitalisation in Europe – 2026 edition",
+        "url": "https://ec.europa.eu/eurostat/web/interactive-publications/digitalisation-2026",
+        "publisher": "Eurostat",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3041,8 +3149,8 @@
     "topicId": "technology-digital.digital-communication",
     "competenceId": "technology-digital.digital-communication.video-calls",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3138,7 +3246,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:666c06d6-01d1-538b-b8a2-649866c2daa5",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3149,7 +3257,7 @@
     "difficulty": "medium",
     "learningObjective": "Dateiübertragung als Senden oder Empfangen digitaler Dateien verstehen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Eigenschaft beschrieben wird."
+      "Eine Datei wandert dabei von einem Gerät zum anderen – ohne USB-Stick."
     ],
     "sources": [
       {
@@ -3159,7 +3267,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3168,7 +3276,7 @@
         },
         {
           "id": "b",
-          "text": "Ein Bildschirm wird physisch an einen anderen Ort getragen"
+          "text": "Ein Bildschirm wird physisch an einen anderen Ort getragen und angeschlossen"
         },
         {
           "id": "c",
@@ -3186,8 +3294,8 @@
     "topicId": "technology-digital.digital-communication",
     "competenceId": "technology-digital.digital-communication.file-transfer",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3271,7 +3379,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:49221a44-93b5-5845-9407-d26c1fd8cbeb",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3292,24 +3400,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Ein Programm, das grundlegende Gerätefunktionen koordiniert und andere Programme unterstützt"
+          "text": "Ein Programm, das Gerätefunktionen koordiniert und andere Programme unterstützt"
         },
         {
           "id": "b",
-          "text": "Ein einzelnes Spiel mit einer bestimmten Aufgabe"
+          "text": "Ein einzelnes Spiel oder eine App, die genau eine bestimmte Aufgabe erfüllt"
         },
         {
           "id": "c",
-          "text": "Ein Dokument mit geschriebenem Text"
+          "text": "Ein Dokument mit geschriebenem Text, das auf dem Gerät gespeichert ist"
         },
         {
           "id": "d",
-          "text": "Ein Kabel zum Verbinden zweier Geräte"
+          "text": "Ein Kabel, das zwei Geräte verbindet und dabei Daten zwischen ihnen überträgt"
         }
       ],
       "correctOptionIds": [
@@ -3319,8 +3427,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.os-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3333,18 +3441,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1f82ca15-2eec-5b56-86e9-9fd289c4a85c",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
     "prompt": "Ordne jedes Beispiel der passenden Softwareart zu.",
-    "explanation": "Windows, macOS und Linux sind Betriebssysteme. Ein Textverarbeitungsprogramm, ein Tabellenprogramm und ein Bildeditor sind Anwendungsprogramme, die konkrete Aufgaben erfüllen.",
+    "explanation": "Windows, macOS und Linux sind Betriebssysteme. Ein Textverarbeitungsprogramm, ein Tabellenprogramm und ein Bildeditor sind Anwendungsprogramme, die konkrete Aufgaben erfüllen. Gerätetreiber sind Software, über die das Betriebssystem mit einzelnen Geräten wie Drucker oder Grafikkarte zusammenarbeitet.",
     "difficulty": "medium",
     "learningObjective": "Betriebssysteme von Anwendungsprogrammen unterscheiden.",
     "hints": [
-      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+      "Frage dich: Steuert die Software den ganzen Computer, ein einzelnes Gerät oder erledigt sie eine Aufgabe für dich?"
     ],
     "sources": [
       {
@@ -3354,7 +3462,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3364,6 +3472,10 @@
         {
           "id": "app",
           "text": "Anwendungsprogramm"
+        },
+        {
+          "id": "drv",
+          "text": "Gerätetreiber"
         }
       ],
       "rightItems": [
@@ -3374,6 +3486,10 @@
         {
           "id": "app_examples",
           "text": "Texteditor, Tabellenprogramm und Bildeditor"
+        },
+        {
+          "id": "drv_examples",
+          "text": "Druckertreiber, Grafikkartentreiber und WLAN-Treiber"
         }
       ],
       "correctPairs": [
@@ -3384,14 +3500,18 @@
         {
           "leftId": "app",
           "rightId": "app_examples"
+        },
+        {
+          "leftId": "drv",
+          "rightId": "drv_examples"
         }
       ]
     },
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.system-vs-application",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3404,7 +3524,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1518f6bc-a995-52d7-a9dc-0f68a8370c49",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3415,7 +3535,7 @@
     "difficulty": "medium",
     "learningObjective": "Die Vermittlungsfunktion eines Betriebssystems erklären.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Programme greifen nicht direkt auf die Hardware zu, sondern über eine Vermittlungsebene."
     ],
     "sources": [
       {
@@ -3425,7 +3545,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3434,15 +3554,15 @@
         },
         {
           "id": "b",
-          "text": "Es ersetzt sämtliche Anwendungsprogramme"
+          "text": "Es ersetzt sämtliche Anwendungsprogramme vollständig durch eigene Funktionen"
         },
         {
           "id": "c",
-          "text": "Es ist selbst ein physischer Prozessor"
+          "text": "Es ist selbst ein physischer Prozessor auf der Hauptplatine"
         },
         {
           "id": "d",
-          "text": "Es speichert ausschließlich Fotos und Videos"
+          "text": "Es dient ausschließlich zum Speichern von Fotos und Videos"
         }
       ],
       "correctOptionIds": [
@@ -3452,8 +3572,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.user-hardware-interface",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3528,7 +3648,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:88afad01-0a39-51cb-9fea-efa692c25b65",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3539,7 +3659,7 @@
     "difficulty": "medium",
     "learningObjective": "Grundlegende Verwaltungsaufgaben eines Betriebssystems zuordnen.",
     "hints": [
-      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+      "Achte auf das jeweilige Schlüsselwort: Datei, Speicher, Prozess oder Ein-/Ausgabe."
     ],
     "sources": [
       {
@@ -3549,7 +3669,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3609,8 +3729,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.resource-management",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3623,7 +3743,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:58447945-ec39-56dc-b9d3-0ac9f0158ef9",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3644,12 +3764,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weil mehrere Programme gemeinsame Ressourcen benötigen und deren Nutzung koordiniert werden muss"
+          "text": "Weil die Programme gemeinsame Ressourcen nutzen, die verteilt werden müssen"
         },
         {
           "id": "b",
@@ -3657,7 +3777,7 @@
         },
         {
           "id": "c",
-          "text": "Weil das Betriebssystem alle Programme in ein einziges Dokument umwandelt"
+          "text": "Weil das Betriebssystem alle laufenden Programme in ein einziges Dokument umwandelt"
         },
         {
           "id": "d",
@@ -3671,8 +3791,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.process-management",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3685,7 +3805,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b1234b17-1df3-59d6-bf88-bf4145f4fd91",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3696,7 +3816,7 @@
     "difficulty": "easy",
     "learningObjective": "Eine grafische Benutzeroberfläche erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Statt Befehle einzutippen, klickt oder tippt man auf Fenster, Symbole und Menüs."
     ],
     "sources": [
       {
@@ -3706,7 +3826,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3715,15 +3835,15 @@
         },
         {
           "id": "b",
-          "text": "Ein Bauteil im Inneren des Computers"
+          "text": "Ein Bauteil im Inneren des Computers für die Grafikberechnung"
         },
         {
           "id": "c",
-          "text": "Ein Dateiformat für Musik"
+          "text": "Ein Dateiformat, in dem Musik gespeichert wird"
         },
         {
           "id": "d",
-          "text": "Ein Programm, das nur Zahlen berechnet"
+          "text": "Ein Programm, das ausschließlich Zahlen und Formeln berechnet"
         }
       ],
       "correctOptionIds": [
@@ -3733,8 +3853,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.gui",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3747,7 +3867,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a709bf9a-8fe5-5436-9dd1-ea92e019d81d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3758,7 +3878,7 @@
     "difficulty": "easy",
     "learningObjective": "Typische grafische Oberflächenelemente funktional unterscheiden.",
     "hints": [
-      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+      "Der Zeiger folgt der Maus, das Menü klappt Befehle auf."
     ],
     "sources": [
       {
@@ -3768,7 +3888,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3828,8 +3948,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.gui-elements",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3842,7 +3962,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3ea8e3b7-3886-57a8-92d3-1605402786ef",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3853,7 +3973,7 @@
     "difficulty": "medium",
     "learningObjective": "Unterschiedliche Oberflächen von grundlegenden Betriebssystemaufgaben unterscheiden.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Trenne das Aussehen der Oberfläche von den Aufgaben, die im Hintergrund erledigt werden."
     ],
     "sources": [
       {
@@ -3863,16 +3983,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Die Oberfläche kann variieren, obwohl beide Betriebssysteme Programme und Ressourcen verwalten"
+          "text": "Die Oberfläche kann sich unterscheiden, obwohl beide Ressourcen verwalten"
         },
         {
           "id": "b",
-          "text": "Nur das Betriebssystem mit den vertrauten Symbolen ist ein echtes Betriebssystem"
+          "text": "Nur das Betriebssystem mit den vertrauten Symbolen ist ein echtes, vollständiges Betriebssystem"
         },
         {
           "id": "c",
@@ -3890,8 +4010,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.interface-variation",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3904,7 +4024,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6b11c962-adb3-5e54-bf15-341fcb4369b6",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3915,7 +4035,7 @@
     "difficulty": "easy",
     "learningObjective": "Den allgemeinen Zweck eines grafischen Startbereichs verstehen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Von hier aus startet man meist Programme."
     ],
     "sources": [
       {
@@ -3925,7 +4045,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3934,7 +4054,7 @@
         },
         {
           "id": "b",
-          "text": "Er ist der Prozessor des Computers"
+          "text": "Er ist der Prozessor des Computers auf der Hauptplatine"
         },
         {
           "id": "c",
@@ -3942,7 +4062,7 @@
         },
         {
           "id": "d",
-          "text": "Er ist ausschließlich für das Ausschalten zuständig"
+          "text": "Er ist ausschließlich für das Ausschalten des Geräts zuständig"
         }
       ],
       "correctOptionIds": [
@@ -3952,8 +4072,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.desktop-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3966,7 +4086,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6363215e-f8a6-51a0-819e-f5494d1fa2a2",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -3985,9 +4105,15 @@
         "url": "https://support.google.com/accessibility/android/answer/6006598?hl=en",
         "publisher": "Google Accessibility Help",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Integrierten Screenreader von Chromebook verwenden",
+        "url": "https://support.google.com/chromebook/answer/7031755?hl=de",
+        "publisher": "Google Chrome-Hilfe",
+        "checkedAt": "2026-12-08"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3996,7 +4122,7 @@
         },
         {
           "id": "b",
-          "text": "Ein Tabellenprogramm"
+          "text": "Ein Tabellenprogramm mit Diagrammen"
         },
         {
           "id": "c",
@@ -4004,7 +4130,7 @@
         },
         {
           "id": "d",
-          "text": "Ein Bildschirmschoner"
+          "text": "Ein animierter Bildschirmschoner"
         }
       ],
       "correctOptionIds": [
@@ -4014,8 +4140,8 @@
     "topicId": "technology-digital.operating-systems",
     "competenceId": "technology-digital.operating-systems.accessibility-interface",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4028,7 +4154,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e08a58a2-1c38-5f43-8f79-daf788aedb13",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4039,7 +4165,7 @@
     "difficulty": "easy",
     "learningObjective": "Eine App als Programm für eine konkrete Nutzeraufgabe erklären.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Beispiele sind Schreibprogramme, Spiele oder Bildbearbeitung."
     ],
     "sources": [
       {
@@ -4047,9 +4173,15 @@
         "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
         "publisher": "Microsoft Support",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4058,7 +4190,7 @@
         },
         {
           "id": "b",
-          "text": "Die gesamte Hardware eines Computers"
+          "text": "Die gesamte Hardware eines Computers samt Gehäuse"
         },
         {
           "id": "c",
@@ -4066,7 +4198,7 @@
         },
         {
           "id": "d",
-          "text": "Ein Betriebssystemkern"
+          "text": "Der Kern des Betriebssystems"
         }
       ],
       "correctOptionIds": [
@@ -4076,8 +4208,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.application-purpose",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4090,7 +4222,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:99759718-e7b4-53e0-a3da-f5b7c06f8e51",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4101,7 +4233,7 @@
     "difficulty": "easy",
     "learningObjective": "Textverarbeitung, Tabellenkalkulation und Präsentationssoftware nach Zweck unterscheiden.",
     "hints": [
-      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+      "Text, Zahlen in Zellen oder Folien – welches Programm ist wofür gemacht?"
     ],
     "sources": [
       {
@@ -4109,9 +4241,15 @@
         "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
         "publisher": "Microsoft Support",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4159,8 +4297,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.productivity-types",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4173,7 +4311,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c3a68ad2-7cb3-5181-87e7-cb83ceef75ec",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4184,7 +4322,7 @@
     "difficulty": "medium",
     "learningObjective": "Eine Tabellenkalkulation für strukturierte Werte und Berechnungen auswählen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Gesucht ist ein Programm mit Zellen und Formeln."
     ],
     "sources": [
       {
@@ -4192,9 +4330,15 @@
         "url": "https://support.google.com/docs/answer/46977?hl=en",
         "publisher": "Google Docs Editors Help",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4221,8 +4365,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.spreadsheets",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4235,7 +4379,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:670abd5b-835f-552c-8161-ccec69801b1b",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4246,7 +4390,7 @@
     "difficulty": "easy",
     "learningObjective": "Präsentationssoftware für Folien und Vorträge auswählen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Das Programm arbeitet mit Folien."
     ],
     "sources": [
       {
@@ -4254,9 +4398,15 @@
         "url": "https://support.microsoft.com/en-us/office/lifecycle/lc-account/get-started-with-my-microsoft-365-apps",
         "publisher": "Microsoft Support",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Recommended Chromebook apps",
+        "url": "https://support.google.com/chromebook/answer/1056325",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4269,11 +4419,11 @@
         },
         {
           "id": "c",
-          "text": "Ein Audio-Editor"
+          "text": "Ein Programm zur Audiobearbeitung"
         },
         {
           "id": "d",
-          "text": "Ein Betriebssystem"
+          "text": "Ein neues Betriebssystem"
         }
       ],
       "correctOptionIds": [
@@ -4283,8 +4433,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.presentations",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4297,7 +4447,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7372313d-5079-5a8b-927d-a3ee17640449",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4318,7 +4468,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4331,11 +4481,11 @@
         },
         {
           "id": "c",
-          "text": "Ein physischer Anschluss für ein Netzwerkkabel"
+          "text": "Ein physischer Anschluss für ein Netzwerkkabel am Gerät"
         },
         {
           "id": "d",
-          "text": "Ein Programm, das ausschließlich Tabellen berechnet"
+          "text": "Ein Programm, das ausschließlich Tabellen und Formeln berechnet"
         }
       ],
       "correctOptionIds": [
@@ -4345,8 +4495,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.browser-role",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4359,7 +4509,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7b81f32b-7809-5dac-8949-2c7cf81c5046",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4370,7 +4520,7 @@
     "difficulty": "medium",
     "learningObjective": "Bild- und Medienanwendungen nach ihrem Zweck unterscheiden.",
     "hints": [
-      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+      "Verändern, abspielen oder schneiden – welche Tätigkeit passt zu welchem Programm?"
     ],
     "sources": [
       {
@@ -4380,7 +4530,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4428,8 +4578,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.media-and-image-apps",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4442,7 +4592,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1c9013c6-f8ea-55e4-a996-64eb51a0f44b",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4453,7 +4603,7 @@
     "difficulty": "easy",
     "learningObjective": "Den Nutzen verschiedener Anwendungen auf einem Gerät verstehen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Jedes Programm ist für eine andere Tätigkeit gemacht."
     ],
     "sources": [
       {
@@ -4463,12 +4613,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weil unterschiedliche Anwendungen unterschiedliche Aufgaben unterstützen"
+          "text": "Weil verschiedene Anwendungen verschiedene Aufgaben unterstützen"
         },
         {
           "id": "b",
@@ -4476,7 +4626,7 @@
         },
         {
           "id": "c",
-          "text": "Weil ein Bildeditor automatisch das Betriebssystem ersetzt"
+          "text": "Weil ein Bildeditor automatisch das installierte Betriebssystem ersetzt"
         },
         {
           "id": "d",
@@ -4490,8 +4640,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.multiple-applications",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4504,7 +4654,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7ee73412-3b45-50ce-99e8-8c8f1f3760aa",
-    "contentVersion": 2,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4515,7 +4665,7 @@
     "difficulty": "medium",
     "learningObjective": "Die Verfügbarkeit einer Anwendung für ein konkretes Gerät prüfen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Nicht jede App läuft auf jedem Gerät."
     ],
     "sources": [
       {
@@ -4523,18 +4673,24 @@
         "url": "https://support.google.com/chromebook/answer/7021273?hl=en",
         "publisher": "Google Chromebook Help",
         "checkedAt": "2026-12-07"
+      },
+      {
+        "label": "Informationen zu Chromebooks",
+        "url": "https://support.google.com/chromebook/answer/3265094?hl=de",
+        "publisher": "Google Chromebook-Hilfe",
+        "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Ob die App mit dem konkreten Gerät und Betriebssystem kompatibel ist"
+          "text": "Ob die App mit Gerät und Betriebssystem kompatibel ist"
         },
         {
           "id": "b",
-          "text": "Ob die App auf einem anderen Gerät besonders beliebt ist"
+          "text": "Ob die App auf einem anderen Gerät besonders beliebt und bekannt ist"
         },
         {
           "id": "c",
@@ -4552,8 +4708,8 @@
     "topicId": "technology-digital.applications",
     "competenceId": "technology-digital.applications.compatibility",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4566,7 +4722,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ccc96ce4-1575-5ce1-8b1b-ea4e9a0e87eb",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4577,7 +4733,7 @@
     "difficulty": "easy",
     "learningObjective": "Dateien und Ordner begrifflich unterscheiden.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Ein Ordner ist eine Art Behälter."
     ],
     "sources": [
       {
@@ -4587,16 +4743,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Eine Datei enthält Informationen; ein Ordner organisiert Dateien und weitere Ordner"
+          "text": "Eine Datei enthält Daten; ein Ordner organisiert Dateien und Ordner"
         },
         {
           "id": "b",
-          "text": "Eine Datei ist immer ein Programm; ein Ordner ist immer ein Bild"
+          "text": "Eine Datei ist immer ein Programm; ein Ordner ist dagegen immer ein Bild"
         },
         {
           "id": "c",
@@ -4614,8 +4770,8 @@
     "topicId": "technology-digital.files-folders",
     "competenceId": "technology-digital.files-folders.file-folder-distinction",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4628,7 +4784,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6bf9d53d-a02c-541f-98be-57b8f3b33aed",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4639,7 +4795,7 @@
     "difficulty": "medium",
     "learningObjective": "Dateien nach nachvollziehbaren Kriterien in Ordnern organisieren.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Zusammengehörende Fotos sollten auch zusammen abgelegt werden."
     ],
     "sources": [
       {
@@ -4649,7 +4805,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4676,8 +4832,8 @@
     "topicId": "technology-digital.files-folders",
     "competenceId": "technology-digital.files-folders.organization",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4690,7 +4846,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c846346f-0439-50c4-ac84-623ae5ab72b1",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4701,7 +4857,7 @@
     "difficulty": "medium",
     "learningObjective": "Aussagekräftige Dateinamen als Organisationshilfe beurteilen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Ein guter Name verrät den Inhalt, ohne dass man die Datei öffnen muss."
     ],
     "sources": [
       {
@@ -4711,7 +4867,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4720,15 +4876,15 @@
         },
         {
           "id": "b",
-          "text": "Neu benanntes Dokument"
+          "text": "Neues Dokument (3) Kopie"
         },
         {
           "id": "c",
-          "text": "Datei ohne Themenbezug"
+          "text": "Datei1"
         },
         {
           "id": "d",
-          "text": "Zufällige Zeichenfolge"
+          "text": "xk7_q2"
         }
       ],
       "correctOptionIds": [
@@ -4738,8 +4894,8 @@
     "topicId": "technology-digital.files-folders",
     "competenceId": "technology-digital.files-folders.naming",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4752,7 +4908,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:772f5bee-2d03-5ec3-812f-5fed07d0028b",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4763,7 +4919,7 @@
     "difficulty": "medium",
     "learningObjective": "Die Dateisuche anhand von Namen oder Schlüsselwörtern als Alternative zum manuellen Durchsuchen erkennen.",
     "hints": [
-      "Überlege, welche Aufgabe oder Funktion in der Frage beschrieben wird."
+      "Die meisten Betriebssysteme haben eine Suchfunktion."
     ],
     "sources": [
       {
@@ -4773,7 +4929,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4782,15 +4938,15 @@
         },
         {
           "id": "b",
-          "text": "Alle Ordner einzeln löschen und neu anlegen"
+          "text": "Alle Ordner einzeln löschen und danach wieder neu anlegen"
         },
         {
           "id": "c",
-          "text": "Das Betriebssystem neu installieren"
+          "text": "Das Betriebssystem vollständig neu installieren"
         },
         {
           "id": "d",
-          "text": "Die Datei anhand ihrer Farbe suchen"
+          "text": "Die Datei nur anhand der Farbe ihres Symbols suchen"
         }
       ],
       "correctOptionIds": [
@@ -4800,8 +4956,8 @@
     "topicId": "technology-digital.files-folders",
     "competenceId": "technology-digital.files-folders.search",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4814,7 +4970,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bd784dd0-adac-5948-b204-76090809da17",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4825,7 +4981,7 @@
     "difficulty": "medium",
     "learningObjective": "Grundlegende Dateioperationen unterscheiden.",
     "hints": [
-      "Suche für jede linke Seite die passende Funktion auf der rechten Seite."
+      "Achte darauf, ob sich der Name, der Ort oder das Vorhandensein der Datei ändert."
     ],
     "sources": [
       {
@@ -4835,7 +4991,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4895,8 +5051,8 @@
     "topicId": "technology-digital.files-folders",
     "competenceId": "technology-digital.files-folders.file-operations",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4909,7 +5065,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:55e31713-c38c-5819-bed2-547ed06113f0",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4930,24 +5086,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie ist ein Hinweis auf das vorgesehene Dateiformat, aber keine sichere Garantie für Inhalt oder Kompatibilität"
+          "text": "Sie weist auf das Dateiformat hin, garantiert aber nicht Inhalt oder Kompatibilität"
         },
         {
           "id": "b",
-          "text": "Sie beweist, dass die Datei fehlerfrei ist"
+          "text": "Sie beweist, dass die Datei vollständig und fehlerfrei ist und sicher keinen Schadcode enthält"
         },
         {
           "id": "c",
-          "text": "Sie zeigt immer den Speicherort der Datei"
+          "text": "Sie zeigt immer den genauen Ordner an, in dem die Datei auf dem Gerät gespeichert ist"
         },
         {
           "id": "d",
-          "text": "Sie garantiert, dass jedes Gerät die Datei öffnen kann"
+          "text": "Sie garantiert, dass jedes Gerät und jedes Programm die Datei problemlos öffnen kann"
         }
       ],
       "correctOptionIds": [
@@ -4957,8 +5113,8 @@
     "topicId": "technology-digital.files-folders",
     "competenceId": "technology-digital.files-folders.file-types",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4971,7 +5127,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ffe1fd65-5f16-5d0f-b999-7d8b9f460224",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -4992,24 +5148,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Um den Ablauf eines Algorithmus verständlich zu beschreiben, ohne die Syntax einer konkreten Programmiersprache festzulegen"
+          "text": "Um einen Algorithmus verständlich zu beschreiben, ohne an eine Programmiersprache gebunden zu sein"
         },
         {
           "id": "b",
-          "text": "Um ein Programm ohne Computer automatisch auszuführen"
+          "text": "Um ein Programm direkt und automatisch auszuführen, ohne dass ein Computer benötigt wird"
         },
         {
           "id": "c",
-          "text": "Um jede Programmiersprache in Maschinencode umzuwandeln"
+          "text": "Um Programme aus jeder beliebigen Programmiersprache in Maschinencode zu übersetzen"
         },
         {
           "id": "d",
-          "text": "Um Fehler in der Hardware eines Computers zu reparieren"
+          "text": "Um Fehler in der Hardware eines Computers, etwa defekte Bauteile, zu reparieren"
         }
       ],
       "correctOptionIds": [
@@ -5019,8 +5175,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.pseudocode",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5033,14 +5189,14 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:dd5b6b15-b0aa-547e-bc9d-664ea6244365",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "single-choice",
     "title": null,
     "prompt": "Welche Anleitung ist am ehesten ein gut bestimmter Algorithmus?",
-    "explanation": "„Nimm ein Blatt, falte es einmal in der Mitte und lege es auf den Tisch“ enthält konkrete, ausführbare Schritte. „Mach etwas Schönes“ ist dagegen zu ungenau.",
+    "explanation": "„Falte das Blatt einmal in der Mitte und lege es auf den Tisch.“ enthält konkrete, eindeutig ausführbare Schritte. Die anderen Anleitungen („irgendetwas“, „möglichst kreativ“, „irgendwie“) lassen offen, was genau zu tun ist.",
     "difficulty": "easy",
     "learningObjective": "Zwischen präzisen und unbestimmten Handlungsanweisungen unterscheiden.",
     "hints": [
@@ -5054,7 +5210,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5063,15 +5219,15 @@
         },
         {
           "id": "b",
-          "text": "„Mach irgendetwas Interessantes.“"
+          "text": "„Mach mit dem Blatt irgendetwas, das dir interessant erscheint.“"
         },
         {
           "id": "c",
-          "text": "„Sei möglichst kreativ.“"
+          "text": "„Sei mit dem Blatt möglichst kreativ und probiere etwas aus.“"
         },
         {
           "id": "d",
-          "text": "„Wähle spontan eine gute Lösung.“"
+          "text": "„Wähle spontan eine gute Lösung und setze sie irgendwie um.“"
         }
       ],
       "correctOptionIds": [
@@ -5081,8 +5237,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.algorithm",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5095,7 +5251,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b15a1744-9566-52e8-b7e8-770a79a416dd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -5116,12 +5272,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Anweisungen werden nacheinander in ihrer Reihenfolge ausgeführt."
+          "text": "Anweisungen werden der Reihe nach ausgeführt."
         },
         {
           "id": "b",
@@ -5129,7 +5285,7 @@
         },
         {
           "id": "c",
-          "text": "Das Programm wählt zufällig eine Anweisung aus."
+          "text": "Das Programm wählt zufällig eine einzelne Anweisung aus."
         },
         {
           "id": "d",
@@ -5143,8 +5299,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.sequence",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5157,7 +5313,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:80406e2f-8fa5-590b-9157-8c18b09581b5",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -5178,12 +5334,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie gibt einem Wert einen Namen, damit das Programm ihn verwenden oder ändern kann."
+          "text": "Sie gibt einem Wert einen Namen, damit man ihn nutzen oder ändern kann."
         },
         {
           "id": "b",
@@ -5195,7 +5351,7 @@
         },
         {
           "id": "d",
-          "text": "Sie ist immer eine feste Zahl, die nie geändert werden darf."
+          "text": "Sie ist immer eine feste Zahl, die im Programm nie geändert werden darf."
         }
       ],
       "correctOptionIds": [
@@ -5205,8 +5361,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.variable",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5240,7 +5396,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5267,8 +5423,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.variable",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5302,7 +5458,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5350,8 +5506,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.data-type",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5364,18 +5520,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b1da25c2-e1cb-51f7-96d2-90d772f9cea1",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
     "prompt": "Ordne die Programmsituation der passenden Rolle zu.",
-    "explanation": "Eine Eingabe liefert einem Programm Daten, die es verarbeiten kann. Eine Ausgabe ist ein Ergebnis oder eine Information, die das Programm nach außen bereitstellt.",
+    "explanation": "Eine Eingabe liefert einem Programm Daten, die es verarbeiten kann. Eine Ausgabe ist ein Ergebnis oder eine Information, die das Programm nach außen bereitstellt. Zwischen Eingabe und Ausgabe liegt die Verarbeitung: Das Programm rechnet mit den Daten (EVA-Prinzip: Eingabe, Verarbeitung, Ausgabe).",
     "difficulty": "easy",
     "learningObjective": "Eingabe und Ausgabe aus Sicht eines Programms zuordnen.",
     "hints": [
-      "Frage dich: Kommt Information in das Programm hinein oder gibt es etwas heraus?"
+      "Frage dich: Kommt Information in das Programm hinein, wird sie darin bearbeitet oder gibt das Programm etwas heraus?"
     ],
     "sources": [
       {
@@ -5385,7 +5541,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5395,6 +5551,10 @@
         {
           "id": "o",
           "text": "Das Programm zeigt das berechnete Ergebnis an."
+        },
+        {
+          "id": "p",
+          "text": "Das Programm addiert die beiden eingegebenen Zahlen."
         }
       ],
       "rightItems": [
@@ -5405,6 +5565,10 @@
         {
           "id": "out",
           "text": "Ausgabe"
+        },
+        {
+          "id": "proc",
+          "text": "Verarbeitung"
         }
       ],
       "correctPairs": [
@@ -5415,14 +5579,18 @@
         {
           "leftId": "o",
           "rightId": "out"
+        },
+        {
+          "leftId": "p",
+          "rightId": "proc"
         }
       ]
     },
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.input-output",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5435,7 +5603,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:dfc61f30-88ec-577d-9471-c6da1410c738",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -5456,24 +5624,24 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Sie lässt das Programm abhängig von einer Aussage unterschiedlich weiterarbeiten."
+          "text": "Sie lässt das Programm je nach Aussage unterschiedlich weiterlaufen."
         },
         {
           "id": "b",
-          "text": "Sie wiederholt immer alle Anweisungen genau zehnmal."
+          "text": "Sie wiederholt immer alle Anweisungen des Programms genau zehnmal."
         },
         {
           "id": "c",
-          "text": "Sie löscht grundsätzlich alle gespeicherten Werte."
+          "text": "Sie löscht grundsätzlich alle Werte, die das Programm gespeichert hat."
         },
         {
           "id": "d",
-          "text": "Sie wandelt jede Zahl in einen Buchstaben um."
+          "text": "Sie wandelt jede Zahl im Programm automatisch in einen Buchstaben um."
         }
       ],
       "correctOptionIds": [
@@ -5483,8 +5651,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.condition",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5497,13 +5665,13 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7649372c-95aa-5151-8925-1cf0fa01c072",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Eine Regel lautet: „Wenn die Temperatur unter 0 °C liegt, zeige eine Frostwarnung.“ Es sind  −3 °C. Was geschieht nach der Regel?",
+    "prompt": "Eine Regel lautet: „Wenn die Temperatur unter 0 °C liegt, zeige eine Frostwarnung.“ Es sind −3 °C. Was geschieht nach der Regel?",
     "explanation": "−3 °C liegt unter 0 °C. Deshalb ist die Bedingung erfüllt und die Frostwarnung wird angezeigt.",
     "difficulty": "medium",
     "learningObjective": "Eine einfache Wenn-dann-Bedingung auf einen konkreten Wert anwenden.",
@@ -5518,7 +5686,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5545,8 +5713,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.condition",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5580,7 +5748,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5607,8 +5775,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.loop",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5621,18 +5789,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:9d1577de-1942-5fee-b92e-c048cef88b42",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
-    "prompt": "Ordne die Schleifenart ihrer typischen Steuerung zu.",
-    "explanation": "Eine Zählschleife wird typischerweise für eine festgelegte Anzahl oder eine Folge von Elementen verwendet. Eine bedingungsgesteuerte Schleife wiederholt, solange eine Bedingung gilt bzw. bis sie erfüllt ist.",
+    "prompt": "Ordne die Kontrollstruktur ihrer typischen Steuerung zu.",
+    "explanation": "Eine Zählschleife wird typischerweise für eine festgelegte Anzahl oder eine Folge von Elementen verwendet. Eine bedingungsgesteuerte Schleife wiederholt, solange eine Bedingung gilt bzw. bis sie erfüllt ist. Eine Verzweigung wiederholt nichts: Sie entscheidet anhand einer Bedingung, ob ein Programmteil ausgeführt wird.",
     "difficulty": "hard",
     "learningObjective": "Zählschleifen und bedingungsgesteuerte Schleifen grob unterscheiden.",
     "hints": [
-      "Achte darauf, wodurch die Wiederholung gesteuert wird: Anzahl/Folge oder Bedingung."
+      "Achte darauf, ob etwas wiederholt wird (Anzahl/Folge oder Bedingung) oder nur einmal entschieden wird."
     ],
     "sources": [
       {
@@ -5642,7 +5810,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5652,6 +5820,10 @@
         {
           "id": "w",
           "text": "Bedingungsgesteuerte Schleife"
+        },
+        {
+          "id": "v",
+          "text": "Verzweigung"
         }
       ],
       "rightItems": [
@@ -5662,6 +5834,10 @@
         {
           "id": "w2",
           "text": "Wiederholung abhängig davon, ob eine Bedingung gilt"
+        },
+        {
+          "id": "v2",
+          "text": "Ein Programmteil wird je nach Bedingung einmal oder gar nicht ausgeführt"
         }
       ],
       "correctPairs": [
@@ -5672,14 +5848,18 @@
         {
           "leftId": "w",
           "rightId": "w2"
+        },
+        {
+          "leftId": "v",
+          "rightId": "v2"
         }
       ]
     },
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.loop",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5692,7 +5872,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:23130bec-b036-5cf1-a003-012540561072",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -5713,7 +5893,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5722,7 +5902,7 @@
         },
         {
           "id": "b",
-          "text": "Ein zufälliger Wert, der sich selbst löscht"
+          "text": "Ein zufälliger Wert, der sich nach dem Start selbst löscht"
         },
         {
           "id": "c",
@@ -5730,7 +5910,7 @@
         },
         {
           "id": "d",
-          "text": "Eine Regel, die jedes Programm automatisch beendet"
+          "text": "Eine Regel, die jedes Programm nach kurzer Zeit automatisch beendet"
         }
       ],
       "correctOptionIds": [
@@ -5740,8 +5920,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.function",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5775,7 +5955,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5802,8 +5982,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.function",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5816,7 +5996,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6d59316b-a906-5c50-bb26-bb58e725517d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -5837,12 +6017,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Die festgelegten Regeln, nach denen Programmcode geschrieben werden muss"
+          "text": "Die festen Regeln, nach denen Programmcode geschrieben wird"
         },
         {
           "id": "b",
@@ -5850,7 +6030,7 @@
         },
         {
           "id": "c",
-          "text": "Die Reihenfolge, in der Dateien im Ordner angezeigt werden"
+          "text": "Die Reihenfolge, in der Dateien im geöffneten Ordner angezeigt werden"
         },
         {
           "id": "d",
@@ -5864,8 +6044,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.syntax",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5899,7 +6079,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5926,8 +6106,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.testing-debugging",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5940,7 +6120,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c4058352-43a2-5d12-9edc-659f8e1b8b92",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -5961,16 +6141,16 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Das Programm hat in diesem geprüften Fall das erwartete Ergebnis geliefert."
+          "text": "Das Programm arbeitet in diesem geprüften Fall korrekt."
         },
         {
           "id": "b",
-          "text": "Das Programm ist damit garantiert in jeder Situation fehlerfrei."
+          "text": "Das Programm ist damit garantiert in jeder denkbaren Situation fehlerfrei."
         },
         {
           "id": "c",
@@ -5988,8 +6168,8 @@
     "topicId": "technology-digital.programming",
     "competenceId": "technology-digital.programming.testing-debugging",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6023,7 +6203,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -6071,8 +6251,8 @@
     "topicId": "technology-digital.data-logic",
     "competenceId": "technology-digital.data-logic.operator",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6106,7 +6286,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6133,8 +6313,8 @@
     "topicId": "technology-digital.data-logic",
     "competenceId": "technology-digital.data-logic.boolean",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6147,7 +6327,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1f76cf93-af88-5020-a9d3-10171eb7558b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -6168,7 +6348,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6177,11 +6357,11 @@
         },
         {
           "id": "b",
-          "text": "Ein einzelner Wahrheitswert"
+          "text": "Ein einzelner Wahrheitswert wie wahr oder falsch"
         },
         {
           "id": "c",
-          "text": "Eine feste Anweisung zum Ausschalten des Computers"
+          "text": "Eine feste Anweisung zum sofortigen Ausschalten des Computers"
         },
         {
           "id": "d",
@@ -6195,8 +6375,8 @@
     "topicId": "technology-digital.data-logic",
     "competenceId": "technology-digital.data-logic.list",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6209,7 +6389,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:41d1b72c-6c38-5c17-b0e7-d700e118aa3d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
@@ -6230,12 +6410,12 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Weil Teilprobleme überschaubarer bearbeitet und später zusammengesetzt werden können"
+          "text": "Weil Teilprobleme überschaubarer sind und später zusammengesetzt werden"
         },
         {
           "id": "b",
@@ -6247,7 +6427,7 @@
         },
         {
           "id": "d",
-          "text": "Weil alle Teilaufgaben zwingend gleichzeitig erledigt werden müssen"
+          "text": "Weil alle Teilaufgaben zwingend gleichzeitig und sofort erledigt werden müssen"
         }
       ],
       "correctOptionIds": [
@@ -6257,8 +6437,8 @@
     "topicId": "technology-digital.data-logic",
     "competenceId": "technology-digital.data-logic.decomposition",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6292,7 +6472,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6319,8 +6499,8 @@
     "topicId": "technology-digital.data-representation",
     "competenceId": "technology-digital.data-representation.bit-byte",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6354,7 +6534,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6381,8 +6561,8 @@
     "topicId": "technology-digital.data-representation",
     "competenceId": "technology-digital.data-representation.bit-byte",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6416,7 +6596,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6443,8 +6623,8 @@
     "topicId": "technology-digital.data-representation",
     "competenceId": "technology-digital.data-representation.binary",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6457,18 +6637,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:91489928-fd7b-5431-9bdd-da5f7f2b9a58",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
     "prompt": "Ordne die digitale Information ihrer typischen Darstellung zu.",
-    "explanation": "Textzeichen werden durch Zeichencodes auf Zahlenwerte abgebildet. Rasterbilder bestehen aus Bildpunkten (Pixeln), deren Bildinformationen digital codiert werden.",
+    "explanation": "Textzeichen werden durch Zeichencodes auf Zahlenwerte abgebildet. Rasterbilder bestehen aus Bildpunkten (Pixeln), deren Bildinformationen digital codiert werden. Bei einer Audioaufnahme wird das Schallsignal in kurzen, regelmäßigen Abständen gemessen (abgetastet) und als Zahlenwerte gespeichert.",
     "difficulty": "medium",
     "learningObjective": "Grundideen der digitalen Darstellung von Text und Rasterbildern unterscheiden.",
     "hints": [
-      "Einmal geht es um Zeichen in einem Zeichensatz, einmal um Bildpunkte."
+      "Einmal geht es um Zeichen in einem Zeichensatz, einmal um Bildpunkte, einmal um Messwerte über die Zeit."
     ],
     "sources": [
       {
@@ -6478,7 +6658,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -6488,6 +6668,10 @@
         {
           "id": "p",
           "text": "Rasterbild"
+        },
+        {
+          "id": "a",
+          "text": "Audioaufnahme"
         }
       ],
       "rightItems": [
@@ -6498,6 +6682,10 @@
         {
           "id": "p2",
           "text": "Das Bild wird als Anordnung von Pixeln dargestellt."
+        },
+        {
+          "id": "a2",
+          "text": "Der Klang wird in kurzen, regelmäßigen Abständen als Messwerte gespeichert."
         }
       ],
       "correctPairs": [
@@ -6508,14 +6696,18 @@
         {
           "leftId": "p",
           "rightId": "p2"
+        },
+        {
+          "leftId": "a",
+          "rightId": "a2"
         }
       ]
     },
     "topicId": "technology-digital.data-representation",
     "competenceId": "technology-digital.data-representation.text-encoding",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6528,18 +6720,18 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:1bcc66cc-0aff-53e4-83e0-219e29f5a0ee",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.technology-digital",
     "contentType": "matching",
     "title": null,
-    "prompt": "Ordne das Kompressionsverfahren seiner Wirkung zu.",
-    "explanation": "Bei verlustfreier Kompression lassen sich die ursprünglichen Daten vollständig wiederherstellen. Verlustbehaftete Kompression reduziert Daten, indem Informationen dauerhaft weggelassen werden.",
+    "prompt": "Ordne das Verfahren seiner Wirkung zu.",
+    "explanation": "Bei verlustfreier Kompression lassen sich die ursprünglichen Daten vollständig wiederherstellen. Verlustbehaftete Kompression reduziert Daten, indem Informationen dauerhaft weggelassen werden. Verschlüsselung hat ein anderes Ziel als Kompression: Sie schützt Daten vor unbefugtem Lesen.",
     "difficulty": "medium",
     "learningObjective": "Verlustfreie und verlustbehaftete Kompression anhand der Wiederherstellbarkeit unterscheiden.",
     "hints": [
-      "Entscheidend ist, ob sich die Originaldaten exakt wiederherstellen lassen."
+      "Geht es darum, die Datei zu verkleinern, oder darum, sie zu schützen? Und lassen sich die Originaldaten exakt wiederherstellen?"
     ],
     "sources": [
       {
@@ -6549,7 +6741,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -6559,16 +6751,24 @@
         {
           "id": "y",
           "text": "Verlustbehaftete Kompression"
+        },
+        {
+          "id": "e",
+          "text": "Verschlüsselung"
         }
       ],
       "rightItems": [
         {
           "id": "l2",
-          "text": "Die ursprünglichen Informationen bleiben vollständig rekonstruierbar."
+          "text": "Die Datei wird kleiner; die ursprünglichen Informationen bleiben vollständig rekonstruierbar."
         },
         {
           "id": "y2",
-          "text": "Ein Teil der ursprünglichen Informationen wird dauerhaft verworfen."
+          "text": "Die Datei wird kleiner; ein Teil der ursprünglichen Informationen wird dauerhaft verworfen."
+        },
+        {
+          "id": "e2",
+          "text": "Die Datei wird ohne den passenden Schlüssel unlesbar; kleiner werden soll sie dabei nicht."
         }
       ],
       "correctPairs": [
@@ -6579,14 +6779,18 @@
         {
           "leftId": "y",
           "rightId": "y2"
+        },
+        {
+          "leftId": "e",
+          "rightId": "e2"
         }
       ]
     },
     "topicId": "technology-digital.data-representation",
     "competenceId": "technology-digital.data-representation.compression",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

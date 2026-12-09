@@ -1,0 +1,7 @@
+
+> nexoria@0.9.6-rc.17 release:gate
+> python scripts/release_gate.py
+
+Content-Dateien: 12 | Aufgaben: 842 | eindeutige IDs: 842
+Statusverteilung: published=808, retired=34
+PRODUKTIONS-GATE: PASS

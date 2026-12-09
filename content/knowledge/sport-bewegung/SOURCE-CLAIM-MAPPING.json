@@ -310,10 +310,10 @@
       "taskId": "nexoria:knowledge:f9b98b9c-2f48-5b73-8494-fb171bc237a5",
       "claim": "Der CDC-Talk-Test unterscheidet moderate Intensität (sprechen, nicht singen) von intensiver Aktivität (nur wenige Worte).",
       "sourceId": "source:cdc-measuring-physical-activity-intensity",
-      "locator": "Abschnitt „Talk Test“; moderate und vigorous intensity.",
+      "locator": "CDC, “How to Measure Physical Activity Intensity”, Abschnitt “Talk Test”; moderate: talk but not sing; vigorous: only a few words before pausing for breath.",
       "supportLevel": "direct",
-      "checkedAt": "2026-12-05",
-      "reviewNote": "Die Begriffe bzw. Beispiele werden von der Fundstelle gestützt; Zuordnung ist eindeutig."
+      "checkedAt": "2026-12-08",
+      "reviewNote": "Die aktuelle CDC-Primärseite wurde geöffnet; die konkrete Unterscheidung ist dort ausdrücklich als Talk-Test-Faustregel genannt."
     },
     {
       "taskId": "nexoria:knowledge:5064e23e-1a2f-5122-9b7b-69114ede6cc3",
@@ -489,20 +489,20 @@
     {
       "taskId": "nexoria:knowledge:e6110733-19f6-5936-971b-f974d44a429e",
       "claim": "Die antiken Sportwettkämpfe wurden in Olympia auf der Peloponnes im antiken Griechenland organisiert.",
-      "sourceId": "source:ioc-history-origin-games",
+      "sourceId": "source:ioc-origin-olympic-games-faq",
       "locator": "IOC, „History of the IOC“, Abschnitt „What is the origin of the Olympic Games?“",
       "supportLevel": "direct",
-      "checkedAt": "2026-12-05",
-      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+      "checkedAt": "2026-12-08",
+      "reviewNote": "Offizielle IOC-Historien-/FAQ-Angaben wurden am 08.12.2026 erneut abgeglichen; aktive Aufgaben verlinken auf die passende IOC-FAQ-Fundstelle."
     },
     {
       "taskId": "nexoria:knowledge:546a94f5-237a-5b20-8fef-67a85f9b047a",
       "claim": "Der genaue Beginn der antiken Spiele ist nicht bekannt; 776 v. Chr. wird in schriftlichen Quellen häufig zitiert.",
-      "sourceId": "source:ioc-history-origin-games",
+      "sourceId": "source:ioc-origin-olympic-games-faq",
       "locator": "IOC, „History of the IOC“, FAQ „What is the origin of the Olympic Games?“",
       "supportLevel": "direct",
-      "checkedAt": "2026-12-05",
-      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+      "checkedAt": "2026-12-08",
+      "reviewNote": "Offizielle IOC-Historien-/FAQ-Angaben wurden am 08.12.2026 erneut abgeglichen; aktive Aufgaben verlinken auf die passende IOC-FAQ-Fundstelle."
     },
     {
       "taskId": "nexoria:knowledge:d886a344-0564-5e85-aec2-3261ed369733",
@@ -510,17 +510,17 @@
       "sourceId": "source:ioc-history-origin-games",
       "locator": "IOC, „History of the IOC“, Abschnitte „Ancient Olympic Games“ und „Evolution of the IOC“",
       "supportLevel": "direct",
-      "checkedAt": "2026-12-05",
-      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+      "checkedAt": "2026-12-08",
+      "reviewNote": "Offizielle IOC-Historien-/FAQ-Angaben wurden am 08.12.2026 erneut abgeglichen; aktive Aufgaben verlinken auf die passende IOC-FAQ-Fundstelle."
     },
     {
       "taskId": "nexoria:knowledge:5edf66c5-077c-5c5b-aaca-914341bd97ab",
       "claim": "Pierre de Coubertin initiierte die Wiederbelebung der Olympischen Spiele und gründete 1894 das IOC mit.",
-      "sourceId": "source:ioc-history-origin-games",
+      "sourceId": "source:ioc-pierre-de-coubertin-faq",
       "locator": "IOC, „History of the IOC“, Abschnitt „Who was Pierre de Coubertin?“",
       "supportLevel": "direct",
-      "checkedAt": "2026-12-05",
-      "reviewNote": "Die Fundstelle stützt die konkrete Kernaussage. Didaktische Vereinfachung bleibt innerhalb des belegten Aussageumfangs."
+      "checkedAt": "2026-12-08",
+      "reviewNote": "Offizielle IOC-Historien-/FAQ-Angaben wurden am 08.12.2026 erneut abgeglichen; aktive Aufgaben verlinken auf die passende IOC-FAQ-Fundstelle."
     },
     {
       "taskId": "nexoria:knowledge:b0046351-c517-515e-a8bb-c8600cabb513",

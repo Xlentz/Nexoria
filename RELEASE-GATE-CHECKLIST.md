@@ -1,10 +1,42 @@
-# Release-Gate-Checkliste – Nexoria V0.9.6-RC13
+# Release-Gate-Checkliste – Nexoria V0.9.6-RC18
+
+**Stand:** 09.12.2026  
+**Status:** Release Candidate; Produktions-Gate `PASS`
+
+## Inhalte
+
+- [x] 842 Datensätze: 808 `published`, 34 `retired`, 0 `draft`/`reviewed`
+- [x] Jede veröffentlichte Aufgabe hat einen vollständigen Prüfvermerk: Claude-Redaktionsprüfung, alle fünf Prüfungen bestanden (`docs/REDAKTIONSPROZESS.md`)
+- [x] Keine offenen Prüfvermerke („ausstehend“, „pending“, „Vier-Augen“); der Release-Gate blockiert sie
+- [x] Redaktionsprüfung aller 808 Aufgaben am 09.12.2026; 95 korrigiert (`RELEASE-NOTES-V0.9.6-RC16.md`)
+- [x] Antwortlängen ausgeglichen: richtige Antwort in 22 % der Auswahlaufgaben die längste (Zufall ≈ 27 %), per Test abgesichert
+- [x] Quellenlinks geprüft (345 URLs): 296 erreichbar, 6 tote Links in 16 Aufgaben ersetzt (`RELEASE-NOTES-V0.9.6-RC18.md`)
+- [ ] 49 Quellenlinks hinter Bot-Schutz einmal im Browser öffnen (`docs/verification/RC18/quellenlinks.txt`)
+- [x] Schema-Validierung, Spiegel `content/` = `public/content/`, Quality Gates
+
+Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und geänderte Aufgaben werden bei ihrer Erstellung geprüft.
+
+## Technik
+
+- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC18/`)
+- [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
+- [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
+- [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil
+- [ ] Test auf echten Geräten mit Safari/WebKit (iPhone, iPad), PWA-Installation und Update-Verhalten
+- [ ] Manuelle Barrierefreiheitsprüfung mit Screenreader (VoiceOver/TalkBack) und Tastatur
+- [ ] GitHub-Actions-Lauf für diesen Stand bestätigt
+
+---
+
+## Historischer Stand RC13 (07.12.2026)
+
+> Die folgenden Angaben sind überholt und nur zur Nachvollziehbarkeit erhalten. Dort genannte Anforderungen an eine „menschliche redaktionelle Freigabe“ gelten seit RC16 nicht mehr.
 
 **Stand:** 07.12.2026  
 **Basis:** RC12-Quellstand und externes Audit vom 07.12.2026  
 **Status:** Audit-Korrekturstand; keine Produktionsfreigabe
 
-## Automatisiert bestanden
+### Automatisiert bestanden
 
 - [x] Content-Schema: 842/842 Aufgaben aus 12 Inhaltsdateien
 - [x] Eindeutige IDs: 842/842; keine ID-Dubletten
@@ -16,7 +48,7 @@
 - [x] 109 geänderte Aufgaben gegenüber RC12; alle Content-IDs unverändert, jeweilige `contentVersion` um 1 erhöht
 - [x] Import-Batch-Quelldateien unverändert erhalten
 
-## Produktionsfreigabe – offen / blockiert
+### Produktionsfreigabe – offen / blockiert
 
 - [ ] `npm ci` in einer Umgebung mit Registry-Zugriff erfolgreich (lokal nicht möglich: Registry-Verbindung/Cache fehlte)
 - [ ] `npm run typecheck` mit installierten React-/Vite-Abhängigkeiten erfolgreich (nicht nachgewiesen; Typdeklarationen fehlen)
@@ -31,18 +63,18 @@
 - [ ] Antwortlängen-Bias, Redundanz, Schwierigkeit und Zielgruppenangemessenheit über den Gesamtbestand geprüft
 - [ ] Denkwerkstatt: Personalisierung, gezielte Wiederholung falscher Aufgaben und UI-/E2E-Tests ergänzt
 
-## Aktueller Inhaltsstatus
+### Aktueller Inhaltsstatus
 
 Die Freigabestatus lauten: **0 `draft`, 808 `reviewed`, 34 `retired`, 0 `published`**. Die App liefert ausschließlich valide `published`-Aufgaben aus; die Lernbereiche sind deshalb derzeit leer. Bei einer öffentlichen statischen GitHub-Pages-Auslieferung bleiben die JSON-Dateien direkt abrufbar – Statusfelder sind kein Zugriffsschutz.
 
-## Verifikationsgrenzen
+### Verifikationsgrenzen
 
 Der TypeScript-Check wurde nach einem unvollständigen npm-Installationsversuch erneut aufgerufen; er scheitert in dieser Umgebung an fehlenden React-/React-DOM-Typdeklarationen. `npm ci --offline` scheitert mit `ENOTCACHED`, weil erforderliche Pakete nicht im npm-Cache liegen. Ein erfolgreicher Vite-Build wurde deshalb nicht ausgeführt. Diese Umgebungsgrenze ist kein bestandener Check und kein belegter Quellcodefehler. Python-, Node-, Schema- und Service-Worker-Syntaxprüfungen ersetzen diese Prüfungen nicht.
 
 **Freigabeentscheidung:** RC13 ist ein korrigierter Prüfstand. Der Produktions-Release bleibt **BLOCKED**, bis Build/CI, redaktionelle Freigabe und Geräte-/Offline-Abnahme dokumentiert sind.
 
 
-## Content-Audit-Fortschritt (07.12.2026)
+### Content-Audit-Fortschritt (07.12.2026)
 
 - Natur & Umwelt, Batch 01 (Datensätze 1–25): 23 `reviewed`, 2 `retired`, 0 `draft`.
 - Natur & Umwelt, Batch 02 (Datensätze 26–50): 20 `reviewed`, 5 `retired` (nach Cross-Batch-Abgleich).
@@ -78,7 +110,7 @@ Der TypeScript-Check wurde nach einem unvollständigen npm-Installationsversuch 
 - Das Content-Audit ersetzt nicht die formale menschliche redaktionelle Freigabe und nicht die technische Produktionsabnahme.
 
 
-## Technische Nachprüfung (07.12.2026, nach Content-Audit)
+### Technische Nachprüfung (07.12.2026, nach Content-Audit)
 
 - [x] `npm run validate:content`: 842/842 kanonische Datensätze erfolgreich validiert.
 - [x] `npm test`: 119/119 Python-Tests und 24/24 Node-Tests bestanden. Veraltete Testannahmen zu Draft-Status und früheren Kategorieumfängen wurden durch konkrete Assertions für den aktuellen Auditbestand ersetzt.

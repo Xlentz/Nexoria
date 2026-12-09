@@ -20,8 +20,10 @@ class RC13AuditFixesTests(unittest.TestCase):
         cls.logic = [task for path in cls.logic_files for task in json.loads(path.read_text(encoding='utf-8'))]
         cls.knowledge_by_id = {task['id']: task for task in cls.knowledge}
         cls.logic_by_id = {task['id']: task for task in cls.logic}
-        cls.knowledge_page = (ROOT / 'src/features/knowledge/KnowledgePage.tsx').read_text(encoding='utf-8')
-        cls.thinking_page = (ROOT / 'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
+        # Since RC14 the content filter lives in knowledgeContent.ts; both files form the knowledge runtime.
+        cls.knowledge_page = '\n'.join((ROOT / 'src/features/knowledge' / name).read_text(encoding='utf-8')
+                                       for name in ('KnowledgePage.tsx', 'knowledgeContent.ts'))
+        cls.thinking_page = '\n'.join((ROOT/'src/features/logic/{}'.format(name)).read_text(encoding='utf-8') for name in ('ThinkingPage.tsx', 'thinkingContent.ts'))  # RC15: catalogue moved to thinkingContent.ts
         cls.app = (ROOT / 'src/app/App.tsx').read_text(encoding='utf-8')
         cls.worker = (ROOT / 'public/sw.js').read_text(encoding='utf-8')
 

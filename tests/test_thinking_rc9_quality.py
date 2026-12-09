@@ -10,7 +10,7 @@ class ThinkingRC9QualityTests(unittest.TestCase):
         for folder in ['logic-reasoning','patterns-sequences','spatial-thinking','strategy-planning','brain-teasers']:
             cls.records += json.loads((LOGIC/folder/'tasks.json').read_text(encoding='utf-8'))
         cls.by_title={x['title']:x for x in cls.records}
-        cls.page=(BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
+        cls.page='\n'.join((BASE/'src/features/logic/{}'.format(name)).read_text(encoding='utf-8') for name in ('ThinkingPage.tsx', 'thinkingContent.ts'))  # RC15: catalogue moved to thinkingContent.ts
         cls.schema=json.loads((BASE/'schemas/content-1.4.schema.json').read_text(encoding='utf-8'))
 
     def test_all_142_tasks_have_schema_14_and_calibrated_age_ranges(self):
@@ -30,7 +30,7 @@ class ThinkingRC9QualityTests(unittest.TestCase):
             self.assertEqual(task['schemaVersion'],'1.4',task['title'])
             expected_age = age_overrides.get(task['id'], {'min':8,'max':10})
             self.assertEqual(task['ageRange'],expected_age,task['title'])
-            self.assertIn(task['status'], {'reviewed', 'retired'}, task['title'])
+            self.assertIn(task['status'], {'published', 'retired'}, task['title'])  # RC15: content/ mirrors public/content/
 
     def test_ui_orders_tasks_by_increasing_difficulty(self):
         self.assertIn('orderThinkingTasks(valid)',self.page)

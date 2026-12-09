@@ -10,7 +10,7 @@ class PatternsSequencesIntegrationTests(unittest.TestCase):
         cls.records = json.loads((BASE/'content/logic/patterns-sequences/tasks.json').read_text(encoding='utf-8'))
         cls.logic = json.loads((BASE/'content/logic/logic-reasoning/tasks.json').read_text(encoding='utf-8'))
         cls.registry = json.loads((BASE/'public/content/registry/category-registry.json').read_text(encoding='utf-8'))
-        cls.page = (BASE/'src/features/logic/ThinkingPage.tsx').read_text(encoding='utf-8')
+        cls.page = '\n'.join((BASE/'src/features/logic/{}'.format(name)).read_text(encoding='utf-8') for name in ('ThinkingPage.tsx', 'thinkingContent.ts'))  # RC15: catalogue moved to thinkingContent.ts
         cls.sw = (BASE/'scripts/generate-sw.mjs').read_text(encoding='utf-8')
 
     def test_category_is_registered_and_active(self):
@@ -59,8 +59,8 @@ class PatternsSequencesIntegrationTests(unittest.TestCase):
 
     def test_reviewed_records_have_valid_review_flags(self):
         for task in self.records:
-            self.assertIn(task['status'], {'reviewed', 'retired'})
-            self.assertEqual(task['review']['checks']['duplicates'], task['status'] == 'reviewed')
+            self.assertIn(task['status'], {'published', 'retired'})  # RC15: content/ mirrors public/content/ (published = editorially released)
+            self.assertEqual(task['review']['checks']['duplicates'], task['status'] == 'published')
             self.assertTrue(task['review']['checks']['technical'])
 
     def test_patterns_category_is_selectable_and_offline_precached(self):

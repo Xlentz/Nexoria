@@ -25,8 +25,8 @@ class LanguageCommunicationIntegrationTests(unittest.TestCase):
         self.assertEqual(len(ids), len(set(ids)))
 
     def test_all_tasks_remain_draft_and_schema_1_4(self):
-        self.assertEqual({task['status'] for task in self.tasks}, {'reviewed', 'retired'})
-        self.assertEqual(Counter(task['status'] for task in self.tasks), {'reviewed': 97, 'retired': 3})
+        self.assertEqual({task['status'] for task in self.tasks}, {'published', 'retired'})  # RC15: content/ mirrors public/content/ (published = editorially released)
+        self.assertEqual(Counter(task['status'] for task in self.tasks), {'published': 97, 'retired': 3})
         self.assertEqual({task['schemaVersion'] for task in self.tasks}, {'1.4'})
         schema = json.loads((ROOT / 'schemas/content.schema.json').read_text(encoding='utf-8'))
         self.assertIn('1.4', schema['properties']['schemaVersion']['enum'])
@@ -52,14 +52,14 @@ class LanguageCommunicationIntegrationTests(unittest.TestCase):
         self.assertTrue(all(task['domain'] == 'knowledge' and task['categoryId'] == CATEGORY_ID for task in self.tasks))
 
     def test_react_knowledge_world_is_registered_exactly_once(self):
-        source = (ROOT / 'src/features/knowledge/KnowledgePage.tsx').read_text(encoding='utf-8')
+        source = (ROOT / 'src/features/knowledge/knowledgeContent.ts').read_text(encoding='utf-8')
         self.assertEqual(source.count("key: 'language-communication'"), 1)
         self.assertEqual(source.count("categoryId: 'knowledge.language-communication'"), 1)
         self.assertEqual(source.count("content/knowledge/sprache-kommunikation/tasks.json"), 1)
 
     def test_knowledge_catalog_has_seven_unique_worlds(self):
-        source = (ROOT / 'src/features/knowledge/KnowledgePage.tsx').read_text(encoding='utf-8')
-        block = source.split('const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [', 1)[1].split('];', 1)[0]
+        source = (ROOT / 'src/features/knowledge/knowledgeContent.ts').read_text(encoding='utf-8')
+        block = source.split('export const KNOWLEDGE_WORLDS: KnowledgeWorld[] = [', 1)[1].split('];', 1)[0]
         keys = re.findall(r"key: '([^']+)'", block)
         categories = re.findall(r"categoryId: '([^']+)'", block)
         paths = re.findall(r"path: '([^']+)'", block)

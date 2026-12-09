@@ -50,8 +50,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -112,8 +112,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -174,8 +174,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -188,7 +188,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:10bad36f-6556-51f8-8775-392946562787",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -201,7 +201,7 @@
     "difficulty": "medium",
     "learningObjective": "Ein Personalpronomen in einem einfachen Satzkontext erkennen.",
     "hints": [
-      "Achte auf das Wort, das den Besitz anzeigt."
+      "Achte auf das Wort, das im zweiten Satz für Mara steht."
     ],
     "sources": [
       {
@@ -236,8 +236,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -298,8 +298,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -360,8 +360,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -422,8 +422,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -484,8 +484,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -546,8 +546,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -608,8 +608,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -670,8 +670,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -732,8 +732,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -746,7 +746,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:7cd9d784-fea5-556b-8e54-620f63b7c9e0",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -774,7 +774,7 @@
       "options": [
         {
           "id": "d",
-          "text": "-lich-"
+          "text": "unfreund-"
         },
         {
           "id": "b",
@@ -794,8 +794,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -856,8 +856,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -918,8 +918,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -980,8 +980,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1042,8 +1042,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1110,8 +1110,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1172,8 +1172,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1234,8 +1234,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1248,7 +1248,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:b2c2f5b6-35ee-5c70-912f-6e2631ecb461",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1257,7 +1257,7 @@
     "contentType": "single-choice",
     "title": null,
     "prompt": "Du möchtest eine fremde Person höflich bitten, das Fenster zu schließen. Welche Formulierung ist am passendsten?",
-    "explanation": "“Could you close the window, please?” is a polite question form. “Close the window now” is a direct command and is less suitable when speaking politely to a stranger.",
+    "explanation": "„Could you close the window, please?“ ist eine höfliche Frage mit „please“. „Close the window now“ ist ein direkter Befehl und passt nicht, wenn man eine fremde Person höflich bittet.",
     "difficulty": "easy",
     "learningObjective": "Eine höfliche Bitte im Englischen situationsgerecht formulieren.",
     "hints": [
@@ -1280,15 +1280,15 @@
         },
         {
           "id": "c",
-          "text": "Could you shut the window?"
+          "text": "Could you shut the window now?"
         },
         {
           "id": "a",
-          "text": "Close the window now."
+          "text": "Close the window now, will you?"
         },
         {
           "id": "d",
-          "text": "I need the window shut."
+          "text": "I need the window shut right now."
         }
       ],
       "correctOptionIds": [
@@ -1296,8 +1296,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1358,8 +1358,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1372,7 +1372,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:5c044a46-16e5-50c8-8611-159bc38f14f6",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1406,11 +1406,11 @@
       "options": [
         {
           "id": "d",
-          "text": "What time station?"
+          "text": "What time station is it today?"
         },
         {
           "id": "c",
-          "text": "Where you station go?"
+          "text": "Where you station go from here?"
         },
         {
           "id": "a",
@@ -1426,8 +1426,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1494,8 +1494,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1508,7 +1508,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:50fbf8da-f9aa-5b6e-a612-f3d6d2e50b9f",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1540,7 +1540,7 @@
         },
         {
           "id": "b",
-          "text": "I would like water now."
+          "text": "I would like some water right now."
         },
         {
           "id": "c",
@@ -1548,7 +1548,7 @@
         },
         {
           "id": "d",
-          "text": "A glass of water, quickly."
+          "text": "A glass of water for me, quickly."
         }
       ],
       "correctOptionIds": [
@@ -1556,8 +1556,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1570,7 +1570,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:04722b93-5a3b-53e6-8f5a-f1f5c4813a2c",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1578,7 +1578,7 @@
     "competenceId": "competence.language-communication.gespraechsreparatur-durch-rueckfragen",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Die Ansage ist zu schnell. Welche englische Formulierung bittet höflich darum, langsamer zu sprechen?",
+    "prompt": "Die Ansage ist zu schnell. Welche englische Formulierung bittet am höflichsten darum, langsamer zu sprechen?",
     "explanation": "„Could you …, please?“ ist eine höfliche Frageform. „Speak slower“ ist dagegen eine direkte Aufforderung und passt weniger gut, wenn du höflich um langsameres Sprechen bitten möchtest.",
     "difficulty": "easy",
     "learningObjective": "Eine höfliche englische Bitte um ein langsameres Sprechtempo formulieren.",
@@ -1598,7 +1598,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Could you speak a little more slowly, please?"
+          "text": "Could you speak more slowly, please?"
         },
         {
           "id": "b",
@@ -1610,7 +1610,7 @@
         },
         {
           "id": "d",
-          "text": "Could you repeat the last sentence?"
+          "text": "Could you repeat the last sentence for me?"
         }
       ],
       "correctOptionIds": [
@@ -1618,8 +1618,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1632,7 +1632,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:cead230c-5125-5fab-afa1-d2db31da190f",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1664,7 +1664,7 @@
         },
         {
           "id": "d",
-          "text": "I don't like the idea, so I won't join."
+          "text": "I don't like the idea at all, so I won't join you."
         },
         {
           "id": "c",
@@ -1680,8 +1680,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1742,8 +1742,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1804,8 +1804,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1866,8 +1866,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1928,8 +1928,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1942,7 +1942,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:5a256dfe-fa10-5888-880e-dea31e17eaa9",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -1955,7 +1955,7 @@
     "difficulty": "easy",
     "learningObjective": "Die Aussage einer Mengenangabe auf einem einfachen englischsprachigen Produktetikett verstehen.",
     "hints": [
-      "1.000 ml entsprechen 1 l."
+      "„Contains“ bedeutet „enthält“."
     ],
     "sources": [
       {
@@ -1990,8 +1990,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2052,8 +2052,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2066,7 +2066,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:7200a136-b1d3-5e4f-bf1a-a27e35b57fe8",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -2098,11 +2098,11 @@
         },
         {
           "id": "b",
-          "text": "I writing because information want."
+          "text": "I writing because information I want from you."
         },
         {
           "id": "d",
-          "text": "I am write you information."
+          "text": "I am write you for information of your firm."
         },
         {
           "id": "a",
@@ -2114,8 +2114,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2128,7 +2128,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:1d918e9b-d71b-5511-9dd8-c8f9cc310e5f",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -2162,7 +2162,7 @@
       "options": [
         {
           "id": "d",
-          "text": "That word is not allowed."
+          "text": "That word is not allowed to be said."
         },
         {
           "id": "a",
@@ -2174,7 +2174,7 @@
         },
         {
           "id": "b",
-          "text": "I know everything you said."
+          "text": "I know everything you said already."
         }
       ],
       "correctOptionIds": [
@@ -2182,8 +2182,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2244,8 +2244,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2306,8 +2306,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2320,7 +2320,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:69791b3b-a269-53b4-99de-c82756e756f1",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -2333,7 +2333,7 @@
     "difficulty": "medium",
     "learningObjective": "Ein englisches Minimalpaar als Wortpaar erkennen, das sich durch einen Laut unterscheidet.",
     "hints": [
-      "Trenne die Frage nach der Aussprachevariante von der Frage, ob man die Aussage versteht."
+      "Gesucht sind zwei Wörter, die sich nur in einem Vokal unterscheiden."
     ],
     "sources": [
       {
@@ -2368,8 +2368,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2430,8 +2430,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2492,8 +2492,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2506,7 +2506,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:7e5b8121-f30a-5c05-ad24-661eb5a8dd01",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -2534,7 +2534,7 @@
       "options": [
         {
           "id": "d",
-          "text": "Bei mir war das früher viel schwieriger."
+          "text": "Bei mir war das früher noch viel schwieriger als bei dir."
         },
         {
           "id": "a",
@@ -2542,11 +2542,11 @@
         },
         {
           "id": "b",
-          "text": "Du musst einfach mehr lernen."
+          "text": "Du musst einfach mehr lernen, dann wird das schon."
         },
         {
           "id": "c",
-          "text": "Das ist doch nicht so schlimm."
+          "text": "Ach, das ist doch nicht so schlimm, das schaffst du."
         }
       ],
       "correctOptionIds": [
@@ -2554,8 +2554,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2568,7 +2568,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:a63059dd-7e1d-5b68-8d8a-fed1b161bbbe",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -2600,15 +2600,15 @@
         },
         {
           "id": "b",
-          "text": "Warst du beim Ausflug dabei?"
+          "text": "Warst du beim Ausflug am Freitag auch dabei?"
         },
         {
           "id": "d",
-          "text": "Ist der Bus pünktlich gekommen?"
+          "text": "Ist der Bus am Morgen pünktlich gekommen?"
         },
         {
           "id": "c",
-          "text": "Hat es geregnet?"
+          "text": "Hat es während des Ausflugs geregnet?"
         }
       ],
       "correctOptionIds": [
@@ -2616,8 +2616,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2678,8 +2678,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2740,8 +2740,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2802,8 +2802,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2816,7 +2816,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:43b04a35-d76d-5d1c-876c-b1cd9dcc1698",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -2856,7 +2856,7 @@
         },
         {
           "id": "d",
-          "text": "Du möchtest künftig überhaupt nichts mehr planen."
+          "text": "Du möchtest künftig überhaupt nichts mehr mit uns planen, oder?"
         }
       ],
       "correctOptionIds": [
@@ -2864,8 +2864,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2926,8 +2926,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -2940,7 +2940,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:62d926a8-60e4-5d84-a064-ebcaf740a9aa",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -2968,19 +2968,19 @@
       "options": [
         {
           "id": "d",
-          "text": "Längere Pausen sind meiner Meinung nach besser."
+          "text": "Längere Pausen sind meiner Meinung nach auf jeden Fall besser."
         },
         {
           "id": "b",
-          "text": "Ich halte längere Pausen für sinnvoll."
+          "text": "Ich halte längere Pausen für sinnvoll, und viele sehen das genauso."
         },
         {
           "id": "c",
-          "text": "Ich mag längere Pausen sehr gern."
+          "text": "Ich mag längere Pausen wirklich sehr gern, weil ich sie einfach mag."
         },
         {
           "id": "a",
-          "text": "Längere Pausen können sinnvoll sein, weil man danach konzentrierter arbeiten kann."
+          "text": "Längere Pausen sind sinnvoll, weil man danach konzentrierter arbeitet."
         }
       ],
       "correctOptionIds": [
@@ -2988,8 +2988,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3002,7 +3002,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:c8475e0e-0ec7-56df-84b2-2a7689c2020b",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3030,19 +3030,19 @@
       "options": [
         {
           "id": "b",
-          "text": "Ich benutze möglichst viele technische Fachbegriffe ohne Erklärung."
+          "text": "Ich benutze möglichst viele technische Fachbegriffe, damit die Erklärung genau ist."
         },
         {
           "id": "a",
-          "text": "Ich verwende einfache Schritte, zeige sie am Schloss und erkläre Fachwörter, wenn sie nötig sind."
+          "text": "Ich zeige einfache Schritte direkt am Schloss und erkläre nötige Fachwörter."
         },
         {
           "id": "d",
-          "text": "Ich lasse alle Beispiele weg."
+          "text": "Ich lasse alle Beispiele weg und beschreibe das Schloss nur allgemein."
         },
         {
           "id": "c",
-          "text": "Ich spreche schneller, damit die Erklärung kürzer wirkt."
+          "text": "Ich spreche schneller und lasse Schritte aus, damit die Erklärung kürzer wird."
         }
       ],
       "correctOptionIds": [
@@ -3050,8 +3050,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3064,7 +3064,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:c8756865-16af-5e80-bb8b-5413a7e637db",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3092,11 +3092,11 @@
       "options": [
         {
           "id": "c",
-          "text": "Du hast deinen Teil nicht erledigt und uns im Stich gelassen."
+          "text": "Du hast deinen Teil nicht erledigt und uns alle kurz vor der Abgabe im Stich gelassen."
         },
         {
           "id": "d",
-          "text": "Ich übernehme alles; eine Absprache ist nicht mehr nötig."
+          "text": "Ich übernehme jetzt einfach alles allein; eine Absprache ist nicht mehr nötig."
         },
         {
           "id": "a",
@@ -3104,7 +3104,7 @@
         },
         {
           "id": "b",
-          "text": "Du bist für die ganze Gruppe nicht verlässlich."
+          "text": "Du bist für die ganze Gruppe nicht verlässlich, das sagen wir auch der Lehrkraft."
         }
       ],
       "correctOptionIds": [
@@ -3112,8 +3112,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3126,7 +3126,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:3319532d-9a1b-5930-9c57-4a3351bebf50",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3162,7 +3162,7 @@
         },
         {
           "id": "d",
-          "text": "Körpersprache ist in jeder Kultur immer eindeutig."
+          "text": "Körpersprache ist in jeder Kultur immer eindeutig und gleich."
         },
         {
           "id": "a",
@@ -3174,8 +3174,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3188,7 +3188,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:cf559aab-3c72-5d14-8df1-e027096d0b73",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3220,7 +3220,7 @@
         },
         {
           "id": "c",
-          "text": "Das Lächeln bedeutet in jeder Kultur dasselbe."
+          "text": "Das Lächeln bedeutet in jeder Kultur genau dasselbe."
         },
         {
           "id": "b",
@@ -3228,7 +3228,7 @@
         },
         {
           "id": "a",
-          "text": "Das Lächeln beweist immer Zustimmung."
+          "text": "Das Lächeln beweist immer Zustimmung zum Gesagten."
         }
       ],
       "correctOptionIds": [
@@ -3236,8 +3236,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3298,8 +3298,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3360,8 +3360,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3374,7 +3374,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:e032bd67-c618-545b-9780-ee46e063f493",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3402,11 +3402,11 @@
       "options": [
         {
           "id": "d",
-          "text": "Tell the person to ask someone else."
+          "text": "Tell the person to ask somebody else in the group about it later."
         },
         {
           "id": "a",
-          "text": "Repeat the German word more loudly."
+          "text": "Repeat the German word “Abgabefrist” more slowly and more loudly."
         },
         {
           "id": "c",
@@ -3414,7 +3414,7 @@
         },
         {
           "id": "b",
-          "text": "Use several more German technical terms."
+          "text": "Use several other German technical terms to describe the word."
         }
       ],
       "correctOptionIds": [
@@ -3422,8 +3422,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3484,8 +3484,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3498,7 +3498,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:58c17eca-7679-5891-abd0-f0e7ee5edb3f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3530,7 +3530,7 @@
         },
         {
           "id": "c",
-          "text": "Der Bahnhofsvorplatz ist gesperrt."
+          "text": "Der Bahnhofsvorplatz ist für Reisende heute gesperrt."
         },
         {
           "id": "b",
@@ -3538,7 +3538,7 @@
         },
         {
           "id": "d",
-          "text": "Reisende sollen auf den nächsten Zug warten."
+          "text": "Reisende sollen am Bahnsteig auf den nächsten Zug warten."
         }
       ],
       "correctOptionIds": [
@@ -3546,8 +3546,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3608,8 +3608,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3622,7 +3622,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:ef6541f3-9be6-53a0-9c47-a9732a17a22e",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3662,7 +3662,7 @@
         },
         {
           "id": "d",
-          "text": "Es bringt nichts mehr, darüber zu sprechen."
+          "text": "Es bringt jetzt wirklich nichts mehr, darüber noch zu sprechen."
         }
       ],
       "correctOptionIds": [
@@ -3670,8 +3670,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3684,7 +3684,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:dedae207-379d-505a-9767-45a77c8223c7",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -3712,11 +3712,11 @@
       "options": [
         {
           "id": "c",
-          "text": "Eine unmittelbare Lautsprecherdurchsage oder ein Alarm."
+          "text": "Eine Lautsprecherdurchsage oder ein Alarm."
         },
         {
           "id": "b",
-          "text": "Ein ausführlicher Monatsbericht."
+          "text": "Ein ausführlicher Monatsbericht im Intranet."
         },
         {
           "id": "d",
@@ -3732,8 +3732,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3856,8 +3856,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3918,8 +3918,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -3994,7 +3994,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:71b19ac7-c7f1-5a00-a382-10b1a8ea28e3",
-    "contentVersion": 3,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -4007,7 +4007,7 @@
     "difficulty": "medium",
     "learningObjective": "Die verstärkende Wirkung einer sprachlichen Wiederholung in einer Rede erkennen.",
     "hints": [
-      "Achte auf den gleichen Beginn der drei Sätze."
+      "Achte auf den gleichen Beginn der beiden Sätze."
     ],
     "sources": [
       {
@@ -4026,11 +4026,11 @@
         },
         {
           "id": "d",
-          "text": "Sie berichtet neutral über einen früheren Beschluss."
+          "text": "Sie berichtet neutral und sachlich über einen früheren Beschluss."
         },
         {
           "id": "c",
-          "text": "Sie verbindet zwei Sätze zu einer Frage."
+          "text": "Sie verbindet die zwei Sätze zu einer gemeinsamen Frage."
         },
         {
           "id": "a",
@@ -4042,8 +4042,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4104,8 +4104,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4118,7 +4118,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:5e7a1e50-1914-5ba0-8cfe-890272fd30f3",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -4154,11 +4154,11 @@
         },
         {
           "id": "c",
-          "text": "Die Überschrift nennt eine Person, die im Text nicht vorkommt."
+          "text": "Die Überschrift nennt eine Person, die im Text gar nicht vorkommt."
         },
         {
           "id": "d",
-          "text": "Die Überschrift widerspricht dem Text ausdrücklich."
+          "text": "Die Überschrift widerspricht dem Inhalt des Textes ausdrücklich."
         }
       ],
       "correctOptionIds": [
@@ -4166,8 +4166,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4180,7 +4180,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:e1283ae0-18c0-5466-ac5f-ca1a1410ccd9",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -4208,7 +4208,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Die Bibliothek verlängert künftig an jedem Öffnungstag."
+          "text": "Die Bibliothek verlängert künftig an jedem Öffnungstag die Zeiten."
         },
         {
           "id": "c",
@@ -4220,7 +4220,7 @@
         },
         {
           "id": "d",
-          "text": "Die Bibliothek ändert ihre Öffnungszeiten an allen Tagen."
+          "text": "Die Bibliothek ändert ab Montag ihre Öffnungszeiten an allen Tagen."
         }
       ],
       "correctOptionIds": [
@@ -4228,8 +4228,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4242,7 +4242,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:c921b4fa-466b-5d0b-8045-c549ebf1a14c",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -4278,11 +4278,11 @@
         },
         {
           "id": "b",
-          "text": "Der Park hat drei Spielplätze."
+          "text": "Der Park hat genau drei Spielplätze."
         },
         {
           "id": "d",
-          "text": "Der Park liegt am Fluss."
+          "text": "Der Park liegt direkt am Fluss."
         }
       ],
       "correctOptionIds": [
@@ -4290,8 +4290,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4352,8 +4352,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4366,7 +4366,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:63fd16df-cee9-596b-944c-6d1aca140e98",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -4402,11 +4402,11 @@
         },
         {
           "id": "a",
-          "text": "Sachliche Aufzählung von Messwerten."
+          "text": "Sachliche Aufzählung von technischen Messwerten."
         },
         {
           "id": "c",
-          "text": "Eine neutrale Gebrauchsanweisung."
+          "text": "Eine neutrale, sachliche Gebrauchsanweisung."
         }
       ],
       "correctOptionIds": [
@@ -4414,8 +4414,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4428,7 +4428,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:22411e51-55f4-5f65-99f3-6c80345e9ed5",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -4468,7 +4468,7 @@
         },
         {
           "id": "d",
-          "text": "Das Wort „bringen“ ist hier grammatisch falsch."
+          "text": "Das Wort „bringen“ ist in diesem Satz grammatisch falsch verwendet."
         }
       ],
       "correctOptionIds": [
@@ -4476,8 +4476,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4538,8 +4538,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4600,8 +4600,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4662,8 +4662,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4676,7 +4676,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:add0ae77-c440-5ffd-8d87-81157c9ce10c",
-    "contentVersion": 4,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -4689,7 +4689,7 @@
     "difficulty": "easy",
     "learningObjective": "Standardsprache und regional geprägte Dialekte anhand ihrer Verbreitung und Verwendung unterscheiden.",
     "hints": [
-      "Achte darauf, ob es um Aussprache oder weitere sprachliche Merkmale geht."
+      "Vergleiche, wo die jeweilige Sprachform verwendet wird."
     ],
     "sources": [
       {
@@ -4704,7 +4704,7 @@
       "options": [
         {
           "id": "b",
-          "text": "Ein Dialekt ist eine regional geprägte Sprachform."
+          "text": "Dialekte werden nur von älteren Menschen gesprochen."
         },
         {
           "id": "a",
@@ -4712,7 +4712,7 @@
         },
         {
           "id": "c",
-          "text": "Standardsprache wird nur in einer einzelnen Region gesprochen."
+          "text": "Standardsprache wird nur in einer einzelnen Region Deutschlands gesprochen."
         },
         {
           "id": "d",
@@ -4724,8 +4724,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4786,8 +4786,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4848,8 +4848,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4910,8 +4910,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4972,8 +4972,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -4986,7 +4986,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:ab834b26-721a-55a9-a3f0-9c0f15b6f986",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -5018,15 +5018,15 @@
         },
         {
           "id": "b",
-          "text": "Eine Person spricht heute besonders laut."
+          "text": "Eine Person spricht heute besonders laut, weil es im Raum unruhig ist."
         },
         {
           "id": "d",
-          "text": "Ein Gespräch findet in einem anderen Raum statt."
+          "text": "Ein Gespräch wird kurzfristig in einen anderen Raum verlegt."
         },
         {
           "id": "c",
-          "text": "Ein Text wird in einer größeren Schriftart gedruckt."
+          "text": "Ein Text wird für eine Ausstellung in einer größeren Schriftart gedruckt."
         }
       ],
       "correctOptionIds": [
@@ -5034,8 +5034,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5096,8 +5096,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5110,7 +5110,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:357583aa-e6d9-552d-839b-6f95147f143c",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -5138,7 +5138,7 @@
       "options": [
         {
           "id": "c",
-          "text": "Der Schutz einer Sprache bedeutet, andere Sprachen nicht mehr zu lernen."
+          "text": "Der Schutz einer Sprache bedeutet vor allem, dass andere Sprachen nicht mehr gelernt werden dürfen."
         },
         {
           "id": "a",
@@ -5146,11 +5146,11 @@
         },
         {
           "id": "d",
-          "text": "Eine Sprache bleibt automatisch erhalten, wenn sie einmal aufgeschrieben wurde."
+          "text": "Eine Sprache bleibt automatisch vollständig erhalten, sobald sie einmal aufgeschrieben wurde."
         },
         {
           "id": "b",
-          "text": "Alle Sprachen sind austauschbar, weil sie dieselben Wörter besitzen."
+          "text": "Alle Sprachen sind austauschbar, weil sie dieselben Wörter und Bedeutungen besitzen; ein Verlust ändert nichts."
         }
       ],
       "correctOptionIds": [
@@ -5158,8 +5158,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5172,7 +5172,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:80d06781-f53b-5293-ac2c-11669e7774db",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -5200,15 +5200,15 @@
       "options": [
         {
           "id": "c",
-          "text": "Lautes Vorlesen ohne Erklärung"
+          "text": "Vorlesen"
         },
         {
           "id": "b",
-          "text": "Wörtliches Abschreiben"
+          "text": "Wörtliches Übersetzen"
         },
         {
           "id": "d",
-          "text": "Reines Auswendiglernen"
+          "text": "Auswendiglernen"
         },
         {
           "id": "a",
@@ -5220,8 +5220,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5282,8 +5282,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5344,8 +5344,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5424,8 +5424,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5438,7 +5438,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:2d1e59e8-8816-5e71-b4bd-299346ae03d2",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -5466,7 +5466,7 @@
       "options": [
         {
           "id": "b",
-          "text": "Zwei Personen fragen nach der Bedeutung eines unbekannten Wortes."
+          "text": "Zwei Personen fragen nach der Bedeutung eines ihnen unbekannten Wortes."
         },
         {
           "id": "d",
@@ -5474,7 +5474,7 @@
         },
         {
           "id": "a",
-          "text": "Eine Person wird wegen ihres Akzents verspottet und von einer Gruppe ausgeschlossen."
+          "text": "Eine Person wird wegen ihres Akzents verspottet und ausgeschlossen."
         },
         {
           "id": "c",
@@ -5486,8 +5486,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5548,8 +5548,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5672,8 +5672,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5686,7 +5686,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:b45a6205-558b-5bfb-8727-49f6238edd48",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -5714,7 +5714,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Weil Betonung und weitere Hinweise der direkten Gesprächssituation oft fehlen."
+          "text": "Weil Betonung und Mimik des direkten Gesprächs oft fehlen."
         },
         {
           "id": "b",
@@ -5726,7 +5726,7 @@
         },
         {
           "id": "d",
-          "text": "Weil Textnachrichten immer automatisch neutral verstanden werden."
+          "text": "Weil Textnachrichten immer automatisch völlig neutral verstanden werden."
         }
       ],
       "correctOptionIds": [
@@ -5734,8 +5734,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5748,7 +5748,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:caf846f8-de68-56f6-94b1-47f2d51e23e6",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -5780,7 +5780,7 @@
         },
         {
           "id": "a",
-          "text": "Emojis können den Ton ergänzen; ihre Wirkung hängt vom Kontext und Empfänger ab."
+          "text": "Emojis ergänzen den Ton; ihre Wirkung hängt vom Kontext ab."
         },
         {
           "id": "b",
@@ -5788,7 +5788,7 @@
         },
         {
           "id": "c",
-          "text": "Emojis machen jede Nachricht unabhängig vom Wortlaut eindeutig."
+          "text": "Emojis machen jede Nachricht unabhängig vom Wortlaut sofort eindeutig."
         }
       ],
       "correctOptionIds": [
@@ -5796,8 +5796,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5810,7 +5810,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:717e0e23-1178-5ffd-9495-a9f21f06328e",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -5842,11 +5842,11 @@
         },
         {
           "id": "c",
-          "text": "„Wetterbericht für die Region: Regen am Nachmittag“"
+          "text": "„Wetterbericht für die Region: Regen am frühen Nachmittag“"
         },
         {
           "id": "a",
-          "text": "„Du wirst nicht glauben, was dann geschah – die unglaubliche Wahrheit!“"
+          "text": "„Du wirst nicht glauben, was dann geschah!“"
         },
         {
           "id": "d",
@@ -5858,8 +5858,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5920,8 +5920,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5982,8 +5982,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -5996,7 +5996,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:99f3cdcf-0144-59ef-9c6e-feae73de099d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -6024,7 +6024,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Wenn die Zielgruppe sie versteht; sonst sollte man sie erklären oder ausschreiben."
+          "text": "Wenn die Zielgruppe sie versteht; sonst erklären oder ausschreiben."
         },
         {
           "id": "d",
@@ -6032,7 +6032,7 @@
         },
         {
           "id": "b",
-          "text": "Immer, auch in wichtigen Anweisungen an unbekannte Personen."
+          "text": "Immer, auch in wichtigen Anweisungen an völlig unbekannte Personen."
         },
         {
           "id": "c",
@@ -6044,8 +6044,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6058,7 +6058,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:a7f58215-f55f-5048-a202-cb573e908d1a",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -6098,7 +6098,7 @@
         },
         {
           "id": "a",
-          "text": "Der Beitrag kann ein viel größeres Publikum erreichen; Privates sollte nicht ohne Zustimmung geteilt werden."
+          "text": "Der Beitrag erreicht oft viel mehr Menschen; Privates nur mit Zustimmung teilen."
         }
       ],
       "correctOptionIds": [
@@ -6106,8 +6106,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6168,8 +6168,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6182,7 +6182,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:knowledge:8440a1cf-dc1c-57a2-90b7-d0ce9a6a9154",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.language-communication",
@@ -6214,11 +6214,11 @@
         },
         {
           "id": "b",
-          "text": "Die Übersetzung ungeprüft übernehmen, wenn sie flüssig klingt."
+          "text": "Die Übersetzung ungeprüft übernehmen, solange sie flüssig und natürlich klingt."
         },
         {
           "id": "a",
-          "text": "Den Sinn mit dem Original vergleichen und besonders Namen, Zahlen und Verneinungen prüfen."
+          "text": "Mit dem Original vergleichen, vor allem Namen, Zahlen und Verneinungen."
         },
         {
           "id": "c",
@@ -6230,8 +6230,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

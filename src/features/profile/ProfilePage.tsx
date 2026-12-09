@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
 import { useDialogAccessibility } from '../../utils/useDialogAccessibility';
+import { useTaskLabels } from '../taskLabels';
 
 interface ProfilePageProps {
   profile: UserProfile;
@@ -55,6 +56,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
   useDialogAccessibility(historyDialogRef, historyOpen, () => setHistoryOpen(false));
   useDialogAccessibility(resetDialogRef, resetOpen, () => { if (!resetting) setResetOpen(false); });
   const [resetError, setResetError] = useState('');
+  const taskLabels = useTaskLabels(historyOpen);
   const [resetting, setResetting] = useState(false);
 
   useEffect(() => {
@@ -276,6 +278,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
                   <span className={`history-result-dot ${item.outcome === 'incorrect' ? 'is-incorrect' : item.outcome === 'correct_supported' ? 'is-supported' : 'is-correct'}`} />
                   <span className="history-entry-copy">
                     <strong>{item.outcome === 'incorrect' ? 'Nicht richtig' : item.outcome === 'correct_supported' ? 'Richtig mit Hinweis' : 'Selbstständig richtig'}{item.retryOfResultId ? ' · Wiederholung' : ''}</strong>
+                    {taskLabels.get(item.taskId) && <span className="history-task-label">{taskLabels.get(item.taskId)}</span>}
                     <small>{area?.label ?? item.competenceId} · {new Date(item.completedAt).toLocaleString('de-DE', { dateStyle: 'medium', timeStyle: 'short' })} · {item.difficulty === 'easy' ? 'Leicht' : item.difficulty === 'medium' ? 'Mittel' : 'Schwer'}</small>
                   </span>
                 </li>;

@@ -1,5 +1,7 @@
 # Nexoria V0.9.6-RC13 – Auditkorrekturen
 
+> **Hinweis (RC15, 08.12.2026):** Der Abschnitt „Content-Audit abgeschlossen (07.12.2026)“ beschreibt den Stand vor der Veröffentlichung; der Abschnitt „Bereinigung des aktuellen GitHub-Exports (08.12.2026)“ weiter unten ist der spätere, gültige RC13-Stand. Seitdem sind 808 Aufgaben `published` und 34 `retired`; der Produktions-Gate meldet `PASS`. Die Angaben „0 `published`“ und „`BLOCKED`“ unten sind überholt. Aktueller Stand: `RELEASE-NOTES-V0.9.6-RC15.md`.
+
 **Basis:** RC12-GITHUB + externes Audit vom 07.12.2026  
 **Status:** Korrekturstand zur technischen und redaktionellen Nachprüfung; keine Produktionsfreigabe.
 

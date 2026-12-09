@@ -19,10 +19,10 @@
       "Eine Vierteldrehung sind 90 Grad."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -75,10 +75,10 @@
       "Stelle dir die acht Himmelsrichtungen als gleichmäßig verteilte Positionen auf einem Kreis vor."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -114,7 +114,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:6fe66f4a-9ab1-4f79-aef8-c84c49bdd9fa",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -127,14 +127,14 @@
     "difficulty": "medium",
     "learningObjective": "Die Lage eines Bestandteils nach einer Vierteldrehung verfolgen.",
     "hints": [
-      "Drehe zuerst den waagerechten Zweierarm.",
-      "Das Feld oberhalb des linken Feldes wandert nach rechts."
+      "Stelle dir die acht Himmelsrichtungen auf einer Kompassrose vor.",
+      "Eine Vierteldrehung entspricht 90° – auf der achtteiligen Kompassrose sind das zwei Positionen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -170,7 +170,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2c2fc436-c37f-4bb6-a3c5-a1bcb03a6ed9",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -187,10 +187,10 @@
       "Beginne bei Norden und wende dreimal dieselbe Rechtsdrehung an."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -202,7 +202,10 @@
     "payload": {
       "expectedAnswer": "Westen",
       "acceptedAnswers": [
-        "Westen"
+        "Westen",
+        "West",
+        "W",
+        "nach Westen"
       ],
       "normalization": [
         "trim",
@@ -235,10 +238,10 @@
       "Ein Würfel hat acht Ecken."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -291,10 +294,10 @@
       "Zähle die Kantenstücke zwischen den Ecken: zwölf Kanten."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -330,7 +333,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b85af3b-f036-4aa4-b7dc-12e46699bf45",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -347,10 +350,10 @@
       "Innen bleibt ein 2×2×2-Würfel."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -362,7 +365,9 @@
     "payload": {
       "expectedAnswer": "8",
       "acceptedAnswers": [
-        "8"
+        "8",
+        "8 Würfel",
+        "8 kleine Würfel"
       ],
       "normalization": [
         "trim",
@@ -395,10 +400,10 @@
       "Ein 3×3-Raster hat genau ein mittleres Feld."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -434,7 +439,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:2b3b5bc1-9481-4ee9-972b-e92a2e3977a8",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -451,10 +456,10 @@
       "Rechts wird links: +3 wird −3."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -466,7 +471,10 @@
     "payload": {
       "expectedAnswer": "-3",
       "acceptedAnswers": [
-        "-3"
+        "-3",
+        "minus 3",
+        "x = -3",
+        "x=-3"
       ],
       "normalization": [
         "trim",
@@ -499,10 +507,10 @@
       "Oben und unten bleiben gleich."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -555,10 +563,10 @@
       "Die beiden äußeren und die beiden inneren Felder sind gleich."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -594,7 +602,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:92730191-2508-4a14-8bfe-d14302dd137a",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -611,10 +619,10 @@
       "Das Spiegelbild liegt auf der anderen Seite der Achse im gleichen Abstand."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -626,7 +634,10 @@
     "payload": {
       "expectedAnswer": "-1",
       "acceptedAnswers": [
-        "-1"
+        "-1",
+        "minus 1",
+        "y = -1",
+        "y=-1"
       ],
       "normalization": [
         "trim",
@@ -659,10 +670,10 @@
       "Die Blickrichtung verändert seine Höhe nicht."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -715,10 +726,10 @@
       "Es stehen zwei Reihen mit je zwei Würfeln."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -819,10 +830,10 @@
       "Der vordere Turm ist höher und verdeckt den hinteren."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -875,10 +886,10 @@
       "Unterscheide die Seite der Lichtquelle von der lichtabgewandten Seite."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -931,10 +942,10 @@
       "Suche die Richtung, die auf der Kompassrose genau gegenüberliegt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -970,7 +981,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:8dbe0026-6e37-45ae-9986-a9d6d8e47130",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -987,10 +998,10 @@
       "Berücksichtige, dass die Lichtstrahlen im beschriebenen Modell parallel verlaufen."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1002,7 +1013,12 @@
     "payload": {
       "expectedAnswer": "gleich lang",
       "acceptedAnswers": [
-        "gleich lang"
+        "gleich lang",
+        "gleich",
+        "beide gleich lang",
+        "weder länger noch kürzer",
+        "weder noch",
+        "gleich lang wie der andere"
       ],
       "normalization": [
         "trim",
@@ -1035,10 +1051,10 @@
       "Betrachte den Umriss, den die Lichtquelle auf der Wand entstehen lässt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1091,10 +1107,10 @@
       "Osten verändert die erste Zahl."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1147,10 +1163,10 @@
       "Setze Lea auf den Platz im Uhrzeigersinn neben Mia. Welcher Platz bleibt gegenüber von Lea?"
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1195,10 +1211,10 @@
       "Buch links, Schlüssel rechts."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1251,10 +1267,10 @@
       "Du gehst insgesamt zwei Felder nach Osten."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1307,10 +1323,10 @@
       "Ziehe das eine Innenfeld von neun ab."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1363,10 +1379,10 @@
       "Vergleiche die drei belegten Felder mit dem vierten."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1402,7 +1418,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:80a0634b-e8cb-4e64-829e-c5f3378e4caf",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.spatial",
@@ -1419,10 +1435,10 @@
       "Das Blatt liegt nun doppelt."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -1434,7 +1450,8 @@
     "payload": {
       "expectedAnswer": "2",
       "acceptedAnswers": [
-        "2"
+        "2",
+        "2 Lagen"
       ],
       "normalization": [
         "trim",
@@ -1467,10 +1484,10 @@
       "Vier Quadrate in einer Reihe können den Mantel bilden."
     ],
     "sources": [],
-    "status": "reviewed",
+    "status": "published",
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

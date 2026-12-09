@@ -9,7 +9,7 @@ class ThinkingIntegrationTests(unittest.TestCase):
     def setUpClass(cls):
         cls.records = json.loads((BASE/"public/content/logic/logic-reasoning/tasks.json").read_text(encoding="utf-8"))
         cls.registry = json.loads((BASE/"public/content/registry/category-registry.json").read_text(encoding="utf-8"))
-        cls.thinking_page = (BASE/"src/features/logic/ThinkingPage.tsx").read_text(encoding="utf-8")
+        cls.thinking_page = '\n'.join((BASE/"src/features/logic/{}".format(name)).read_text(encoding='utf-8') for name in ('ThinkingPage.tsx', 'thinkingContent.ts'))  # RC15: catalogue moved to thinkingContent.ts
         cls.sw_generator = (BASE/"scripts/generate-sw.mjs").read_text(encoding="utf-8")
 
     def test_category_exists_and_is_active(self):

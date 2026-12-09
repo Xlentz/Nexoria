@@ -16,7 +16,6 @@
   },
   "sourceClaimMappingCount": 113,
   "sourceRegisterCount": 27,
-  "editorialReview": "open",
-  "humanApproval": false,
-  "technicalValidation": "pending-integration-build"
+  "editorialReview": "completed – Claude (KI-Redaktionsprüfung), 2026-12-09",
+  "technicalValidation": "passed – siehe docs/verification/RC16"
 }

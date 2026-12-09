@@ -20,11 +20,12 @@ export function Navigation({ activePage, onNavigate, profile }: NavigationProps)
   return (
     <>
       <aside className="sidebar" aria-label="Seitennavigation">
-        <button className="brand-lockup" onClick={() => onNavigate('start')} aria-label="Nexoria Startseite">
+        <button className="brand-lockup" onClick={() => onNavigate('start')}>
           <img src="./icons/nexoria-app-icon.svg" alt="" className="brand-icon" />
           <span className="brand-copy">
             <strong>NEXORIA</strong>
             <small>WISSEN · DENKEN · LERNEN</small>
+            <span className="visually-hidden"> – zur Startseite</span>
           </span>
         </button>
 

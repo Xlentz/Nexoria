@@ -1,6 +1,15 @@
 import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { resolve, join } from 'node:path';
 
+// RC16: public/content/knowledge/technik-digitales/tasks.json ist der maßgebliche,
+// redaktionell geprüfte Stand. Die Dateien unter batches/ sind historische
+// Entwurfspakete. Ein normaler Lauf würde alle späteren Korrekturen überschreiben.
+if (!process.argv.includes('--overwrite-from-batches')) {
+  console.error('Abgebrochen: tasks.json ist maßgeblich; batches/ enthält nur historische Entwürfe.');
+  console.error('Nur bewusst mit --overwrite-from-batches ausführen (überschreibt alle Korrekturen).');
+  process.exit(1);
+}
+
 const base = resolve('public/content/knowledge/technik-digitales');
 const batchesRoot = join(base, 'batches');
 const batchDirs = (await readdir(batchesRoot, { withFileTypes: true }))

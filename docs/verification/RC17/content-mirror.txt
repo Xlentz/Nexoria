@@ -1,0 +1,5 @@
+
+> nexoria@0.9.6-rc.17 check:content-mirror
+> node scripts/sync-editorial-content.mjs --check
+
+content/ entspricht public/content/.

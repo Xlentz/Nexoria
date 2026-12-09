@@ -42,7 +42,7 @@ export const PAGE_META: Record<PageId, { label: string; title: string; descripti
   lernen: {
     label: 'Lernen',
     title: 'Lernakademie',
-    description: 'Lernziele, Themen und Übungen – passend zu deinem Lernstand.',
+    description: 'Schulische Lernthemen – eigene Lernbereiche, die schrittweise ergänzt werden.',
   },
   profil: {
     label: 'Profil',

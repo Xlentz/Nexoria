@@ -5,7 +5,8 @@ import { orderTasksByTopicPreference } from '../src/engine/difficultyPreference.
 import { prioritizeLearningTasks } from '../src/engine/taskSelection.js';
 
 const tasks = JSON.parse(fs.readFileSync(new URL('../public/content/knowledge/sprache-kommunikation/tasks.json', import.meta.url), 'utf8'));
-const knowledgePage = fs.readFileSync(new URL('../src/features/knowledge/KnowledgePage.tsx', import.meta.url), 'utf8');
+// The knowledge-world catalogue lives in a shared module since RC14.
+const knowledgePage = fs.readFileSync(new URL('../src/features/knowledge/knowledgeContent.ts', import.meta.url), 'utf8');
 const serviceWorkerGenerator = fs.readFileSync(new URL('../scripts/generate-sw.mjs', import.meta.url), 'utf8');
 const latest = (results) => {
   const map = new Map();

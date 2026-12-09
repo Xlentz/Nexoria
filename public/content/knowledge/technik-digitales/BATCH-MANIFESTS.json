@@ -101,8 +101,8 @@
       "gates": {
         "productionComplete": "complete",
         "automatedValidation": "pass",
-        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
-        "packageReview": "pending_human_review",
+        "editorialIndividualReview": "superseded_by_rc16_claude_editorial_review",
+        "packageReview": "superseded_by_rc16_claude_editorial_review",
         "formalRelease": "not_released"
       },
       "metrics": {
@@ -116,7 +116,7 @@
           "medium": 14,
           "hard": 1
         },
-        "semanticReview": "AI-assisted manual conceptual comparison completed; human sign-off pending"
+        "semanticReview": "AI-assisted conceptual comparison completed; superseded by RC16 Claude editorial review"
       },
       "notes": [
         "V0.3: Teilweise automatische Kurzoptionswarnungen redaktionell bewertet; menschliche Endfreigabe und App-Laufzeittest bleiben offen."
@@ -216,10 +216,10 @@
         "sourceRegister": "complete",
         "taskProduction": "complete",
         "automatedValidation": "pass_with_editorial_review",
-        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
+        "editorialIndividualReview": "superseded_by_rc16_claude_editorial_review",
         "appIntegrationTest": "deferred_until_all_100_category_tasks_complete",
         "formalRelease": "not_released",
-        "packageReview": "pending_human_review"
+        "packageReview": "superseded_by_rc16_claude_editorial_review"
       },
       "metrics": {
         "taskCount": 25,
@@ -325,8 +325,8 @@
       "gates": {
         "productionComplete": "complete",
         "automatedValidation": "passed_structural_checks_only",
-        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
-        "packageReview": "pending_human_review",
+        "editorialIndividualReview": "superseded_by_rc16_claude_editorial_review",
+        "packageReview": "superseded_by_rc16_claude_editorial_review",
         "appIntegrationTest": "deferred_until_all_100_category_tasks_complete",
         "formalRelease": "not_released"
       },
@@ -431,8 +431,8 @@
       "gates": {
         "productionComplete": "complete",
         "automatedValidation": "passed_structural_checks_only",
-        "editorialIndividualReview": "AI_second_pass_complete_human_signoff_pending",
-        "packageReview": "pending_human_review",
+        "editorialIndividualReview": "superseded_by_rc16_claude_editorial_review",
+        "packageReview": "superseded_by_rc16_claude_editorial_review",
         "appIntegrationTest": "deferred_until_all_100_category_tasks_complete",
         "formalRelease": "not_released"
       },

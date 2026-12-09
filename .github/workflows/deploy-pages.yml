@@ -30,6 +30,26 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # Quality checks must pass before anything is built or deployed.
+      # A virtual environment avoids the runner's externally managed system Python.
+      - name: Set up content validation tools
+        run: |
+          python3 -m venv "$RUNNER_TEMP/content-venv"
+          "$RUNNER_TEMP/content-venv/bin/pip" install --quiet -r requirements-content.txt
+          echo "$RUNNER_TEMP/content-venv/bin" >> "$GITHUB_PATH"
+
+      - name: Validate content schema
+        run: npm run validate:content
+
+      - name: Check content mirror (content/ = public/content/)
+        run: npm run check:content-mirror
+
+      - name: Run tests
+        run: npm test
+
+      - name: Production release gate
+        run: npm run release:gate
+
       - name: Build Nexoria
         run: npm run build
 

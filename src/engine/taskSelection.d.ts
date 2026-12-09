@@ -8,6 +8,7 @@ export function prioritizeLearningTasks<T extends { id: string }>(
 export function getOpenKnowledgeFailureCount(
   results: StoredTaskResult[],
   getLatestResults: (results: StoredTaskResult[]) => StoredTaskResult[],
+  publishedTaskIds?: ReadonlySet<string> | null,
 ): number;
 export function getLatestResultsForCompetence(
   results: StoredTaskResult[],

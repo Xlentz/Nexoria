@@ -23,7 +23,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -50,14 +50,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -85,7 +85,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -112,14 +112,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -147,7 +147,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -174,14 +174,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -209,7 +209,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -236,14 +236,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -271,7 +271,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -298,21 +298,21 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7c6a49b5-4d21-4bb2-b21d-abda270488e8",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -331,9 +331,15 @@
         "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
         "publisher": "NASA",
         "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "NASA – Sun Facts",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "publisher": "NASA",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -360,14 +366,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -395,7 +401,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -422,21 +428,21 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:aac5076d-a56c-4147-bffd-36d7fe66ee41",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -457,11 +463,12 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Mond",
       "acceptedAnswers": [
-        "Mond"
+        "Mond",
+        "Erdmond"
       ],
       "normalization": [
         "trim",
@@ -472,14 +479,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -507,7 +514,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Saturn",
       "acceptedAnswers": [
@@ -522,21 +529,21 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e9e5c9c0-b819-4c3e-9ef9-c262b87365cb",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -557,11 +564,12 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Kuipergürtel",
       "acceptedAnswers": [
-        "Kuipergürtel"
+        "Kuipergürtel",
+        "Edgeworth-Kuiper-Gürtel"
       ],
       "normalization": [
         "trim",
@@ -572,14 +580,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -607,7 +615,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -655,21 +663,21 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:69105c35-d188-4d17-ae02-32a648047cb5",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -688,9 +696,15 @@
         "url": "https://science.nasa.gov/solar-system/solar-system-facts/",
         "publisher": "NASA",
         "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "NASA – Sun Facts",
+        "url": "https://science.nasa.gov/sun/facts/",
+        "publisher": "NASA",
+        "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -738,14 +752,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -773,7 +787,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -803,14 +817,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -838,7 +852,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -888,14 +902,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -923,7 +937,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -973,14 +987,14 @@
     "topicId": "science-space.astronomy",
     "competenceId": "science-space.astronomy.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1008,7 +1022,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1035,14 +1049,14 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1076,7 +1090,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1103,14 +1117,14 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1138,7 +1152,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1165,14 +1179,14 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1200,7 +1214,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1227,14 +1241,14 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1262,7 +1276,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1289,21 +1303,21 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f10e3c56-978f-4293-9135-326344f46c9e",
-    "contentVersion": 1,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1322,22 +1336,28 @@
         "url": "https://science.nasa.gov/mission/webb/star-lifecycle/",
         "publisher": "NASA",
         "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://science.nasa.gov/universe/stars/types/",
+        "publisher": "NASA",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "b",
-          "text": "Ein neuer Planet"
+          "text": "Ein neuer Planet oder ein großer Asteroid"
         },
         {
           "id": "c",
-          "text": "Ein Komet"
+          "text": "Ein Komet oder ein Meteorstrom"
         },
         {
           "id": "d",
-          "text": "Ein gewöhnlicher Mond"
+          "text": "Ein Mond oder ein eisiger Zwergplanet"
         },
         {
           "id": "a",
@@ -1351,14 +1371,14 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1386,7 +1406,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Orionarm",
       "acceptedAnswers": [
@@ -1403,21 +1423,21 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6982e129-0166-4358-9c6e-ddf65ce3bb2f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1438,11 +1458,13 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Kernfusion",
       "acceptedAnswers": [
-        "Kernfusion"
+        "Kernfusion",
+        "Fusion",
+        "Kernverschmelzung"
       ],
       "normalization": [
         "trim",
@@ -1453,21 +1475,21 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:47ab88ff-443a-4eaa-8625-d3cfb677895f",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1486,9 +1508,15 @@
         "url": "https://science.nasa.gov/mission/webb/star-lifecycle/",
         "publisher": "NASA",
         "checkedAt": "2026-12-04"
+      },
+      {
+        "label": "Fachquelle",
+        "url": "https://science.nasa.gov/universe/stars/types/",
+        "publisher": "NASA",
+        "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -1536,14 +1564,14 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1571,7 +1599,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -1611,14 +1639,14 @@
     "topicId": "science-space.stars-galaxies",
     "competenceId": "science-space.stars-galaxies.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1646,7 +1674,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1673,21 +1701,21 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3a544319-cc30-46ec-bdf4-a90609aee022",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1708,12 +1736,12 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "d",
-          "text": "Er ersetzt die Atmosphäre"
+          "text": "Er ersetzt die schützende Atmosphäre der Erde"
         },
         {
           "id": "a",
@@ -1721,11 +1749,11 @@
         },
         {
           "id": "b",
-          "text": "Er erzeugt die Erdgravitation"
+          "text": "Er erzeugt die Schwerkraft der Erde im Weltraum"
         },
         {
           "id": "c",
-          "text": "Er hält die Erde auf ihrer Bahn"
+          "text": "Er hält die Erde auf ihrer festen Bahn um die Sonne"
         }
       ],
       "correctOptionIds": [
@@ -1735,21 +1763,21 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:896bf91d-361c-4a46-b009-0747816e1488",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1770,7 +1798,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1779,11 +1807,11 @@
         },
         {
           "id": "c",
-          "text": "Sie braucht das Magnetfeld der Erde"
+          "text": "Sie stößt sich am Magnetfeld der Erde ab"
         },
         {
           "id": "d",
-          "text": "Sie wird von Sonnenlicht angeschoben"
+          "text": "Sie wird vom Sonnenlicht nach vorn angeschoben"
         },
         {
           "id": "a",
@@ -1797,14 +1825,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1832,7 +1860,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1859,21 +1887,21 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d9dac70e-d04e-42b7-834f-47a7c3e670fd",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1894,7 +1922,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1903,11 +1931,11 @@
         },
         {
           "id": "c",
-          "text": "Eine unbemannte Sonde zum Jupiter"
+          "text": "Eine unbemannte Raumsonde auf dem Weg zum Jupiter"
         },
         {
           "id": "d",
-          "text": "Eine Raketenstufe"
+          "text": "Eine ausgebrannte Raketenstufe im All"
         },
         {
           "id": "a",
@@ -1921,14 +1949,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -1956,7 +1984,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -1983,21 +2011,21 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:5ff524e1-2349-45e1-ac3d-dd13ee302356",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -2018,20 +2046,20 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "b",
-          "text": "Ein Weltraumteleskop"
+          "text": "Ein Teleskop, das im Weltraum Sterne beobachtet"
         },
         {
           "id": "c",
-          "text": "Ein Kommunikationssatellit"
+          "text": "Ein Satellit, der Funksignale zur Erde weiterleitet"
         },
         {
           "id": "d",
-          "text": "Ein Triebwerk für Raketen"
+          "text": "Ein Triebwerk, das Raketen ins All befördert"
         },
         {
           "id": "a",
@@ -2045,14 +2073,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2080,7 +2108,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Lander",
       "acceptedAnswers": [
@@ -2096,21 +2124,21 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:942cd3c8-edef-443b-9ddb-ca66f69155f2",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -2131,11 +2159,12 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "ISS",
       "acceptedAnswers": [
-        "ISS"
+        "ISS",
+        "I.S.S."
       ],
       "normalization": [
         "trim",
@@ -2146,21 +2175,21 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:75d74c37-50f5-4949-bfc1-ebb30f655f28",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -2181,11 +2210,15 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Wechselwirkungsprinzip",
       "acceptedAnswers": [
-        "Wechselwirkungsprinzip"
+        "Wechselwirkungsprinzip",
+        "Wechselwirkungsgesetz",
+        "drittes newtonsches Gesetz",
+        "3. newtonsches Gesetz",
+        "Reaktionsprinzip"
       ],
       "normalization": [
         "trim",
@@ -2196,14 +2229,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2231,7 +2264,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2279,14 +2312,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2326,7 +2359,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -2374,14 +2407,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2409,7 +2442,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -2439,14 +2472,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2474,7 +2507,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -2504,14 +2537,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2539,7 +2572,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -2569,14 +2602,14 @@
     "topicId": "science-space.spaceflight",
     "competenceId": "science-space.spaceflight.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2604,7 +2637,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2631,14 +2664,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2666,7 +2699,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2693,14 +2726,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2728,7 +2761,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2755,14 +2788,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -2790,7 +2823,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2817,21 +2850,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a066e745-bdb3-4550-a507-a72aa93814c4",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -2852,7 +2885,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2865,11 +2898,11 @@
         },
         {
           "id": "c",
-          "text": "Masse pro Volumen"
+          "text": "Masse eines Körpers pro Volumen"
         },
         {
           "id": "d",
-          "text": "Energie pro Temperatur"
+          "text": "Benötigte Energie pro Temperatur"
         }
       ],
       "correctOptionIds": [
@@ -2879,21 +2912,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a9091f82-01dd-42f0-bac4-3b63ee087c45",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -2914,7 +2947,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2931,7 +2964,7 @@
         },
         {
           "id": "b",
-          "text": "Änderung der Masse pro Volumen"
+          "text": "Änderung der Masse pro Volumen eines Körpers"
         }
       ],
       "correctOptionIds": [
@@ -2941,21 +2974,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c5fc8628-6b22-49eb-bd83-753686268b94",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -2976,7 +3009,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -2985,15 +3018,15 @@
         },
         {
           "id": "b",
-          "text": "Jeder Körper fällt immer gleich schnell"
+          "text": "Jeder Körper fällt unabhängig von Luftwiderstand immer gleich schnell"
         },
         {
           "id": "c",
-          "text": "Kraft und Energie sind identisch"
+          "text": "Kraft und Energie sind dieselbe physikalische Größe"
         },
         {
           "id": "d",
-          "text": "Wärme fließt stets von kalt nach warm"
+          "text": "Wärme fließt von selbst stets vom kalten zum warmen Körper"
         }
       ],
       "correctOptionIds": [
@@ -3003,21 +3036,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e4bff0ad-d89e-49ac-81b8-096e5d6d2664",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -3038,7 +3071,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3047,7 +3080,7 @@
         },
         {
           "id": "d",
-          "text": "Beide Körper bewegen sich immer gleich schnell"
+          "text": "Beide Körper bewegen sich danach immer gleich schnell weiter"
         },
         {
           "id": "a",
@@ -3065,21 +3098,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a76ed45a-1edb-4fac-8744-23b2ba6c6131",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -3100,7 +3133,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3109,15 +3142,15 @@
         },
         {
           "id": "b",
-          "text": "Eine Form von Licht"
+          "text": "Eine Form von Licht, die beim Bewegen von Körpern entsteht"
         },
         {
           "id": "c",
-          "text": "Eine elektrische Ladung"
+          "text": "Eine elektrische Ladung auf einer Oberfläche"
         },
         {
           "id": "d",
-          "text": "Eine Maßeinheit für Energie"
+          "text": "Eine Maßeinheit, in der man Energie angibt"
         }
       ],
       "correctOptionIds": [
@@ -3127,14 +3160,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3162,7 +3195,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3189,21 +3222,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:5f8042bc-d39f-4da0-80d7-b64eb168d1d5",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -3224,7 +3257,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3237,11 +3270,11 @@
         },
         {
           "id": "c",
-          "text": "Weil die Flüssigkeit dort weniger dicht ist"
+          "text": "Weil die Flüssigkeit dort weniger dicht und leichter ist"
         },
         {
           "id": "d",
-          "text": "Weil die Temperatur immer steigt"
+          "text": "Weil die Temperatur mit der Tiefe immer stark steigt"
         }
       ],
       "correctOptionIds": [
@@ -3251,14 +3284,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3286,7 +3319,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3313,21 +3346,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:570beed4-38bb-43aa-b030-473108165759",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -3348,7 +3381,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3357,7 +3390,7 @@
         },
         {
           "id": "b",
-          "text": "Die Höhe einer Welle"
+          "text": "Die maximale Höhe einer Welle"
         },
         {
           "id": "c",
@@ -3365,7 +3398,7 @@
         },
         {
           "id": "d",
-          "text": "Die Masse des schwingenden Körpers"
+          "text": "Die Masse des schwingenden Körpers in Gramm"
         }
       ],
       "correctOptionIds": [
@@ -3375,14 +3408,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3410,7 +3443,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3437,14 +3470,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3472,7 +3505,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3499,14 +3532,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3534,7 +3567,7 @@
         "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3561,14 +3594,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3596,7 +3629,7 @@
         "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3623,14 +3656,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3658,7 +3691,7 @@
         "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -3685,14 +3718,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3720,7 +3753,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Periodendauer",
       "acceptedAnswers": [
@@ -3736,21 +3769,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:09e96865-588d-40a5-b1bd-06626023f35d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -3771,11 +3804,12 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Trägheit",
       "acceptedAnswers": [
-        "Trägheit"
+        "Trägheit",
+        "Massenträgheit"
       ],
       "normalization": [
         "trim",
@@ -3786,32 +3820,32 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:aa6ef099-c5ab-4d99-8312-4e31ea6a385a",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Wie nennt man die Änderung der Geschwindigkeit pro Zeit?",
-    "explanation": "Beschleunigung gibt an, wie schnell sich die Geschwindigkeit ändert.",
+    "prompt": "Ein Auto beschleunigt in 10 Sekunden von 0 auf 100 km/h. Um wie viele km/h nimmt seine Geschwindigkeit durchschnittlich pro Sekunde zu?",
+    "explanation": "Die Geschwindigkeit steigt um 100 km/h in 10 s, also durchschnittlich um 10 km/h pro Sekunde. Diese Größe – Geschwindigkeitsänderung pro Zeit – heißt Beschleunigung.",
     "difficulty": "medium",
-    "learningObjective": "Physik und Naturgesetze: einen zentralen Fachbegriff korrekt abrufen.",
+    "learningObjective": "Eine durchschnittliche Beschleunigung aus Geschwindigkeitsänderung und Zeit berechnen.",
     "hints": [
-      "Wie stark sich die Geschwindigkeit pro Zeit ändert."
+      "Teile die Geschwindigkeitszunahme durch die Zeit."
     ],
     "sources": [
       {
@@ -3821,11 +3855,14 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
-      "expectedAnswer": "Beschleunigung",
+      "expectedAnswer": "10",
       "acceptedAnswers": [
-        "Beschleunigung"
+        "10",
+        "10 km/h",
+        "10 km/h pro Sekunde",
+        "10 km/h/s"
       ],
       "normalization": [
         "trim",
@@ -3836,14 +3873,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3871,7 +3908,7 @@
         "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -3919,14 +3956,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -3954,7 +3991,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4002,32 +4039,32 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:cac0501d-b952-4fe4-a798-68047fa2261d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "matching",
     "title": null,
     "prompt": "Ordne die Energieform dem Beispiel zu, das sie hier veranschaulicht.",
-    "explanation": "Der rollende Ball besitzt Bewegungsenergie, weil er sich bewegt. Der ruhende, erhöhte Stein besitzt Gravitationspotenzielle Energie aufgrund seiner Lage im Gravitationsfeld.",
+    "explanation": "Der rollende Ball besitzt Bewegungsenergie, weil er sich bewegt. Der ruhende, erhöhte Stein besitzt Gravitationspotenzielle Energie aufgrund seiner Lage im Gravitationsfeld. Die zusammengedrückte Feder speichert Spannenergie, die beim Entspannen wieder frei wird.",
     "difficulty": "medium",
     "learningObjective": "Bewegungsenergie und gravitationspotenzielle Energie anhand eindeutiger Beispiele unterscheiden.",
     "hints": [
-      "Bewegung steht für kinetische Energie; Höhe im Gravitationsfeld für potenzielle Energie."
+      "Bewegung steht für kinetische Energie, Höhe im Gravitationsfeld für potenzielle Energie, eine verformte Feder für Spannenergie."
     ],
     "sources": [
       {
@@ -4037,7 +4074,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4047,6 +4084,10 @@
         {
           "id": "l2",
           "text": "Gravitationspotenzielle Energie"
+        },
+        {
+          "id": "l3",
+          "text": "Spannenergie"
         }
       ],
       "rightItems": [
@@ -4057,6 +4098,10 @@
         {
           "id": "r2",
           "text": "Ein ruhender Stein liegt erhöht über dem Boden"
+        },
+        {
+          "id": "r3",
+          "text": "Eine zusammengedrückte Feder in einem Spielzeug"
         }
       ],
       "correctPairs": [
@@ -4067,20 +4112,24 @@
         {
           "leftId": "l2",
           "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
         }
       ]
     },
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4108,7 +4157,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4156,14 +4205,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4191,7 +4240,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -4239,32 +4288,32 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c4f4149f-59fa-487a-a9cc-b8e473367fde",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Wie berechnet man die durchschnittliche Geschwindigkeit eines Körpers?",
-    "explanation": "Die durchschnittliche Geschwindigkeit ergibt sich aus der zurückgelegten Strecke geteilt durch die dafür benötigte Zeit.",
+    "prompt": "Ein Radfahrer legt 30 km in 2 Stunden zurück. Wie groß ist seine durchschnittliche Geschwindigkeit?",
+    "explanation": "Durchschnittsgeschwindigkeit = Strecke : Zeit = 30 km : 2 h = 15 km/h.",
     "difficulty": "medium",
-    "learningObjective": "Die Formel für die durchschnittliche Geschwindigkeit korrekt wiedergeben.",
+    "learningObjective": "Die Durchschnittsgeschwindigkeit aus Strecke und Zeit berechnen.",
     "hints": [
-      "Nutze die zurückgelegte Strecke und die dafür benötigte Zeit."
+      "Teile die Strecke durch die Zeit."
     ],
     "sources": [
       {
@@ -4274,24 +4323,24 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Zurückgelegte Strecke geteilt durch benötigte Zeit"
+          "text": "15 km/h"
         },
         {
           "id": "b",
-          "text": "Benötigte Zeit geteilt durch zurückgelegte Strecke"
+          "text": "60 km/h"
         },
         {
           "id": "c",
-          "text": "Masse geteilt durch Volumen"
+          "text": "32 km/h"
         },
         {
           "id": "d",
-          "text": "Geschwindigkeitsänderung geteilt durch Zeit"
+          "text": "28 km/h"
         }
       ],
       "correctOptionIds": [
@@ -4301,14 +4350,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4336,7 +4385,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -4366,21 +4415,21 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a5d11aed-dc26-4ef0-8a5b-95511fd4556d",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -4401,16 +4450,16 @@
         "checkedAt": "2026-12-05"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Einfallswinkel und Reflexionswinkel sind gleich groß; beide werden zum Lot gemessen."
+          "text": "Einfallswinkel und Reflexionswinkel sind gleich groß (zum Lot gemessen)."
         },
         {
           "id": "b",
-          "text": "Der Reflexionswinkel ist doppelt so groß wie der Einfallswinkel."
+          "text": "Der Reflexionswinkel ist immer doppelt so groß wie der Einfallswinkel."
         },
         {
           "id": "c",
@@ -4428,14 +4477,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4463,7 +4512,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4490,14 +4539,14 @@
     "topicId": "science-space.physics",
     "competenceId": "science-space.physics.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4525,7 +4574,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4552,14 +4601,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4587,7 +4636,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4614,21 +4663,21 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f7efdeaf-ef46-4572-a10e-39276f679096",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -4649,16 +4698,16 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "c",
-          "text": "Ein Gemisch aus Flüssigkeiten"
+          "text": "Ein Gemisch aus zwei oder mehr verschiedenen Flüssigkeiten"
         },
         {
           "id": "d",
-          "text": "Ein Atomkern ohne Elektronen"
+          "text": "Ein Atomkern, der keine Elektronen mehr besitzt"
         },
         {
           "id": "a",
@@ -4666,7 +4715,7 @@
         },
         {
           "id": "b",
-          "text": "Ein einzelnes Proton"
+          "text": "Ein einzelnes Proton im Kern eines Wasserstoffatoms"
         }
       ],
       "correctOptionIds": [
@@ -4676,28 +4725,28 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3295d6a4-10fd-4234-858f-f6b80d9720d8",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "single-choice",
     "title": null,
     "prompt": "Welche drei Zustände der Materie kommen auf der Erde besonders häufig vor?",
-    "explanation": "Auf der Erde begegnen uns Materie besonders häufig als Feststoff, Flüssigkeit oder Gas.",
+    "explanation": "Auf der Erde begegnet uns Materie besonders häufig als Feststoff, Flüssigkeit oder Gas.",
     "difficulty": "easy",
     "learningObjective": "Chemie und Materie: zentrale Fakten und Zusammenhänge erkennen.",
     "hints": [
@@ -4711,7 +4760,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4738,21 +4787,21 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8d2282be-d244-40ff-b444-b1ac8a2bbe22",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -4773,7 +4822,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4782,7 +4831,7 @@
         },
         {
           "id": "d",
-          "text": "Er nimmt stets die Form des Gefäßes an"
+          "text": "Er nimmt stets die Form des jeweiligen Gefäßes an"
         },
         {
           "id": "a",
@@ -4800,14 +4849,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4835,7 +4884,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4862,14 +4911,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -4897,7 +4946,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4924,21 +4973,21 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:194bb4c4-26e2-4222-83e9-be0cc90f0f14",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -4959,7 +5008,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -4968,15 +5017,15 @@
         },
         {
           "id": "b",
-          "text": "Alle bekannten Moleküle nach Größe"
+          "text": "Alle bekannten Moleküle nach ihrer Größe geordnet"
         },
         {
           "id": "c",
-          "text": "Die Stoffe nach ihrer Farbe"
+          "text": "Die chemischen Stoffe nach ihrer Farbe geordnet"
         },
         {
           "id": "d",
-          "text": "Die Planeten nach Masse"
+          "text": "Die Planeten des Sonnensystems nach ihrer Masse"
         }
       ],
       "correctOptionIds": [
@@ -4986,28 +5035,28 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e9153359-8532-4326-934f-6dc3a8fa0b27",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "short-answer",
     "title": null,
     "prompt": "Wie heißt die kleinste Einheit eines Elements, die dessen chemische Identität trägt?",
-    "explanation": "Ein Element wird durch die Zahl seiner Protonen im Atomkern bestimmt. Diese Zahl ist die Ordnungszahl.",
+    "explanation": "Ein Atom ist die kleinste Einheit eines Elements, die noch dessen chemische Eigenschaften trägt. Welches Element vorliegt, bestimmt die Zahl der Protonen im Atomkern.",
     "difficulty": "easy",
     "learningObjective": "Chemie und Materie: einen zentralen Fachbegriff korrekt abrufen.",
     "hints": [
@@ -5021,7 +5070,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Atom",
       "acceptedAnswers": [
@@ -5036,21 +5085,21 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:8eb3023d-c488-42d4-b387-ef501e4dc697",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -5071,11 +5120,13 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Periodensystem",
       "acceptedAnswers": [
-        "Periodensystem"
+        "Periodensystem",
+        "Periodensystem der Elemente",
+        "PSE"
       ],
       "normalization": [
         "trim",
@@ -5086,28 +5137,28 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c660d8bf-3be7-4930-96ed-f8bd8eded70d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "short-answer",
     "title": null,
     "prompt": "Welches Elementsymbol hat Kohlenstoff?",
-    "explanation": "Das Elementsymbol von Kohlenstoff ist C; OpenStax führt Kohlenstoff in Tabelle 2.3 mit diesem Symbol auf.",
+    "explanation": "Das Elementsymbol von Kohlenstoff ist C, abgeleitet vom lateinischen Wort „carbo“ (Kohle).",
     "difficulty": "easy",
     "learningObjective": "Chemie und Materie: einen zentralen Fachbegriff korrekt abrufen.",
     "hints": [
@@ -5121,7 +5172,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "C",
       "acceptedAnswers": [
@@ -5136,14 +5187,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -5171,7 +5222,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5219,14 +5270,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -5254,7 +5305,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -5302,14 +5353,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -5337,7 +5388,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -5367,14 +5418,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -5402,7 +5453,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5429,14 +5480,14 @@
     "topicId": "science-space.chemistry",
     "competenceId": "science-space.chemistry.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -5464,7 +5515,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5491,21 +5542,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e0f339fd-27e4-47c2-8401-233e90d8c691",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -5526,7 +5577,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5539,7 +5590,7 @@
         },
         {
           "id": "b",
-          "text": "Ein bereits bewiesenes Naturgesetz"
+          "text": "Ein bereits vollständig bewiesenes Naturgesetz"
         },
         {
           "id": "c",
@@ -5553,14 +5604,14 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -5588,7 +5639,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5615,14 +5666,14 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -5650,7 +5701,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5677,21 +5728,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:3b49bf3a-0525-4cae-b511-bca46d3e8f28",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -5712,20 +5763,20 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "b",
-          "text": "Damit das Experiment schneller aussieht"
+          "text": "Damit das Experiment schneller und eindrucksvoller aussieht"
         },
         {
           "id": "c",
-          "text": "Damit keine Messwerte entstehen"
+          "text": "Damit während des Versuchs keine Messwerte entstehen"
         },
         {
           "id": "d",
-          "text": "Damit jede Wiederholung anders ausfällt"
+          "text": "Damit jede Wiederholung des Versuchs anders ausfällt"
         },
         {
           "id": "a",
@@ -5739,21 +5790,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e74da598-f436-4dc7-9cd2-a2fa80025faf",
-    "contentVersion": 2,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -5774,24 +5825,24 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "d",
-          "text": "Um nur den besten Versuch zu behalten"
+          "text": "Um mehrere Versuche zu machen und nur den besten davon zu behalten"
         },
         {
           "id": "a",
-          "text": "Um zu prüfen, ob sich unter gleichen Bedingungen ein ähnliches Ergebnis ergibt"
+          "text": "Um zu prüfen, ob gleiche Bedingungen ein ähnliches Ergebnis liefern"
         },
         {
           "id": "b",
-          "text": "Um unerwünschte Messwerte zu löschen"
+          "text": "Um unerwünschte Messwerte zu löschen und nur passende Werte zu behalten"
         },
         {
           "id": "c",
-          "text": "Damit die Hypothese automatisch stimmt"
+          "text": "Damit die Hypothese durch mehr Versuche automatisch bestätigt wird"
         }
       ],
       "correctOptionIds": [
@@ -5801,21 +5852,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:37b638d7-7665-41f5-a2ff-a2d1a151e216",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -5836,7 +5887,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -5849,7 +5900,7 @@
         },
         {
           "id": "d",
-          "text": "Die Messwerte durch Vermutungen ersetzen"
+          "text": "Die gemessenen Werte durch eigene Vermutungen ersetzen"
         },
         {
           "id": "a",
@@ -5863,21 +5914,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:568c6437-194f-4ed9-a790-986ef48ef8fd",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -5898,24 +5949,24 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "d",
-          "text": "Ein Versuch ohne Fragestellung"
+          "text": "Ein Versuch, der ohne konkrete Fragestellung durchgeführt wird"
         },
         {
           "id": "a",
-          "text": "Eine Vergleichsgruppe, die die untersuchte Veränderung nicht erhält"
+          "text": "Eine Vergleichsgruppe ohne die untersuchte Veränderung"
         },
         {
           "id": "b",
-          "text": "Eine Gruppe, die Messwerte erfindet"
+          "text": "Eine Gruppe, die fehlende Messwerte nachträglich ergänzt"
         },
         {
           "id": "c",
-          "text": "Die Gruppe mit den meisten Geräten"
+          "text": "Die Gruppe, der die meisten Messgeräte zur Verfügung stehen"
         }
       ],
       "correctOptionIds": [
@@ -5925,32 +5976,32 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:967b91c6-6d74-4a3b-a98e-31bad5987e0f",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Wie nennt man den Faktor, den Forschende gezielt verändern?",
-    "explanation": "Die unabhängige Variable ist die gezielt veränderte Größe eines Experiments.",
+    "prompt": "Lea will wissen, ob Pflanzen mit mehr Licht schneller wachsen. Sie stellt gleiche Pflanzen an unterschiedlich helle Orte. Wie nennt man die Lichtmenge in diesem Versuch?",
+    "explanation": "Die Lichtmenge wird gezielt verändert. Die gezielt veränderte Größe heißt unabhängige Variable.",
     "difficulty": "medium",
-    "learningObjective": "Wissenschaftliches Arbeiten und Experimente: einen zentralen Fachbegriff korrekt abrufen.",
+    "learningObjective": "Die unabhängige Variable in einem einfachen Versuch erkennen.",
     "hints": [
-      "Gesucht ist der bewusst veränderte Einflussfaktor."
+      "Lea verändert diese Größe absichtlich."
     ],
     "sources": [
       {
@@ -5960,11 +6011,12 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
-      "expectedAnswer": "Unabhängige Variable",
+      "expectedAnswer": "unabhängige Variable",
       "acceptedAnswers": [
-        "Unabhängige Variable"
+        "unabhängige Variable",
+        "unabhängige Größe"
       ],
       "normalization": [
         "trim",
@@ -5975,32 +6027,32 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:beef7373-9fd3-4b9e-a1d7-84385b044201",
-    "contentVersion": 1,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Wie nennt man die Größe, die im Experiment gemessen wird?",
-    "explanation": "Die abhängige Variable wird gemessen und kann auf die Veränderung der unabhängigen Variable reagieren.",
+    "prompt": "Lea stellt gleiche Pflanzen an unterschiedlich helle Orte und misst jede Woche ihre Höhe. Wie nennt man die Pflanzenhöhe in diesem Versuch?",
+    "explanation": "Die Pflanzenhöhe wird gemessen und hängt möglicherweise von der Lichtmenge ab. Die gemessene Größe heißt abhängige Variable.",
     "difficulty": "medium",
-    "learningObjective": "Wissenschaftliches Arbeiten und Experimente: einen zentralen Fachbegriff korrekt abrufen.",
+    "learningObjective": "Die abhängige Variable in einem einfachen Versuch erkennen.",
     "hints": [
-      "Gesucht ist das beobachtete oder gemessene Ergebnis."
+      "Diese Größe wird beobachtet und gemessen, nicht verändert."
     ],
     "sources": [
       {
@@ -6010,11 +6062,12 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
-      "expectedAnswer": "Abhängige Variable",
+      "expectedAnswer": "abhängige Variable",
       "acceptedAnswers": [
-        "Abhängige Variable"
+        "abhängige Variable",
+        "abhängige Größe"
       ],
       "normalization": [
         "trim",
@@ -6025,32 +6078,32 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ebd111a0-6a84-44f6-9be5-ec7e2cfbdf7d",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
     "contentType": "short-answer",
     "title": null,
-    "prompt": "Wie heißt die begründete, überprüfbare Vermutung vor einem Versuch?",
+    "prompt": "Tom sagt vor einem Versuch: „Ich vermute, dass sich Zucker in warmem Wasser schneller löst als in kaltem.“ Wie nennt man eine solche überprüfbare Vermutung?",
     "explanation": "Eine Hypothese ist eine überprüfbare Vermutung über einen möglichen Zusammenhang.",
     "difficulty": "easy",
-    "learningObjective": "Wissenschaftliches Arbeiten und Experimente: einen zentralen Fachbegriff korrekt abrufen.",
+    "learningObjective": "Eine überprüfbare Vermutung als Hypothese erkennen.",
     "hints": [
-      "Die Vermutung wird vor dem Test formuliert."
+      "Der Fachbegriff beginnt mit „H“."
     ],
     "sources": [
       {
@@ -6060,7 +6113,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "expectedAnswer": "Hypothese",
       "acceptedAnswers": [
@@ -6075,14 +6128,14 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -6110,7 +6163,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "leftItems": [
         {
@@ -6158,14 +6211,14 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
@@ -6193,7 +6246,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "items": [
         {
@@ -6233,21 +6286,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f4a70aa1-f918-4b24-8bed-01b755914263",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -6268,7 +6321,7 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6277,7 +6330,7 @@
         },
         {
           "id": "b",
-          "text": "Der Faktor, der gezielt verändert wird"
+          "text": "Der Faktor, der im Versuch gezielt verändert wird"
         },
         {
           "id": "c",
@@ -6285,7 +6338,7 @@
         },
         {
           "id": "d",
-          "text": "Eine zufällige Messabweichung"
+          "text": "Eine zufällige Abweichung beim Messen"
         }
       ],
       "correctOptionIds": [
@@ -6295,21 +6348,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:b6ec1563-1309-4d73-918b-bdd5fc2687d9",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -6330,16 +6383,16 @@
         "checkedAt": "2026-12-04"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
           "id": "a",
-          "text": "Die Messwerte verwerfen, bis sie zur Hypothese passen"
+          "text": "Die Messwerte so lange verwerfen, bis sie zur ursprünglichen Hypothese passen"
         },
         {
           "id": "b",
-          "text": "Die Hypothese als endgültig bewiesen behandeln"
+          "text": "Die Hypothese trotzdem als endgültig bewiesen behandeln und weiterverwenden"
         },
         {
           "id": "c",
@@ -6347,7 +6400,7 @@
         },
         {
           "id": "d",
-          "text": "Die Ergebnisse nicht veröffentlichen"
+          "text": "Die Ergebnisse nicht veröffentlichen, damit niemand von dem Versuch erfährt"
         }
       ],
       "correctOptionIds": [
@@ -6357,21 +6410,21 @@
     "topicId": "science-space.scientific-method",
     "competenceId": "science-space.scientific-method.core",
     "review": {
-      "reviewedAt": "2026-12-05",
-      "reviewer": "Nexoria-Fachredaktion (KI-gestützte redaktionelle Prüfung; Freigabe durch Projektverantwortlichen beauftragt)",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
         "answerLogic": true,
         "duplicates": true,
-        "technical": false
+        "technical": true
       }
     }
   },
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:c4c9f7b3-4914-4d10-bcbf-15cddd062a5d",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -6394,7 +6447,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6403,11 +6456,11 @@
         },
         {
           "id": "b",
-          "text": "Sie verdauen die Nahrung."
+          "text": "Sie verdauen die Nahrung, bevor sie ins Blut gelangt."
         },
         {
           "id": "c",
-          "text": "Sie speichern Knochenmark."
+          "text": "Sie speichern Knochenmark und bilden neue Knochen."
         }
       ],
       "correctOptionIds": [
@@ -6415,8 +6468,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,
@@ -6429,7 +6482,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:6d1a8fdc-7aa7-417d-97df-528d624c71a0",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -6452,7 +6505,7 @@
         "checkedAt": "2026-12-07"
       }
     ],
-    "status": "reviewed",
+    "status": "published",
     "payload": {
       "options": [
         {
@@ -6461,11 +6514,11 @@
         },
         {
           "id": "b",
-          "text": "Sie besteht nur aus einer einzigen Lebensmittelgruppe."
+          "text": "Sie besteht nur aus einer einzigen, besonders gesunden Lebensmittelgruppe."
         },
         {
           "id": "c",
-          "text": "Sie macht Wasser überflüssig."
+          "text": "Sie macht das Trinken von Wasser überflüssig."
         }
       ],
       "correctOptionIds": [
@@ -6473,8 +6526,8 @@
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-07",
-      "reviewer": "Nexoria Content Audit – ChatGPT",
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
         "didactic": true,

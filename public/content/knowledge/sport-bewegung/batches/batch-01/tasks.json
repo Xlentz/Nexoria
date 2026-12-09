@@ -122,7 +122,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -173,7 +173,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -224,7 +224,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -326,7 +326,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -377,7 +377,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -428,7 +428,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -461,7 +461,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:4b78dccf-94d8-5ac5-a20f-13deac21bb5b",
-    "contentVersion": 1,
+    "contentVersion": 2,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -469,7 +469,7 @@
     "competenceId": "sport.movement-body.motor-skills",
     "contentType": "single-choice",
     "title": null,
-    "prompt": "Welche Fähigkeit hilft dabei, auf einem Bein stehen zu bleiben, ohne das Gleichgewicht zu verlieren?",
+    "prompt": "Welche Fähigkeit wird vor allem trainiert, wenn man mit geschlossenen Augen auf einem Bein steht oder über einen schmalen Balken läuft?",
     "explanation": "Gleichgewichtsfähigkeit unterstützt das Halten oder Wiederherstellen einer stabilen Körperposition. Im MoMo-Bericht wird Balancieren als Beispiel einer entsprechenden Testaufgabe genannt.",
     "difficulty": "medium",
     "learningObjective": "Gleichgewicht als Fähigkeit zur Stabilisierung des Körpers erkennen.",
@@ -479,7 +479,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -501,7 +501,7 @@
         },
         {
           "id": "d",
-          "text": "Kraft"
+          "text": "Beweglichkeit"
         }
       ],
       "correctOptionIds": [
@@ -530,7 +530,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -581,7 +581,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }
@@ -653,7 +653,7 @@
     "sources": [
       {
         "label": "Motorik-Modul: Eine Studie zur motorischen Leistungsfähigkeit und körperlich-sportlichen Aktivität von Kindern und Jugendlichen in Deutschland",
-        "url": "https://www.bmfsfj.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
+        "url": "https://www.bmbfsfj.bund.de/resource/blob/94390/dc4ceb29b7415827c48a6a313b224602/motorik-modul-data.pdf",
         "publisher": "BMFSFJ / Universität Karlsruhe / Robert Koch-Institut",
         "checkedAt": "2026-12-05"
       }

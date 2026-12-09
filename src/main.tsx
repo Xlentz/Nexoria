@@ -9,6 +9,6 @@ if (!rootElement) throw new Error('Das App-Element #root wurde nicht gefunden.')
 
 createRoot(rootElement).render(
   <StrictMode>
-    <ErrorBoundary><App /></ErrorBoundary>
+    <ErrorBoundary scope="app"><App /></ErrorBoundary>
   </StrictMode>,
 );
