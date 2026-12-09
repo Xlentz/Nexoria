@@ -1,0 +1,16 @@
+{
+  "file": "public/content/learning/deutsch-4-satzglieder/tasks.json",
+  "taskCount": 66,
+  "uniqueIds": 66,
+  "automatedGate": "PASS_WITH_EDITORIAL_REVIEW",
+  "blockingIssues": [],
+  "warnings": [],
+  "notAutomated": [
+    "Fachliche Richtigkeit jeder Aussage",
+    "ob jede Quelle genau die Aussage belegt",
+    "semantische Eindeutigkeit der Frage",
+    "didaktische Qualität und echte Schwierigkeit",
+    "Dubletten über andere Kategorien hinweg"
+  ],
+  "releaseRule": "Automatisches PASS ersetzt keine redaktionelle Prüfung. Jede veröffentlichte Aufgabe muss im review-Feld die fünf Prüfungen der Claude-Redaktionsprüfung dokumentieren (siehe docs/REDAKTIONSPROZESS.md)."
+}

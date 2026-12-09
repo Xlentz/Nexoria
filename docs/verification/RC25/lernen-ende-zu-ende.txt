@@ -1,0 +1,315 @@
+Tab „Lernen“ – Ende-zu-Ende (RC25), Chromium headless, iPhone-Größe; Fächer, Fach mit 3 Einheiten, Erklärung, Übung, Rückwege, offline inkl. der neuen Einheiten
+OK   Fächerübersicht zeigt Deutsch
+OK   Fachkarte zeigt Zahl der Lerneinheiten (3)
+OK   Fachkarte zählt Übungen aller Deutsch-Einheiten (203)
+OK   URL enthält Fach
+OK   Fokus auf Fachüberschrift
+OK   Einheiten nach Klasse gruppiert
+OK   Fachseite zeigt 73 Übungen (Zeitformen)
+OK   Fachseite zeigt 64 Übungen (Die vier Fälle)
+OK   Fachseite zeigt 66 Übungen (Satzglieder)
+OK   Fachseite listet 3 Lerneinheiten
+OK   alle drei unter einer Überschrift „Klasse 4“
+OK   7 Lernkarten sichtbar
+OK   URL enthält Einheit
+OK   Fokus auf Aufgabentitel
+OK   Lernziel vor der Antwort verborgen
+OK   Aufgabe 1 gefunden: Setze „sein“ im Präteritum ein: Gestern ___ es seh
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 2 gefunden: Welcher Satz steht im Präteritum?
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 3 gefunden: Ordne jede Form von „schwimmen“ der passenden Zeit
+OK   Rückmeldung matching: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 4 gefunden: In welcher Zeitform steht der Satz? „Im Winter sch
+OK   Rückmeldung single-choice: Noch nicht richtig.
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 5 gefunden: Woraus wird das Perfekt gebildet?
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 6 gefunden: Ergänze „haben“ oder „sein“ in der passenden Form:
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 7 gefunden: Welche Verbform steht nicht in der Vergangenheit?
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 8 gefunden: Setze die passende Form von „werden“ ein: Du ___ m
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 9 gefunden: Wie heißt der Satz „Wir spielen im Garten.“ im Fut
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 10 gefunden: Setze „schwimmen“ in der passenden Personalform im
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Runde mischt alle 5 Themen (praeteritum, grundlagen, praesens, perfekt, futur)
+OK   Ergebnis 9 von 10
+OK   Lernstand gespeichert (9 gelöst)
+OK   Wiederholungsrunde mit 1 Aufgabe
+OK   Neue Runde beginnt mit ungelöster Aufgabe
+OK   Browser-Zurück funktioniert
+OK   Zurück zum Fach: Fokus auf Einheit
+OK   Zurück zu den Fächern: Fokus auf Fach
+OK   Offline: Erklärteil lädt
+OK   Offline: Übungen laden
+OK   Offline: deutsch-4-faelle – 7 Erklärkarten
+OK   Offline: deutsch-4-faelle – Rückweg zu Deutsch
+OK   Offline: deutsch-4-faelle – Übungen laden
+OK   Offline: deutsch-4-satzglieder – 6 Erklärkarten
+OK   Offline: deutsch-4-satzglieder – Rückweg zu Deutsch
+OK   Offline: deutsch-4-satzglieder – Übungen laden
+OK   Kein seitliches Verrutschen (390 px)
+OK   Keine Konsolenfehler 
+ALLE PRÜFUNGEN BESTANDEN
+Exit-Code: 0
+
+Alle Übungen aller Lerneinheiten lösbar (RC25)
+== deutsch-4-zeitformen: 73 Übungen, 5 Themen
+OK   single-choice: Welcher Satz ist richtig gebildet?
+OK   single-choice: Welcher Ausdruck passt in die Lücke? „___ werden wir in den 
+OK   single-choice: Welches Wort passt in die Lücke? „___ regnete es den ganzen 
+OK   single-choice: In welcher Zeitform steht der Satz? „Im Winter schneit es of
+OK   single-choice: In welcher Zeitform steht der Satz? „Nächste Woche wird unse
+OK   single-choice: In welcher Zeitform steht der Satz? „Ich habe mein Pausenbro
+OK   short-answer: Setze „fahren“ im Präsens ein: Paula ___ mit dem Bus zur Sch
+OK   short-answer: Setze „laufen“ im Präteritum ein: Tom ___ schnell nach Hause
+OK   matching: Ordne jede Form von „schwimmen“ der passenden Zeitform zu.
+OK   single-choice: In welchem Satz ist das Futur richtig gebildet?
+OK   Runde 1 mischt alle 5 Themen
+OK   single-choice: Welche Präteritumform von „bringen“ ist richtig? „Der Hund _
+OK   short-answer: Setze die passende Form von „werden“ ein: Ich ___ nächstes J
+OK   short-answer: Ergänze das Perfekt von „bauen“: Wir haben eine Sandburg ___
+OK   short-answer: Setze „gehen“ im Präteritum ein: Ich ___ früh ins Bett.
+OK   single-choice: In welcher Zeitform steht der Satz? „Morgen werde ich mein Z
+OK   matching: Ordne jeder Person die passende Form von „gehen“ im Präsens 
+OK   matching: Ordne jeder Person die passende Form von „laufen“ im Präsens
+OK   matching: Ordne jeder Grundform die passende Perfekt-Form zu.
+OK   short-answer: Wie heißt die Grundform von „sang“?
+OK   single-choice: Welche beiden Zeitformen bildet man mit einem Hilfsverb (hab
+OK   Runde 2 mischt alle 5 Themen
+OK   single-choice: Welche Form von „haben“ passt im Präsens? „Mein Opa ___ eine
+OK   matching: Ordne jedem Signalwort die passende Zeit zu.
+OK   single-choice: Wie heißt der Satz „Der Vogel fliegt über das Haus.“ im Prät
+OK   short-answer: Setze die passende Form von „werden“ ein: Ihr ___ das Spiel 
+OK   short-answer: Setze die passende Form von „werden“ ein: Du ___ morgen best
+OK   short-answer: Ergänze das Perfekt von „kaufen“: Papa hat Brot ___.
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Wir ___ e
+OK   single-choice: Welches Wort passt? „Ihr ___ heute sehr fleißig.“
+OK   single-choice: In welcher Zeitform steht dieser Märchenanfang? „Es war einm
+OK   single-choice: Welche Verbform steht nicht in der Vergangenheit?
+OK   Runde 3 mischt alle 5 Themen
+OK   short-answer: Setze „lesen“ in der passenden Personalform im Präsens ein: 
+OK   single-choice: Wie heißt der Satz „Ich esse einen Apfel.“ im Perfekt?
+OK   single-choice: Welcher Satz steht im Futur?
+OK   matching: Ordne jedem deutschen Namen den Fachbegriff zu.
+OK   single-choice: In der Pause erzählst du: „Am Wochenende habe ich Fußball ge
+OK   matching: Ordne jedem Satz die passende Zeitform zu.
+OK   single-choice: In welcher Zeitform steht der Satz? „Die Kinder spielten den
+OK   short-answer: Setze „sein“ im Präteritum ein: Gestern ___ es sehr kalt.
+OK   single-choice: Wie heißt der Satz „Wir spielen im Garten.“ im Futur?
+OK   single-choice: In welcher Zeitform steht der Satz? „Mein Bruder wird morgen
+OK   Runde 4 mischt alle 5 Themen
+OK   single-choice: In welcher Zeitform steht der Satz? „Tim lief schnell zur Ha
+OK   single-choice: In welcher Zeitform steht der Satz? „Jeden Morgen frühstückt
+OK   single-choice: Welche dieser Verbformen ist die Grundform?
+OK   short-answer: Setze „rufen“ im Präteritum ein: Mama ___ uns zum Essen.
+OK   short-answer: Wie heißt die Grundform von „ist gefahren“?
+OK   single-choice: In welcher Zeitform steht der Satz? „Lea hat ihrer Mutter be
+OK   single-choice: Woraus wird das Perfekt gebildet?
+OK   single-choice: In welcher Zeitform steht der Satz? „Gerade schreibt Mia ein
+OK   matching: Ordne jeder Person die passende Form von „werden“ zu.
+OK   short-answer: Setze „fahren“ passend ein: Wir werden im Sommer ans Meer __
+OK   Runde 5 mischt alle 5 Themen
+OK   short-answer: Setze „sprechen“ im Präsens ein: Du ___ sehr deutlich.
+OK   single-choice: Was sagt der Satz „Wir werden morgen Schlitten fahren.“?
+OK   short-answer: Ergänze das Perfekt von „schreiben“: Ich habe einen Brief __
+OK   single-choice: Welcher Satz steht im Präteritum?
+OK   single-choice: In welcher Zeitform steht der Satz? „Der Hund bellte laut am
+OK   single-choice: Welcher Satz steht im Präsens?
+OK   single-choice: In welcher Zeitform steht der Satz? „Bald werden die Blätter
+OK   single-choice: Welcher Satz steht im Perfekt?
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Die Kinde
+OK   single-choice: In welcher Zeitform steht der Satz? „Oma wird am Wochenende 
+OK   single-choice: Die Geschichte soll im Präteritum bleiben. Welche Form passt
+OK   short-answer: Setze „erzählen“ im Präsens ein: Jeden Abend ___ Oma uns ein
+OK   single-choice: In welcher Zeitform steht der Satz? „Gestern sind wir ins Ki
+OK   short-answer: Setze „lachen“ im Präteritum ein: Gestern ___ wir viel.
+OK   short-answer: Setze „singen“ im Präteritum ein: Die Klasse ___ ein Lied.
+OK   short-answer: Setze „schwimmen“ in der passenden Personalform im Präsens e
+OK   matching: Ordne jeder Grundform die passende Präteritumform zu.
+OK   single-choice: In welcher Zeitform steht der Satz? „Lina malt ein Bild für 
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Lisa ___ 
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Du ___ de
+OK   single-choice: In welcher Zeitform steht der Satz? „Der Hund bellte laut am
+OK   single-choice: Welcher Satz steht im Futur?
+OK   single-choice: In welchem Satz ist das Perfekt richtig gebildet?
+OK   matching: Ordne jedem deutschen Namen den Fachbegriff zu.
+OK   short-answer: Ergänze das Perfekt von „schreiben“: Ich habe einen Brief __
+OK   short-answer: Setze „fahren“ im Präsens ein: Paula ___ mit dem Bus zur Sch
+OK   single-choice: Welches Wort passt? „Ihr ___ heute sehr fleißig.“
+OK   short-answer: Wie heißt die Grundform von „sang“?
+OK   short-answer: Ergänze das Perfekt von „springen“: Ich bin über den Bach __
+OK   single-choice: In welcher Zeitform steht der Satz? „Wir sind mit dem Fahrra
+OK   deutsch-4-zeitformen: alle 73 gelöst (73)
+{"single-choice":42,"short-answer":28,"matching":10}
+== deutsch-4-faelle: 64 Übungen, 5 Themen
+OK   single-choice: In welchem Fall steht „Die Lehrerin“? „Die Lehrerin erklärt 
+OK   single-choice: Was steht im Nominativ? „Den Schlüssel hat Papa gefunden.“
+OK   short-answer: Bilde den Genitiv von „der Vater“: Das ist das Auto ___.
+OK   short-answer: Setze den Artikel im Genitiv ein: Das Dach ___ Hauses ist ro
+OK   matching: Ordne jedem Fall seinen Fachbegriff zu.
+OK   short-answer: Wie heißt der 1. Fall mit seinem Fachbegriff?
+OK   single-choice: In welchem Fall steht „den Ball“? „Ole wirft den Ball.“
+OK   short-answer: Setze „Kind“ in der Mehrzahl im Dativ ein: Der Lehrer hilft 
+OK   matching: Ordne jedem Nomen seine Form im Dativ zu.
+OK   matching: Lies: „Oma backt einen Kuchen und Opa liest die Zeitung.“ Or
+OK   Runde 1 mischt alle 5 Themen
+OK   single-choice: In welchem Fall steht „des Lehrers“? „Das ist die Tasche des
+OK   matching: Ordne jedem Satz den Fall der Wortgruppe in Klammern zu.
+OK   matching: Ordne jedem Nomen seine Form im Genitiv zu.
+OK   short-answer: „Der Bäcker backt Brötchen.“ Wer oder was backt Brötchen? Sc
+OK   matching: Ordne jedem Fall die passende Frage zu.
+OK   short-answer: Setze den Artikel im Akkusativ ein: Papa repariert ___ Fahrr
+OK   short-answer: Wem hilft Tim? „Tim hilft seiner Oma.“
+OK   single-choice: In welchem Fall steht „der Hund“? „Der Hund bellt laut.“
+OK   single-choice: In welchem Fall steht „die Maus“? „Die Katze fängt die Maus.
+OK   single-choice: Welche Form ist der Dativ von „die Katze“?
+OK   Runde 2 mischt alle 5 Themen
+OK   single-choice: Welche Wortgruppe steht im Nominativ? „Am Abend singt die Am
+OK   short-answer: Wen oder was sucht Mia? „Mia sucht ihren Schlüssel.“
+OK   single-choice: Wie findest du heraus, in welchem Fall ein Nomen in einem Sa
+OK   single-choice: Welcher Artikel fehlt? „Die Jacke ___ Mädchens hängt am Hake
+OK   short-answer: Wem gehört der Ball? „Der Ball gehört dem Mädchen.“
+OK   single-choice: Welche Frage gehört zum Akkusativ?
+OK   single-choice: Mit welcher Frage findest du „die Kinder“? „Die Kinder spiel
+OK   short-answer: Setze den Artikel im Akkusativ ein: Ich sehe ___ Hund.
+OK   single-choice: Welche Form ist der Genitiv von „der Hund“?
+OK   short-answer: Setze den Artikel im Dativ ein: Wir schenken ___ Kind einen 
+OK   Runde 3 mischt alle 5 Themen
+OK   single-choice: In welchem Fall steht „des Weges“? „Am Rand des Weges wachse
+OK   single-choice: Welcher Artikel passt? „___ Fisch schwimmt im Teich.“
+OK   single-choice: Welcher Satz ist richtig? Achte auf den Dativ nach „helfen“.
+OK   short-answer: Setze den bestimmten Artikel im Nominativ ein: ___ Sonne sch
+OK   single-choice: Welche Frage passt zu „das Fenster“? „Lisa öffnet das Fenste
+OK   single-choice: Was zeigt der Genitiv oft an?
+OK   single-choice: Nach welchem Fall fragst du mit „Wem?“?
+OK   matching: Ordne jeder Form von „der Ball“ den passenden Fall zu.
+OK   single-choice: In welchem Fall steht „der Nachbarin“? „Wir winken der Nachb
+OK   single-choice: In welchem Fall steht „das Buch“? „Ich lese das Buch.“
+OK   Runde 4 mischt alle 5 Themen
+OK   short-answer: Setze den bestimmten Artikel im Nominativ ein: ___ Ball roll
+OK   single-choice: Nach welchem Fall fragst du mit „Wessen?“?
+OK   short-answer: Setze den Artikel im Genitiv ein: Die Farbe ___ Blume ist ge
+OK   short-answer: Setze den Artikel im Dativ ein: Ich danke ___ Lehrer.
+OK   single-choice: Welcher Satz ist richtig gebildet: Wen oder was kauft Tim?
+OK   short-answer: Setze „ein“ in der richtigen Form ein: Ich wünsche mir ___ H
+OK   short-answer: Wie heißt der 4. Fall mit seinem Fachbegriff?
+OK   short-answer: Wessen Fahrrad ist das? „Das ist das Fahrrad meines Bruders.
+OK   single-choice: In welchem Fall steht „dem Hund“? „Lena gibt dem Hund einen 
+OK   single-choice: In welchem Fall steht „das Pferd“? „Das Pferd frisst Heu.“
+OK   Runde 5 mischt alle 5 Themen
+OK   single-choice: Mit welcher Frage findest du den Fall von „der Oma“? „Ich he
+OK   single-choice: In welchem Fall steht „die Flasche“? „Mama gibt dem Baby die
+OK   short-answer: Wessen Ohren sind lang? „Die Ohren des Hasen sind lang.“
+OK   single-choice: Welche Frage passt zu „dem Freund“? „Paul schreibt dem Freun
+OK   short-answer: Setze den bestimmten Artikel im Nominativ ein: ___ Kinder la
+OK   short-answer: Setze den bestimmten Artikel im Akkusativ ein: Wir bauen ___
+OK   short-answer: Setze den Artikel im Dativ ein: Das Buch gehört ___ Lehrerin
+OK   single-choice: Welcher Satz enthält einen Genitiv?
+OK   matching: Lies: „Der Hahn kräht, die Glocke läutet und das Baby lacht.
+OK   short-answer: Wie viele Fälle gibt es im Deutschen? Schreibe die Zahl.
+OK   single-choice: Was zeigt der Genitiv oft an?
+OK   short-answer: Setze den bestimmten Artikel im Nominativ ein: ___ Ball roll
+OK   ordering: Bringe die Formen von „der Hund“ in die Reihenfolge der Fäll
+OK   short-answer: Wie heißt der 4. Fall mit seinem Fachbegriff?
+OK   matching: Ordne jedem Nomen seine Form im Dativ zu.
+OK   single-choice: In welchem Fall steht „der Katze“? „Der Napf der Katze ist l
+OK   matching: Lies: „Oma backt einen Kuchen und Opa liest die Zeitung.“ Or
+OK   single-choice: Welche Wortgruppe steht im Dativ? „Mama schenkt meiner Schwe
+OK   matching: Ordne jedem Fall seinen Fachbegriff zu.
+OK   single-choice: Welche Wortgruppe steht im Akkusativ? „Am Morgen füttert Opa
+OK   deutsch-4-faelle: alle 64 gelöst (64)
+{"single-choice":33,"short-answer":25,"matching":11,"ordering":1}
+== deutsch-4-satzglieder: 66 Übungen, 5 Themen
+OK   single-choice: Welcher Satz ist richtig umgestellt? „Der Hund schläft unter
+OK   matching: Ordne jedem Satzglied die passenden Fragen zu.
+OK   matching: Ordne jedem Satz sein Subjekt zu.
+OK   single-choice: Mit welcher Frage findest du das Prädikat?
+OK   single-choice: Ist das Prädikat einteilig oder mehrteilig? „Der Zug fährt p
+OK   single-choice: Wie heißen alle Satzglieder außer Subjekt und Prädikat?
+OK   single-choice: In welchem Satz ist „Lisa“ das Subjekt?
+OK   single-choice: Welcher Satz ist richtig umgestellt? „Oma liest am Abend ein
+OK   short-answer: Wohin fliegen die Störche? „Im Herbst fliegen die Störche na
+OK   single-choice: Was ist das Subjekt? „Am Morgen kräht der Hahn.“
+OK   Runde 1 mischt alle 5 Themen
+OK   single-choice: Mit welcher Frage findest du „Am Montag“? „Am Montag beginnt
+OK   single-choice: Welche Satzergänzung antwortet auf „Wohin?“? „Am Abend bring
+OK   short-answer: Wie heißt das Subjekt? „Gestern haben die Kinder einen Drach
+OK   single-choice: Welche Form passt zum Subjekt? „Die Kinder ___ im Hof.“
+OK   short-answer: „Morgen wird es regnen.“ Wie heißt der zweite Teil des Prädi
+OK   single-choice: Welches Satzglied ist „einen Kuchen“? „Oma backt einen Kuche
+OK   matching: Lies: „Die Schüler lesen ein Buch.“ Ordne jedem Satzglied se
+OK   single-choice: Wie viele Satzglieder hat der Satz? „Die Kinder bauen eine S
+OK   short-answer: Wie heißt das Prädikat? „Morgen besucht uns Tante Ute.“
+OK   short-answer: Stelle „Lea malt heute ein Bild.“ um. Welches Wort fehlt? „H
+OK   Runde 2 mischt alle 5 Themen
+OK   matching: Ordne jedem Satz die Zahl seiner Satzglieder zu.
+OK   single-choice: Mit welcher Frage findest du „im Garten“? „Die Kinder spiele
+OK   short-answer: Wie heißt das Subjekt? „Meine Freundin wohnt in Potsdam.“
+OK   single-choice: Welche Wörter bilden zusammen das Prädikat? „Wir haben geste
+OK   single-choice: Welches Satzglied bilden „ruft“ und „an“? „Lena ruft ihre Fr
+OK   single-choice: Welche zwei Satzglieder bilden den Satzkern?
+OK   single-choice: Welche Wortgruppe kannst du beim Umstellen an den Satzanfang
+OK   single-choice: Was ist das Prädikat? „Der Igel sucht im Laub nach Futter.“
+OK   single-choice: Welche Wortgruppe ist eine Satzergänzung? „Der Bäcker backt 
+OK   single-choice: Mit welcher Frage findest du das Subjekt?
+OK   Runde 3 mischt alle 5 Themen
+OK   single-choice: Mit welcher Frage findest du „in den Garten“? „Die Kinder la
+OK   single-choice: Was ist der Satzkern? „Heute backt Papa einen Kuchen.“
+OK   single-choice: Wie viele Satzglieder hat der Satz? „Am Nachmittag spielt Pa
+OK   single-choice: Welches Satzglied ist „der Hund“? „Im Garten bellt der Hund.
+OK   short-answer: Wie heißt das Prädikat? „Lisa malt ein Bild.“
+OK   single-choice: Was ist das Subjekt? „Den Kuchen hat meine Oma gebacken.“
+OK   short-answer: Ersetze das Subjekt durch er, sie oder es: „Der Opa liest Ze
+OK   short-answer: Wie heißt das Prädikat? „Im Herbst fallen die Blätter.“
+OK   single-choice: Mit welcher Frage findest du „einen Brief“? „Max schreibt ei
+OK   single-choice: Welche Wortgruppe ist ein ganzes Satzglied? „Mein kleiner Br
+OK   Runde 4 mischt alle 5 Themen
+OK   ordering: Stelle den Satz „Wir fahren im Sommer an die Ostsee.“ so um,
+OK   short-answer: Wo wohnt der Fuchs? „Der Fuchs wohnt im Bau.“
+OK   single-choice: Welche Frage passt zum Prädikat „schneit“? „Es schneit.“
+OK   single-choice: Welche Wortgruppe ist ein vollständiger Satz?
+OK   single-choice: Was ist das Subjekt? „Mir gefällt das Lied.“
+OK   short-answer: Wie viele Satzglieder hat der Satz „Die Sonne scheint.“? Sch
+OK   single-choice: Welcher Satz besteht nur aus dem Satzkern?
+OK   matching: Lies: „Am Samstag gibt Mia im Park ihrem Bruder einen Ball.“
+OK   single-choice: Welches Satzglied fehlt hier? „Spielt im Garten.“
+OK   single-choice: Welche Wörter bilden zusammen das Prädikat? „Tom ruft seine 
+OK   Runde 5 mischt alle 5 Themen
+OK   short-answer: Wen oder was füttert Lea? „Lea füttert die Enten am Teich.“
+OK   single-choice: In welchem Fall steht das Subjekt?
+OK   single-choice: Woran erkennst du, welche Wörter zusammen ein Satzglied bild
+OK   short-answer: „Der Bus hält an der Schule.“ Wer oder was hält an der Schul
+OK   ordering: Bilde einen Aussagesatz, der mit dem Subjekt beginnt.
+OK   single-choice: Was ist der Satzkern? „Die Vögel singen im Wald.“
+OK   single-choice: Wo steht im Aussagesatz das Prädikat oder sein gebeugter Tei
+OK   short-answer: Aus wie vielen Satzgliedern besteht der Satzkern? Schreibe d
+OK   single-choice: Mit welcher Frage findest du „dem Opa“? „Lisa hilft dem Opa.
+OK   single-choice: In welchem Satz ist das Prädikat mehrteilig?
+OK   single-choice: Welches Satzglied bilden „ruft“ und „an“? „Lena ruft ihre Fr
+OK   single-choice: Welches Satzglied ist „im Zelt“? „Wir schlafen im Zelt.“
+OK   single-choice: Was ist das Subjekt? „Im Teich schwimmen viele Fische.“
+OK   short-answer: Wann trinkt Opa Tee? „Morgens trinkt Opa Tee.“
+OK   single-choice: Wie viele Satzglieder hat der Satz? „Morgen schenkt Lea ihre
+OK   matching: Lies: „Morgen besucht Anna ihre Tante.“ Ordne jedem Satzglie
+OK   matching: Ordne jedem Satz sein Prädikat zu.
+OK   ordering: Bilde einen Aussagesatz, der mit dem Subjekt beginnt.
+OK   single-choice: Welche Satzergänzung antwortet auf „Wohin?“? „Am Abend bring
+OK   short-answer: Wie heißt das Prädikat? „Morgen besucht uns Tante Ute.“
+OK   deutsch-4-satzglieder: alle 66 gelöst (66)
+{"single-choice":44,"matching":7,"short-answer":16,"ordering":3}
+OK   keine Fehler
+ALLE PRÜFUNGEN BESTANDEN
+Exit-Code: 0

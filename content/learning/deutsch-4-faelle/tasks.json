@@ -1,0 +1,4590 @@
+[
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e03863f6-79a2-5c97-9288-7d775e7e66db",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Ordne jedem Fall die passende Frage zu.",
+    "explanation": "Nominativ: Wer oder was? Genitiv: Wessen? Dativ: Wem? Akkusativ: Wen oder was?",
+    "difficulty": "easy",
+    "learningObjective": "Die Fragen zu den vier Fällen kennen.",
+    "hints": [
+      "Zwei Fragen enden auf „oder was?“.",
+      "„Wem?“ und „Wen?“ klingen ähnlich: Wem? gehört zum Dativ."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "l2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "l3",
+          "text": "Dativ"
+        },
+        {
+          "id": "l4",
+          "text": "Akkusativ"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Wer oder was?"
+        },
+        {
+          "id": "r2",
+          "text": "Wessen?"
+        },
+        {
+          "id": "r3",
+          "text": "Wem?"
+        },
+        {
+          "id": "r4",
+          "text": "Wen oder was?"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:789869f8-a47d-545f-9791-96b0deb9d3fb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Ordne jedem Fall seinen Fachbegriff zu.",
+    "explanation": "Die Reihenfolge lautet: 1. Fall Nominativ, 2. Fall Genitiv, 3. Fall Dativ, 4. Fall Akkusativ.",
+    "difficulty": "easy",
+    "learningObjective": "Die Fachbegriffe der Fälle ihrer Nummer zuordnen.",
+    "hints": [
+      "Der 1. Fall ist die Form, die im Wörterbuch steht.",
+      "Der Akkusativ ist der letzte Fall."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "1. Fall"
+        },
+        {
+          "id": "l2",
+          "text": "2. Fall"
+        },
+        {
+          "id": "l3",
+          "text": "3. Fall"
+        },
+        {
+          "id": "l4",
+          "text": "4. Fall"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "r2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "r3",
+          "text": "Dativ"
+        },
+        {
+          "id": "r4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:285ff7ec-0b81-560a-95dc-db5f99beadcd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.formen",
+    "title": null,
+    "prompt": "Bringe die Formen von „der Hund“ in die Reihenfolge der Fälle: vom 1. bis zum 4. Fall.",
+    "explanation": "1. Fall: der Hund (Wer oder was?), 2. Fall: des Hundes (Wessen?), 3. Fall: dem Hund (Wem?), 4. Fall: den Hund (Wen oder was?).",
+    "difficulty": "medium",
+    "learningObjective": "Die Formen eines Nomens den vier Fällen zuordnen.",
+    "hints": [
+      "Der 1. Fall ist die Form aus dem Wörterbuch.",
+      "Beim 2. Fall bekommt „Hund“ ein -es am Ende."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "ordering",
+    "payload": {
+      "items": [
+        {
+          "id": "i1",
+          "text": "der Hund"
+        },
+        {
+          "id": "i2",
+          "text": "des Hundes"
+        },
+        {
+          "id": "i3",
+          "text": "dem Hund"
+        },
+        {
+          "id": "i4",
+          "text": "den Hund"
+        }
+      ],
+      "correctOrderIds": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4d78fea2-8c88-5291-9499-87324ed87aed",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Nach welchem Fall fragst du mit „Wem?“?",
+    "explanation": "Mit „Wem?“ fragst du nach dem Dativ, dem 3. Fall: Wem gehört der Ball? – dem Jungen.",
+    "difficulty": "easy",
+    "learningObjective": "Den Fall eines Nomens mit der passenden Frage bestimmen.",
+    "hints": [
+      "Es ist der 3. Fall.",
+      "Bei „Wen oder was?“ wäre es der Akkusativ."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8c467973-16b1-529d-b74b-bb8e1b011e2e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Nach welchem Fall fragst du mit „Wessen?“?",
+    "explanation": "Mit „Wessen?“ fragst du nach dem Genitiv, dem 2. Fall: Wessen Tasche ist das? – die Tasche des Lehrers.",
+    "difficulty": "easy",
+    "learningObjective": "Den Fall eines Nomens mit der passenden Frage bestimmen.",
+    "hints": [
+      "Es ist der 2. Fall.",
+      "„Wessen“ fragt danach, zu wem etwas gehört."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:fe377f36-8b33-58b6-94cd-79a8633145b7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Welche Frage gehört zum Akkusativ?",
+    "explanation": "Zum Akkusativ, dem 4. Fall, gehört die Frage „Wen oder was?“. „Wer oder was?“ gehört zum Nominativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Fall eines Nomens mit der passenden Frage bestimmen.",
+    "hints": [
+      "Der Akkusativ ist der 4. Fall.",
+      "Achte auf den Unterschied zwischen „Wer“ und „Wen“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wer oder was?"
+        },
+        {
+          "id": "o2",
+          "text": "Wessen?"
+        },
+        {
+          "id": "o3",
+          "text": "Wem?"
+        },
+        {
+          "id": "o4",
+          "text": "Wen oder was?"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:fb66358d-c0ff-5488-b355-23caa9a97d50",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fachbegriffe",
+    "title": null,
+    "prompt": "Wie heißt der 4. Fall mit seinem Fachbegriff?",
+    "explanation": "Der 4. Fall heißt Akkusativ. Du fragst nach ihm mit „Wen oder was?“.",
+    "difficulty": "easy",
+    "learningObjective": "Die Fachbegriffe der Fälle kennen.",
+    "hints": [
+      "Der Fachbegriff beginnt mit A.",
+      "Er wird mit zwei k geschrieben."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "Akkusativ",
+      "acceptedAnswers": [
+        "Akkusativ"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8ac796eb-101f-5493-bf5a-857c9e652e1c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fachbegriffe",
+    "title": null,
+    "prompt": "Wie heißt der 1. Fall mit seinem Fachbegriff?",
+    "explanation": "Der 1. Fall heißt Nominativ. Du fragst nach ihm mit „Wer oder was?“.",
+    "difficulty": "easy",
+    "learningObjective": "Die Fachbegriffe der Fälle kennen.",
+    "hints": [
+      "Der Fachbegriff beginnt mit N.",
+      "In diesem Fall steht das Nomen im Wörterbuch."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "Nominativ",
+      "acceptedAnswers": [
+        "Nominativ"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b8870d18-a974-5607-ba83-b65a075fc49d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fachbegriffe",
+    "title": null,
+    "prompt": "Wie viele Fälle gibt es im Deutschen? Schreibe die Zahl.",
+    "explanation": "Es gibt vier Fälle: Nominativ, Genitiv, Dativ und Akkusativ.",
+    "difficulty": "easy",
+    "learningObjective": "Die vier Fälle kennen.",
+    "hints": [
+      "Zähle die Fragen: Wer oder was? Wessen? Wem? Wen oder was?",
+      "Zu jedem Fall gehört eine Frage."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "4",
+      "acceptedAnswers": [
+        "4",
+        "vier"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1119970a-e135-5d6f-a274-e7fa5686c487",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Wie findest du heraus, in welchem Fall ein Nomen in einem Satz steht?",
+    "explanation": "Du bildest eine Frage mit dem Verb des Satzes: „Ich helfe der Oma.“ – Wem helfe ich? Das Fragewort „Wem“ zeigt: Dativ.",
+    "difficulty": "medium",
+    "learningObjective": "Den Fall mit einer Frage zum Verb ermitteln.",
+    "hints": [
+      "Denke an die vier Fragen: Wer oder was? Wessen? Wem? Wen oder was?",
+      "Nomen werden immer großgeschrieben. Das hilft hier nicht."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ich frage mit dem Verb nach dem Nomen."
+        },
+        {
+          "id": "o2",
+          "text": "Ich zähle die Buchstaben des Nomens."
+        },
+        {
+          "id": "o3",
+          "text": "Ich schaue, ob das Nomen vorne steht."
+        },
+        {
+          "id": "o4",
+          "text": "Ich prüfe, ob es großgeschrieben ist."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8f755695-1694-5045-98fd-1a337e330d54",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du den Fall von „der Oma“? „Ich helfe der Oma.“",
+    "explanation": "„Wem helfe ich? – der Oma.“ Die Frage mit „Wem?“ passt, also steht „der Oma“ im Dativ. „Wen helfe ich?“ ist kein richtiges Deutsch.",
+    "difficulty": "medium",
+    "learningObjective": "Eine passende Frage mit dem Verb bilden.",
+    "hints": [
+      "Setze jede Frage in Gedanken mit dem Verb „helfen“ zusammen.",
+      "Man hilft „jemandem“, nicht „jemanden“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wem helfe ich?"
+        },
+        {
+          "id": "o2",
+          "text": "Wen helfe ich?"
+        },
+        {
+          "id": "o3",
+          "text": "Wer hilft?"
+        },
+        {
+          "id": "o4",
+          "text": "Wessen Oma?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:f066bf72-20f9-575f-aa4e-7d62b039b40b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.formen",
+    "title": null,
+    "prompt": "Ordne jeder Form von „der Ball“ den passenden Fall zu.",
+    "explanation": "der Ball (Wer oder was?), des Balles (Wessen?), dem Ball (Wem?), den Ball (Wen oder was?). Beim Genitiv ist auch „des Balls“ richtig.",
+    "difficulty": "medium",
+    "learningObjective": "Die Formen eines männlichen Nomens den Fällen zuordnen.",
+    "hints": [
+      "Achte auf den Artikel: der, des, dem, den.",
+      "Nur im Genitiv verändert sich auch das Nomen selbst."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "der Ball"
+        },
+        {
+          "id": "l2",
+          "text": "des Balles"
+        },
+        {
+          "id": "l3",
+          "text": "dem Ball"
+        },
+        {
+          "id": "l4",
+          "text": "den Ball"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "r2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "r3",
+          "text": "Dativ"
+        },
+        {
+          "id": "r4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:a889bbfb-b0c6-5549-b8aa-5c00095a6c6c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.fragen",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "Ordne jedem Satz den Fall der Wortgruppe in Klammern zu.",
+    "explanation": "Wen oder was sehe ich? – den Mond (Akkusativ). Wem helfe ich? – dem Kind (Dativ). Wer oder was scheint? – der Mond (Nominativ). Wessen Licht? – des Mondes (Genitiv).",
+    "difficulty": "medium",
+    "learningObjective": "Den Fall von Wortgruppen in verschiedenen Sätzen bestimmen.",
+    "hints": [
+      "Bilde zu jedem Satz eine Frage mit dem Verb.",
+      "Beim Genitiv fragst du: Wessen Licht?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Ich sehe den Mond. (den Mond)"
+        },
+        {
+          "id": "l2",
+          "text": "Ich helfe dem Kind. (dem Kind)"
+        },
+        {
+          "id": "l3",
+          "text": "Der Mond scheint hell. (Der Mond)"
+        },
+        {
+          "id": "l4",
+          "text": "Das Licht des Mondes ist hell. (des Mondes)"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Akkusativ"
+        },
+        {
+          "id": "r2",
+          "text": "Dativ"
+        },
+        {
+          "id": "r3",
+          "text": "Nominativ"
+        },
+        {
+          "id": "r4",
+          "text": "Genitiv"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:64eb2031-5d6d-5cc5-879d-44b4ef5f0bfc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „der Hund“? „Der Hund bellt laut.“",
+    "explanation": "Wer oder was bellt laut? – der Hund. Die Frage „Wer oder was?“ zeigt den Nominativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Frage mit dem Verb „bellt“.",
+      "Wer oder was bellt?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:cab7f7f6-e1de-57ac-9ebe-9f618f13eee4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "Welche Wortgruppe steht im Nominativ? „Am Abend singt die Amsel ein Lied.“",
+    "explanation": "Wer oder was singt ein Lied? – die Amsel. „ein Lied“ antwortet auf „Wen oder was singt die Amsel?“ und steht im Akkusativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wer oder was singt?",
+      "„singt“ ist das Verb, kein Nomen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Am Abend"
+        },
+        {
+          "id": "o2",
+          "text": "die Amsel"
+        },
+        {
+          "id": "o3",
+          "text": "ein Lied"
+        },
+        {
+          "id": "o4",
+          "text": "singt"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:6ba9819b-3cf0-5dfb-8f8b-b2415effb951",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "„Der Bäcker backt Brötchen.“ Wer oder was backt Brötchen? Schreibe die Wortgruppe mit Artikel.",
+    "explanation": "Wer oder was backt Brötchen? – der Bäcker. „der Bäcker“ steht im Nominativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort steht am Satzanfang.",
+      "Schreibe den Artikel mit."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "der Bäcker",
+      "acceptedAnswers": [
+        "der Bäcker"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e2e98c97-24c9-594a-a3f4-1eb45125edab",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den bestimmten Artikel im Nominativ ein: ___ Ball rollt über die Straße.",
+    "explanation": "Wer oder was rollt? – der Ball. „Ball“ ist männlich, im Nominativ heißt der Artikel „der“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Wie heißt der Ball im Wörterbuch?",
+      "Der bestimmte Artikel ist der, die oder das."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "der",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:9f82d6d1-0fed-580f-8ba7-86896bf57634",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den bestimmten Artikel im Nominativ ein: ___ Sonne scheint warm.",
+    "explanation": "Wer oder was scheint? – die Sonne. „Sonne“ ist weiblich, im Nominativ heißt der Artikel „die“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Sag laut: der, die oder das Sonne?",
+      "Der Nominativ ist die Wörterbuchform."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "die",
+      "acceptedAnswers": [
+        "die"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1b088e66-f566-5be5-a238-c48fec695ed4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den bestimmten Artikel im Nominativ ein: ___ Kinder lachen laut.",
+    "explanation": "Wer oder was lacht? – die Kinder. In der Mehrzahl heißt der Artikel im Nominativ immer „die“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Kinder“ ist Mehrzahl.",
+      "In der Mehrzahl gibt es im Nominativ nur einen Artikel."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "die",
+      "acceptedAnswers": [
+        "die"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:0f275c7f-ed68-565a-9a8c-283c0284bdb0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „das Pferd“? „Das Pferd frisst Heu.“",
+    "explanation": "Wer oder was frisst Heu? – das Pferd. Achtung: „das Pferd“ sieht im Akkusativ genauso aus. Erst die Frage zeigt den Fall.",
+    "difficulty": "medium",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Der Artikel „das“ allein verrät den Fall nicht.",
+      "Frage: Wer oder was frisst?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:40c9bfa7-5be8-55c9-bbd5-2b66f4a0c0ed",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du „die Kinder“? „Die Kinder spielen im Hof.“",
+    "explanation": "Wer spielt im Hof? – die Kinder. Die Frage „Wer?“ gehört zum Nominativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Die Frage muss das Verb „spielen“ enthalten.",
+      "Die Antwort soll „die Kinder“ sein."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wer spielt im Hof?"
+        },
+        {
+          "id": "o2",
+          "text": "Wo spielen die Kinder?"
+        },
+        {
+          "id": "o3",
+          "text": "Wen sehen die Kinder?"
+        },
+        {
+          "id": "o4",
+          "text": "Wessen Hof ist das?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:97b5bb0e-3fc0-5498-a156-e2d4d765bc5d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "Was steht im Nominativ? „Den Schlüssel hat Papa gefunden.“",
+    "explanation": "Wer hat den Schlüssel gefunden? – Papa. „Den Schlüssel“ steht zwar vorne, antwortet aber auf „Wen oder was hat Papa gefunden?“ und steht im Akkusativ.",
+    "difficulty": "hard",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Der Nominativ steht nicht immer am Satzanfang.",
+      "Frage: Wer hat gefunden?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Den Schlüssel"
+        },
+        {
+          "id": "o2",
+          "text": "Papa"
+        },
+        {
+          "id": "o3",
+          "text": "hat"
+        },
+        {
+          "id": "o4",
+          "text": "gefunden"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4fd24646-cbfd-59e4-b6f2-2ccd8ffd9651",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Welcher Artikel passt? „___ Fisch schwimmt im Teich.“",
+    "explanation": "Wer oder was schwimmt? – der Fisch. Im Nominativ heißt der Artikel bei männlichen Nomen „der“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wer oder was schwimmt?",
+      "Nimm die Form aus dem Wörterbuch."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Der"
+        },
+        {
+          "id": "o2",
+          "text": "Des"
+        },
+        {
+          "id": "o3",
+          "text": "Dem"
+        },
+        {
+          "id": "o4",
+          "text": "Den"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5653dc6b-fe34-57ca-a8b5-a7dde6f3842f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Lies: „Der Hahn kräht, die Glocke läutet und das Baby lacht.“ Ordne jeder Frage die Antwort im Nominativ zu.",
+    "explanation": "Wer kräht? – der Hahn. Was läutet? – die Glocke. Wer lacht? – das Baby. Alle drei stehen im Nominativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Lies jede Frage zusammen mit dem Satz.",
+      "Nach Menschen und Tieren fragst du mit „Wer?“, nach Dingen mit „Was?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Wer kräht?"
+        },
+        {
+          "id": "l2",
+          "text": "Was läutet?"
+        },
+        {
+          "id": "l3",
+          "text": "Wer lacht?"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "der Hahn"
+        },
+        {
+          "id": "r2",
+          "text": "die Glocke"
+        },
+        {
+          "id": "r3",
+          "text": "das Baby"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:a9f669ea-14a5-59f6-904a-af58085f6422",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.nominativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „Die Lehrerin“? „Die Lehrerin erklärt die Aufgabe.“",
+    "explanation": "Wer erklärt die Aufgabe? – die Lehrerin: Nominativ. „die Aufgabe“ antwortet auf „Wen oder was erklärt die Lehrerin?“ und steht im Akkusativ.",
+    "difficulty": "medium",
+    "learningObjective": "Den Nominativ mit der Frage „Wer oder was?“ erkennen und bilden.",
+    "hints": [
+      "Beide Nomen haben den Artikel „die“.",
+      "Frage: Wer erklärt?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:ce7f9cda-4c80-56bf-bc8b-84bb6f1c356d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „des Lehrers“? „Das ist die Tasche des Lehrers.“",
+    "explanation": "Wessen Tasche ist das? – die Tasche des Lehrers. Die Frage „Wessen?“ zeigt den Genitiv.",
+    "difficulty": "easy",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wessen Tasche?",
+      "Der Artikel „des“ gibt es nur im Genitiv."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4f19b5e2-5a77-545f-9912-d36e506ef4fe",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Wessen Fahrrad ist das? „Das ist das Fahrrad meines Bruders.“",
+    "explanation": "Wessen Fahrrad? – das Fahrrad meines Bruders. „meines Bruders“ steht im Genitiv.",
+    "difficulty": "easy",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort steht am Satzende.",
+      "Sie besteht aus zwei Wörtern."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "meines Bruders",
+      "acceptedAnswers": [
+        "meines Bruders"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:d3d89b40-bab8-547a-9e49-a7fa63f67d6b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den Artikel im Genitiv ein: Das Dach ___ Hauses ist rot.",
+    "explanation": "Wessen Dach? – das Dach des Hauses. Bei männlichen und sächlichen Nomen heißt der Artikel im Genitiv „des“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "„Haus“ ist sächlich: das Haus.",
+      "Das Nomen hat schon die Genitiv-Endung -es."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "des",
+      "acceptedAnswers": [
+        "des"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5d68af56-3583-5006-864f-b165ae9c2351",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den Artikel im Genitiv ein: Die Farbe ___ Blume ist gelb.",
+    "explanation": "Wessen Farbe? – die Farbe der Blume. Bei weiblichen Nomen heißt der Artikel im Genitiv „der“.",
+    "difficulty": "medium",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "„Blume“ ist weiblich: die Blume.",
+      "Bei weiblichen Nomen heißt es im Genitiv nicht „des“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "der",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:be02ba85-6cc3-5c88-a99b-516439d5b81b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.formen",
+    "title": null,
+    "prompt": "Welche Form ist der Genitiv von „der Hund“?",
+    "explanation": "Genitiv: des Hundes (Wessen Napf? – der Napf des Hundes). „dem Hund“ ist Dativ, „den Hund“ ist Akkusativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Im Genitiv bekommt „Hund“ eine Endung.",
+      "Der Artikel im Genitiv ist bei männlichen Nomen „des“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "des Hundes"
+        },
+        {
+          "id": "o2",
+          "text": "dem Hund"
+        },
+        {
+          "id": "o3",
+          "text": "den Hund"
+        },
+        {
+          "id": "o4",
+          "text": "der Hund"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:d21cf01a-b2f6-5539-8eb9-9cb085ca83d3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "Welcher Satz enthält einen Genitiv?",
+    "explanation": "Wessen Ball? – der Ball des Jungen. Das ist ein Genitiv. In den anderen Sätzen findest du Nominativ, Dativ und Akkusativ.",
+    "difficulty": "medium",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Suche den Satz, in dem du mit „Wessen?“ fragen kannst.",
+      "Achte auf den Artikel „des“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Das ist der Ball des Jungen."
+        },
+        {
+          "id": "o2",
+          "text": "Ich gebe dem Jungen den Ball."
+        },
+        {
+          "id": "o3",
+          "text": "Der Junge wirft den Ball."
+        },
+        {
+          "id": "o4",
+          "text": "Den Ball fängt der Junge."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:199bcf8a-bdc3-5aa1-a810-f4f5a99983c4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.formen",
+    "title": null,
+    "prompt": "Ordne jedem Nomen seine Form im Genitiv zu.",
+    "explanation": "Männlich und sächlich: des Baumes, des Buches (mit -es). Weiblich: der Tür, der Maus (ohne Endung).",
+    "difficulty": "medium",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Weibliche Nomen bekommen im Genitiv den Artikel „der“.",
+      "Männliche und sächliche Nomen bekommen „des“ und oft -es."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "der Baum"
+        },
+        {
+          "id": "l2",
+          "text": "die Tür"
+        },
+        {
+          "id": "l3",
+          "text": "das Buch"
+        },
+        {
+          "id": "l4",
+          "text": "die Maus"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "des Baumes"
+        },
+        {
+          "id": "r2",
+          "text": "der Tür"
+        },
+        {
+          "id": "r3",
+          "text": "des Buches"
+        },
+        {
+          "id": "r4",
+          "text": "der Maus"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:228ee0ed-dd00-50c9-883e-5a88155792c7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Welcher Artikel fehlt? „Die Jacke ___ Mädchens hängt am Haken.“",
+    "explanation": "Wessen Jacke? – die Jacke des Mädchens. „Mädchen“ ist sächlich, im Genitiv heißt der Artikel „des“ und das Nomen bekommt ein -s.",
+    "difficulty": "medium",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wessen Jacke?",
+      "Achte auf das -s am Ende von „Mädchens“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "des"
+        },
+        {
+          "id": "o2",
+          "text": "dem"
+        },
+        {
+          "id": "o3",
+          "text": "den"
+        },
+        {
+          "id": "o4",
+          "text": "das"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e13bc070-367b-5567-a26c-d20b0e7d62e1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Wessen Ohren sind lang? „Die Ohren des Hasen sind lang.“",
+    "explanation": "Wessen Ohren? – die Ohren des Hasen. „des Hasen“ ist Genitiv. Bei manchen Nomen wie „Hase“ endet der Genitiv auf -n.",
+    "difficulty": "medium",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort hat zwei Wörter.",
+      "Sie beginnt mit „des“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "des Hasen",
+      "acceptedAnswers": [
+        "des Hasen"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:edb942d9-aa93-5b27-8f04-dffb33416e6d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „der Katze“? „Der Napf der Katze ist leer.“",
+    "explanation": "Wessen Napf ist leer? – der Napf der Katze: Genitiv. „der Katze“ könnte auch Dativ sein. Erst die Frage „Wessen?“ zeigt den Fall.",
+    "difficulty": "hard",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "„der Katze“ sieht im Dativ und im Genitiv gleich aus.",
+      "Frage: Wessen Napf?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:fff101be-8a1a-5304-a8e0-f26b94db2ad1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Was zeigt der Genitiv oft an?",
+    "explanation": "Der Genitiv zeigt oft, zu wem etwas gehört: das Fahrrad des Jungen, die Tasche der Lehrerin.",
+    "difficulty": "easy",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Denke an „Wessen Fahrrad?“.",
+      "Die Antwort hat etwas mit Besitz zu tun."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "zu wem etwas gehört"
+        },
+        {
+          "id": "o2",
+          "text": "wann etwas passiert"
+        },
+        {
+          "id": "o3",
+          "text": "wo etwas passiert"
+        },
+        {
+          "id": "o4",
+          "text": "wie etwas passiert"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:beca2d94-f1d0-5733-beae-c0f61f055bb3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Bilde den Genitiv von „der Vater“: Das ist das Auto ___.",
+    "explanation": "Wessen Auto? – das Auto des Vaters. Im Genitiv: Artikel „des“ und -s am Nomen.",
+    "difficulty": "medium",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Der Artikel ändert sich von „der“ zu „des“.",
+      "Auch „Vater“ bekommt eine Endung."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "des Vaters",
+      "acceptedAnswers": [
+        "des Vaters"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4c35c2f3-16d6-5c2f-98c7-0348b6183974",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.genitiv",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „des Weges“? „Am Rand des Weges wachsen Blumen.“",
+    "explanation": "Wessen Rand? – der Rand des Weges. „des Weges“ steht im Genitiv.",
+    "difficulty": "medium",
+    "learningObjective": "Den Genitiv mit der Frage „Wessen?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wessen Rand?",
+      "Der Artikel „des“ kommt nur im Genitiv vor."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e652e874-812c-5229-a631-c527e37ee1ee",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „dem Hund“? „Lena gibt dem Hund einen Knochen.“",
+    "explanation": "Wem gibt Lena einen Knochen? – dem Hund. Die Frage „Wem?“ zeigt den Dativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wem gibt Lena etwas?",
+      "Der Artikel „dem“ ist typisch für den Dativ."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:827ad888-1982-5378-af6b-f08b8975907a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Wem hilft Tim? „Tim hilft seiner Oma.“",
+    "explanation": "Wem hilft Tim? – seiner Oma. „seiner Oma“ steht im Dativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort steht am Satzende.",
+      "Schreibe beide Wörter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "seiner Oma",
+      "acceptedAnswers": [
+        "seiner Oma"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:3a2d94dc-f196-5870-b1ef-9feed1fe81f1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den Artikel im Dativ ein: Ich danke ___ Lehrer.",
+    "explanation": "Wem danke ich? – dem Lehrer. „Lehrer“ ist männlich, im Dativ heißt der Artikel „dem“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Man dankt „jemandem“.",
+      "Frage: Wem danke ich?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "dem",
+      "acceptedAnswers": [
+        "dem"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5617a600-35ed-5077-878f-9b03421830cb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den Artikel im Dativ ein: Das Buch gehört ___ Lehrerin.",
+    "explanation": "Wem gehört das Buch? – der Lehrerin. Bei weiblichen Nomen heißt der Artikel im Dativ „der“.",
+    "difficulty": "medium",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "„Lehrerin“ ist weiblich.",
+      "Bei weiblichen Nomen heißt es im Dativ nicht „dem“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "der",
+      "acceptedAnswers": [
+        "der"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:418baa7a-ac4e-562d-9800-42cc0e2e8779",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den Artikel im Dativ ein: Wir schenken ___ Kind einen Ball.",
+    "explanation": "Wem schenken wir einen Ball? – dem Kind. Bei sächlichen Nomen heißt der Artikel im Dativ „dem“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "„Kind“ ist sächlich: das Kind.",
+      "Frage: Wem schenken wir etwas?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "dem",
+      "acceptedAnswers": [
+        "dem"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:606023be-fb6b-5d19-b7a7-1d1f62b172f6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.formen",
+    "title": null,
+    "prompt": "Welche Form ist der Dativ von „die Katze“?",
+    "explanation": "Dativ: der Katze (Wem gibst du Futter? – der Katze). Bei weiblichen Nomen ändert sich nur der Artikel: die → der.",
+    "difficulty": "medium",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "„Katze“ ist weiblich.",
+      "„dem“ steht nur vor männlichen und sächlichen Nomen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "der Katze"
+        },
+        {
+          "id": "o2",
+          "text": "die Katze"
+        },
+        {
+          "id": "o3",
+          "text": "den Katze"
+        },
+        {
+          "id": "o4",
+          "text": "dem Katze"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:a549e7e8-3192-5167-b63c-785dacb98b5b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Welche Frage passt zu „dem Freund“? „Paul schreibt dem Freund einen Brief.“",
+    "explanation": "Wem schreibt Paul einen Brief? – dem Freund (Dativ). Nach „einen Brief“ fragst du mit „Was schreibt Paul?“.",
+    "difficulty": "medium",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort soll „dem Freund“ sein.",
+      "Der Artikel „dem“ passt zur Frage „Wem?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wem schreibt Paul?"
+        },
+        {
+          "id": "o2",
+          "text": "Wen schreibt Paul?"
+        },
+        {
+          "id": "o3",
+          "text": "Wer schreibt?"
+        },
+        {
+          "id": "o4",
+          "text": "Was schreibt Paul?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:d696a853-b910-5be7-a161-24653622bfa7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.formen",
+    "title": null,
+    "prompt": "Ordne jedem Nomen seine Form im Dativ zu.",
+    "explanation": "Dativ: dem Vater, der Mutter, dem Baby, den Kindern. In der Mehrzahl heißt der Artikel „den“, und das Nomen bekommt oft ein -n.",
+    "difficulty": "medium",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Männlich und sächlich: „dem“. Weiblich: „der“.",
+      "In der Mehrzahl endet das Nomen im Dativ oft auf -n."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "der Vater"
+        },
+        {
+          "id": "l2",
+          "text": "die Mutter"
+        },
+        {
+          "id": "l3",
+          "text": "das Baby"
+        },
+        {
+          "id": "l4",
+          "text": "die Kinder"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "dem Vater"
+        },
+        {
+          "id": "r2",
+          "text": "der Mutter"
+        },
+        {
+          "id": "r3",
+          "text": "dem Baby"
+        },
+        {
+          "id": "r4",
+          "text": "den Kindern"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:65c8dfbd-3935-5fd3-89cd-cb3d611e1951",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.formen",
+    "title": null,
+    "prompt": "Setze „Kind“ in der Mehrzahl im Dativ ein: Der Lehrer hilft den ___.",
+    "explanation": "Wem hilft der Lehrer? – den Kindern. In der Mehrzahl bekommt das Nomen im Dativ ein -n: die Kinder → den Kindern.",
+    "difficulty": "hard",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Die Mehrzahl von „Kind“ ist „Kinder“.",
+      "Im Dativ Mehrzahl kommt noch ein -n dazu."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "Kindern",
+      "acceptedAnswers": [
+        "Kindern"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:105594b8-9b55-5b09-86f0-7ba7c472dc4e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Welcher Satz ist richtig? Achte auf den Dativ nach „helfen“.",
+    "explanation": "Man hilft „jemandem“: Wem helfe ich? – dem Mann. „helfen“ verlangt den Dativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wem helfe ich?",
+      "Nach „helfen“ steht der Dativ."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ich helfe dem Mann."
+        },
+        {
+          "id": "o2",
+          "text": "Ich helfe den Mann."
+        },
+        {
+          "id": "o3",
+          "text": "Ich helfe der Mann."
+        },
+        {
+          "id": "o4",
+          "text": "Ich helfe des Mann."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:3b47c443-8be4-5909-b79c-ce5ad5303c9a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „der Nachbarin“? „Wir winken der Nachbarin.“",
+    "explanation": "Wem winken wir? – der Nachbarin: Dativ. „der Nachbarin“ könnte auch Genitiv sein, aber die Frage „Wem?“ passt.",
+    "difficulty": "hard",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Frage mit dem Verb: Wem winken wir?",
+      "Der Artikel „der“ allein verrät den Fall nicht."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:d64a1808-f9da-5e80-832c-6527b7781339",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "Welche Wortgruppe steht im Dativ? „Mama schenkt meiner Schwester ein Fahrrad.“",
+    "explanation": "Wem schenkt Mama ein Fahrrad? – meiner Schwester (Dativ). „ein Fahrrad“ antwortet auf „Wen oder was?“ (Akkusativ).",
+    "difficulty": "medium",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wem schenkt Mama etwas?",
+      "Nach dem Geschenk fragst du mit „Was?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mama"
+        },
+        {
+          "id": "o2",
+          "text": "meiner Schwester"
+        },
+        {
+          "id": "o3",
+          "text": "ein Fahrrad"
+        },
+        {
+          "id": "o4",
+          "text": "schenkt"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:7011f79b-8fc9-57ed-9790-42648ed5174d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.dativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Wem gehört der Ball? „Der Ball gehört dem Mädchen.“",
+    "explanation": "Wem gehört der Ball? – dem Mädchen. „dem Mädchen“ steht im Dativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Dativ mit der Frage „Wem?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort steht am Satzende.",
+      "Schreibe den Artikel mit."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "dem Mädchen",
+      "acceptedAnswers": [
+        "dem Mädchen"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:3abcb279-6be2-5ace-af5a-d6a64bc39e12",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „den Ball“? „Ole wirft den Ball.“",
+    "explanation": "Wen oder was wirft Ole? – den Ball. Die Frage „Wen oder was?“ zeigt den Akkusativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wen oder was wirft Ole?",
+      "Der Artikel „den“ passt zum Akkusativ."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:27459129-4eb7-5a61-9430-3fbd5459648d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Wen oder was sucht Mia? „Mia sucht ihren Schlüssel.“",
+    "explanation": "Wen oder was sucht Mia? – ihren Schlüssel. „ihren Schlüssel“ steht im Akkusativ.",
+    "difficulty": "easy",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort steht am Satzende.",
+      "Schreibe beide Wörter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "ihren Schlüssel",
+      "acceptedAnswers": [
+        "ihren Schlüssel"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:940fbda4-634f-58d8-a7d4-045c6bab5324",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den Artikel im Akkusativ ein: Ich sehe ___ Hund.",
+    "explanation": "Wen oder was sehe ich? – den Hund. Bei männlichen Nomen heißt der Artikel im Akkusativ „den“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Hund“ ist männlich.",
+      "Frage: Wen sehe ich?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "den",
+      "acceptedAnswers": [
+        "den"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:ef2e94b1-ea5b-545c-b672-d4a06007495e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den Artikel im Akkusativ ein: Papa repariert ___ Fahrrad.",
+    "explanation": "Wen oder was repariert Papa? – das Fahrrad. Bei sächlichen Nomen heißt der Artikel im Akkusativ „das“, genau wie im Nominativ.",
+    "difficulty": "medium",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Fahrrad“ ist sächlich.",
+      "Bei sächlichen Nomen ändert sich der Artikel im Akkusativ nicht."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "das",
+      "acceptedAnswers": [
+        "das"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:3e10cf4c-4b6c-5c5c-bdc1-0b21c7bd3250",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „die Maus“? „Die Katze fängt die Maus.“",
+    "explanation": "Wen oder was fängt die Katze? – die Maus: Akkusativ. „Die Katze“ antwortet auf „Wer fängt?“ und steht im Nominativ. Beide haben den Artikel „die“.",
+    "difficulty": "hard",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "Wer fängt hier wen?",
+      "Frage: Wen oder was fängt die Katze?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1a83d6ed-150d-5f9c-a4a0-d4a93da59398",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Welcher Satz ist richtig gebildet: Wen oder was kauft Tim?",
+    "explanation": "Wen oder was kauft Tim? – einen Kuchen. Im Akkusativ heißt es bei männlichen Nomen „einen“, nicht „ein“.",
+    "difficulty": "medium",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Kuchen“ ist männlich: der Kuchen.",
+      "Frage: Wen oder was kauft Tim?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Tim kauft einen Kuchen."
+        },
+        {
+          "id": "o2",
+          "text": "Tim kauft einem Kuchen."
+        },
+        {
+          "id": "o3",
+          "text": "Tim kauft ein Kuchen."
+        },
+        {
+          "id": "o4",
+          "text": "Tim kauft eines Kuchen."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e0738958-e0b7-5aec-abbf-7fcedfadc52b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Lies: „Oma backt einen Kuchen und Opa liest die Zeitung.“ Ordne jeder Frage die passende Antwort zu.",
+    "explanation": "Wer backt? – Oma (Nominativ). Was backt Oma? – einen Kuchen (Akkusativ). Wer liest? – Opa (Nominativ). Was liest Opa? – die Zeitung (Akkusativ).",
+    "difficulty": "medium",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Wer?“ fragt nach dem Nominativ.",
+      "„Wen oder was?“ fragt nach dem Akkusativ."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Wer backt?"
+        },
+        {
+          "id": "l2",
+          "text": "Wen oder was backt Oma?"
+        },
+        {
+          "id": "l3",
+          "text": "Wer liest?"
+        },
+        {
+          "id": "l4",
+          "text": "Wen oder was liest Opa?"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Oma"
+        },
+        {
+          "id": "r2",
+          "text": "einen Kuchen"
+        },
+        {
+          "id": "r3",
+          "text": "Opa"
+        },
+        {
+          "id": "r4",
+          "text": "die Zeitung"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:618052a5-b32a-5bea-bf9d-eb6be43e57f2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fragen",
+    "title": null,
+    "prompt": "Welche Frage passt zu „das Fenster“? „Lisa öffnet das Fenster.“",
+    "explanation": "Wen oder was öffnet Lisa? – das Fenster: Akkusativ. „Wer öffnet das Fenster?“ fragt nach Lisa.",
+    "difficulty": "medium",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "Die Antwort soll „das Fenster“ sein.",
+      "Nach Lisa fragst du mit „Wer?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wen oder was öffnet Lisa?"
+        },
+        {
+          "id": "o2",
+          "text": "Wer öffnet das Fenster?"
+        },
+        {
+          "id": "o3",
+          "text": "Wem öffnet Lisa?"
+        },
+        {
+          "id": "o4",
+          "text": "Wessen Fenster ist das?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1d612f7e-f2fa-534f-9b2f-15078c9822d1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze „ein“ in der richtigen Form ein: Ich wünsche mir ___ Hund.",
+    "explanation": "Wen oder was wünsche ich mir? – einen Hund. Im Akkusativ wird bei männlichen Nomen aus „ein“ „einen“.",
+    "difficulty": "medium",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Hund“ ist männlich.",
+      "Frage: Wen oder was wünsche ich mir?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "einen",
+      "acceptedAnswers": [
+        "einen"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8975be70-1e06-5de8-9227-7715cadd9837",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "Welche Wortgruppe steht im Akkusativ? „Am Morgen füttert Opa die Hühner.“",
+    "explanation": "Wen oder was füttert Opa? – die Hühner: Akkusativ. „Opa“ antwortet auf „Wer füttert?“ und steht im Nominativ.",
+    "difficulty": "medium",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "Frage: Wen oder was füttert Opa?",
+      "„füttert“ ist das Verb."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Am Morgen"
+        },
+        {
+          "id": "o2",
+          "text": "Opa"
+        },
+        {
+          "id": "o3",
+          "text": "die Hühner"
+        },
+        {
+          "id": "o4",
+          "text": "füttert"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:3ec1a757-98ee-536b-b49f-9fa671fbdfbf",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „das Buch“? „Ich lese das Buch.“",
+    "explanation": "Wen oder was lese ich? – das Buch: Akkusativ. Bei sächlichen Nomen sieht der Akkusativ aus wie der Nominativ.",
+    "difficulty": "medium",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Ich“ ist hier der, der liest.",
+      "Frage: Wen oder was lese ich?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1a4e3c8b-d0cf-5cd8-a02f-fece8a2e7768",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bestimmen",
+    "title": null,
+    "prompt": "In welchem Fall steht „die Flasche“? „Mama gibt dem Baby die Flasche.“",
+    "explanation": "Wen oder was gibt Mama dem Baby? – die Flasche: Akkusativ. Wem gibt Mama die Flasche? – dem Baby: Dativ.",
+    "difficulty": "hard",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "Im Satz stehen ein Dativ und ein Akkusativ.",
+      "Frage: Wen oder was gibt Mama?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:576ae54a-da0d-500e-956d-6777e70a4dc4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-faelle",
+    "topicId": "deutsch.faelle.akkusativ",
+    "competenceId": "deutsch.kasus.fall-bilden",
+    "title": null,
+    "prompt": "Setze den bestimmten Artikel im Akkusativ ein: Wir bauen ___ Schneemann.",
+    "explanation": "Wen oder was bauen wir? – den Schneemann. Bei männlichen Nomen heißt der Artikel im Akkusativ „den“.",
+    "difficulty": "easy",
+    "learningObjective": "Den Akkusativ mit der Frage „Wen oder was?“ erkennen und bilden.",
+    "hints": [
+      "„Schneemann“ ist männlich.",
+      "Frage: Wen oder was bauen wir?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Kasus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "den",
+      "acceptedAnswers": [
+        "den"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  }
+]

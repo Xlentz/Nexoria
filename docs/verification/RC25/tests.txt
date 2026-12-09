@@ -1,0 +1,6 @@
+npm test – RC25
+Ran 175 tests in 0.622s
+OK
+# tests 35
+# pass 35
+# fail 0

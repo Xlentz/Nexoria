@@ -1,12 +1,13 @@
-# Release-Gate-Checkliste – Nexoria V0.9.6-RC24
+# Release-Gate-Checkliste – Nexoria V0.9.6-RC25
 
 **Stand:** 09.12.2026  
 **Status:** Release Candidate; Produktions-Gate `PASS`
 
 ## Inhalte
 
-- [x] 920 Datensätze: 881 `published` (davon 73 im Tab „Lernen“), 39 `retired`, 0 `draft`/`reviewed`
+- [x] 1050 Datensätze: 1011 `published` (davon 203 im Tab „Lernen“), 39 `retired`, 0 `draft`/`reviewed`
 - [x] Lerneinheit Deutsch · Klasse 4 · Zeitformen beim Erstellen redaktionell geprüft und am Rahmenlehrplan Berlin-Brandenburg (Niveaustufe C) ausgerichtet (RC22); in RC23 auf 73 Übungen ausgebaut, alle Zeitformen ausgewogen, 5 Reihenfolge-Aufgaben ausgemustert; in RC24 zwei abstrakte Aufgaben („Jonas erzählt …“) durch Aufgaben mit konkretem Satz ersetzt
+- [x] Lerneinheiten Deutsch · Klasse 4 · Die vier Fälle (64 Übungen) und Satzglieder (66 Übungen) beim Erstellen redaktionell geprüft, am Rahmenlehrplan (Niveaustufe C) und an den Begriffen des Schulbuchs ausgerichtet (RC25)
 - [x] Jede veröffentlichte Aufgabe hat einen vollständigen Prüfvermerk: Claude-Redaktionsprüfung, alle fünf Prüfungen bestanden (`docs/REDAKTIONSPROZESS.md`)
 - [x] Keine offenen Prüfvermerke („ausstehend“, „pending“, „Vier-Augen“); der Release-Gate blockiert sie
 - [x] Redaktionsprüfung aller 808 Aufgaben am 09.12.2026; 95 korrigiert (`RELEASE-NOTES-V0.9.6-RC16.md`)
@@ -20,18 +21,19 @@ Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und 
 
 ## Technik
 
-- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC24/`)
+- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC25/`)
 - [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
 - [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
 - [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil
 - [x] Test auf dem iPhone mit Safari, Home-Bildschirm-App und Offline-Betrieb (09.12.2026, RC20)
 - [x] Tastaturbedienung und Fokussteuerung (automatischer Test): kein Fokusverlust, sichtbarer Fokus überall
 - [x] VoiceOver-Test: nicht vorgesehen (Entscheidung Projektinhaber); Fokussteuerung automatisch geprüft
-- [x] GitHub-Actions-Lauf bestätigt (RC18 bis RC23, 09.12.2026)
+- [x] GitHub-Actions-Lauf bestätigt (RC18 bis RC24, 09.12.2026)
 - [x] PWA-Manifest: Startadresse und Icons erreichbar (RC20, nach 404-Befund auf dem iPhone)
 - [x] Lernziel erscheint erst nach dem Beantworten (RC20, auch im Tab „Lernen“)
 - [x] Tab „Lernen“: Ende-zu-Ende-Test, alle 73 Übungen lösbar, jede Runde mischt alle Zeitformen, offline nutzbar, axe 0 Verstöße, Tastatur ohne Fokusverlust (RC23)
 - [x] Tab „Lernen“ nach Fächern gegliedert: Fächer → Fach (Einheiten nach Klasse) → Einheit; Rückwege mit Fokus auf dem zuletzt gewählten Element, axe auch für die Fachseite 0 Verstöße (RC24)
+- [x] Alle 203 Übungen der drei Deutsch-Einheiten lösbar, jede Runde mischt alle Themen der Einheit, neue Einheiten offline nutzbar, axe 0 Verstöße (RC25)
 - [x] Tab „Lernen“ auf dem iPhone online und offline getestet (09.12.2026, RC22)
 
 ---

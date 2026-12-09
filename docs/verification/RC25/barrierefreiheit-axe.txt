@@ -1,0 +1,2 @@
+Barrierefreiheit (axe-core, WCAG 2.2 AA) – RC25, Chromium headless, hell/dunkel × Desktop/iPhone 13; inkl. Tab „Lernen“ (Fächerübersicht, Fachseite, Erklärteil, Übung mit Hinweis, Rückmeldung, Erklärteil „Die vier Fälle“, Übung „Satzglieder“). Gemessen nach Ende aller Einblend-Animationen. Ausgabe {} = keine Verstöße.
+{}

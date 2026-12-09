@@ -1,11 +1,11 @@
 {
   "project": "Nexoria",
-  "version": "0.9.6-rc.24",
+  "version": "0.9.6-rc.25",
   "generatedAt": "2026-12-09",
   "algorithm": "SHA-256",
-  "fileCount": 846,
+  "fileCount": 889,
   "exclusions": [
-    "SHA256-MANIFEST-RC24.json itself",
+    "SHA256-MANIFEST-RC25.json itself",
     ".git/",
     "node_modules/",
     "dist/",
@@ -44,7 +44,7 @@
     },
     {
       "path": "GITHUB-START-HIER.md",
-      "sha256": "c2ceba6abc9a9a30eadfe1e735e2135b9034d11243839b11fc5cb39a4c058b56",
+      "sha256": "f785bb2802ae8459a9d80d1a179070dc87a4bd04872b0c1e696e41627e17fd54",
       "sizeBytes": 2015
     },
     {
@@ -59,13 +59,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "f27c634b5b51b046cdc35acf6a7dc252bac588e202e6311050582e7bc1233bc8",
-      "sizeBytes": 17694
+      "sha256": "a88a2ab87dee52152c1b4b5251a15ba9127116205b3fdd94ba338b570372cb2a",
+      "sizeBytes": 18668
     },
     {
       "path": "RELEASE-GATE-CHECKLIST.md",
-      "sha256": "787f55f9696252eb6aaaa361b1bddcaefe669646bb78f955b83bf8cdec2373ed",
-      "sizeBytes": 10508
+      "sha256": "620268634be8de4e90eef60e5d2ca3c565dbbcec6a57c202a79545401000ef56",
+      "sizeBytes": 10901
     },
     {
       "path": "RELEASE-NOTES-V0.9.6-RC13.md",
@@ -126,6 +126,11 @@
       "path": "RELEASE-NOTES-V0.9.6-RC24.md",
       "sha256": "05370e6e73f84fdbd200d701130845d84cba88cec64558fee4478383062a67a0",
       "sizeBytes": 3420
+    },
+    {
+      "path": "RELEASE-NOTES-V0.9.6-RC25.md",
+      "sha256": "d940d7632832ecda3b62b565f0c376c9302a165d25ac054b52d557c8192e322a",
+      "sizeBytes": 6487
     },
     {
       "path": "content/",
@@ -488,6 +493,46 @@
       "sizeBytes": 0
     },
     {
+      "path": "content/learning/deutsch-4-faelle/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "content/learning/deutsch-4-faelle/CONTENT-QA-REPORT.json",
+      "sha256": "6132258e787fe33b762eb74dd621c1e1ba7ac9cafcb4fb81b713231853fa0595",
+      "sizeBytes": 682
+    },
+    {
+      "path": "content/learning/deutsch-4-faelle/tasks.json",
+      "sha256": "2191832224898e6ecaee972040a2926376595e4d5a689ed4962df57dc5d22a70",
+      "sizeBytes": 148246
+    },
+    {
+      "path": "content/learning/deutsch-4-faelle/unit.json",
+      "sha256": "4efd209293ca7b4d3779d2d59eeaec644cf0c0c6483de677d37b7106924eafb8",
+      "sizeBytes": 5793
+    },
+    {
+      "path": "content/learning/deutsch-4-satzglieder/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "content/learning/deutsch-4-satzglieder/CONTENT-QA-REPORT.json",
+      "sha256": "99e299e53992cfc5afb0579f738d352eee364b1f0d801272420beb4f37e89cc5",
+      "sizeBytes": 687
+    },
+    {
+      "path": "content/learning/deutsch-4-satzglieder/tasks.json",
+      "sha256": "1185dfbdcd3fab37b84d5c0afb97f38fdd3f8d1fbdd0387d6a0e45d7e297b4b4",
+      "sizeBytes": 153679
+    },
+    {
+      "path": "content/learning/deutsch-4-satzglieder/unit.json",
+      "sha256": "5466d7207b50532cbc34060f9f603a984ef63370875dc532574d7155aaba5487",
+      "sizeBytes": 5813
+    },
+    {
       "path": "content/learning/deutsch-4-zeitformen/",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sizeBytes": 0
@@ -509,8 +554,8 @@
     },
     {
       "path": "content/learning/units.json",
-      "sha256": "1123d5f067b7fae1f9d903286a1e49481aae27fc918df36613bdfde54f55fd99",
-      "sizeBytes": 469
+      "sha256": "d1a49f7d36009c31a34a0cf0baf40dfd107af4a44ca3e263b2a72d90b7c09fa5",
+      "sizeBytes": 1304
     },
     {
       "path": "content/logic/",
@@ -574,8 +619,8 @@
     },
     {
       "path": "content/registry/category-registry.json",
-      "sha256": "0a83a81ee5edcc92c61c7baa7df535169ef572790221a2fe77c437c28c4e0717",
-      "sizeBytes": 1925
+      "sha256": "221605b445148ea54e264a6044230f78ad3f3db0c20bf554cad69cbcaf41aa89",
+      "sizeBytes": 2246
     },
     {
       "path": "docs/",
@@ -589,8 +634,8 @@
     },
     {
       "path": "docs/ARBEITSSTAND.md",
-      "sha256": "c15b9598f5184de722eb74d1b23dee4c7df8a67965f1fdf797a72c66c6bb03e0",
-      "sizeBytes": 9418
+      "sha256": "4ce0203c2c0d92ecd80fbdab1881607be8e1198ae150a30f114e229d5ff306fa",
+      "sizeBytes": 10835
     },
     {
       "path": "docs/BUGFIX-BLANKER-BILDSCHIRM-V0.2.2.md",
@@ -2648,6 +2693,131 @@
       "sizeBytes": 6673
     },
     {
+      "path": "docs/verification/RC25/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "docs/verification/RC25/barrierefreiheit-axe.txt",
+      "sha256": "5befdc1043450bde10e86ee8a8bbe71042998dab5b5e4d546105054ccbea4e87",
+      "sizeBytes": 348
+    },
+    {
+      "path": "docs/verification/RC25/build.txt",
+      "sha256": "83b95eb5401f5ec9f91e7a70619c015fd2872458c0654b7039c5c54405a29a7d",
+      "sizeBytes": 585
+    },
+    {
+      "path": "docs/verification/RC25/content-mirror.txt",
+      "sha256": "06390a80c41296dc7f718eb7950e2ea25c50b6a83826a72ac43790c90120ae8c",
+      "sizeBytes": 174
+    },
+    {
+      "path": "docs/verification/RC25/content-schema-validation.txt",
+      "sha256": "4db543ea6d2b9d30e5cea54415f2aab39a396b7aa26c12f17939ff7cfcca0677",
+      "sizeBytes": 187
+    },
+    {
+      "path": "docs/verification/RC25/geraete-und-offline.txt",
+      "sha256": "d5d9e592526fb42083a3b6bb538bef1826986beec1dbe1e213f8cbfc89b45f4d",
+      "sizeBytes": 672
+    },
+    {
+      "path": "docs/verification/RC25/lernen-ende-zu-ende.txt",
+      "sha256": "854289cfa77db49214e3e90b1d074f05a33b4512a35a7380cbb038562088b438",
+      "sizeBytes": 21190
+    },
+    {
+      "path": "docs/verification/RC25/pwa-manifest.txt",
+      "sha256": "21f53e5bb0003b735a01b141532de5d788cc6f83bf1bf91f34df5612ed8dddf9",
+      "sizeBytes": 302
+    },
+    {
+      "path": "docs/verification/RC25/quality-gates-alle-welten.txt",
+      "sha256": "0a2374ba2a415a7f39e7804e273407b900bad3b12a4815d0c998e7c550e5912c",
+      "sizeBytes": 1394
+    },
+    {
+      "path": "docs/verification/RC25/release-gate.txt",
+      "sha256": "5d2208079c38c83dc3cf9ef4c47d0ef8ebe4ea49325926aa96400576c67fd4f1",
+      "sizeBytes": 158
+    },
+    {
+      "path": "docs/verification/RC25/tastatur-und-fokus.txt",
+      "sha256": "0e34e2987acbb22adc7435469e4ee2cc3c4f007b690f1dfa51db92e4b4e59d2c",
+      "sizeBytes": 2572
+    },
+    {
+      "path": "docs/verification/RC25/tests.txt",
+      "sha256": "7340dacd953455aefb566a611d8adc273a5cdebe69a18ded320e1bfc452ec61a",
+      "sizeBytes": 75
+    },
+    {
+      "path": "docs/verification/RC25/typecheck.txt",
+      "sha256": "90492642dd7906baa175406a74a42bd50bf67a73a87a6a1600e0394b36093556",
+      "sizeBytes": 45
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/barrierefreiheit-axe.cjs",
+      "sha256": "d3f8545ce357f57afa41d1034b096f678f2cf79cd854e4f5ebe82ad37e68c0b8",
+      "sizeBytes": 3613
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/build_learning_unit.py",
+      "sha256": "7d1d24cf5cde48994edcb25f2ca384dcf22166741b551f807668c64f0bcb5f8a",
+      "sizeBytes": 53604
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/build_unit_faelle.py",
+      "sha256": "7be5347cf838e40ae9fb8d6a29ada4bb762b79f5915957150743bebd38edd117",
+      "sizeBytes": 33140
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/build_unit_satzglieder.py",
+      "sha256": "42866244f1893cce8d10fb5ea0b2ffc3c5131e39c7112d62b55289e54d1209ec",
+      "sizeBytes": 35265
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/geraete-und-offline-test.cjs",
+      "sha256": "2cfef3a1195a47998851e29cbc54f32f490eca483777c45fa29ced4f798805e5",
+      "sizeBytes": 3838
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/learning_lib.py",
+      "sha256": "bdca3fa8a77eda5c79b618145d303630e2b6161b54236293e2c76d7cdbfd4d1a",
+      "sizeBytes": 6425
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/lernen-alle-loesbar.cjs",
+      "sha256": "b28f34c037d7449644bd8b52dc72f61ee4064a42f882a51b9088e763f05d80d1",
+      "sizeBytes": 4230
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/lernen-e2e.cjs",
+      "sha256": "26867456d0de48a265aac0627933710b1f15a0df1345a211968e6d65215b23f9",
+      "sizeBytes": 10021
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/pwa-manifest-test.cjs",
+      "sha256": "872606c9a9774cce3caf7f60a44ef53785c8faae28c70f52a9a00c39b4eb7fb3",
+      "sizeBytes": 1384
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/quellenlinks-pruefen.py",
+      "sha256": "4d39ed88744fd4789d851ce5775e1864c8625a933a6777d16d070bfb3b2ed09e",
+      "sizeBytes": 2438
+    },
+    {
+      "path": "docs/verification/RC25/werkzeuge/tastatur-test.cjs",
+      "sha256": "7bac744556186a97145cc1346dd69a94dae8d7b5999ae336adc01850822c71c3",
+      "sizeBytes": 6673
+    },
+    {
       "path": "examples/",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sizeBytes": 0
@@ -2709,13 +2879,13 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "be121b3c38ac94c576b1e42c0e10ba33603d867d284b4f5bbd25e5f4751a3494",
+      "sha256": "5617dbd23ab1635f664423721497fd9b7370f0b859fbd4853fdfc6a9adb4ca13",
       "sizeBytes": 62177
     },
     {
       "path": "package.json",
-      "sha256": "877c47504414b758cd638016ca6aa41928e20575864cda03b314206029a7a9fd",
-      "sizeBytes": 2342
+      "sha256": "d642f5b8f11a2cbec3f77e508df3e10edc1357497f8f5e8ce775e08d01e12429",
+      "sizeBytes": 2451
     },
     {
       "path": "public/",
@@ -3603,6 +3773,46 @@
       "sizeBytes": 0
     },
     {
+      "path": "public/content/learning/deutsch-4-faelle/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "public/content/learning/deutsch-4-faelle/CONTENT-QA-REPORT.json",
+      "sha256": "6132258e787fe33b762eb74dd621c1e1ba7ac9cafcb4fb81b713231853fa0595",
+      "sizeBytes": 682
+    },
+    {
+      "path": "public/content/learning/deutsch-4-faelle/tasks.json",
+      "sha256": "2191832224898e6ecaee972040a2926376595e4d5a689ed4962df57dc5d22a70",
+      "sizeBytes": 148246
+    },
+    {
+      "path": "public/content/learning/deutsch-4-faelle/unit.json",
+      "sha256": "4efd209293ca7b4d3779d2d59eeaec644cf0c0c6483de677d37b7106924eafb8",
+      "sizeBytes": 5793
+    },
+    {
+      "path": "public/content/learning/deutsch-4-satzglieder/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "public/content/learning/deutsch-4-satzglieder/CONTENT-QA-REPORT.json",
+      "sha256": "99e299e53992cfc5afb0579f738d352eee364b1f0d801272420beb4f37e89cc5",
+      "sizeBytes": 687
+    },
+    {
+      "path": "public/content/learning/deutsch-4-satzglieder/tasks.json",
+      "sha256": "1185dfbdcd3fab37b84d5c0afb97f38fdd3f8d1fbdd0387d6a0e45d7e297b4b4",
+      "sizeBytes": 153679
+    },
+    {
+      "path": "public/content/learning/deutsch-4-satzglieder/unit.json",
+      "sha256": "5466d7207b50532cbc34060f9f603a984ef63370875dc532574d7155aaba5487",
+      "sizeBytes": 5813
+    },
+    {
       "path": "public/content/learning/deutsch-4-zeitformen/",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sizeBytes": 0
@@ -3624,8 +3834,8 @@
     },
     {
       "path": "public/content/learning/units.json",
-      "sha256": "1123d5f067b7fae1f9d903286a1e49481aae27fc918df36613bdfde54f55fd99",
-      "sizeBytes": 469
+      "sha256": "d1a49f7d36009c31a34a0cf0baf40dfd107af4a44ca3e263b2a72d90b7c09fa5",
+      "sizeBytes": 1304
     },
     {
       "path": "public/content/logic/",
@@ -3694,8 +3904,8 @@
     },
     {
       "path": "public/content/registry/category-registry.json",
-      "sha256": "0a83a81ee5edcc92c61c7baa7df535169ef572790221a2fe77c437c28c4e0717",
-      "sizeBytes": 1925
+      "sha256": "221605b445148ea54e264a6044230f78ad3f3db0c20bf554cad69cbcaf41aa89",
+      "sizeBytes": 2246
     },
     {
       "path": "public/icons/",
@@ -3744,7 +3954,7 @@
     },
     {
       "path": "public/sw.js",
-      "sha256": "3b0d81a8eefd800f51da65d281e75e82308bfd2fd26ad69803933f7ac0ae3a39",
+      "sha256": "c54290c024f5656f40c03b05ccd103fc67027bd445e9bd50ac0f72d58c5b48c2",
       "sizeBytes": 3369
     },
     {
@@ -4174,8 +4384,8 @@
     },
     {
       "path": "tests/test_rc16_editorial_review.py",
-      "sha256": "87eaf3056c39468b7546a27a0b4df86181747584895a2a9213feabaf3cf0ca32",
-      "sizeBytes": 7301
+      "sha256": "f3a36ce6e2c0bb34ef675dcbd4cd9944044b3203963533237b2002db97cf129e",
+      "sizeBytes": 7345
     },
     {
       "path": "tests/test_rc22_learning_tab.py",
@@ -4188,9 +4398,14 @@
       "sizeBytes": 1477
     },
     {
+      "path": "tests/test_rc25_learning_units.py",
+      "sha256": "b53bcaf38d84e4026d40aa753f54f3fd9e301cae45cd654f9557c4849a1f9a61",
+      "sizeBytes": 4088
+    },
+    {
       "path": "tests/test_release_integrity.py",
-      "sha256": "4062f295fe634448e0e13c88b40f4f0925e608597a525fe3720dad7786caa995",
-      "sizeBytes": 2904
+      "sha256": "bbb11b76adfa390119594c183d7b8ea67e87dc17987721a594318b8f2f47c778",
+      "sizeBytes": 2907
     },
     {
       "path": "tests/test_science_space_integration.py",

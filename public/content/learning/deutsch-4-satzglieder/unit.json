@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "id": "deutsch-4-satzglieder",
+  "categoryId": "learning.deutsch-4-satzglieder",
+  "contentVersion": 1,
+  "locale": "de-DE",
+  "subject": "Deutsch",
+  "grade": 4,
+  "title": "Satzglieder",
+  "summary": "Subjekt, Prädikat und Satzergänzungen erkennen, den Satzkern finden und Sätze umstellen.",
+  "curriculum": "Rahmenlehrplan Berlin-Brandenburg, Teil C Deutsch, Niveaustufe C (Jahrgangsstufen 3/4): Sätze umstellen; Subjekt, Prädikat (einteilig, mehrteilig) und Ergänzungen als Satzglieder identifizieren; Fachbegriffe Satzglied, Satzkern, Subjekt, Prädikat, Objekt, Adverbialbestimmung (Ort, Zeit).",
+  "lessons": [
+    {
+      "id": "satzglieder",
+      "title": "Was sind Satzglieder?",
+      "text": [
+        "Ein Satz besteht aus Satzgliedern. Ein Satzglied kann ein einzelnes Wort oder eine Wortgruppe sein.",
+        "Stellst du einen Satz um, bleiben die Wörter eines Satzglieds zusammen. So findest du heraus, wie viele Satzglieder ein Satz hat."
+      ],
+      "examples": [
+        "Die Vögel | fliegen | in den Süden.",
+        "In den Süden | fliegen | die Vögel.",
+        "→ drei Satzglieder"
+      ],
+      "tip": "Im Aussagesatz bleibt das Verb beim Umstellen immer an zweiter Stelle."
+    },
+    {
+      "id": "subjekt",
+      "title": "Subjekt",
+      "text": [
+        "Das Subjekt findest du mit der Frage „Wer oder was?“.",
+        "Es steht im Nominativ. Das Subjekt steht oft vorne, aber nicht immer."
+      ],
+      "examples": [
+        "Die Vögel fliegen in den Süden. → Wer oder was fliegt? – Die Vögel",
+        "Im Garten bellt der Hund. → Wer oder was bellt? – der Hund"
+      ],
+      "tip": "Subjekt und Prädikat passen zusammen: der Hund bellt, die Hunde bellen."
+    },
+    {
+      "id": "praedikat",
+      "title": "Prädikat",
+      "text": [
+        "Das Prädikat findest du mit der Frage „Was tut?“ oder „Was geschieht?“. Es ist das Verb im Satz.",
+        "Ein Prädikat kann einteilig oder mehrteilig sein. Bei einem mehrteiligen Prädikat steht ein Teil an zweiter Stelle, der andere am Satzende."
+      ],
+      "examples": [
+        "einteilig: Lisa malt ein Bild.",
+        "mehrteilig: Tom ruft seine Oma an.",
+        "mehrteilig: Wir haben Fußball gespielt.",
+        "mehrteilig: Es wird bald regnen."
+      ],
+      "tip": "Ein mehrteiliges Prädikat umschließt die anderen Satzglieder wie eine Klammer."
+    },
+    {
+      "id": "satzkern",
+      "title": "Der Satzkern",
+      "text": [
+        "Subjekt und Prädikat bilden zusammen den Satzkern.",
+        "Schon der Satzkern allein ist ein vollständiger Satz."
+      ],
+      "examples": [
+        "Die Vögel fliegen.",
+        "Der Ball rollt.",
+        "Das Baby schläft."
+      ],
+      "tip": "Fehlt das Subjekt oder das Prädikat, ist es kein vollständiger Satz: „Rollt schnell.“"
+    },
+    {
+      "id": "ergaenzungen",
+      "title": "Satzergänzungen",
+      "text": [
+        "Alle anderen Satzglieder sind Satzergänzungen. Sie sagen mehr darüber, wem, was, wo, wohin oder wann etwas passiert."
+      ],
+      "examples": [
+        "Wem? → Lisa hilft dem Opa.",
+        "Wen oder was? → Max schreibt einen Brief.",
+        "Wo? → Die Kinder spielen im Garten.",
+        "Wohin? → Die Vögel fliegen in den Süden.",
+        "Wann? → Am Montag beginnt die Schule."
+      ],
+      "tip": "Manche Bücher nennen die Satzergänzungen mit „Wem?“ und „Wen oder was?“ auch Objekt, die mit „Wo?“, „Wohin?“ und „Wann?“ Orts- und Zeitangabe."
+    },
+    {
+      "id": "ueberblick",
+      "title": "Auf einen Blick",
+      "text": [
+        "So zerlegst du einen Satz in seine Satzglieder:"
+      ],
+      "examples": [
+        "Am Samstag | gibt | Mia | ihrem Bruder | einen Ball.",
+        "Subjekt (Wer oder was?): Mia",
+        "Prädikat (Was tut?): gibt",
+        "Satzergänzungen: am Samstag (Wann?), ihrem Bruder (Wem?), einen Ball (Wen oder was?)"
+      ],
+      "tip": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+      "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Satzglieder: Mitspieler im Satz",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Subjekt",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Objekte",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Adverbialbestimmung",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Wortstellung",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "status": "published",
+  "review": {
+    "reviewedAt": "2026-12-09",
+    "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+    "checks": {
+      "factual": true,
+      "didactic": true,
+      "answerLogic": true,
+      "duplicates": true,
+      "technical": true
+    }
+  }
+}

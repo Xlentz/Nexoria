@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "id": "deutsch-4-faelle",
+  "categoryId": "learning.deutsch-4-faelle",
+  "contentVersion": 1,
+  "locale": "de-DE",
+  "subject": "Deutsch",
+  "grade": 4,
+  "title": "Die vier Fälle",
+  "summary": "Nominativ, Genitiv, Dativ und Akkusativ mit den passenden Fragen erkennen und bilden.",
+  "curriculum": "Rahmenlehrplan Berlin-Brandenburg, Teil C Deutsch, Niveaustufe C (Jahrgangsstufen 3/4): Fachbegriffe der Stufe: Fall – Nominativ, Genitiv, Dativ, Akkusativ; bestimmter/unbestimmter Artikel; Einzahl/Mehrzahl; Geschlecht.",
+  "lessons": [
+    {
+      "id": "faelle",
+      "title": "Was sind Fälle?",
+      "text": [
+        "Nomen können im Satz in vier Fällen stehen. Je nach Fall verändert sich der Artikel, manchmal auch das Nomen selbst.",
+        "Nach jedem Fall kann man fragen. Die Frage bildest du mit dem Verb des Satzes."
+      ],
+      "examples": [
+        "1. Fall (Nominativ) → Wer oder was? → Der Hund bellt.",
+        "2. Fall (Genitiv) → Wessen? → Das ist der Napf des Hundes.",
+        "3. Fall (Dativ) → Wem? → Ich gebe dem Hund einen Knochen.",
+        "4. Fall (Akkusativ) → Wen oder was? → Ich sehe den Hund."
+      ],
+      "tip": "Nach Menschen und Tieren fragst du mit „Wer?“ oder „Wen?“, nach Dingen mit „Was?“."
+    },
+    {
+      "id": "nominativ",
+      "title": "Nominativ (1. Fall)",
+      "text": [
+        "Nach dem Nominativ fragst du mit „Wer oder was?“.",
+        "In diesem Fall steht ein Nomen im Wörterbuch. Wer oder was etwas tut, steht im Nominativ."
+      ],
+      "examples": [
+        "Der Hund bellt. → Wer oder was bellt? – der Hund",
+        "der Hund, die Katze, das Pferd, die Kinder"
+      ],
+      "tip": "Der Nominativ steht nicht immer am Satzanfang: „Den Ball holt Lisa.“ – Wer holt den Ball? Lisa."
+    },
+    {
+      "id": "genitiv",
+      "title": "Genitiv (2. Fall)",
+      "text": [
+        "Nach dem Genitiv fragst du mit „Wessen?“.",
+        "Der Genitiv zeigt oft, zu wem etwas gehört."
+      ],
+      "examples": [
+        "Das ist die Tasche des Lehrers. → Wessen Tasche? – des Lehrers",
+        "des Hundes, der Katze, des Pferdes, der Kinder"
+      ],
+      "tip": "Bei männlichen und sächlichen Nomen bekommt das Nomen im Genitiv meist ein -s oder -es: des Hundes, des Kindes."
+    },
+    {
+      "id": "dativ",
+      "title": "Dativ (3. Fall)",
+      "text": [
+        "Nach dem Dativ fragst du mit „Wem?“.",
+        "Nach Verben wie helfen, danken, gehören oder gefallen steht der Dativ."
+      ],
+      "examples": [
+        "Ich helfe der Oma. → Wem helfe ich? – der Oma",
+        "dem Hund, der Katze, dem Pferd, den Kindern"
+      ],
+      "tip": "In der Mehrzahl bekommt das Nomen im Dativ oft ein -n: die Kinder → den Kindern."
+    },
+    {
+      "id": "akkusativ",
+      "title": "Akkusativ (4. Fall)",
+      "text": [
+        "Nach dem Akkusativ fragst du mit „Wen oder was?“.",
+        "Nach Verben wie sehen, suchen, finden oder kaufen steht der Akkusativ."
+      ],
+      "examples": [
+        "Ich sehe den Hund. → Wen oder was sehe ich? – den Hund",
+        "den Hund, die Katze, das Pferd, die Kinder"
+      ],
+      "tip": "Nur bei männlichen Nomen ändert sich der Artikel im Akkusativ: der Hund → den Hund. Aus „ein“ wird „einen“."
+    },
+    {
+      "id": "bestimmen",
+      "title": "So findest du den Fall",
+      "text": [
+        "1. Suche das Verb im Satz. 2. Bilde mit dem Verb eine Frage nach dem Nomen. 3. Das Fragewort zeigt dir den Fall.",
+        "Der Artikel allein verrät den Fall nicht immer. „die Katze“ kann Nominativ oder Akkusativ sein, „der Katze“ Genitiv oder Dativ."
+      ],
+      "examples": [
+        "Die Katze fängt die Maus.",
+        "Wer fängt? – die Katze → Nominativ",
+        "Wen oder was fängt die Katze? – die Maus → Akkusativ"
+      ],
+      "tip": "Sprich die Frage laut mit dem ganzen Satz. So hörst du, ob „Wem?“ oder „Wen?“ passt."
+    },
+    {
+      "id": "ueberblick",
+      "title": "Auf einen Blick",
+      "text": [
+        "So verändern sich die Artikel in den vier Fällen:"
+      ],
+      "examples": [
+        "Nominativ: der Hund · die Katze · das Pferd",
+        "Genitiv: des Hundes · der Katze · des Pferdes",
+        "Dativ: dem Hund · der Katze · dem Pferd",
+        "Akkusativ: den Hund · die Katze · das Pferd"
+      ],
+      "tip": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+      "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Kasus",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6915",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Subjekt",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Objekte",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "status": "published",
+  "review": {
+    "reviewedAt": "2026-12-09",
+    "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+    "checks": {
+      "factual": true,
+      "didactic": true,
+      "answerLogic": true,
+      "duplicates": true,
+      "technical": true
+    }
+  }
+}

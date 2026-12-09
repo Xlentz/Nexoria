@@ -1,0 +1,3 @@
+npm run check:content-mirror – RC25 (zusätzlich: diff -r public/content/learning content/learning ohne .gitkeep)
+content/ entspricht public/content/.
+learning/: identisch

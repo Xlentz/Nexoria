@@ -11,6 +11,28 @@
       "tasksPath": "content/learning/deutsch-4-zeitformen/tasks.json",
       "lessonCount": 7,
       "taskCount": 73
+    },
+    {
+      "id": "deutsch-4-faelle",
+      "subject": "Deutsch",
+      "grade": 4,
+      "title": "Die vier Fälle",
+      "summary": "Nominativ, Genitiv, Dativ und Akkusativ mit den passenden Fragen erkennen und bilden.",
+      "unitPath": "content/learning/deutsch-4-faelle/unit.json",
+      "tasksPath": "content/learning/deutsch-4-faelle/tasks.json",
+      "lessonCount": 7,
+      "taskCount": 64
+    },
+    {
+      "id": "deutsch-4-satzglieder",
+      "subject": "Deutsch",
+      "grade": 4,
+      "title": "Satzglieder",
+      "summary": "Subjekt, Prädikat und Satzergänzungen erkennen, den Satzkern finden und Sätze umstellen.",
+      "unitPath": "content/learning/deutsch-4-satzglieder/unit.json",
+      "tasksPath": "content/learning/deutsch-4-satzglieder/tasks.json",
+      "lessonCount": 6,
+      "taskCount": 66
     }
   ]
 }

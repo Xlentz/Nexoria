@@ -1,0 +1,4 @@
+npm run validate:content – RC25
+OK public/content/learning/deutsch-4-satzglieder/tasks.json[64]
+OK public/content/learning/deutsch-4-satzglieder/tasks.json[65]
+Validierung erfolgreich.

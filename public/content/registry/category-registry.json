@@ -79,6 +79,18 @@
       "domain": "learning",
       "label": "Deutsch · Klasse 4 · Zeitformen",
       "active": true
+    },
+    {
+      "id": "learning.deutsch-4-faelle",
+      "domain": "learning",
+      "label": "Deutsch · Klasse 4 · Die vier Fälle",
+      "active": true
+    },
+    {
+      "id": "learning.deutsch-4-satzglieder",
+      "domain": "learning",
+      "label": "Deutsch · Klasse 4 · Satzglieder",
+      "active": true
     }
   ]
 }

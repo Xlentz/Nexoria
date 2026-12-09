@@ -1,0 +1,2 @@
+npm run typecheck – RC25
+OK (keine Fehler)

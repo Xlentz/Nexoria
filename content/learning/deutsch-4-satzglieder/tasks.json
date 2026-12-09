@@ -1,0 +1,4736 @@
+[
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:cd7629f4-780b-5cf3-841c-40e4d0a6ef27",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.satzglieder-zaehlen",
+    "title": null,
+    "prompt": "Wie viele Satzglieder hat der Satz? „Die Kinder bauen eine Sandburg.“",
+    "explanation": "Die Kinder | bauen | eine Sandburg. Umgestellt: Eine Sandburg | bauen | die Kinder. Es sind drei Satzglieder.",
+    "difficulty": "easy",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Stelle den Satz um: Was bleibt zusammen?",
+      "„Die Kinder“ und „eine Sandburg“ sind je ein Satzglied."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "2"
+        },
+        {
+          "id": "o2",
+          "text": "3"
+        },
+        {
+          "id": "o3",
+          "text": "4"
+        },
+        {
+          "id": "o4",
+          "text": "5"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:645f923c-16f0-57f3-a128-44e6cbe8f486",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.satzglieder-zaehlen",
+    "title": null,
+    "prompt": "Wie viele Satzglieder hat der Satz? „Am Nachmittag spielt Paul im Garten.“",
+    "explanation": "Am Nachmittag | spielt | Paul | im Garten. Umgestellt: Paul | spielt | am Nachmittag | im Garten. Es sind vier Satzglieder.",
+    "difficulty": "medium",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "„Am Nachmittag“ bleibt beim Umstellen zusammen.",
+      "Auch „im Garten“ ist ein Satzglied."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "3"
+        },
+        {
+          "id": "o2",
+          "text": "4"
+        },
+        {
+          "id": "o3",
+          "text": "5"
+        },
+        {
+          "id": "o4",
+          "text": "6"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:33d19d75-d733-5aa4-a1b4-7e3fbb00d1e4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.satzglieder-zaehlen",
+    "title": null,
+    "prompt": "Wie viele Satzglieder hat der Satz? „Morgen schenkt Lea ihrer Mutter einen Blumenstrauß.“",
+    "explanation": "Morgen | schenkt | Lea | ihrer Mutter | einen Blumenstrauß. Es sind fünf Satzglieder.",
+    "difficulty": "hard",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Wann? Wer? Wem? Was? – und das Verb.",
+      "„ihrer Mutter“ und „einen Blumenstrauß“ sind je ein Satzglied."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "3"
+        },
+        {
+          "id": "o2",
+          "text": "4"
+        },
+        {
+          "id": "o3",
+          "text": "5"
+        },
+        {
+          "id": "o4",
+          "text": "6"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:ac3876cb-d7b5-523b-9e53-2b5989e81173",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.satzglieder-zaehlen",
+    "title": null,
+    "prompt": "Wie viele Satzglieder hat der Satz „Die Sonne scheint.“? Schreibe die Zahl.",
+    "explanation": "Die Sonne | scheint. Der Satz hat zwei Satzglieder: das Subjekt „Die Sonne“ und das Prädikat „scheint“.",
+    "difficulty": "easy",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "„Die Sonne“ gehört zusammen.",
+      "Dazu kommt das Verb."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "2",
+      "acceptedAnswers": [
+        "2",
+        "zwei"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:be999e00-b744-5c2b-b70c-82c6b8ae0a31",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.satzglieder-erkennen",
+    "title": null,
+    "prompt": "Woran erkennst du, welche Wörter zusammen ein Satzglied bilden?",
+    "explanation": "Stellst du einen Satz um, bleiben die Wörter eines Satzglieds zusammen: Die Vögel fliegen in den Süden. → In den Süden fliegen die Vögel.",
+    "difficulty": "easy",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Probiere es: „Die Vögel fliegen in den Süden.“",
+      "Welche Wörter wandern beim Umstellen gemeinsam?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Sie bleiben beim Umstellen zusammen."
+        },
+        {
+          "id": "o2",
+          "text": "Sie haben gleich viele Buchstaben."
+        },
+        {
+          "id": "o3",
+          "text": "Sie stehen immer am Satzanfang."
+        },
+        {
+          "id": "o4",
+          "text": "Sie beginnen alle groß."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:364a1223-4e8f-5f22-8ba4-69cd807a2ad0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.umstellen",
+    "title": null,
+    "prompt": "Welcher Satz ist richtig umgestellt? „Der Hund schläft unter dem Tisch.“",
+    "explanation": "„Unter dem Tisch“ bleibt zusammen und rückt nach vorne. Das Verb „schläft“ bleibt an zweiter Stelle.",
+    "difficulty": "medium",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "„Unter dem Tisch“ ist ein Satzglied.",
+      "Das Verb steht im Aussagesatz an zweiter Stelle."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Unter dem Tisch schläft der Hund."
+        },
+        {
+          "id": "o2",
+          "text": "Unter dem schläft Tisch der Hund."
+        },
+        {
+          "id": "o3",
+          "text": "Unter dem Tisch der Hund schläft."
+        },
+        {
+          "id": "o4",
+          "text": "Dem Tisch schläft der Hund unter."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:a1793575-80c3-5a8b-9ccc-0e23495546c6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.umstellen",
+    "title": null,
+    "prompt": "Welcher Satz ist richtig umgestellt? „Oma liest am Abend ein Märchen vor.“",
+    "explanation": "„Am Abend“ bleibt zusammen und steht vorne. „liest“ bleibt an zweiter Stelle, „vor“ bleibt am Satzende.",
+    "difficulty": "medium",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "„Am Abend“ und „ein Märchen“ bleiben zusammen.",
+      "Das Prädikat „liest … vor“ umschließt den Satz wie eine Klammer."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Am Abend liest Oma ein Märchen vor."
+        },
+        {
+          "id": "o2",
+          "text": "Am Abend Oma liest ein Märchen vor."
+        },
+        {
+          "id": "o3",
+          "text": "Am liest Abend Oma ein Märchen vor."
+        },
+        {
+          "id": "o4",
+          "text": "Am Abend liest Oma ein vor Märchen."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:38b3b7a2-8659-5a03-9f4c-1eef62967d44",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.umstellen",
+    "title": null,
+    "prompt": "Stelle den Satz „Wir fahren im Sommer an die Ostsee.“ so um, dass er mit „Im Sommer“ beginnt.",
+    "explanation": "Im Sommer | fahren | wir | an die Ostsee. Das Verb „fahren“ bleibt an zweiter Stelle, danach folgt „wir“.",
+    "difficulty": "medium",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Nach „Im Sommer“ kommt sofort das Verb.",
+      "Das Satzglied „an die Ostsee“ steht am Schluss."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "ordering",
+    "payload": {
+      "items": [
+        {
+          "id": "i1",
+          "text": "Im Sommer"
+        },
+        {
+          "id": "i2",
+          "text": "fahren"
+        },
+        {
+          "id": "i3",
+          "text": "wir"
+        },
+        {
+          "id": "i4",
+          "text": "an die Ostsee"
+        }
+      ],
+      "correctOrderIds": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:fc034229-603d-5625-b209-dd6923216b74",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.umstellen",
+    "title": null,
+    "prompt": "Bilde einen Aussagesatz, der mit dem Subjekt beginnt.",
+    "explanation": "Die Katze | schläft | auf dem Sofa. Subjekt, dann Prädikat, dann die Satzergänzung.",
+    "difficulty": "easy",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Wer oder was schläft? Damit beginnt der Satz.",
+      "Das Verb steht an zweiter Stelle."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "ordering",
+    "payload": {
+      "items": [
+        {
+          "id": "i1",
+          "text": "Die Katze"
+        },
+        {
+          "id": "i2",
+          "text": "schläft"
+        },
+        {
+          "id": "i3",
+          "text": "auf dem Sofa"
+        }
+      ],
+      "correctOrderIds": [
+        "i1",
+        "i2",
+        "i3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8bc0fb38-eaff-5814-a1de-6a5bf57bce1f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.umstellen",
+    "title": null,
+    "prompt": "Stelle „Lea malt heute ein Bild.“ um. Welches Wort fehlt? „Heute ___ Lea ein Bild.“",
+    "explanation": "Heute | malt | Lea | ein Bild. Das Verb „malt“ steht auch nach dem Umstellen an zweiter Stelle.",
+    "difficulty": "medium",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Welches Wort aus dem ersten Satz fehlt?",
+      "Das Verb bleibt an zweiter Stelle."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "malt",
+      "acceptedAnswers": [
+        "malt"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b0330244-1b1f-5575-895a-b1dc7c0b6cb3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.satzglieder-zaehlen",
+    "title": null,
+    "prompt": "Ordne jedem Satz die Zahl seiner Satzglieder zu.",
+    "explanation": "Tim | lacht (2). Tim | isst | einen Apfel (3). Heute | isst | Tim | einen Apfel (4). Heute | gibt | Tim | seiner Schwester | einen Apfel (5).",
+    "difficulty": "medium",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Mit jedem Satz kommt ein Satzglied dazu.",
+      "„einen Apfel“ und „seiner Schwester“ sind je ein Satzglied."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Tim lacht."
+        },
+        {
+          "id": "l2",
+          "text": "Tim isst einen Apfel."
+        },
+        {
+          "id": "l3",
+          "text": "Heute isst Tim einen Apfel."
+        },
+        {
+          "id": "l4",
+          "text": "Heute gibt Tim seiner Schwester einen Apfel."
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "2 Satzglieder"
+        },
+        {
+          "id": "r2",
+          "text": "3 Satzglieder"
+        },
+        {
+          "id": "r3",
+          "text": "4 Satzglieder"
+        },
+        {
+          "id": "r4",
+          "text": "5 Satzglieder"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:72b07dbf-bf8a-546a-ab81-801bf52df141",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.satzglieder-erkennen",
+    "title": null,
+    "prompt": "Welche Wortgruppe ist ein ganzes Satzglied? „Mein kleiner Bruder spielt mit seinem Bagger.“",
+    "explanation": "Mit seinem Bagger | spielt | mein kleiner Bruder. „Mein kleiner Bruder“ bleibt beim Umstellen zusammen. „seinem Bagger“ ist nur ein Teil von „mit seinem Bagger“.",
+    "difficulty": "hard",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Stelle den Satz um und schau, was zusammenbleibt.",
+      "Ein Satzglied muss vollständig sein."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mein kleiner Bruder"
+        },
+        {
+          "id": "o2",
+          "text": "kleiner Bruder spielt"
+        },
+        {
+          "id": "o3",
+          "text": "spielt mit"
+        },
+        {
+          "id": "o4",
+          "text": "seinem Bagger"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:bb7bd81f-31f1-519d-b17d-906542860d5b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.umstellen",
+    "competenceId": "deutsch.satz.umstellen",
+    "title": null,
+    "prompt": "Welche Wortgruppe kannst du beim Umstellen an den Satzanfang stellen? „Lukas fährt am Sonntag mit dem Rad.“",
+    "explanation": "„Am Sonntag fährt Lukas mit dem Rad.“ Nur ein ganzes Satzglied kann vorne stehen. „Sonntag mit“ oder „mit dem“ sind keine Satzglieder.",
+    "difficulty": "medium",
+    "learningObjective": "Satzglieder durch Umstellen erkennen.",
+    "hints": [
+      "Nur ganze Satzglieder lassen sich verschieben.",
+      "Frage: Wann fährt Lukas?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "am Sonntag"
+        },
+        {
+          "id": "o2",
+          "text": "Sonntag mit"
+        },
+        {
+          "id": "o3",
+          "text": "fährt am"
+        },
+        {
+          "id": "o4",
+          "text": "mit dem"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:35384663-61e0-53eb-b46c-5721c58e7eff",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Was ist das Subjekt? „Am Morgen kräht der Hahn.“",
+    "explanation": "Wer oder was kräht? – der Hahn. Das Subjekt steht hier nicht am Satzanfang.",
+    "difficulty": "medium",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Frage: Wer oder was kräht?",
+      "„Am Morgen“ antwortet auf „Wann?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Am Morgen"
+        },
+        {
+          "id": "o2",
+          "text": "kräht"
+        },
+        {
+          "id": "o3",
+          "text": "der Hahn"
+        },
+        {
+          "id": "o4",
+          "text": "Morgen"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e9697343-ec9f-54aa-832d-a476b953881d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "„Der Bus hält an der Schule.“ Wer oder was hält an der Schule? Schreibe das Subjekt.",
+    "explanation": "Wer oder was hält an der Schule? – der Bus. „Der Bus“ ist das Subjekt.",
+    "difficulty": "easy",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Die Antwort steht am Satzanfang.",
+      "Schreibe den Artikel mit."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "der Bus",
+      "acceptedAnswers": [
+        "der Bus"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:cb24afd8-c357-5def-af3e-f9d4f0d6ceca",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Wie heißt das Subjekt? „Meine Freundin wohnt in Potsdam.“",
+    "explanation": "Wer wohnt in Potsdam? – meine Freundin. Das Subjekt besteht hier aus zwei Wörtern.",
+    "difficulty": "easy",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Frage: Wer wohnt in Potsdam?",
+      "Das Subjekt hat zwei Wörter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "Meine Freundin",
+      "acceptedAnswers": [
+        "Meine Freundin"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8ad5736a-8dbd-5116-aa0b-423a33233c00",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du das Subjekt?",
+    "explanation": "Das Subjekt findest du mit „Wer oder was?“. Mit „Was tut?“ findest du das Prädikat.",
+    "difficulty": "easy",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Das Subjekt steht im Nominativ.",
+      "„Was tut?“ fragt nach dem Verb."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wer oder was?"
+        },
+        {
+          "id": "o2",
+          "text": "Wem?"
+        },
+        {
+          "id": "o3",
+          "text": "Wo?"
+        },
+        {
+          "id": "o4",
+          "text": "Was tut?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:ef95aca6-6c99-53a6-9afa-803fe91e5c87",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Was ist das Subjekt? „Den Kuchen hat meine Oma gebacken.“",
+    "explanation": "Wer hat den Kuchen gebacken? – meine Oma. „Den Kuchen“ steht zwar vorne, ist aber eine Satzergänzung (Wen oder was?).",
+    "difficulty": "hard",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Das Subjekt steht nicht immer vorne.",
+      "Frage: Wer hat gebacken?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Den Kuchen"
+        },
+        {
+          "id": "o2",
+          "text": "hat"
+        },
+        {
+          "id": "o3",
+          "text": "meine Oma"
+        },
+        {
+          "id": "o4",
+          "text": "gebacken"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5bae63f9-1e16-572a-98ef-f4935d12354a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Was ist das Subjekt? „Im Teich schwimmen viele Fische.“",
+    "explanation": "Wer oder was schwimmt im Teich? – viele Fische. „viele“ allein ist nur ein Teil des Satzglieds.",
+    "difficulty": "medium",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Frage: Wer schwimmt im Teich?",
+      "Das Subjekt besteht aus zwei Wörtern."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Im Teich"
+        },
+        {
+          "id": "o2",
+          "text": "schwimmen"
+        },
+        {
+          "id": "o3",
+          "text": "viele Fische"
+        },
+        {
+          "id": "o4",
+          "text": "viele"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:04563092-77b1-55dc-8a14-676b7f9fe227",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "In welchem Fall steht das Subjekt?",
+    "explanation": "Das Subjekt steht immer im Nominativ. Darum fragst du nach beiden mit „Wer oder was?“.",
+    "difficulty": "medium",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Mit welcher Frage findest du das Subjekt?",
+      "„Wer oder was?“ ist auch die Frage zu einem Fall."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Nominativ"
+        },
+        {
+          "id": "o2",
+          "text": "Genitiv"
+        },
+        {
+          "id": "o3",
+          "text": "Dativ"
+        },
+        {
+          "id": "o4",
+          "text": "Akkusativ"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:3848230b-a026-509c-9074-39179e552995",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Ordne jedem Satz sein Subjekt zu.",
+    "explanation": "Wer kommt? – Opa. Wer holt den Ball? – Lisa. Wer schläft? – das Pony. Wer bellt? – die Hunde. In keinem Satz steht das Subjekt vorne.",
+    "difficulty": "medium",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Frage in jedem Satz: Wer oder was?",
+      "Das Subjekt steht hier immer nach dem Verb."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Morgen kommt Opa."
+        },
+        {
+          "id": "l2",
+          "text": "Den Ball holt Lisa."
+        },
+        {
+          "id": "l3",
+          "text": "Im Stall schläft das Pony."
+        },
+        {
+          "id": "l4",
+          "text": "Laut bellen die Hunde."
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Opa"
+        },
+        {
+          "id": "r2",
+          "text": "Lisa"
+        },
+        {
+          "id": "r3",
+          "text": "das Pony"
+        },
+        {
+          "id": "r4",
+          "text": "die Hunde"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e12381e0-7294-580d-8ac7-009bc45cdb05",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Wie heißt das Subjekt? „Gestern haben die Kinder einen Drachen gebaut.“",
+    "explanation": "Wer hat einen Drachen gebaut? – die Kinder. Das Subjekt steht hier hinter dem Verb „haben“.",
+    "difficulty": "medium",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Frage: Wer hat gebaut?",
+      "„einen Drachen“ antwortet auf „Wen oder was?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "die Kinder",
+      "acceptedAnswers": [
+        "die Kinder"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8320445e-3734-5739-ae70-a57b2db3a603",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Welches Satzglied fehlt hier? „Spielt im Garten.“",
+    "explanation": "Es fehlt, wer im Garten spielt. Mit einem Subjekt wird es ein Satz: „Ben spielt im Garten.“",
+    "difficulty": "medium",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Frage: Wer oder was spielt?",
+      "Das Verb „spielt“ ist schon da."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Subjekt"
+        },
+        {
+          "id": "o2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "o3",
+          "text": "Satzergänzung"
+        },
+        {
+          "id": "o4",
+          "text": "Satzzeichen"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:00c1dc0f-b6b3-522a-ae6a-49bb5dea14b0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt-praedikat",
+    "title": null,
+    "prompt": "Welche Form passt zum Subjekt? „Die Kinder ___ im Hof.“",
+    "explanation": "„Die Kinder“ sind mehrere (sie). Dazu passt „spielen“. Subjekt und Prädikat passen in der Form zusammen.",
+    "difficulty": "medium",
+    "learningObjective": "Das Prädikat in der passenden Form zum Subjekt bilden.",
+    "hints": [
+      "Ersetze „Die Kinder“ durch „sie“.",
+      "Sie spielen, er spielt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "spielen"
+        },
+        {
+          "id": "o2",
+          "text": "spielt"
+        },
+        {
+          "id": "o3",
+          "text": "spielst"
+        },
+        {
+          "id": "o4",
+          "text": "spiele"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:a1e8b239-6235-5ab9-8ab4-273f87bc3c7a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Ersetze das Subjekt durch er, sie oder es: „Der Opa liest Zeitung.“ – „___ liest Zeitung.“",
+    "explanation": "„Der Opa“ ist das Subjekt. Für einen Mann oder ein männliches Nomen setzt du „er“ ein: Er liest Zeitung.",
+    "difficulty": "easy",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Wer liest Zeitung?",
+      "„der Opa“ ist männlich."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "Er",
+      "acceptedAnswers": [
+        "Er"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:2b5b9d8f-2569-59c4-94d1-867ff31969ac",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.subjekt",
+    "competenceId": "deutsch.satz.subjekt",
+    "title": null,
+    "prompt": "Was ist das Subjekt? „Mir gefällt das Lied.“",
+    "explanation": "Wer oder was gefällt mir? – das Lied. „Mir“ antwortet auf „Wem?“ und ist eine Satzergänzung.",
+    "difficulty": "hard",
+    "learningObjective": "Das Subjekt mit der Frage „Wer oder was?“ finden.",
+    "hints": [
+      "Frage: Wer oder was gefällt?",
+      "„Mir“ antwortet auf die Frage „Wem?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Mir"
+        },
+        {
+          "id": "o2",
+          "text": "gefällt"
+        },
+        {
+          "id": "o3",
+          "text": "das Lied"
+        },
+        {
+          "id": "o4",
+          "text": "gefällt das"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1bfb2bd8-1810-5c75-a484-d5bc392372d8",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat",
+    "title": null,
+    "prompt": "Wie heißt das Prädikat? „Lisa malt ein Bild.“",
+    "explanation": "Was tut Lisa? – Sie malt. Das Prädikat ist „malt“.",
+    "difficulty": "easy",
+    "learningObjective": "Das Prädikat mit der Frage „Was tut?“ oder „Was geschieht?“ finden.",
+    "hints": [
+      "Frage: Was tut Lisa?",
+      "Das Prädikat ist ein Verb."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "malt",
+      "acceptedAnswers": [
+        "malt"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:d4eb6b49-5cfa-5400-9f64-35105086a560",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du das Prädikat?",
+    "explanation": "Das Prädikat findest du mit „Was tut?“ oder „Was geschieht?“. „Wer oder was?“ fragt nach dem Subjekt.",
+    "difficulty": "easy",
+    "learningObjective": "Das Prädikat mit der Frage „Was tut?“ oder „Was geschieht?“ finden.",
+    "hints": [
+      "Das Prädikat ist das Verb im Satz.",
+      "Nach einem Verb fragst du nach dem Tun."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Was tut?"
+        },
+        {
+          "id": "o2",
+          "text": "Wer oder was?"
+        },
+        {
+          "id": "o3",
+          "text": "Wann?"
+        },
+        {
+          "id": "o4",
+          "text": "Wem?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:92089043-f828-55b7-a22f-8546d80071e2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat-mehrteilig",
+    "title": null,
+    "prompt": "Welche Wörter bilden zusammen das Prädikat? „Tom ruft seine Oma an.“",
+    "explanation": "Das Verb heißt „anrufen“. Im Satz wird es geteilt: „ruft“ steht vorne, „an“ am Ende. Beide Teile bilden das Prädikat.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrteilige Prädikate erkennen.",
+    "hints": [
+      "Wie heißt die Grundform des Verbs?",
+      "Ein Teil des Verbs steht am Satzende."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "ruft … an"
+        },
+        {
+          "id": "o2",
+          "text": "ruft"
+        },
+        {
+          "id": "o3",
+          "text": "Tom ruft"
+        },
+        {
+          "id": "o4",
+          "text": "seine Oma an"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:df46228e-77bd-5b4d-b191-aaf1c81102bd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat-mehrteilig",
+    "title": null,
+    "prompt": "Welche Wörter bilden zusammen das Prädikat? „Wir haben gestern Fußball gespielt.“",
+    "explanation": "Der Satz steht im Perfekt. „haben“ und „gespielt“ bilden zusammen das Prädikat.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrteilige Prädikate erkennen.",
+    "hints": [
+      "In welcher Zeitform steht der Satz?",
+      "Im Perfekt hat das Prädikat zwei Teile."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "haben"
+        },
+        {
+          "id": "o2",
+          "text": "haben … gespielt"
+        },
+        {
+          "id": "o3",
+          "text": "Fußball gespielt"
+        },
+        {
+          "id": "o4",
+          "text": "gestern gespielt"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:df88359e-cf86-5ae9-8088-92eeb92a7a8e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat-mehrteilig",
+    "title": null,
+    "prompt": "Ist das Prädikat einteilig oder mehrteilig? „Der Zug fährt pünktlich ab.“",
+    "explanation": "Das Verb heißt „abfahren“. „fährt“ und „ab“ bilden zusammen ein mehrteiliges Prädikat.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrteilige Prädikate erkennen.",
+    "hints": [
+      "Wie heißt die Grundform des Verbs?",
+      "Achte auf das letzte Wort im Satz."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "einteilig: fährt"
+        },
+        {
+          "id": "o2",
+          "text": "mehrteilig: fährt … ab"
+        },
+        {
+          "id": "o3",
+          "text": "einteilig: ab"
+        },
+        {
+          "id": "o4",
+          "text": "mehrteilig: Zug fährt"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5d35974d-7312-5515-a413-0e3034b6e351",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat",
+    "title": null,
+    "prompt": "Wie heißt das Prädikat? „Im Herbst fallen die Blätter.“",
+    "explanation": "Was geschieht mit den Blättern? – Sie fallen. Das Prädikat ist „fallen“.",
+    "difficulty": "medium",
+    "learningObjective": "Das Prädikat mit der Frage „Was tut?“ oder „Was geschieht?“ finden.",
+    "hints": [
+      "Frage: Was geschieht?",
+      "Das Prädikat steht an zweiter Stelle."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "fallen",
+      "acceptedAnswers": [
+        "fallen"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:9713f856-1664-5c5f-8aeb-67096fef0499",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat",
+    "title": null,
+    "prompt": "Welche Frage passt zum Prädikat „schneit“? „Es schneit.“",
+    "explanation": "Es schneit: Hier tut niemand etwas, aber etwas geschieht. Darum passt „Was geschieht?“.",
+    "difficulty": "medium",
+    "learningObjective": "Das Prädikat mit der Frage „Was tut?“ oder „Was geschieht?“ finden.",
+    "hints": [
+      "Das Prädikat ist ein Verb.",
+      "Nicht jedes Verb beschreibt eine Tätigkeit."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Was geschieht?"
+        },
+        {
+          "id": "o2",
+          "text": "Wer oder was?"
+        },
+        {
+          "id": "o3",
+          "text": "Wann?"
+        },
+        {
+          "id": "o4",
+          "text": "Wen oder was?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4c757eec-d7f4-5dbc-84ad-fad885d1f6f2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat-mehrteilig",
+    "title": null,
+    "prompt": "Ordne jedem Satz sein Prädikat zu.",
+    "explanation": "Einteilig: backt. Mehrteilig: kaufen … ein (einkaufen), habe … geschlafen (Perfekt), wird … kommen (Futur).",
+    "difficulty": "medium",
+    "learningObjective": "Mehrteilige Prädikate erkennen.",
+    "hints": [
+      "Achte auf Verbteile am Satzende.",
+      "Perfekt und Futur haben ein mehrteiliges Prädikat."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Der Bäcker backt Brot."
+        },
+        {
+          "id": "l2",
+          "text": "Wir kaufen morgen ein."
+        },
+        {
+          "id": "l3",
+          "text": "Ich habe lange geschlafen."
+        },
+        {
+          "id": "l4",
+          "text": "Sie wird bald kommen."
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "backt"
+        },
+        {
+          "id": "r2",
+          "text": "kaufen … ein"
+        },
+        {
+          "id": "r3",
+          "text": "habe … geschlafen"
+        },
+        {
+          "id": "r4",
+          "text": "wird … kommen"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b17be6e7-24fc-596c-9e08-1234a31d901a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat",
+    "title": null,
+    "prompt": "Wie heißt das Prädikat? „Morgen besucht uns Tante Ute.“",
+    "explanation": "Was tut Tante Ute? – Sie besucht uns. Das Prädikat „besucht“ steht an zweiter Stelle.",
+    "difficulty": "medium",
+    "learningObjective": "Das Prädikat mit der Frage „Was tut?“ oder „Was geschieht?“ finden.",
+    "hints": [
+      "Frage: Was tut Tante Ute?",
+      "Das Prädikat steht an zweiter Stelle."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "besucht",
+      "acceptedAnswers": [
+        "besucht"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:c0f63c52-5450-50a9-a4e4-df82e7999e73",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat",
+    "title": null,
+    "prompt": "Wo steht im Aussagesatz das Prädikat oder sein gebeugter Teil?",
+    "explanation": "Im Aussagesatz steht das gebeugte Verb an zweiter Stelle, auch wenn du den Satz umstellst: Heute | malt | Lea. Weitere Teile des Prädikats stehen am Ende.",
+    "difficulty": "medium",
+    "learningObjective": "Das Prädikat mit der Frage „Was tut?“ oder „Was geschieht?“ finden.",
+    "hints": [
+      "Stelle „Lea malt heute.“ um: „Heute malt Lea.“",
+      "Gezählt werden Satzglieder, nicht Wörter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "an erster Stelle"
+        },
+        {
+          "id": "o2",
+          "text": "an zweiter Stelle"
+        },
+        {
+          "id": "o3",
+          "text": "an dritter Stelle"
+        },
+        {
+          "id": "o4",
+          "text": "immer am Ende"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:84f3ac6e-5489-57c4-9930-597d877d112c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat-mehrteilig",
+    "title": null,
+    "prompt": "In welchem Satz ist das Prädikat mehrteilig?",
+    "explanation": "„aufräumen“: „räume“ und „auf“ bilden zusammen das Prädikat. In den anderen Sätzen ist das Prädikat einteilig.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrteilige Prädikate erkennen.",
+    "hints": [
+      "Suche ein Verb, das in zwei Teile zerfällt.",
+      "Achte auf das letzte Wort."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ich räume mein Zimmer auf."
+        },
+        {
+          "id": "o2",
+          "text": "Ich putze mein Zimmer."
+        },
+        {
+          "id": "o3",
+          "text": "Ich mag mein Zimmer."
+        },
+        {
+          "id": "o4",
+          "text": "Ich male mein Zimmer."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:bd4a23d6-395a-5147-9a3a-6d47dbdad364",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat-mehrteilig",
+    "title": null,
+    "prompt": "„Morgen wird es regnen.“ Wie heißt der zweite Teil des Prädikats?",
+    "explanation": "Der Satz steht im Futur. Das Prädikat ist „wird … regnen“. Der zweite Teil ist „regnen“.",
+    "difficulty": "medium",
+    "learningObjective": "Mehrteilige Prädikate erkennen.",
+    "hints": [
+      "Der erste Teil ist „wird“.",
+      "Der zweite Teil steht am Satzende."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "regnen",
+      "acceptedAnswers": [
+        "regnen"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:a8d56bb5-adff-55d7-8f0a-9402955ec258",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.praedikat",
+    "competenceId": "deutsch.satz.praedikat",
+    "title": null,
+    "prompt": "Was ist das Prädikat? „Der Igel sucht im Laub nach Futter.“",
+    "explanation": "Was tut der Igel? – Er sucht. Das Prädikat ist „sucht“.",
+    "difficulty": "easy",
+    "learningObjective": "Das Prädikat mit der Frage „Was tut?“ oder „Was geschieht?“ finden.",
+    "hints": [
+      "Frage: Was tut der Igel?",
+      "Das Prädikat ist ein Verb."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Der Igel"
+        },
+        {
+          "id": "o2",
+          "text": "sucht"
+        },
+        {
+          "id": "o3",
+          "text": "im Laub"
+        },
+        {
+          "id": "o4",
+          "text": "nach Futter"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:c3ab5fda-f81f-5c29-aa31-da5658823177",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-fragen",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du „in den Garten“? „Die Kinder laufen in den Garten.“",
+    "explanation": "Wohin laufen die Kinder? – in den Garten. Bei einer Bewegung zu einem Ziel fragst du „Wohin?“.",
+    "difficulty": "medium",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Die Kinder bewegen sich zu einem Ziel.",
+      "Vergleiche: im Garten (Wo?) – in den Garten (Wohin?)."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wo?"
+        },
+        {
+          "id": "o2",
+          "text": "Wohin?"
+        },
+        {
+          "id": "o3",
+          "text": "Wann?"
+        },
+        {
+          "id": "o4",
+          "text": "Wem?"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:372efd74-8aec-5af3-8538-d728c4dba27d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-fragen",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du „im Garten“? „Die Kinder spielen im Garten.“",
+    "explanation": "Wo spielen die Kinder? – im Garten. „im Garten“ sagt, an welchem Ort etwas passiert.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "„im Garten“ ist ein Ort.",
+      "Die Kinder bleiben dort."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wo?"
+        },
+        {
+          "id": "o2",
+          "text": "Wohin?"
+        },
+        {
+          "id": "o3",
+          "text": "Wann?"
+        },
+        {
+          "id": "o4",
+          "text": "Wem?"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:f59b0919-710e-5feb-8257-0e853923df81",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-fragen",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du „Am Montag“? „Am Montag beginnt die Schule.“",
+    "explanation": "Wann beginnt die Schule? – am Montag. „Am Montag“ ist eine Zeitangabe.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "„Montag“ ist ein Wochentag.",
+      "Die Antwort sagt etwas über die Zeit."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wo?"
+        },
+        {
+          "id": "o2",
+          "text": "Wohin?"
+        },
+        {
+          "id": "o3",
+          "text": "Wann?"
+        },
+        {
+          "id": "o4",
+          "text": "Wem?"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:70d034ab-af73-5ca8-9d80-54e912f1b12f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-fragen",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du „dem Opa“? „Lisa hilft dem Opa.“",
+    "explanation": "Wem hilft Lisa? – dem Opa. Die Satzergänzung „dem Opa“ antwortet auf „Wem?“.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Man hilft „jemandem“.",
+      "Der Artikel „dem“ passt zu „Wem?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wo?"
+        },
+        {
+          "id": "o2",
+          "text": "Wohin?"
+        },
+        {
+          "id": "o3",
+          "text": "Wann?"
+        },
+        {
+          "id": "o4",
+          "text": "Wem?"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:52214e4c-bc94-5b8c-be3e-aad92cfb3e3b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-fragen",
+    "title": null,
+    "prompt": "Mit welcher Frage findest du „einen Brief“? „Max schreibt einen Brief.“",
+    "explanation": "Wen oder was schreibt Max? – einen Brief. Die Satzergänzung antwortet auf „Wen oder was?“.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Ein Brief ist ein Ding.",
+      "Frage mit dem Verb: … schreibt Max?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wem?"
+        },
+        {
+          "id": "o2",
+          "text": "Wen oder was?"
+        },
+        {
+          "id": "o3",
+          "text": "Wo?"
+        },
+        {
+          "id": "o4",
+          "text": "Wann?"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b5b9adc2-8278-55e3-9f2e-d9255e8cad05",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-fragen",
+    "title": null,
+    "prompt": "Lies: „Am Samstag gibt Mia im Park ihrem Bruder einen Ball.“ Ordne jeder Satzergänzung ihre Frage zu.",
+    "explanation": "Wann? – am Samstag. Wo? – im Park. Wem gibt Mia den Ball? – ihrem Bruder. Wen oder was gibt Mia? – einen Ball.",
+    "difficulty": "medium",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Stelle jede Frage mit dem Verb „gibt“.",
+      "„ihrem“ passt zur Frage „Wem?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Am Samstag"
+        },
+        {
+          "id": "l2",
+          "text": "im Park"
+        },
+        {
+          "id": "l3",
+          "text": "ihrem Bruder"
+        },
+        {
+          "id": "l4",
+          "text": "einen Ball"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Wann?"
+        },
+        {
+          "id": "r2",
+          "text": "Wo?"
+        },
+        {
+          "id": "r3",
+          "text": "Wem?"
+        },
+        {
+          "id": "r4",
+          "text": "Wen oder was?"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:f3ff1ae1-8b92-5167-a3e8-8581e9fb6665",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-finden",
+    "title": null,
+    "prompt": "Wann trinkt Opa Tee? „Morgens trinkt Opa Tee.“",
+    "explanation": "Wann trinkt Opa Tee? – morgens. Die Satzergänzung „Morgens“ ist eine Zeitangabe.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Die Antwort steht am Satzanfang.",
+      "Sie besteht aus einem Wort."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "Morgens",
+      "acceptedAnswers": [
+        "Morgens"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:f427cc00-21fa-5be5-93dc-8df4230a58c0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-finden",
+    "title": null,
+    "prompt": "Wohin fliegen die Störche? „Im Herbst fliegen die Störche nach Afrika.“",
+    "explanation": "Wohin fliegen die Störche? – nach Afrika. „Im Herbst“ antwortet dagegen auf „Wann?“.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Gesucht ist das Ziel des Flugs.",
+      "Die Antwort steht am Satzende."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "nach Afrika",
+      "acceptedAnswers": [
+        "nach Afrika"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1d7e5b3d-71bf-5b70-8253-9678e5202e03",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-finden",
+    "title": null,
+    "prompt": "Wo wohnt der Fuchs? „Der Fuchs wohnt im Bau.“",
+    "explanation": "Wo wohnt der Fuchs? – im Bau. „im Bau“ ist eine Ortsangabe.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Gesucht ist ein Ort.",
+      "Die Antwort hat zwei Wörter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "im Bau",
+      "acceptedAnswers": [
+        "im Bau"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:ecc3906a-5040-5313-9768-49ba01e61957",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-finden",
+    "title": null,
+    "prompt": "Welche Wortgruppe ist eine Satzergänzung? „Der Bäcker backt am Morgen frische Brötchen.“",
+    "explanation": "„Der Bäcker“ ist das Subjekt, „backt“ das Prädikat. „frische Brötchen“ antwortet auf „Wen oder was backt der Bäcker?“ und ist eine Satzergänzung.",
+    "difficulty": "medium",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Subjekt und Prädikat sind keine Satzergänzungen.",
+      "Frage: Wen oder was backt der Bäcker?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Der Bäcker"
+        },
+        {
+          "id": "o2",
+          "text": "backt"
+        },
+        {
+          "id": "o3",
+          "text": "frische Brötchen"
+        },
+        {
+          "id": "o4",
+          "text": "Bäcker backt"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:2159cb45-baef-5c18-82bf-5526937f6134",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-finden",
+    "title": null,
+    "prompt": "Welche Satzergänzung antwortet auf „Wohin?“? „Am Abend bringt Papa die Kinder ins Bett.“",
+    "explanation": "Wohin bringt Papa die Kinder? – ins Bett. „Am Abend“ antwortet auf „Wann?“, „die Kinder“ auf „Wen?“.",
+    "difficulty": "medium",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "„Wohin?“ fragt nach einem Ziel.",
+      "„Am Abend“ ist eine Zeitangabe."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Am Abend"
+        },
+        {
+          "id": "o2",
+          "text": "die Kinder"
+        },
+        {
+          "id": "o3",
+          "text": "ins Bett"
+        },
+        {
+          "id": "o4",
+          "text": "Papa"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:27c4e323-27e5-5156-9208-6e8f7f91b32f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-finden",
+    "title": null,
+    "prompt": "Wen oder was füttert Lea? „Lea füttert die Enten am Teich.“",
+    "explanation": "Wen oder was füttert Lea? – die Enten. „am Teich“ antwortet auf „Wo?“.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Gesucht sind Tiere.",
+      "Die Antwort hat zwei Wörter."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "die Enten",
+      "acceptedAnswers": [
+        "die Enten"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:1b33cb33-d6bc-5784-a07e-b8990f948ee9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.ergaenzungen",
+    "competenceId": "deutsch.satz.ergaenzung-fragen",
+    "title": null,
+    "prompt": "Wie heißen alle Satzglieder außer Subjekt und Prädikat?",
+    "explanation": "Subjekt und Prädikat bilden den Satzkern. Alle anderen Satzglieder sind Satzergänzungen.",
+    "difficulty": "easy",
+    "learningObjective": "Satzergänzungen mit den Fragen Wem? Wen oder was? Wo? Wohin? Wann? finden.",
+    "hints": [
+      "Sie ergänzen den Satzkern.",
+      "Das Wort steckt in „ergänzen“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Satzergänzungen"
+        },
+        {
+          "id": "o2",
+          "text": "Satzkerne"
+        },
+        {
+          "id": "o3",
+          "text": "Satzzeichen"
+        },
+        {
+          "id": "o4",
+          "text": "Satzanfänge"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5c9cb6f9-48eb-59bd-ab2a-67c218c7f99a",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzkern",
+    "title": null,
+    "prompt": "Welche zwei Satzglieder bilden den Satzkern?",
+    "explanation": "Subjekt und Prädikat bilden den Satzkern. Alle anderen Satzglieder sind Satzergänzungen.",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Ohne diese beiden gibt es keinen vollständigen Satz.",
+      "Eins fragt „Wer oder was?“, das andere „Was tut?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Subjekt und Prädikat"
+        },
+        {
+          "id": "o2",
+          "text": "Subjekt und Satzergänzung"
+        },
+        {
+          "id": "o3",
+          "text": "Prädikat und Satzergänzung"
+        },
+        {
+          "id": "o4",
+          "text": "Artikel und Nomen"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:0fd59d58-3ea4-53bd-a6ca-72815c006a18",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzkern",
+    "title": null,
+    "prompt": "Was ist der Satzkern? „Die Vögel singen im Wald.“",
+    "explanation": "Subjekt „Die Vögel“ und Prädikat „singen“ bilden den Satzkern. „im Wald“ ist eine Satzergänzung (Wo?).",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Der Satzkern besteht aus Subjekt und Prädikat.",
+      "„im Wald“ antwortet auf „Wo?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Die Vögel singen"
+        },
+        {
+          "id": "o2",
+          "text": "singen im Wald"
+        },
+        {
+          "id": "o3",
+          "text": "Die Vögel im Wald"
+        },
+        {
+          "id": "o4",
+          "text": "im Wald"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:386ada43-bfda-5c92-8d66-faabd72b86bf",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzkern",
+    "title": null,
+    "prompt": "Welcher Satz besteht nur aus dem Satzkern?",
+    "explanation": "„Das Baby schläft.“ hat nur Subjekt und Prädikat. In den anderen Sätzen steht noch eine Satzergänzung: im Bett, Milch, heute.",
+    "difficulty": "medium",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Suche den Satz mit nur zwei Satzgliedern.",
+      "Jede Ortsangabe oder Zeitangabe ist eine Satzergänzung."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Das Baby schläft."
+        },
+        {
+          "id": "o2",
+          "text": "Das Baby schläft im Bett."
+        },
+        {
+          "id": "o3",
+          "text": "Das Baby trinkt Milch."
+        },
+        {
+          "id": "o4",
+          "text": "Heute schläft das Baby."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e04ffe62-0eee-5abc-a485-b28e8896193d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzkern",
+    "title": null,
+    "prompt": "Was ist der Satzkern? „Heute backt Papa einen Kuchen.“",
+    "explanation": "Wer backt? – Papa (Subjekt). Was tut Papa? – Er backt (Prädikat). „Heute“ und „einen Kuchen“ sind Satzergänzungen.",
+    "difficulty": "medium",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Suche zuerst das Subjekt: Wer backt?",
+      "Dann das Prädikat: Was tut Papa?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Papa + backt"
+        },
+        {
+          "id": "o2",
+          "text": "Heute + backt"
+        },
+        {
+          "id": "o3",
+          "text": "backt + einen Kuchen"
+        },
+        {
+          "id": "o4",
+          "text": "Papa + einen Kuchen"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:79c9e48d-0f96-5504-810f-78f1d8d47c9b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzkern",
+    "title": null,
+    "prompt": "Aus wie vielen Satzgliedern besteht der Satzkern? Schreibe die Zahl.",
+    "explanation": "Der Satzkern besteht aus zwei Satzgliedern: dem Subjekt und dem Prädikat.",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Welche Satzglieder gehören zum Satzkern?",
+      "Wer oder was? Und: Was tut?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "2",
+      "acceptedAnswers": [
+        "2",
+        "zwei"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:def1a1ca-1630-5931-b636-30884acd752b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "Ordne jedem Satzglied die passenden Fragen zu.",
+    "explanation": "Subjekt: Wer oder was? Prädikat: Was tut? Was geschieht? Satzergänzungen: Wem? Wen oder was? Wo? Wohin? Wann?",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Das Prädikat ist das Verb.",
+      "Für Satzergänzungen gibt es viele Fragen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Subjekt"
+        },
+        {
+          "id": "l2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "l3",
+          "text": "Satzergänzung"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Wer oder was?"
+        },
+        {
+          "id": "r2",
+          "text": "Was tut? Was geschieht?"
+        },
+        {
+          "id": "r3",
+          "text": "Wem? Wen oder was? Wo? Wann?"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:fb41366c-fdb9-59fb-b43f-ccee6dde1f1d",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "Lies: „Die Schüler lesen ein Buch.“ Ordne jedem Satzglied seinen Namen zu.",
+    "explanation": "Wer liest? – Die Schüler (Subjekt). Was tun sie? – lesen (Prädikat). Was lesen sie? – ein Buch (Satzergänzung).",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Frage: Wer oder was liest?",
+      "„ein Buch“ antwortet auf „Wen oder was?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Die Schüler"
+        },
+        {
+          "id": "l2",
+          "text": "lesen"
+        },
+        {
+          "id": "l3",
+          "text": "ein Buch"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Subjekt"
+        },
+        {
+          "id": "r2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "r3",
+          "text": "Satzergänzung"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b59ad916-3c32-558f-ad80-391c2b0a7492",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "Lies: „Morgen besucht Anna ihre Tante.“ Ordne jedem Satzglied seinen Namen zu.",
+    "explanation": "Wann? – Morgen. Was tut Anna? – besucht. Wer besucht? – Anna. Wen besucht Anna? – ihre Tante.",
+    "difficulty": "medium",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Das Subjekt steht hier nicht vorne.",
+      "Es gibt zwei Satzergänzungen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Morgen"
+        },
+        {
+          "id": "l2",
+          "text": "besucht"
+        },
+        {
+          "id": "l3",
+          "text": "Anna"
+        },
+        {
+          "id": "l4",
+          "text": "ihre Tante"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Satzergänzung (Wann?)"
+        },
+        {
+          "id": "r2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "r3",
+          "text": "Subjekt"
+        },
+        {
+          "id": "r4",
+          "text": "Satzergänzung (Wen?)"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:89f3f467-7a2d-5f21-abef-26b3f6f4a166",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "Welches Satzglied ist „im Zelt“? „Wir schlafen im Zelt.“",
+    "explanation": "Wo schlafen wir? – im Zelt. „im Zelt“ ist eine Satzergänzung, genauer eine Ortsangabe.",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Frage: Wo schlafen wir?",
+      "Das Subjekt ist „Wir“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Adverbialbestimmung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6882",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Subjekt"
+        },
+        {
+          "id": "o2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "o3",
+          "text": "Satzergänzung"
+        },
+        {
+          "id": "o4",
+          "text": "Artikel"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:0489b0f8-3739-58a7-bff0-681652111393",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "Welches Satzglied ist „der Hund“? „Im Garten bellt der Hund.“",
+    "explanation": "Wer oder was bellt? – der Hund. „der Hund“ ist das Subjekt, auch wenn es nicht vorne steht.",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Frage: Wer oder was bellt?",
+      "„Im Garten“ antwortet auf „Wo?“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Subjekt"
+        },
+        {
+          "id": "o2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "o3",
+          "text": "Satzergänzung"
+        },
+        {
+          "id": "o4",
+          "text": "Artikel"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:bac5bb91-0bbb-5dcf-8b80-e80012fb8afd",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "Welches Satzglied bilden „ruft“ und „an“? „Lena ruft ihre Freundin an.“",
+    "explanation": "„ruft … an“ kommt von „anrufen“. Beide Teile bilden zusammen das Prädikat.",
+    "difficulty": "medium",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Was tut Lena?",
+      "Die Grundform lautet „anrufen“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Wortstellung",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6860",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Subjekt"
+        },
+        {
+          "id": "o2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "o3",
+          "text": "Satzergänzung"
+        },
+        {
+          "id": "o4",
+          "text": "Artikel"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b1e051b4-1d82-5973-bc7e-0fb855faa4a3",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzkern",
+    "title": null,
+    "prompt": "Welche Wortgruppe ist ein vollständiger Satz?",
+    "explanation": "„Der Ball rollt.“ hat Subjekt und Prädikat, also einen Satzkern. Den anderen Wortgruppen fehlt das Subjekt, das Prädikat oder beides.",
+    "difficulty": "medium",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Ein vollständiger Satz braucht einen Satzkern.",
+      "Suche Subjekt und Prädikat."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Der Ball rollt."
+        },
+        {
+          "id": "o2",
+          "text": "Der rote Ball."
+        },
+        {
+          "id": "o3",
+          "text": "Über die Wiese."
+        },
+        {
+          "id": "o4",
+          "text": "Rollt schnell."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4cb738ab-6a47-5922-b97d-de93f2cd649c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "Welches Satzglied ist „einen Kuchen“? „Oma backt einen Kuchen.“",
+    "explanation": "Wen oder was backt Oma? – einen Kuchen. Das ist eine Satzergänzung.",
+    "difficulty": "easy",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Frage: Wen oder was backt Oma?",
+      "Oma ist das Subjekt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Objekte",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6876",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Subjekt"
+        },
+        {
+          "id": "o2",
+          "text": "Prädikat"
+        },
+        {
+          "id": "o3",
+          "text": "Satzergänzung"
+        },
+        {
+          "id": "o4",
+          "text": "Artikel"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:c74a6ba6-c327-5dfd-85de-39fe2f1c72b4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-satzglieder",
+    "topicId": "deutsch.satzglieder.satzkern",
+    "competenceId": "deutsch.satz.satzglieder-bestimmen",
+    "title": null,
+    "prompt": "In welchem Satz ist „Lisa“ das Subjekt?",
+    "explanation": "Wer liest ein Buch? – Lisa. In den anderen Sätzen ist Tom oder „Das“ das Subjekt; Lisa ist dort eine Satzergänzung oder gehört zu „Lisas Buch“.",
+    "difficulty": "hard",
+    "learningObjective": "Den Satzkern und die Satzglieder eines Satzes bestimmen.",
+    "hints": [
+      "Frage in jedem Satz: Wer oder was tut etwas?",
+      "Wer hilft? Wer sieht? Dort ist Tom das Subjekt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Satzglieder: Mitspieler im Satz",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6874",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Subjekt",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6875",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Lisa liest ein Buch."
+        },
+        {
+          "id": "o2",
+          "text": "Tom hilft Lisa."
+        },
+        {
+          "id": "o3",
+          "text": "Tom sieht Lisa."
+        },
+        {
+          "id": "o4",
+          "text": "Das ist Lisas Buch."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  }
+]
