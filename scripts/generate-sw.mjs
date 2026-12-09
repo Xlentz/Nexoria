@@ -8,6 +8,10 @@ const refs = [...html.matchAll(/(?:src|href)=["']([^"']+)["']/g)]
   .map((match) => match[1])
   .filter((value) => value.startsWith('./') && !value.startsWith('//'));
 
+// Tab „Lernen“: alle Lerneinheiten aus dem Verzeichnis offline verfügbar machen.
+const learningIndex = JSON.parse(await readFile(resolve(dist, 'content/learning/units.json'), 'utf8'));
+const learningAssets = ['./content/learning/units.json', ...learningIndex.units.flatMap((unit) => [`./${unit.unitPath}`, `./${unit.tasksPath}`])];
+
 const staticAssets = [
   './',
   './index.html',
@@ -31,6 +35,7 @@ const staticAssets = [
   './content/logic/spatial-thinking/tasks.json',
   './content/logic/strategy-planning/tasks.json',
   './content/logic/brain-teasers/tasks.json',
+  ...learningAssets,
   ...refs,
 ];
 const uniqueAssets = [...new Set(staticAssets)];

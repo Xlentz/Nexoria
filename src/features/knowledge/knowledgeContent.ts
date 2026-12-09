@@ -33,7 +33,7 @@ type ContentTaskBase = {
   id: string;
   contentVersion: number;
   locale: string;
-  domain: 'knowledge';
+  domain: 'knowledge' | 'learning';
   categoryId: string;
   topicId: string;
   competenceId: string;
@@ -76,7 +76,12 @@ function isSource(value: unknown): value is Source {
 }
 
 export function isPublishedKnowledgeTask(item: unknown, categoryId: string): item is ContentTask {
-  if (!isRecord(item) || item.status !== 'published' || item.domain !== 'knowledge' || item.categoryId !== categoryId) return false;
+  return isPublishedContentTask(item, categoryId, 'knowledge');
+}
+
+/** Same structural check for the knowledge worlds and the learning units of the "Lernen" tab. */
+export function isPublishedContentTask(item: unknown, categoryId: string, domain: 'knowledge' | 'learning'): item is ContentTask {
+  if (!isRecord(item) || item.status !== 'published' || item.domain !== domain || item.categoryId !== categoryId) return false;
   if (!isNonEmptyString(item.schemaVersion) || !isNonEmptyString(item.id) ||
       !Number.isInteger(item.contentVersion) || Number(item.contentVersion) < 1 ||
       !isNonEmptyString(item.locale) || !isNonEmptyString(item.topicId) || !isNonEmptyString(item.competenceId) ||

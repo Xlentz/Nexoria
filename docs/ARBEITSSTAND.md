@@ -1,13 +1,13 @@
 # Nexoria – Arbeitsstand und Übergabe
 
-**Stand:** 09.12.2026 · Version 0.9.6-rc.21
+**Stand:** 09.12.2026 · Version 0.9.6-rc.22
 
 Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claude. Sie fasst zusammen, wo das Projekt steht, was offen ist und wie Erweiterungen ablaufen. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Prüfablauf für Aufgaben in `docs/REDAKTIONSPROZESS.md`.
 
 ## 1. Aktueller Stand
 
 **Bestand**
-- 808 veröffentlichte Aufgaben, 34 ausgemustert (`retired`).
+- 850 veröffentlichte Aufgaben (808 in Wissen und Denken, 42 im Tab „Lernen“), 34 ausgemustert (`retired`).
 - 7 Wissenswelten mit je etwa 100 Aufgaben:
   - Natur & Umwelt
   - Zahlen & Mathematik
@@ -22,7 +22,10 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
   - Räumliches Denken
   - Strategie & Planung
   - Knobelaufgaben
-- Tab „Lernen“: Platzhalter für eigenständige schulische Lernthemen, ohne Bezug zu den übrigen Inhalten. Er wird später gefüllt.
+- Tab „Lernen“ (seit RC22): eigenständige schulische Lerneinheiten nach dem Rahmenlehrplan Berlin-Brandenburg, ohne Bezug zu Wissenswelten und Denkraum.
+  - Deutsch · Klasse 4 · Zeitformen des Verbs: 7 Erklärkarten, 42 Übungen (Niveaustufe C: Grundform und Personalform, Präsens, Präteritum, Perfekt, Futur, zeitliche Abfolgen).
+  - Jede Einheit hat einen Erklärteil und Übungsrunden mit 10 Aufgaben. Noch nicht gelöste Aufgaben kommen zuerst; falsche Aufgaben lassen sich direkt wiederholen.
+  - Der Lernstand liegt getrennt von der Lernhistorie der Wissenswelten im Browser (`localStorage`, Schlüssel `nexoria.lernen.v1`). „Alle Daten zurücksetzen“ im Profil löscht ihn mit.
 
 **Prüfstand**
 - Jede veröffentlichte Aufgabe wurde von Claude redaktionell geprüft. Eine menschliche Freigabe ist nicht vorgesehen.
@@ -34,23 +37,25 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 - Ein VoiceOver-Test ist nach Entscheidung des Projektinhabers nicht erforderlich. Die Tastatur- und Fokussteuerung ist automatisch geprüft.
 
 **Verlauf**
-Die Release-Notes RC13 bis RC21 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
+Die Release-Notes RC13 bis RC22 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
-- [ ] Inhalte für den Tab „Lernen“ planen und erstellen
+- [ ] Weitere Lerneinheiten für den Tab „Lernen“, sobald der Projektinhaber Fach, Thema und Klassenstufe nennt
+- [ ] Tab „Lernen“ einmal auf dem iPhone ansehen (Schritt 4 der Checkliste)
 
 ### Checkliste für den Gerätetest (iPhone oder iPad, etwa 10 Minuten)
 
-Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installation erneut durchgehen. Schritt 6 (VoiceOver) ist optional.
+Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installation erneut durchgehen. Schritt 7 (VoiceOver) ist optional.
 
 1. Die Website in Safari öffnen. Wissen, Denken und Profil antippen: Alles muss lesbar sein, ohne seitliches Verrutschen.
-2. Eine Wissenswelt öffnen und drei Aufgaben beantworten. Einen Hinweis aufdecken, eine Quelle antippen.
+2. Eine Wissenswelt öffnen und drei Aufgaben beantworten. Einen Hinweis aufdecken.
 3. In der Denkwerkstatt einen Bereich starten und eine Aufgabe lösen.
-4. Teilen → „Zum Home-Bildschirm“. Die App vom Home-Bildschirm starten.
-5. Flugmodus einschalten, die App neu starten und eine Wissenswelt öffnen. Sie muss offline funktionieren.
-6. Optional: Einstellungen → Bedienungshilfen → VoiceOver einschalten. Eine Aufgabe beantworten: Nach „Antwort prüfen“ muss VoiceOver „Richtig beantwortet“ oder „Noch nicht richtig“ vorlesen.
-7. Abweichungen notieren (Screenshot genügt) und in der nächsten Sitzung nennen.
+4. Im Tab „Lernen“ eine Lerneinheit öffnen, die Erklärung durchblättern und eine Übungsrunde spielen, auch eine Sortieraufgabe.
+5. Teilen → „Zum Home-Bildschirm“. Die App vom Home-Bildschirm starten.
+6. Flugmodus einschalten, die App neu starten und eine Wissenswelt sowie die Lerneinheit öffnen. Beides muss offline funktionieren.
+7. Optional: Einstellungen → Bedienungshilfen → VoiceOver einschalten. Eine Aufgabe beantworten: Nach „Antwort prüfen“ muss VoiceOver „Richtig beantwortet“ oder „Noch nicht richtig“ vorlesen.
+8. Abweichungen notieren (Screenshot genügt) und in der nächsten Sitzung nennen.
 
 ## 3. Ablauf für Erweiterungen
 
@@ -73,15 +78,33 @@ Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installatio
    - `npm run release:gate`
    - `npm run build`
 
+### Neue Lerneinheit im Tab „Lernen“
+
+1. Grundlage ist der aktuell gültige Rahmenlehrplan Berlin-Brandenburg für das Land Brandenburg (Teil C des Fachs). Die passende Niveaustufe zur Klassenstufe heraussuchen (z. B. Jahrgangsstufen 3/4 = Niveaustufe C) und nur Inhalte dieser Stufe aufnehmen. Standards und Fachbegriffe der Stufe im Feld `curriculum` der Einheit nennen.
+2. Dateien anlegen:
+   - `public/content/learning/<fach>-<klasse>-<thema>/unit.json`: Erklärkarten (Titel, Text, Beispiele, Tipp), `curriculum`, `sources`, `review`.
+   - `public/content/learning/<fach>-<klasse>-<thema>/tasks.json`: Übungen im Schema 1.5 mit `domain: "learning"`.
+   - Eintrag in `public/content/learning/units.json` (Anzahl Karten und Übungen müssen stimmen, ein Test prüft das).
+   - Kategorie `learning.<fach>-<klasse>-<thema>` in `public/content/registry/category-registry.json`.
+   - Neue `tasks.json` in `validate:content` (`package.json`) eintragen.
+3. Sprache und Fachbegriffe an der Klassenstufe ausrichten; nur Fachbegriffe verwenden, die der Rahmenlehrplan für die Stufe vorsieht.
+4. Jede Übung wie oben redaktionell prüfen. Quellen: Rahmenlehrplan plus eine fachliche Quelle (bei Deutsch z. B. grammis des IDS).
+5. Kurzantworten höchstens zwei Wörter; Satzumformungen als Auswahlaufgabe mit typischen Fehlern als Ablenker.
+6. Den Mirror ergänzen (`content/learning/…`, gleiche Dateien wie in `public/content/learning/`) und `npm run check:content-mirror` ausführen.
+7. Im Browser prüfen: `docs/verification/RC22/werkzeuge/lernen-alle-loesbar.cjs` löst jede Übung mit der hinterlegten Lösung.
+
+Die Erzeugung der ersten Einheit ist als Skript in `docs/verification/RC22/werkzeuge/build_learning_unit.py` festgehalten. Maßgeblich sind aber die JSON-Dateien; das Skript nicht erneut über geänderte Inhalte laufen lassen.
+
 ### Neues Release
 
 1. Version in `package.json`, `package-lock.json` und `public/sw.js` (`CACHE_NAME`) erhöhen.
-2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC21/werkzeuge/`:
+2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC22/werkzeuge/`:
    - `geraete-und-offline-test.cjs`: Geräte-Emulation und Offline-Test, mit Playwright gegen `npm run preview`
    - `barrierefreiheit-axe.cjs`: WCAG-Prüfung mit axe-core
    - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen (gelegentliche Wartung, kein Release-Kriterium)
    - `tastatur-test.cjs`: Tastaturbedienung und Fokussteuerung
    - `pwa-manifest-test.cjs`: Startadresse und Icons der Home-Bildschirm-App
+   - `lernen-e2e.cjs` und `lernen-alle-loesbar.cjs`: Tab „Lernen“ von der Übersicht bis offline; jede Übung lösbar
 3. Release-Notes schreiben und README und `RELEASE-GATE-CHECKLIST.md` aktualisieren.
 4. `SHA256-MANIFEST-<RC>.json` erzeugen; das alte Manifest entfernen.
 

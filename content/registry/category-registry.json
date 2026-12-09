@@ -73,6 +73,12 @@
       "domain": "thinking",
       "label": "Knobelaufgaben",
       "active": true
+    },
+    {
+      "id": "learning.deutsch-4-zeitformen",
+      "domain": "learning",
+      "label": "Deutsch · Klasse 4 · Zeitformen",
+      "active": true
     }
   ]
 }

@@ -1,0 +1,150 @@
+{
+  "format": 1,
+  "id": "deutsch-4-zeitformen",
+  "categoryId": "learning.deutsch-4-zeitformen",
+  "contentVersion": 1,
+  "locale": "de-DE",
+  "subject": "Deutsch",
+  "grade": 4,
+  "title": "Zeitformen des Verbs",
+  "summary": "Präsens, Präteritum, Perfekt und Futur erkennen und bilden, Personalformen und zeitliche Abfolgen.",
+  "curriculum": "Rahmenlehrplan Berlin-Brandenburg, Teil C Deutsch, Niveaustufe C (Jahrgangsstufen 3/4): Verben in der passenden Personalform bilden, verschiedene Tempora unterscheiden, zeitliche Abfolgen mit Konjunktionen und Adverbien darstellen.",
+  "lessons": [
+    {
+      "id": "zeitform",
+      "title": "Was ist eine Zeitform?",
+      "text": [
+        "Verben verraten, wann etwas passiert: jetzt, früher oder später. Dafür gibt es verschiedene Zeitformen.",
+        "Die Grundform eines Verbs steht so im Wörterbuch, zum Beispiel „spielen“ oder „laufen“. Im Satz passt sich das Verb an die Person an. Diese gebeugte Form heißt Personalform."
+      ],
+      "examples": [
+        "Grundform: spielen",
+        "Personalformen: ich spiele, du spielst, er spielt, wir spielen, ihr spielt, sie spielen"
+      ],
+      "tip": "In der 4. Klasse lernst du vier Zeitformen kennen: Präsens, Präteritum, Perfekt und Futur."
+    },
+    {
+      "id": "praesens",
+      "title": "Präsens (Gegenwart)",
+      "text": [
+        "Das Präsens benutzt du für Dinge, die jetzt passieren oder immer wieder passieren.",
+        "Das Verb besteht aus einem Wort."
+      ],
+      "examples": [
+        "Ich lese gerade ein Buch.",
+        "Jeden Montag hat Lea Schwimmunterricht.",
+        "Signalwörter: jetzt, gerade, heute, immer, jeden Tag"
+      ],
+      "tip": "Manchmal spricht man im Präsens auch über die Zukunft: „Morgen fahre ich zu Oma.“ Das Wort „morgen“ zeigt dann, dass es später passiert."
+    },
+    {
+      "id": "praeteritum",
+      "title": "Präteritum (Vergangenheit)",
+      "text": [
+        "Das Präteritum benutzt du für Dinge, die schon vorbei sind. Es steht vor allem in geschriebenen Texten, zum Beispiel in Geschichten und Märchen.",
+        "Das Verb besteht aus einem Wort. Viele Verben bekommen die Endung -te. Bei anderen Verben ändert sich der Selbstlaut."
+      ],
+      "examples": [
+        "spielen → ich spielte, wir spielten",
+        "laufen → lief, singen → sang, gehen → ging, fliegen → flog",
+        "Signalwörter: gestern, früher, damals, letzte Woche"
+      ],
+      "tip": "Unregelmäßige Formen wie „lief“ oder „sang“ musst du dir merken. Lies sie dir laut vor."
+    },
+    {
+      "id": "perfekt",
+      "title": "Perfekt",
+      "text": [
+        "Auch das Perfekt benutzt du für Dinge, die vorbei sind. Beim Erzählen mit Worten, zum Beispiel in der Pause, benutzt man meist das Perfekt.",
+        "Das Perfekt hat zwei Teile: eine Form von „haben“ oder „sein“ und eine zweite Verbform am Satzende. Diese beginnt oft mit ge-: gespielt, gelaufen."
+      ],
+      "examples": [
+        "Ich habe Fußball gespielt.",
+        "Wir sind zum See gelaufen.",
+        "Das Baby ist eingeschlafen."
+      ],
+      "tip": "Mit „sein“ bildet man das Perfekt bei vielen Verben der Bewegung von einem Ort zum anderen (gehen, fahren, kommen) und bei einer Veränderung (aufwachen, einschlafen). Die meisten anderen Verben nehmen „haben“. In manchen Schulbüchern heißt das Perfekt auch „2. Vergangenheit“."
+    },
+    {
+      "id": "futur",
+      "title": "Futur (Zukunft)",
+      "text": [
+        "Das Futur benutzt du für Dinge, die noch nicht passiert sind.",
+        "Das Futur hat zwei Teile: eine Form von „werden“ und die Grundform am Satzende."
+      ],
+      "examples": [
+        "Ich werde morgen mein Zimmer aufräumen.",
+        "ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden",
+        "Signalwörter: morgen, bald, später, nächste Woche"
+      ],
+      "tip": "Steht „werden“ ohne zweites Verb, ist es kein Futur: „Ich werde zehn.“ steht im Präsens."
+    },
+    {
+      "id": "abfolge",
+      "title": "Zeitliche Abfolgen",
+      "text": [
+        "Wenn du erzählst, was nacheinander passiert, helfen dir Wörter für die Reihenfolge.",
+        "Bindewörter verbinden zwei Sätze und zeigen, wie sie zeitlich zusammenhängen: „bevor“ (das eine passiert vor dem anderen), „während“ (beides passiert gleichzeitig), „als“ (zu diesem Zeitpunkt, in der Vergangenheit)."
+      ],
+      "examples": [
+        "zuerst – dann – danach – anschließend – zum Schluss",
+        "Bevor ich losgehe, packe ich meine Schultasche.",
+        "Während Papa kocht, deckt Ben den Tisch.",
+        "Als es dunkel wurde, gingen wir nach Hause."
+      ],
+      "tip": "Bleib beim Schreiben einer Geschichte bei einer Zeitform, meist beim Präteritum."
+    },
+    {
+      "id": "ueberblick",
+      "title": "Auf einen Blick",
+      "text": [
+        "So sieht das Verb „spielen“ in allen vier Zeitformen aus:"
+      ],
+      "examples": [
+        "Präsens: ich spiele",
+        "Präteritum: ich spielte",
+        "Perfekt: ich habe gespielt",
+        "Futur: ich werde spielen"
+      ],
+      "tip": null
+    }
+  ],
+  "sources": [
+    {
+      "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+      "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+      "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Tempus",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Formenbestand des Tempussystems",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    },
+    {
+      "label": "grammis: Hilfsverb",
+      "url": "https://grammis.ids-mannheim.de/progr@mm/5216",
+      "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "status": "published",
+  "review": {
+    "reviewedAt": "2026-12-09",
+    "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+    "checks": {
+      "factual": true,
+      "didactic": true,
+      "answerLogic": true,
+      "duplicates": true,
+      "technical": true
+    }
+  }
+}

@@ -24,7 +24,11 @@ Zuerst `docs/ARBEITSSTAND.md` lesen: aktueller Stand, offene Punkte, Ablauf für
 
 ## Tab „Lernen“
 
-Der Tab ist für eigenständige schulische Lernthemen gedacht. Er hat keinen Bezug zu den Wissenswelten oder zum Denkraum. Bis Inhalte vorliegen, bleibt er ein Platzhalter (`src/features/academy/LearningPage.tsx`).
+Der Tab ist für eigenständige schulische Lernthemen gedacht. Er hat keinen Bezug zu den Wissenswelten oder zum Denkraum und einen eigenen Lernstand.
+
+- Maßgeblich ist der Rahmenlehrplan Berlin-Brandenburg in der für das Land Brandenburg gültigen Fassung. Inhalte nur aus der Niveaustufe, die zur Klassenstufe gehört; Sprache und Fachbegriffe passend zur Klassenstufe.
+- Neue Lerneinheiten nach `docs/ARBEITSSTAND.md`, Abschnitt „Neue Lerneinheit im Tab „Lernen““ anlegen. Die Redaktionsprüfung gilt genauso wie für Wissensaufgaben; der Rahmenlehrplan steht in den Quellen jeder Übung.
+- Dateien: `public/content/learning/units.json`, `public/content/learning/<einheit>/unit.json` und `tasks.json` (Schema 1.5, `domain: "learning"`). Oberfläche: `src/features/academy/`.
 
 ## Release
 

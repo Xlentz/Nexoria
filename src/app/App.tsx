@@ -9,6 +9,7 @@ import { ProfilePage } from '../features/profile/ProfilePage';
 import { loadProfile, saveProfile } from '../storage/profile';
 import { ErrorBoundary } from '../components/ErrorBoundary';
 import { resetAllLearningData } from '../storage/learning';
+import { LEARNING_PROGRESS_KEY } from '../features/academy/learningContent';
 import { DEFAULT_PROFILE, PAGE_META, type PageId, type UserProfile } from '../types';
 
 const validPages: PageId[] = ['start', 'wissen', 'denken', 'lernen', 'profil'];
@@ -113,6 +114,7 @@ export default function App() {
     }
     try {
       window.localStorage.removeItem('nexoria.profile.v1');
+      window.localStorage.removeItem(LEARNING_PROGRESS_KEY);
     } catch (error) {
       learningResetError ??= error;
     }

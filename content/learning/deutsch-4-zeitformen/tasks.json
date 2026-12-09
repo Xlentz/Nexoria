@@ -1,0 +1,2813 @@
+[
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:93274725-fe0f-5fbf-bb9a-c55a3a5006c0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.grundform-personalform",
+    "competenceId": "deutsch.verb.grundform",
+    "title": null,
+    "prompt": "Welche dieser Verbformen ist die Grundform?",
+    "explanation": "Die Grundform (der Infinitiv) ist die Form, die im Wörterbuch steht. Sie endet meist auf -en oder -n: laufen. „läuft“, „lief“ und „gelaufen“ sind gebeugte Formen.",
+    "difficulty": "easy",
+    "learningObjective": "Die Grundform eines Verbs von gebeugten Formen unterscheiden.",
+    "hints": [
+      "Die Grundform findest du so im Wörterbuch.",
+      "Frage dich: Wie heißt das Verb mit „wir“ im Präsens?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "läuft"
+        },
+        {
+          "id": "o2",
+          "text": "laufen"
+        },
+        {
+          "id": "o3",
+          "text": "lief"
+        },
+        {
+          "id": "o4",
+          "text": "gelaufen"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:2c76dba7-0d1a-5876-99d7-9cfd69db46c6",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.grundform-personalform",
+    "competenceId": "deutsch.verb.personalform",
+    "title": null,
+    "prompt": "Setze „schwimmen“ in der passenden Personalform im Präsens ein: Mein Bruder ___ im See.",
+    "explanation": "Zu „mein Bruder“ (er) passt die Endung -t: Mein Bruder schwimmt im See.",
+    "difficulty": "easy",
+    "learningObjective": "Verben in der passenden Personalform bilden.",
+    "hints": [
+      "Ersetze „mein Bruder“ durch „er“.",
+      "Bei „er“ endet das Verb im Präsens meist auf -t."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "schwimmt",
+      "acceptedAnswers": [
+        "schwimmt"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:0932f90c-fba9-5c92-bb8b-d6d5fcdebeb4",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.grundform-personalform",
+    "competenceId": "deutsch.verb.personalform",
+    "title": null,
+    "prompt": "Setze „lesen“ in der passenden Personalform im Präsens ein: Du ___ ein spannendes Buch.",
+    "explanation": "Bei „lesen“ ändert sich der Selbstlaut: ich lese, du liest, er liest. Weil der Wortstamm schon auf -s endet, hängt man bei „du“ nur -t an: du liest.",
+    "difficulty": "medium",
+    "learningObjective": "Verben in der passenden Personalform bilden, auch wenn sich der Wortstamm ändert.",
+    "hints": [
+      "Bei „du“ und „er“ wird aus dem e in „lesen“ ein ie.",
+      "Bei „du“ hängt man hier nur ein -t an, weil der Wortstamm schon auf -s endet."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "liest",
+      "acceptedAnswers": [
+        "liest"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:245d5fc1-3ff8-50f2-8ce0-38bde7d5c3d9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.grundform-personalform",
+    "competenceId": "deutsch.verb.personalform",
+    "title": null,
+    "prompt": "Ordne jeder Person die passende Form von „gehen“ im Präsens zu.",
+    "explanation": "ich gehe, du gehst, wir gehen, ihr geht. Die Endung des Verbs richtet sich nach der Person.",
+    "difficulty": "easy",
+    "learningObjective": "Die Personalformen eines Verbs im Präsens bilden.",
+    "hints": [
+      "Sprich die Sätze laut: „Ich gehe …“, „Du gehst …“.",
+      "Bei „wir“ sieht die Personalform aus wie die Grundform."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "ich"
+        },
+        {
+          "id": "l2",
+          "text": "du"
+        },
+        {
+          "id": "l3",
+          "text": "wir"
+        },
+        {
+          "id": "l4",
+          "text": "ihr"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "gehe"
+        },
+        {
+          "id": "r2",
+          "text": "gehst"
+        },
+        {
+          "id": "r3",
+          "text": "gehen"
+        },
+        {
+          "id": "r4",
+          "text": "geht"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        },
+        {
+          "leftId": "l4",
+          "rightId": "r4"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e3779bef-0897-5d61-bef5-382bfaab0c4b",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Lina malt ein Bild für ihre Oma.“",
+    "explanation": "„malt“ ist eine einteilige Form in der Gegenwart. Lina tut es jetzt: Präsens.",
+    "difficulty": "easy",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Passiert das jetzt, früher oder später?",
+      "Es gibt nur ein Verb und kein Hilfsverb wie „hat“ oder „wird“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:128669c6-eb2e-5fbe-8441-a7e92707b6b9",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Die Kinder spielten den ganzen Nachmittag Fußball.“",
+    "explanation": "„spielten“ hat die Endung -te(n). Das ist das Kennzeichen des Präteritums bei vielen Verben.",
+    "difficulty": "easy",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Achte auf die Endung von „spielten“.",
+      "Die Endung -te zeigt eine Vergangenheit an, die nur aus einem Wort besteht."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b7799358-2024-5892-a605-c695d2617085",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Wir sind mit dem Fahrrad zum See gefahren.“",
+    "explanation": "Das Perfekt besteht aus zwei Teilen: „sind“ (Form von „sein“) und „gefahren“.",
+    "difficulty": "easy",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Wie viele Teile hat das Verb in diesem Satz?",
+      "Eine Form von „haben“ oder „sein“ plus „ge…“ ergibt diese Zeitform."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:0f0ae72f-df04-59c3-8551-19ff0bf9214e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Morgen werde ich mein Zimmer aufräumen.“",
+    "explanation": "„werde … aufräumen“: eine Form von „werden“ und die Grundform. So bildet man das Futur.",
+    "difficulty": "easy",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Welches Hilfsverb steht im Satz?",
+      "„werden“ + Grundform zeigt etwas an, das noch kommt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:8ceb05c2-d9f7-5099-9471-14d6b43cc45f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Der Hund bellte laut am Gartenzaun.“",
+    "explanation": "„bellte“ besteht aus einem Wort und hat die Endung -te: Präteritum.",
+    "difficulty": "easy",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Ist das Verb ein Wort oder zwei?",
+      "Achte auf die Endung -te."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:18f54cd1-faab-50f8-8fad-e8c7c625ac95",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Ich habe mein Pausenbrot vergessen.“",
+    "explanation": "„habe … vergessen“ ist zweiteilig: eine Form von „haben“ und eine zweite Verbform am Satzende. Das ist das Perfekt. Bei „vergessen“ fehlt das „ge-“, weil das Verb schon mit „ver-“ beginnt.",
+    "difficulty": "medium",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Suche alle Teile des Verbs im Satz.",
+      "„habe“ ist hier ein Hilfsverb."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:924fbc22-e8c7-55f0-a4a7-f90da5b45ed2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Nächste Woche wird unsere Klasse den Zoo besuchen.“",
+    "explanation": "„wird … besuchen“: Form von „werden“ + Grundform. Das ist das Futur.",
+    "difficulty": "easy",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Welche zwei Teile gehören zum Verb?",
+      "Die Grundform „besuchen“ steht am Satzende."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:40740658-2cd2-5b17-9757-cca077d7fd21",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Jeden Morgen frühstückt Paul mit seiner Schwester.“",
+    "explanation": "Das Präsens steht auch für Dinge, die immer wieder passieren. „frühstückt“ ist Präsens.",
+    "difficulty": "medium",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "„Jeden Morgen“ beschreibt eine Gewohnheit.",
+      "Das Verb hat nur einen Teil und keine Endung -te."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4c4ba405-f965-5f00-9a08-01dc18abf04e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Gestern sind wir ins Kino gegangen.“",
+    "explanation": "„Gestern“ zeigt nur, dass es vorbei ist. Ob Präteritum oder Perfekt, erkennst du an der Verbform: „sind … gegangen“ ist zweiteilig, also Perfekt.",
+    "difficulty": "hard",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Das Signalwort allein reicht hier nicht. Schau dir die Verbform an.",
+      "Hat das Verb einen oder zwei Teile?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:852c6604-0d26-5d07-83f6-13b65efb0bfb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Tim lief schnell zur Haltestelle.“",
+    "explanation": "„lief“ ist das Präteritum von „laufen“. Bei manchen Verben ändert sich im Präteritum der Selbstlaut: laufen – lief.",
+    "difficulty": "medium",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Wie heißt die Grundform von „lief“?",
+      "Es gibt kein Hilfsverb, und „lief“ ist nicht die Form von jetzt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b360f60b-8bad-5a51-97e3-d5058351ec44",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Oma wird am Wochenende einen Kuchen mitbringen.“",
+    "explanation": "„wird … mitbringen“ ist Futur: Form von „werden“ + Grundform.",
+    "difficulty": "medium",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Welche Form von „werden“ steht im Satz?",
+      "Die Grundform steht ganz am Ende des Satzes."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:107109b1-232f-5be9-906a-a82eafd2dea2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "In welcher Zeitform steht der Satz? „Gerade schreibt Mia einen Brief an ihre Freundin.“",
+    "explanation": "„Gerade“ und „schreibt“ zeigen: Es passiert jetzt. Präsens.",
+    "difficulty": "medium",
+    "learningObjective": "Die Zeitform eines Satzes an der Verbform erkennen.",
+    "hints": [
+      "Was bedeutet „gerade“?",
+      "Das Verb besteht aus einem Teil."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b7ac0e5a-5f9b-5fce-a149-a979ae15a112",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "Welcher Satz steht im Futur?",
+    "explanation": "Nur „werde … helfen“ ist aus „werden“ und der Grundform gebildet. Das ist das Futur.",
+    "difficulty": "medium",
+    "learningObjective": "Das Futur an „werden“ + Grundform erkennen.",
+    "hints": [
+      "Suche den Satz mit einer Form von „werden“.",
+      "Im Futur steht die Grundform am Satzende."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ich werde dir helfen."
+        },
+        {
+          "id": "o2",
+          "text": "Ich half dir gern."
+        },
+        {
+          "id": "o3",
+          "text": "Ich habe dir geholfen."
+        },
+        {
+          "id": "o4",
+          "text": "Ich helfe dir jetzt."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:fb32b4fb-2723-54c9-b968-e5dbd2d68d93",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-erkennen",
+    "title": null,
+    "prompt": "Welcher Satz steht im Präteritum?",
+    "explanation": "„lachte“ hat die Endung -te und besteht aus einem Wort. Das ist das Präteritum.",
+    "difficulty": "medium",
+    "learningObjective": "Das Präteritum von anderen Zeitformen unterscheiden.",
+    "hints": [
+      "Das Präteritum hat keinen Hilfsverb-Teil.",
+      "Achte auf die Endung -te."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Sie hat laut gelacht."
+        },
+        {
+          "id": "o2",
+          "text": "Sie lachte sehr laut."
+        },
+        {
+          "id": "o3",
+          "text": "Sie wird laut lachen."
+        },
+        {
+          "id": "o4",
+          "text": "Sie lacht ganz laut."
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:14dca30a-c749-5a12-8ab4-2cf798fd2363",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-verwenden",
+    "title": null,
+    "prompt": "„Es war einmal ein König, der hatte drei Töchter.“ In welcher Zeitform werden Märchen meistens erzählt?",
+    "explanation": "Märchen und viele andere Geschichten werden schriftlich im Präteritum erzählt: „war“, „hatte“.",
+    "difficulty": "medium",
+    "learningObjective": "Wissen, dass schriftliche Erzählungen meist im Präteritum stehen.",
+    "hints": [
+      "Schau dir „war“ und „hatte“ an.",
+      "Wie heißen die Formen von „sein“ und „haben“ in der Gegenwart?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o2"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:ea94ad67-dcde-560d-bd27-8a03c79a6592",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.erkennen",
+    "competenceId": "deutsch.verb.zeitform-verwenden",
+    "title": null,
+    "prompt": "Jonas erzählt seiner Freundin in der Pause von seinem Wochenende. Welche Zeitform benutzt er dabei meistens?",
+    "explanation": "Wenn wir mündlich von Vergangenem erzählen, benutzen wir meist das Perfekt: „Ich habe Fußball gespielt.“ In geschriebenen Geschichten steht meist das Präteritum.",
+    "difficulty": "hard",
+    "learningObjective": "Wissen, dass beim mündlichen Erzählen meist das Perfekt verwendet wird.",
+    "hints": [
+      "Wie erzählst du selbst von gestern? „Ich habe …“",
+      "Das Wochenende ist vorbei. Gesucht ist die Vergangenheitsform beim Sprechen."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Präsens"
+        },
+        {
+          "id": "o2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "o3",
+          "text": "Perfekt"
+        },
+        {
+          "id": "o4",
+          "text": "Futur"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5f859c8f-3da3-5981-a813-a045ac009a7e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.praeteritum-bilden",
+    "title": null,
+    "prompt": "Setze „lachen“ im Präteritum ein: Gestern ___ wir viel.",
+    "explanation": "Regelmäßige Verben bekommen im Präteritum -te: wir lachten.",
+    "difficulty": "easy",
+    "learningObjective": "Das Präteritum regelmäßiger Verben bilden.",
+    "hints": [
+      "Hänge an den Wortstamm „lach“ die Endung für „wir“ an.",
+      "Die Endung ist -ten: wir spielten, wir lachten."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "lachten",
+      "acceptedAnswers": [
+        "lachten"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:553a59b1-4a69-5db7-9e10-488c4083828e",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.praeteritum-bilden",
+    "title": null,
+    "prompt": "Setze „laufen“ im Präteritum ein: Tom ___ schnell nach Hause.",
+    "explanation": "„laufen“ ist ein unregelmäßiges Verb: laufen – lief – gelaufen.",
+    "difficulty": "medium",
+    "learningObjective": "Das Präteritum unregelmäßiger Verben bilden.",
+    "hints": [
+      "„laufen“ bekommt im Präteritum keine Endung -te.",
+      "Der Selbstlaut ändert sich zu „ie“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "lief",
+      "acceptedAnswers": [
+        "lief"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:81d2909d-1bef-53a1-8328-bb0f25bdeb34",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.praeteritum-bilden",
+    "title": null,
+    "prompt": "Setze „singen“ im Präteritum ein: Die Klasse ___ ein Lied.",
+    "explanation": "„singen“ ist unregelmäßig: singen – sang – gesungen.",
+    "difficulty": "medium",
+    "learningObjective": "Das Präteritum unregelmäßiger Verben bilden.",
+    "hints": [
+      "Aus dem i in „singen“ wird im Präteritum ein anderer Selbstlaut.",
+      "Der Selbstlaut wird zu „a“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "sang",
+      "acceptedAnswers": [
+        "sang"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:89053541-52d9-5b30-bd77-c4b9b129d7bb",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.praeteritum-bilden",
+    "title": null,
+    "prompt": "Setze „gehen“ im Präteritum ein: Ich ___ früh ins Bett.",
+    "explanation": "„gehen“ ist unregelmäßig: gehen – ging – gegangen.",
+    "difficulty": "medium",
+    "learningObjective": "Das Präteritum unregelmäßiger Verben bilden.",
+    "hints": [
+      "„gehen“ bekommt im Präteritum keine Endung -te.",
+      "Die Form hat vier Buchstaben und beginnt mit „g“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "ging",
+      "acceptedAnswers": [
+        "ging"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:6d16c2cb-ece2-5647-8d49-f8f6b7dae796",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.perfekt-bilden",
+    "title": null,
+    "prompt": "Ergänze das Perfekt von „bauen“: Wir haben eine Sandburg ___.",
+    "explanation": "Bei regelmäßigen Verben bildet man die Perfekt-Form mit ge- und -t: bauen – gebaut.",
+    "difficulty": "easy",
+    "learningObjective": "Die zweite Verbform für das Perfekt bilden.",
+    "hints": [
+      "Die Form beginnt mit „ge“.",
+      "Wie bei „spielen – gespielt“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "gebaut",
+      "acceptedAnswers": [
+        "gebaut"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:5fef68fc-86f8-5554-ae89-e245217143a7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.perfekt-bilden",
+    "title": null,
+    "prompt": "Ergänze das Perfekt von „springen“: Ich bin über den Bach ___.",
+    "explanation": "„springen“ ist unregelmäßig: springen – sprang – gesprungen.",
+    "difficulty": "medium",
+    "learningObjective": "Die Perfekt-Form unregelmäßiger Verben bilden.",
+    "hints": [
+      "Die Form beginnt mit „ge“ und endet auf „en“.",
+      "Der Selbstlaut ändert sich zu „u“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "gesprungen",
+      "acceptedAnswers": [
+        "gesprungen"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:000039ff-5cd2-51ef-81b1-de351c640458",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.perfekt-hilfsverb",
+    "title": null,
+    "prompt": "Ergänze „haben“ oder „sein“ in der passenden Form: Lisa ___ nach Berlin gefahren.",
+    "explanation": "Bei Verben der Bewegung von einem Ort zum anderen bildet man das Perfekt meist mit „sein“: Lisa ist nach Berlin gefahren.",
+    "difficulty": "medium",
+    "learningObjective": "Entscheiden, ob das Perfekt mit „haben“ oder „sein“ gebildet wird.",
+    "hints": [
+      "Lisa bewegt sich von einem Ort zu einem anderen.",
+      "Bei Ortswechsel nimmt man meist „sein“. Welche Form passt zu „Lisa“?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Hilfsverb",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5216",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "ist",
+      "acceptedAnswers": [
+        "ist"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:13df8c6d-437c-5d68-8ed8-2b66b6779d34",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.perfekt-hilfsverb",
+    "title": null,
+    "prompt": "Ergänze „haben“ oder „sein“ in der passenden Form: Wir ___ einen Kuchen gebacken.",
+    "explanation": "Die meisten Verben bilden das Perfekt mit „haben“: Wir haben einen Kuchen gebacken.",
+    "difficulty": "medium",
+    "learningObjective": "Entscheiden, ob das Perfekt mit „haben“ oder „sein“ gebildet wird.",
+    "hints": [
+      "Beim Backen bewegt man sich nicht von einem Ort zum anderen.",
+      "Welche Form von „haben“ passt zu „wir“?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Hilfsverb",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5216",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "haben",
+      "acceptedAnswers": [
+        "haben"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:c21f0167-567a-515e-8659-0180e5b1ed86",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.perfekt-hilfsverb",
+    "title": null,
+    "prompt": "Welcher Satz ist richtig gebildet?",
+    "explanation": "Beim Einschlafen verändert sich der Zustand: Das Baby war wach und schläft dann. Bei solchen Verben bildet man das Perfekt mit „sein“.",
+    "difficulty": "hard",
+    "learningObjective": "Das Perfekt bei Verben der Veränderung mit „sein“ bilden.",
+    "hints": [
+      "Im Perfekt steht eine Form von „haben“ oder „sein“.",
+      "Wach → schlafend: Der Zustand ändert sich."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Hilfsverb",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5216",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Das Baby ist eingeschlafen."
+        },
+        {
+          "id": "o2",
+          "text": "Das Baby hat eingeschlafen."
+        },
+        {
+          "id": "o3",
+          "text": "Das Baby wird eingeschlafen."
+        },
+        {
+          "id": "o4",
+          "text": "Das Baby war einschlafen."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:0536e660-3c0d-5b5a-9358-8c961a545929",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.futur-bilden",
+    "title": null,
+    "prompt": "Setze die passende Form von „werden“ ein: Ihr ___ das Spiel bestimmt gewinnen.",
+    "explanation": "Das Futur bildet man mit „werden“ und der Grundform. Zu „ihr“ gehört „werdet“.",
+    "difficulty": "easy",
+    "learningObjective": "Das Futur mit der passenden Form von „werden“ bilden.",
+    "hints": [
+      "ich werde, du wirst, er wird, wir werden, ihr …",
+      "Bei „ihr“ endet das Verb auf -t."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "short-answer",
+    "payload": {
+      "expectedAnswer": "werdet",
+      "acceptedAnswers": [
+        "werdet"
+      ],
+      "normalization": [
+        "trim",
+        "collapse-whitespace",
+        "case-insensitive"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:172ea2ac-ba7a-5def-88e1-118de71a5a90",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.umformen",
+    "competenceId": "deutsch.verb.zeitform-umformen",
+    "title": null,
+    "prompt": "Wie heißt der Satz „Ich esse einen Apfel.“ im Perfekt?",
+    "explanation": "Perfekt: Form von „haben“ + ge-Form am Satzende. „essen“ ist unregelmäßig: gegessen. „geesst“ gibt es nicht, und beim Essen bewegt man sich nicht von einem Ort zum anderen, also „haben“, nicht „sein“.",
+    "difficulty": "medium",
+    "learningObjective": "Einen Satz vom Präsens ins Perfekt setzen.",
+    "hints": [
+      "Du brauchst eine Form von „haben“ oder „sein“ und eine Form mit „ge-“.",
+      "„essen“ ist unregelmäßig. Die ge-Form endet auf -en."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Ich habe einen Apfel gegessen."
+        },
+        {
+          "id": "o2",
+          "text": "Ich bin einen Apfel gegessen."
+        },
+        {
+          "id": "o3",
+          "text": "Ich habe einen Apfel geesst."
+        },
+        {
+          "id": "o4",
+          "text": "Ich werde einen Apfel essen."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:abfafb7f-f789-54e7-b94e-75be5ff65dc2",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.umformen",
+    "competenceId": "deutsch.verb.zeitform-umformen",
+    "title": null,
+    "prompt": "Wie heißt der Satz „Wir spielen im Garten.“ im Futur?",
+    "explanation": "Futur: Form von „werden“ + Grundform am Satzende: Wir werden im Garten spielen. „gespielt“ ist keine Grundform.",
+    "difficulty": "medium",
+    "learningObjective": "Einen Satz vom Präsens ins Futur setzen.",
+    "hints": [
+      "Zu „wir“ gehört „werden“.",
+      "Am Satzende steht die Grundform, so wie im Wörterbuch."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Wir werden im Garten spielen."
+        },
+        {
+          "id": "o2",
+          "text": "Wir spielten im Garten."
+        },
+        {
+          "id": "o3",
+          "text": "Wir werden im Garten gespielt."
+        },
+        {
+          "id": "o4",
+          "text": "Wir haben im Garten gespielt."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e55edde1-778a-5508-a13c-b4faac77a291",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.umformen",
+    "competenceId": "deutsch.verb.zeitform-umformen",
+    "title": null,
+    "prompt": "Wie heißt der Satz „Der Vogel fliegt über das Haus.“ im Präteritum?",
+    "explanation": "„fliegen“ ist unregelmäßig: fliegen – flog – geflogen. „fliegte“ gibt es nicht. „ist … geflogen“ ist Perfekt, „wird … fliegen“ ist Futur.",
+    "difficulty": "hard",
+    "learningObjective": "Einen Satz vom Präsens ins Präteritum setzen.",
+    "hints": [
+      "Das Präteritum braucht kein Hilfsverb.",
+      "„fliegen“ ist unregelmäßig: Aus „ie“ wird „o“."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Der Vogel flog über das Haus."
+        },
+        {
+          "id": "o2",
+          "text": "Der Vogel fliegte über das Haus."
+        },
+        {
+          "id": "o3",
+          "text": "Der Vogel ist über das Haus geflogen."
+        },
+        {
+          "id": "o4",
+          "text": "Der Vogel wird über das Haus fliegen."
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:6fa421bc-3ba4-5c24-a911-7e481de46c37",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.signalwoerter",
+    "competenceId": "deutsch.verb.zeitstufe",
+    "title": null,
+    "prompt": "Ordne jedem Signalwort die passende Zeit zu.",
+    "explanation": "Signalwörter zeigen, wann etwas geschieht: gestern (vorbei), jetzt (gerade), nächstes Jahr (kommt noch).",
+    "difficulty": "easy",
+    "learningObjective": "Signalwörter einer Zeit zuordnen.",
+    "hints": [
+      "Was ist schon vorbei, was passiert gerade, was kommt noch?",
+      "„nächstes Jahr“ liegt noch vor uns."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "gestern"
+        },
+        {
+          "id": "l2",
+          "text": "jetzt"
+        },
+        {
+          "id": "l3",
+          "text": "nächstes Jahr"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Vergangenheit"
+        },
+        {
+          "id": "r2",
+          "text": "Gegenwart"
+        },
+        {
+          "id": "r3",
+          "text": "Zukunft"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:b9f09c75-16a1-527d-adf7-2a129765764f",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.begriffe",
+    "competenceId": "deutsch.verb.fachbegriffe",
+    "title": null,
+    "prompt": "Ordne jedem deutschen Namen den Fachbegriff zu.",
+    "explanation": "Gegenwart = Präsens, Vergangenheit = Präteritum, Zukunft = Futur. Das Perfekt ist eine weitere Form, mit der man über Vergangenes spricht.",
+    "difficulty": "easy",
+    "learningObjective": "Die deutschen Namen und Fachbegriffe der Zeitformen verbinden.",
+    "hints": [
+      "„Futur“ klingt wie das englische Wort „future“.",
+      "Das Präsens ist die Zeitform für jetzt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "matching",
+    "payload": {
+      "leftItems": [
+        {
+          "id": "l1",
+          "text": "Gegenwart"
+        },
+        {
+          "id": "l2",
+          "text": "Vergangenheit"
+        },
+        {
+          "id": "l3",
+          "text": "Zukunft"
+        }
+      ],
+      "rightItems": [
+        {
+          "id": "r1",
+          "text": "Präsens"
+        },
+        {
+          "id": "r2",
+          "text": "Präteritum"
+        },
+        {
+          "id": "r3",
+          "text": "Futur"
+        }
+      ],
+      "correctPairs": [
+        {
+          "leftId": "l1",
+          "rightId": "r1"
+        },
+        {
+          "leftId": "l2",
+          "rightId": "r2"
+        },
+        {
+          "leftId": "l3",
+          "rightId": "r3"
+        }
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:7f7f411d-98d7-51c7-8490-68fba070cfc1",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.signalwoerter",
+    "competenceId": "deutsch.verb.zeitstufe",
+    "title": null,
+    "prompt": "Welches Wort passt in die Lücke? „___ regnete es den ganzen Tag.“",
+    "explanation": "„regnete“ steht im Präteritum, also ist es schon vorbei. Nur „Gestern“ passt zur Vergangenheit.",
+    "difficulty": "easy",
+    "learningObjective": "Signalwörter passend zur Zeitform verwenden.",
+    "hints": [
+      "In welcher Zeitform steht „regnete“?",
+      "Gesucht ist ein Wort für die Vergangenheit."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Tempus",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/6905",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "Gestern"
+        },
+        {
+          "id": "o2",
+          "text": "Morgen"
+        },
+        {
+          "id": "o3",
+          "text": "Übermorgen"
+        },
+        {
+          "id": "o4",
+          "text": "Nächste Woche"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:012fbe49-0016-5429-904b-6289a79f63fe",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.abfolge",
+    "competenceId": "deutsch.verb.zeitliche-abfolge",
+    "title": null,
+    "prompt": "Bringe die Sätze in die richtige Reihenfolge.",
+    "explanation": "„Zuerst“ steht am Anfang, „zum Schluss“ am Ende. Dazwischen hilft der Inhalt: Der Teig muss in die Form, bevor er backen kann.",
+    "difficulty": "easy",
+    "learningObjective": "Zeitliche Abfolgen mit Wörtern wie „zuerst“, „dann“ und „zum Schluss“ darstellen.",
+    "hints": [
+      "Welcher Satz beginnt mit „Zuerst“?",
+      "Was muss passieren, bevor der Kuchen in den Ofen kann?"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "ordering",
+    "payload": {
+      "items": [
+        {
+          "id": "i1",
+          "text": "Zuerst haben wir den Teig gerührt."
+        },
+        {
+          "id": "i2",
+          "text": "Dann haben wir den Teig in die Form gefüllt."
+        },
+        {
+          "id": "i3",
+          "text": "Danach hat der Kuchen eine Stunde im Ofen gebacken."
+        },
+        {
+          "id": "i4",
+          "text": "Zum Schluss haben wir den Kuchen gegessen."
+        }
+      ],
+      "correctOrderIds": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:95db05d1-15d9-5582-b52c-c098c10835d0",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.abfolge",
+    "competenceId": "deutsch.verb.zeitliche-abfolge",
+    "title": null,
+    "prompt": "Bringe Emmas Morgen in die richtige Reihenfolge.",
+    "explanation": "Erst wacht Emma auf, dann steht sie auf. Jacke und Schuhe zieht sie an, bevor sie losgeht. „Am Ende“ zeigt den letzten Schritt.",
+    "difficulty": "medium",
+    "learningObjective": "Zeitliche Abfolgen mit passenden Wörtern erkennen.",
+    "hints": [
+      "Womit beginnt ein Morgen?",
+      "„Am Ende“ zeigt den letzten Schritt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "ordering",
+    "payload": {
+      "items": [
+        {
+          "id": "i1",
+          "text": "Als der Wecker klingelte, wachte Emma auf."
+        },
+        {
+          "id": "i2",
+          "text": "Dann stand sie auf."
+        },
+        {
+          "id": "i3",
+          "text": "Danach zog sie ihre Jacke und ihre Schuhe an."
+        },
+        {
+          "id": "i4",
+          "text": "Am Ende lief sie zum Schulbus."
+        }
+      ],
+      "correctOrderIds": [
+        "i1",
+        "i2",
+        "i3",
+        "i4"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:45a6a8c2-99ce-5f34-a51f-5784cf575cfc",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.abfolge",
+    "competenceId": "deutsch.verb.zeitliche-abfolge",
+    "title": null,
+    "prompt": "Welches Wort passt in die Lücke? „Wir putzen uns die Zähne, ___ wir ins Bett gehen.“",
+    "explanation": "„bevor“ zeigt, dass etwas früher passiert als etwas anderes: erst Zähne putzen, dann ins Bett.",
+    "difficulty": "medium",
+    "learningObjective": "Zeitliche Abfolgen mit Konjunktionen wie „bevor“ darstellen.",
+    "hints": [
+      "Was passiert zuerst, was danach?",
+      "Gesucht ist ein Wort, das eine Reihenfolge in der Zeit angibt."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "bevor"
+        },
+        {
+          "id": "o2",
+          "text": "weil"
+        },
+        {
+          "id": "o3",
+          "text": "obwohl"
+        },
+        {
+          "id": "o4",
+          "text": "ob"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:e47f7ed8-0cb2-5b3e-b2be-3ebb8f9eb023",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.abfolge",
+    "competenceId": "deutsch.verb.zeitliche-abfolge",
+    "title": null,
+    "prompt": "Welches Wort zeigt, dass zwei Dinge zur gleichen Zeit passieren?",
+    "explanation": "„während“ verbindet zwei Handlungen, die gleichzeitig ablaufen: Während Mama kocht, deckt Ben den Tisch.",
+    "difficulty": "medium",
+    "learningObjective": "Gleichzeitigkeit mit „während“ ausdrücken.",
+    "hints": [
+      "Drei der Wörter beschreiben eine Reihenfolge.",
+      "Bilde Sätze: „___ ich lese, hört Opa Radio.“"
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "während"
+        },
+        {
+          "id": "o2",
+          "text": "danach"
+        },
+        {
+          "id": "o3",
+          "text": "zuerst"
+        },
+        {
+          "id": "o4",
+          "text": "zum Schluss"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:88625dd6-14ac-5b41-bd4f-222e2f8a2c9c",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.abfolge",
+    "competenceId": "deutsch.verb.zeitliche-abfolge",
+    "title": null,
+    "prompt": "Mit welchem Ausdruck zeigst du, dass etwas als Letztes passiert?",
+    "explanation": "„zum Schluss“ (oder „am Ende“, „schließlich“) kündigt den letzten Schritt an.",
+    "difficulty": "easy",
+    "learningObjective": "Ausdrücke für den Abschluss einer Abfolge kennen.",
+    "hints": [
+      "„zuerst“ steht am Anfang.",
+      "Denk an das Ende einer Geschichte."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "zuerst"
+        },
+        {
+          "id": "o2",
+          "text": "anschließend"
+        },
+        {
+          "id": "o3",
+          "text": "zum Schluss"
+        },
+        {
+          "id": "o4",
+          "text": "vorher"
+        }
+      ],
+      "correctOptionIds": [
+        "o3"
+      ]
+    }
+  },
+  {
+    "schemaVersion": "1.5",
+    "id": "nexoria:learning:4c7d7259-0be3-5d66-9177-f536b11cc8f7",
+    "contentVersion": 1,
+    "locale": "de-DE",
+    "domain": "learning",
+    "categoryId": "learning.deutsch-4-zeitformen",
+    "topicId": "deutsch.zeitformen.bilden",
+    "competenceId": "deutsch.verb.perfekt-bilden",
+    "title": null,
+    "prompt": "Woraus wird das Perfekt gebildet?",
+    "explanation": "Das Perfekt ist zweiteilig: Hilfsverb „haben“ oder „sein“ + eine Form mit ge- (gespielt, gelaufen).",
+    "difficulty": "hard",
+    "learningObjective": "Wissen, wie das Perfekt gebildet wird.",
+    "hints": [
+      "Denk an „Ich habe gespielt.“",
+      "„werden“ + Grundform ist das Futur."
+    ],
+    "sources": [
+      {
+        "label": "Rahmenlehrplan Jahrgangsstufen 1–10, Teil C Deutsch (Berlin/Brandenburg), Niveaustufe C",
+        "url": "https://bildungsserver.berlin-brandenburg.de/fileadmin/bbb/unterricht/rahmenlehrplaene/Rahmenlehrplanprojekt/amtliche_Fassung/Teil_C_Deutsch_2024_02_28.pdf",
+        "publisher": "Landesinstitut für Schule und Medien Berlin-Brandenburg (LISUM)",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "label": "grammis: Formenbestand des Tempussystems",
+        "url": "https://grammis.ids-mannheim.de/progr@mm/5254",
+        "publisher": "Leibniz-Institut für Deutsche Sprache (IDS)",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "status": "published",
+    "review": {
+      "reviewedAt": "2026-12-09",
+      "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
+      "checks": {
+        "factual": true,
+        "didactic": true,
+        "answerLogic": true,
+        "duplicates": true,
+        "technical": true
+      }
+    },
+    "contentType": "single-choice",
+    "payload": {
+      "options": [
+        {
+          "id": "o1",
+          "text": "aus „haben“ oder „sein“ und einer Form wie „gespielt“"
+        },
+        {
+          "id": "o2",
+          "text": "aus „werden“ und der Grundform, zum Beispiel „spielen“"
+        },
+        {
+          "id": "o3",
+          "text": "aus nur einer Verbform mit der Endung -te am Ende"
+        },
+        {
+          "id": "o4",
+          "text": "aus der Grundform ohne ein weiteres Wort im Satz"
+        }
+      ],
+      "correctOptionIds": [
+        "o1"
+      ]
+    }
+  }
+]

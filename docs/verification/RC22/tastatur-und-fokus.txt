@@ -1,0 +1,56 @@
+Tastatur- und Fokus-Test – RC22 (inkl. Tab „Lernen“), Chromium headless 1280×900
+{
+ "pages": {
+  "#start": 16,
+  "#wissen": 16,
+  "#denken": 14,
+  "#lernen": 10,
+  "#profil": 33
+ },
+ "knowledge": [
+  {
+   "afterCheck": "div#knowledge-feedback \"Noch nicht richtig.Nächste AufgabeFleder\"",
+   "afterNext": "h2#pilot-task-title \"Aufgabe 2 von 88\""
+  },
+  {
+   "afterCheck": "div#knowledge-feedback \"Noch nicht richtig.Nächste AufgabeGeneti\"",
+   "afterNext": "h2#pilot-task-title \"Aufgabe 3 von 88\""
+  },
+  {
+   "afterCheck": "div#knowledge-feedback \"Richtig beantwortet.Nächste AufgabeDie m\"",
+   "afterNext": "h2#pilot-task-title \"Aufgabe 4 von 88\""
+  },
+  {
+   "afterCheck": "div#knowledge-feedback \"Noch nicht richtig.Nächste AufgabeKonsum\"",
+   "afterNext": "h2#pilot-task-title \"Aufgabe 5 von 88\""
+  },
+  {
+   "afterCheck": "div#knowledge-feedback \"Noch nicht richtig.Nächste AufgabeGesuch\"",
+   "afterNext": "h2#pilot-task-title \"Aufgabe 6 von 88\""
+  }
+ ],
+ "thinking": {
+  "Bereich öffnen": "h2#thinking-category-title \"Logik & Schlussfolgern\"",
+  "Starten": "h2#thinking-task-title \"L01 – Rosen und Blumen\"",
+  "Antwort prüfen": "div#thinking-feedback \"Noch nicht richtig.Alle Rosen gehören zu\"",
+  "Nächste Aufgabe": "h2#thinking-task-title \"L02 – Wer ist am langsamsten?\"",
+  "Runde beenden": "h2#thinking-category-title \"Logik & Schlussfolgern\"",
+  "Zurück": "h2#thinking-picker-title \"Wähle deinen Denkbereich\""
+ },
+ "learning": {
+  "Einheit öffnen": "h2#learning-view-title \"Zeitformen des Verbs\"",
+  "Jetzt üben": "h2#learning-task-title \"Aufgabe 1 von 10\"",
+  "Aufgabe 1 prüfen": "div#learning-feedback \"Noch nicht richtig.Nächste AufgabeRichti\"",
+  "Aufgabe 1 weiter": "h2#learning-task-title \"Aufgabe 2 von 10\"",
+  "Aufgabe 2 prüfen": "div#learning-feedback \"Richtig!Nächste AufgabeMärchen und viele\"",
+  "Aufgabe 2 weiter": "h2#learning-task-title \"Aufgabe 3 von 10\"",
+  "Aufgabe 3 prüfen": "div#learning-feedback \"Noch nicht richtig.Nächste AufgabeRichti\"",
+  "Aufgabe 3 weiter": "h2#learning-task-title \"Aufgabe 4 von 10\"",
+  "Aufgabe 4 prüfen": "div#learning-feedback \"Noch nicht richtig.Nächste AufgabeDas Pe\"",
+  "Aufgabe 4 weiter": "h2#learning-task-title \"Aufgabe 5 von 10\"",
+  "Zur Übersicht": "button#open-unit-deutsch-4-zeitformen \"Lerneinheit öffnen: Zeitformen des Verbs\""
+ },
+ "problems": [],
+ "errors": []
+}
+Exit-Code: 0

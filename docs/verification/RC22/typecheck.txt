@@ -1,0 +1,2 @@
+npm run typecheck – RC22
+OK (keine Fehler)

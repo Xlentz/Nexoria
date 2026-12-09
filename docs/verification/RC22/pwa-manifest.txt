@@ -1,0 +1,23 @@
+PWA-Manifest-Test – RC22
+{
+ "manifest": "/manifest.webmanifest",
+ "start_url": "/",
+ "scope": "/",
+ "startStatus": 200,
+ "icons": [
+  [
+   "./icons/icon-192.png",
+   200
+  ],
+  [
+   "./icons/icon-512.png",
+   200
+  ],
+  [
+   "./icons/icon-maskable-512.png",
+   200
+  ]
+ ],
+ "ok": true
+}
+Exit-Code: 0

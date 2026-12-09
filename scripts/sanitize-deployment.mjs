@@ -69,10 +69,12 @@ const filesBeforeAllowlist = await walk(contentRoot);
 let removedEditorialFiles = 0;
 for (const path of filesBeforeAllowlist) {
   const relativePath = relative(contentRoot, path).replaceAll('\\', '/');
-  const isRuntimeTaskFile = relativePath.startsWith('knowledge/') || relativePath.startsWith('logic/');
+  const isRuntimeTaskFile = relativePath.startsWith('knowledge/') || relativePath.startsWith('logic/') || relativePath.startsWith('learning/');
   const isTaskFile = isRuntimeTaskFile && relativePath.endsWith('/tasks.json');
   const isRegistry = relativePath === 'registry/category-registry.json';
-  if (!isTaskFile && !isRegistry) {
+  // Tab „Lernen“: Einheitenverzeichnis und Erklärteil je Lerneinheit.
+  const isLearningUnitFile = relativePath === 'learning/units.json' || /^learning\/[a-z0-9-]+\/unit\.json$/.test(relativePath);
+  if (!isTaskFile && !isRegistry && !isLearningUnitFile) {
     await rm(path, { force: true });
     removedEditorialFiles += 1;
   }

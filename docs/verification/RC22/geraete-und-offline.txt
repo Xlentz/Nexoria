@@ -1,0 +1,33 @@
+Geräte- und Offline-Test – RC22, Chromium headless
+{
+ "iPhone 13": {
+  "smallNavTargets": 0,
+  "knowledge": "feedback",
+  "thinkingStarted": true,
+  "errors": []
+ },
+ "iPhone SE": {
+  "smallNavTargets": 0,
+  "knowledge": "feedback",
+  "thinkingStarted": true,
+  "errors": []
+ },
+ "iPad (gen 7)": {
+  "smallNavTargets": 0,
+  "knowledge": "feedback",
+  "thinkingStarted": true,
+  "errors": []
+ },
+ "iPad (gen 7) landscape": {
+  "smallNavTargets": 0,
+  "knowledge": "feedback",
+  "thinkingStarted": true,
+  "errors": []
+ },
+ "swReady": true,
+ "swControlling": true,
+ "offlineShell": true,
+ "offlineKnowledge": "feedback",
+ "offlineUnvisitedWorld": "loaded"
+}
+Exit-Code: 0

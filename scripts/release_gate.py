@@ -32,7 +32,7 @@ def review_problem(review: object) -> str | None:
     return None
 
 def collect_inventory(root: Path = CONTENT_ROOT) -> dict:
-    files = sorted(root.glob("knowledge/*/tasks.json")) + sorted(root.glob("logic/*/tasks.json"))
+    files = sorted(root.glob("knowledge/*/tasks.json")) + sorted(root.glob("logic/*/tasks.json")) + sorted(root.glob("learning/*/tasks.json"))
     statuses: collections.Counter[str] = collections.Counter()
     total = 0
     invalid_files: list[str] = []

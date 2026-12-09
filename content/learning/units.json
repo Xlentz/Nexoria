@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "units": [
+    {
+      "id": "deutsch-4-zeitformen",
+      "subject": "Deutsch",
+      "grade": 4,
+      "title": "Zeitformen des Verbs",
+      "summary": "Präsens, Präteritum, Perfekt und Futur erkennen und bilden, Personalformen und zeitliche Abfolgen.",
+      "unitPath": "content/learning/deutsch-4-zeitformen/unit.json",
+      "tasksPath": "content/learning/deutsch-4-zeitformen/tasks.json",
+      "lessonCount": 7,
+      "taskCount": 42
+    }
+  ]
+}

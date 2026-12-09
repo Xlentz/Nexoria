@@ -98,11 +98,12 @@ class RuntimeTests(unittest.TestCase):
         self.assertIn('task.hints.slice(0, hintIndex)', self.thinking)
         self.assertIn("' wrong-answer'", self.thinking)
 
-    def test_learning_tab_stays_independent_placeholder(self):
+    def test_learning_tab_stays_independent(self):
         # Lernen ist für eigenständige schulische Lernthemen reserviert (Entscheidung des Projektverantwortlichen).
-        self.assertIn('EmptyPanel', self.learning)
-        self.assertIn('Schulische Lernthemen', self.learning)
+        # Seit RC22 enthält der Tab Lerneinheiten, bleibt aber unabhängig von Wissenswelten und Lernhistorie.
+        self.assertIn('loadLearningUnits', self.learning)
         self.assertNotIn('loadWorldSummaries', self.learning)
+        self.assertNotIn('storage/learning', self.learning)
         self.assertIn('<LearningPage />', self.app)
 
     def test_page_errors_keep_navigation(self):  # niedrig

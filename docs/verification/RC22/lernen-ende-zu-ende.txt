@@ -1,0 +1,105 @@
+Tab „Lernen“ – Ende-zu-Ende-Test RC22 (iPhone-Größe 390×844): Übersicht, Erklärteil, Übungsrunde, falsche Antwort, Wiederholung, Lernstand, Zurück-Navigation, Offline
+OK   Übersicht zeigt 42 Übungen
+OK   Übersicht zeigt 7 Erklärkarten
+OK   7 Lernkarten sichtbar
+OK   URL enthält Einheit
+OK   Fokus auf Aufgabentitel
+OK   Lernziel vor der Antwort verborgen
+OK   Aufgabe 1 gefunden: In welcher Zeitform steht der Satz? „Der Hund bell
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 2 gefunden: In welcher Zeitform steht der Satz? „Gerade schrei
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 3 gefunden: In welcher Zeitform steht der Satz? „Jeden Morgen 
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 4 gefunden: Setze „schwimmen“ in der passenden Personalform im
+OK   Rückmeldung short-answer: Noch nicht richtig.
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 5 gefunden: Wie heißt der Satz „Ich esse einen Apfel.“ im Perf
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 6 gefunden: Welches Wort passt in die Lücke? „Wir putzen uns d
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 7 gefunden: Ergänze das Perfekt von „bauen“: Wir haben eine Sa
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 8 gefunden: Setze „lesen“ in der passenden Personalform im Prä
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 9 gefunden: Woraus wird das Perfekt gebildet?
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 10 gefunden: In welcher Zeitform steht der Satz? „Gestern sind 
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Ergebnis 9 von 10
+OK   Lernstand gespeichert (9 gelöst)
+OK   Wiederholungsrunde mit 1 Aufgabe
+OK   Neue Runde beginnt mit ungelöster Aufgabe
+OK   Browser-Zurück funktioniert
+OK   Offline: Erklärteil lädt
+OK   Offline: Übungen laden
+OK   Kein seitliches Verrutschen (390 px)
+OK   Keine Konsolenfehler 
+ALLE PRÜFUNGEN BESTANDEN
+Exit-Code: 0
+
+Alle 42 Übungen mit der hinterlegten Lösung lösbar (5 Runden):
+OK   single-choice: Welcher Satz steht im Präteritum?
+OK   ordering: Bringe Emmas Morgen in die richtige Reihenfolge.
+OK   single-choice: In welcher Zeitform steht der Satz? „Tim lief schnell zur Ha
+OK   short-answer: Setze „schwimmen“ in der passenden Personalform im Präsens e
+OK   matching: Ordne jedem Signalwort die passende Zeit zu.
+OK   single-choice: „Es war einmal ein König, der hatte drei Töchter.“ In welche
+OK   single-choice: Jonas erzählt seiner Freundin in der Pause von seinem Wochen
+OK   single-choice: In welcher Zeitform steht der Satz? „Ich habe mein Pausenbro
+OK   single-choice: In welcher Zeitform steht der Satz? „Lina malt ein Bild für 
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Lisa ___ 
+OK   single-choice: In welcher Zeitform steht der Satz? „Der Hund bellte laut am
+OK   single-choice: In welcher Zeitform steht der Satz? „Oma wird am Wochenende 
+OK   single-choice: In welcher Zeitform steht der Satz? „Nächste Woche wird unse
+OK   single-choice: In welcher Zeitform steht der Satz? „Wir sind mit dem Fahrra
+OK   short-answer: Setze „singen“ im Präteritum ein: Die Klasse ___ ein Lied.
+OK   single-choice: Welche dieser Verbformen ist die Grundform?
+OK   single-choice: Welches Wort passt in die Lücke? „Wir putzen uns die Zähne, 
+OK   single-choice: Mit welchem Ausdruck zeigst du, dass etwas als Letztes passi
+OK   single-choice: Welches Wort zeigt, dass zwei Dinge zur gleichen Zeit passie
+OK   single-choice: Wie heißt der Satz „Wir spielen im Garten.“ im Futur?
+OK   single-choice: In welcher Zeitform steht der Satz? „Jeden Morgen frühstückt
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Wir ___ e
+OK   single-choice: In welcher Zeitform steht der Satz? „Die Kinder spielten den
+OK   single-choice: Woraus wird das Perfekt gebildet?
+OK   single-choice: Welcher Satz steht im Futur?
+OK   short-answer: Ergänze das Perfekt von „bauen“: Wir haben eine Sandburg ___
+OK   single-choice: In welcher Zeitform steht der Satz? „Gestern sind wir ins Ki
+OK   single-choice: In welcher Zeitform steht der Satz? „Morgen werde ich mein Z
+OK   matching: Ordne jedem deutschen Namen den Fachbegriff zu.
+OK   short-answer: Setze „lesen“ in der passenden Personalform im Präsens ein: 
+OK   ordering: Bringe die Sätze in die richtige Reihenfolge.
+OK   single-choice: In welcher Zeitform steht der Satz? „Gerade schreibt Mia ein
+OK   single-choice: Wie heißt der Satz „Ich esse einen Apfel.“ im Perfekt?
+OK   matching: Ordne jeder Person die passende Form von „gehen“ im Präsens 
+OK   single-choice: Welches Wort passt in die Lücke? „___ regnete es den ganzen 
+OK   short-answer: Setze „lachen“ im Präteritum ein: Gestern ___ wir viel.
+OK   single-choice: Welcher Satz ist richtig gebildet?
+OK   short-answer: Setze „laufen“ im Präteritum ein: Tom ___ schnell nach Hause
+OK   short-answer: Setze die passende Form von „werden“ ein: Ihr ___ das Spiel 
+OK   single-choice: Wie heißt der Satz „Der Vogel fliegt über das Haus.“ im Prät
+OK   short-answer: Ergänze das Perfekt von „springen“: Ich bin über den Bach __
+OK   short-answer: Setze „gehen“ im Präteritum ein: Ich ___ früh ins Bett.
+OK   matching: Ordne jedem Signalwort die passende Zeit zu.
+OK   single-choice: Welches Wort passt in die Lücke? „___ regnete es den ganzen 
+OK   single-choice: In welcher Zeitform steht der Satz? „Gerade schreibt Mia ein
+OK   single-choice: Welche dieser Verbformen ist die Grundform?
+OK   short-answer: Setze „schwimmen“ in der passenden Personalform im Präsens e
+OK   single-choice: In welcher Zeitform steht der Satz? „Die Kinder spielten den
+OK   short-answer: Setze „singen“ im Präteritum ein: Die Klasse ___ ein Lied.
+OK   single-choice: In welcher Zeitform steht der Satz? „Der Hund bellte laut am
+OK   alle 42 gelöst (42)
+{"single-choice":31,"ordering":2,"short-answer":13,"matching":4}
+OK   keine Fehler
+ALLE PRÜFUNGEN BESTANDEN
+Exit-Code: 0

@@ -42,7 +42,7 @@ export const PAGE_META: Record<PageId, { label: string; title: string; descripti
   lernen: {
     label: 'Lernen',
     title: 'Lernakademie',
-    description: 'Schulische Lernthemen – eigene Lernbereiche, die schrittweise ergänzt werden.',
+    description: 'Schulische Lernthemen nach dem Rahmenlehrplan: erst erklären, dann üben.',
   },
   profil: {
     label: 'Profil',

@@ -10,6 +10,7 @@ BASE = Path(__file__).resolve().parents[1]
 SCHEMA_PATHS = {
     "1.3": BASE / "schemas/content.schema.json",
     "1.4": BASE / "schemas/content-1.4.schema.json",
+    "1.5": BASE / "schemas/content-1.5.schema.json",
 }
 REGISTRY_PATH = BASE / "public/content/registry/category-registry.json"
 

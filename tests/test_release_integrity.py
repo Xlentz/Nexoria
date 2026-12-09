@@ -52,10 +52,10 @@ class ReleaseIntegrityTests(unittest.TestCase):
 
     def test_public_runtime_inventory_contains_only_published_or_retired_records(self):
         inventory = collect_inventory()
-        self.assertEqual(inventory["files"], 12)
-        self.assertEqual(inventory["tasks"], 842)
-        self.assertEqual(inventory["uniqueIds"], 842)
-        self.assertEqual(inventory["statuses"].get("published", 0), 808)
+        self.assertEqual(inventory["files"], 13)
+        self.assertEqual(inventory["tasks"], 884)
+        self.assertEqual(inventory["uniqueIds"], 884)
+        self.assertEqual(inventory["statuses"].get("published", 0), 850)
         self.assertEqual(inventory["statuses"].get("retired", 0), 34)
         self.assertEqual(inventory["awaitingPublication"], 0)
         self.assertEqual(inventory["invalidFiles"], [])

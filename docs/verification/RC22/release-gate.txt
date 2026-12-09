@@ -1,0 +1,4 @@
+npm run release:gate – RC22
+Content-Dateien: 13 | Aufgaben: 884 | eindeutige IDs: 884
+Statusverteilung: published=850, retired=34
+PRODUKTIONS-GATE: PASS
