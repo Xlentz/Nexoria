@@ -59,13 +59,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "f398b4a0db0ca556a481e41a8cb2ad0e11df40d489fa9a20614067264df61a9f",
-      "sizeBytes": 14349
+      "sha256": "65f3b51bde7ea9dc283aabdb52682faf5dc179037a61c740d4b013998cd91e2e",
+      "sizeBytes": 14486
     },
     {
       "path": "RELEASE-GATE-CHECKLIST.md",
-      "sha256": "32a99eb2a23778f44170870f8568338169a6afc810c017491dff4c7fe36a52c7",
-      "sizeBytes": 9571
+      "sha256": "99dfdb5d0a7885b39942929d05ba1378f91662743df559a446eb91906872c4bb",
+      "sizeBytes": 9608
     },
     {
       "path": "RELEASE-NOTES-V0.9.6-RC13.md",
@@ -539,8 +539,8 @@
     },
     {
       "path": "docs/ARBEITSSTAND.md",
-      "sha256": "4a341364f95a049834970ebc80a3a4cf287ffcab3a8783c57ae00ad03fedb8f0",
-      "sizeBytes": 4997
+      "sha256": "79ac5b902a2e494ad177bd41d45233244b550f436890540028a1dcbe1839b6ab",
+      "sizeBytes": 5093
     },
     {
       "path": "docs/BUGFIX-BLANKER-BILDSCHIRM-V0.2.2.md",

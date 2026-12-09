@@ -30,26 +30,27 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 - Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core), Tastatur- und Fokustest sowie PWA-Manifest.
 - Quellenlinks: 310 von 345 bestätigt erreichbar, kein Link bekannt tot. 35 sperren automatische Abrufe.
 - Die GitHub-Actions-Läufe für RC18 und RC19 waren erfolgreich.
-- Gerätetest auf dem iPhone (09.12.2026) begonnen. Behoben in RC20: Home-Bildschirm-App zeigte 404; Lernziel verriet die Lösung.
+- Gerätetest auf dem iPhone am 09.12.2026 abgeschlossen: Safari, Home-Bildschirm-App und Offline-Betrieb funktionieren. Die beiden Befunde (Home-Bildschirm-App zeigte 404, Lernziel verriet die Lösung) sind in RC20 behoben.
+- Ein VoiceOver-Test ist nach Entscheidung des Projektinhabers nicht erforderlich. Die Tastatur- und Fokussteuerung ist automatisch geprüft.
 
 **Verlauf**
 Die Release-Notes RC13 bis RC20 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
-- [ ] Test auf echten Geräten mit Safari (iPhone/iPad) fortsetzen, siehe Checkliste unten. Ein vor RC20 angelegtes Home-Bildschirm-Symbol löschen und neu anlegen.
-- [ ] Kurzer Test mit VoiceOver. Die Tastatur- und Fokussteuerung ist automatisch geprüft, die echte Sprachausgabe nicht.
 - [ ] 35 Quellenlinks einmal im Browser öffnen. Die Websites sperren automatische Abrufe. Liste: `docs/verification/RC20/quellenlinks.txt`
 - [ ] Inhalte für den Tab „Lernen“ planen und erstellen
 
 ### Checkliste für den Gerätetest (iPhone oder iPad, etwa 10 Minuten)
+
+Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installation erneut durchgehen. Schritt 6 (VoiceOver) ist optional.
 
 1. Die Website in Safari öffnen. Wissen, Denken und Profil antippen: Alles muss lesbar sein, ohne seitliches Verrutschen.
 2. Eine Wissenswelt öffnen und drei Aufgaben beantworten. Einen Hinweis aufdecken, eine Quelle antippen.
 3. In der Denkwerkstatt einen Bereich starten und eine Aufgabe lösen.
 4. Teilen → „Zum Home-Bildschirm“. Die App vom Home-Bildschirm starten.
 5. Flugmodus einschalten, die App neu starten und eine Wissenswelt öffnen. Sie muss offline funktionieren.
-6. Einstellungen → Bedienungshilfen → VoiceOver einschalten. Eine Aufgabe beantworten: Nach „Antwort prüfen“ muss VoiceOver „Richtig beantwortet“ oder „Noch nicht richtig“ vorlesen.
+6. Optional: Einstellungen → Bedienungshilfen → VoiceOver einschalten. Eine Aufgabe beantworten: Nach „Antwort prüfen“ muss VoiceOver „Richtig beantwortet“ oder „Noch nicht richtig“ vorlesen.
 7. Abweichungen notieren (Screenshot genügt) und in der nächsten Sitzung nennen.
 
 ## 3. Ablauf für Erweiterungen

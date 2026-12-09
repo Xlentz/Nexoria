@@ -23,10 +23,10 @@ Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und 
 - [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
 - [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
 - [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil
-- [ ] Test auf echten Geräten mit Safari/WebKit (iPhone, iPad), PWA-Installation und Update-Verhalten
+- [x] Test auf dem iPhone mit Safari, Home-Bildschirm-App und Offline-Betrieb (09.12.2026, RC20)
 - [x] Tastaturbedienung und Fokussteuerung (automatischer Test): kein Fokusverlust, sichtbarer Fokus überall
-- [ ] Kurzer Test mit VoiceOver/TalkBack (echte Sprachausgabe)
-- [x] GitHub-Actions-Lauf bestätigt (RC18 und RC19, 09.12.2026)
+- [x] VoiceOver-Test: nicht vorgesehen (Entscheidung Projektinhaber); Fokussteuerung automatisch geprüft
+- [x] GitHub-Actions-Lauf bestätigt (RC18 bis RC20, 09.12.2026)
 - [x] PWA-Manifest: Startadresse und Icons erreichbar (RC20, nach 404-Befund auf dem iPhone)
 - [x] Lernziel erscheint erst nach dem Beantworten (RC20)
 

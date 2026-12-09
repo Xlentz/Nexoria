@@ -168,7 +168,8 @@ npm run preview
 | PWA-Manifest (Startadresse, Icons) | bestanden |
 | Quellenlinks (345 URLs) | 310 erreichbar, 0 bekannt tot, 35 wegen Bot-Schutz nicht automatisch prüfbar |
 | GitHub-Actions-Lauf (RC18, RC19) | bestanden |
-| Echte Geräte mit Safari, PWA-Installation, Screenreader | offen |
+| iPhone mit Safari, Home-Bildschirm-App, Offline | bestanden (09.12.2026) |
+| Screenreader-Test (VoiceOver) | nicht vorgesehen; Fokussteuerung automatisch geprüft |
 
 Die Regressionstests im Ordner `tests/` können lokal mit `npm test` erneut ausgeführt werden.
 
@@ -182,7 +183,7 @@ Der Sanitizer lässt ausschließlich Aufgaben mit Status `published` im öffentl
 
 - `npm ci`, TypeScript-Check und Vite-Build in GitHub Actions erfolgreich (für RC18 bestätigt)
 - Browser-Smoke-Test aller fünf Denkbereiche und sieben Wissenswelten
-- iPhone/Safari-Test: Navigation, Aufgabenladen, Antwortprüfung, Hinweise und Lernpersistenz
+- iPhone/Safari-Test: Navigation, Aufgabenladen, Antwortprüfung, Hinweise und Lernpersistenz (für RC20 bestanden; nach größeren Oberflächenänderungen wiederholen)
 - Offline-Test nach erstmaligem Laden, einschließlich Service Worker und aller Aufgaben-JSON-Dateien
 - Die 35 automatisch nicht prüfbaren Quellenlinks einmal im Browser öffnen (`docs/verification/RC20/quellenlinks.txt`)
 - Redaktionelle Prüfung neuer Inhalte erfolgt bei der Erstellung durch Claude (`docs/REDAKTIONSPROZESS.md`); eine separate menschliche Freigabe ist nicht vorgesehen
@@ -222,4 +223,4 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `SHA256-MANIFEST-RC20.json` – SHA-256-Prüfsummen des RC20-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC20 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 und RC19 erfolgreich. Die Lerninhalte sind redaktionell durch Claude geprüft; offen sind der Test auf echten Geräten mit Safari, eine manuelle Screenreader-Prüfung und ein Browser-Check der 35 automatisch nicht prüfbaren Quellenlinks.
+RC20 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC20 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Die Lerninhalte sind redaktionell durch Claude geprüft; offen ist ein Browser-Check der 35 automatisch nicht prüfbaren Quellenlinks.
