@@ -1,6 +1,6 @@
 # Nexoria – Arbeitsstand und Übergabe
 
-**Stand:** 09.12.2026 · Version 0.9.6-rc.18
+**Stand:** 09.12.2026 · Version 0.9.6-rc.19
 
 Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claude. Sie fasst zusammen, wo das Projekt steht, was offen ist und wie Erweiterungen ablaufen. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Prüfablauf für Aufgaben in `docs/REDAKTIONSPROZESS.md`.
 
@@ -27,19 +27,29 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 **Prüfstand**
 - Jede veröffentlichte Aufgabe wurde von Claude redaktionell geprüft. Eine menschliche Freigabe ist nicht vorgesehen.
 - Antwortlängen sind ausgeglichen. Ein Test stellt sicher, dass die richtige Antwort nicht auffällig oft die längste ist.
-- Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb und WCAG 2.2 AA (axe-core).
-- 345 Quellenlinks wurden geprüft, tote Links ersetzt.
+- Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core) sowie Tastatur- und Fokustest.
+- Quellenlinks: 310 von 345 bestätigt erreichbar, kein Link bekannt tot. 35 sperren automatische Abrufe.
+- Der GitHub-Actions-Lauf für RC18 war erfolgreich; RC18 ist auf GitHub Pages veröffentlicht.
 
 **Verlauf**
-Die Release-Notes RC13 bis RC18 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
+Die Release-Notes RC13 bis RC19 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
-- [ ] Test auf echten Geräten mit Safari (iPhone/iPad), PWA-Installation und Update
-- [ ] Manuelle Prüfung mit Screenreader (VoiceOver) und Tastatur
-- [ ] Bestätigen, dass der GitHub-Actions-Lauf nach dem Hochladen erfolgreich ist
-- [ ] 49 Quellenlinks einmal im Browser öffnen. Die Websites blocken automatische Abrufe, deshalb ließen sie sich nicht automatisch prüfen. Liste: `docs/verification/RC18/quellenlinks.txt`
+- [ ] Test auf echten Geräten mit Safari (iPhone/iPad), siehe Checkliste unten
+- [ ] Kurzer Test mit VoiceOver. Die Tastatur- und Fokussteuerung ist automatisch geprüft, die echte Sprachausgabe nicht.
+- [ ] 35 Quellenlinks einmal im Browser öffnen. Die Websites sperren automatische Abrufe. Liste: `docs/verification/RC19/quellenlinks.txt`
 - [ ] Inhalte für den Tab „Lernen“ planen und erstellen
+
+### Checkliste für den Gerätetest (iPhone oder iPad, etwa 10 Minuten)
+
+1. Die Website in Safari öffnen. Wissen, Denken und Profil antippen: Alles muss lesbar sein, ohne seitliches Verrutschen.
+2. Eine Wissenswelt öffnen und drei Aufgaben beantworten. Einen Hinweis aufdecken, eine Quelle antippen.
+3. In der Denkwerkstatt einen Bereich starten und eine Aufgabe lösen.
+4. Teilen → „Zum Home-Bildschirm“. Die App vom Home-Bildschirm starten.
+5. Flugmodus einschalten, die App neu starten und eine Wissenswelt öffnen. Sie muss offline funktionieren.
+6. Einstellungen → Bedienungshilfen → VoiceOver einschalten. Eine Aufgabe beantworten: Nach „Antwort prüfen“ muss VoiceOver „Richtig beantwortet“ oder „Noch nicht richtig“ vorlesen.
+7. Abweichungen notieren (Screenshot genügt) und in der nächsten Sitzung nennen.
 
 ## 3. Ablauf für Erweiterungen
 
@@ -54,7 +64,7 @@ Die Release-Notes RC13 bis RC18 liegen im Hauptordner. Die Prüfprotokolle liege
    - technisch.
 3. Das `review`-Feld setzen: Datum und Prüfer „Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)“.
 4. Bei Auswahlaufgaben die Ablenker ähnlich lang wie die richtige Antwort halten.
-5. Jede Quelle abrufen und mit der Aussage abgleichen.
+5. Jede Quelle abrufen und mit der Aussage abgleichen. Als Quellenangabe den Titel der Seite eintragen, keine Platzhalter wie „Fachquelle“.
 6. `npm run sync:content` ausführen.
 7. Prüfläufe starten:
    - `npm run validate:content`
@@ -65,10 +75,11 @@ Die Release-Notes RC13 bis RC18 liegen im Hauptordner. Die Prüfprotokolle liege
 ### Neues Release
 
 1. Version in `package.json`, `package-lock.json` und `public/sw.js` (`CACHE_NAME`) erhöhen.
-2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC18/werkzeuge/`:
+2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC19/werkzeuge/`:
    - `geraete-und-offline-test.cjs`: Geräte-Emulation und Offline-Test, mit Playwright gegen `npm run preview`
    - `barrierefreiheit-axe.cjs`: WCAG-Prüfung mit axe-core
    - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen
+   - `tastatur-test.cjs`: Tastaturbedienung und Fokussteuerung
 3. Release-Notes schreiben und README und `RELEASE-GATE-CHECKLIST.md` aktualisieren.
 4. `SHA256-MANIFEST-<RC>.json` erzeugen; das alte Manifest entfernen.
 

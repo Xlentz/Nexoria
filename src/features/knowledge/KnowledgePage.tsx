@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { EmptyPanel, PageHeading } from '../shared';
+import { EmptyPanel, PageHeading, useMoveFocus } from '../shared';
 import type { UserProfile } from '../../types';
 import { KNOWLEDGE_WORLDS, loadPublishedWorldTasks, loadWorldSummaries, type ContentTask, type Difficulty, type KnowledgeWorld, type MatchingPayload, type Option, type OrderingPayload, type ShortAnswerPayload, type SingleChoicePayload } from './knowledgeContent';
 import { getAllTaskResults, getAllTaskResultsByTopic, getLatestResultPerTask, saveTaskResult, type StoredTaskResult } from '../../storage/learning';
@@ -165,6 +165,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     };
   }, []);
 
+  const [checkCount, setCheckCount] = useState(0);
   const task = tasks[taskIndex];
   const currentPayload = task?.payload;
   const orderedItems = useMemo(() => {
@@ -190,6 +191,10 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
     setLearningStorageWarning('');
   }, [task, orderedItems]);
 
+  useMoveFocus('pilot-task-title', learningMode && task && !finished ? `${task.id}-${taskIndex}` : null);
+  useMoveFocus('knowledge-feedback', result !== null ? `check-${checkCount}` : null);
+  useMoveFocus('knowledge-result-title', learningMode && finished ? 'finished' : null);
+
   async function checkAnswer() {
     if (!task || !currentPayload || result !== null) return;
     let correct = false;
@@ -207,6 +212,7 @@ export function KnowledgePage({ profile }: { profile: UserProfile }) {
       correct = payload.correctPairs.length === payload.leftItems.length && payload.correctPairs.every((pair) => matching[pair.leftId] === pair.rightId);
     }
     setResult(correct);
+    setCheckCount((count) => count + 1);
     if (correct) setScore((value) => value + 1);
     setSavingResult(true);
     try {
@@ -261,7 +267,7 @@ function exitLearningMode() {
         {!loading && !loadError && tasks.length > 0 && !finished && task && (
           <section className="pilot-panel" aria-labelledby="pilot-task-title">
             <div className="pilot-progress-row">
-              <div><span className="card-overline">{(KNOWLEDGE_WORLDS.find((world) => world.categoryId === task.categoryId)?.label ?? selectedWorld.label).toLocaleUpperCase('de-DE')}</span><h2 id="pilot-task-title">Aufgabe {taskIndex + 1} von {tasks.length}</h2></div>
+              <div><span className="card-overline">{(KNOWLEDGE_WORLDS.find((world) => world.categoryId === task.categoryId)?.label ?? selectedWorld.label).toLocaleUpperCase('de-DE')}</span><h2 id="pilot-task-title" tabIndex={-1}>Aufgabe {taskIndex + 1} von {tasks.length}</h2></div>
               <span className="difficulty-pill">{difficultyLabel(task.difficulty)}</span>
             </div>
             <div className="progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={tasks.length} aria-valuenow={taskIndex + 1} aria-label="Fortschritt in der Wissenswelt"><span style={{ width: `${((taskIndex + 1) / tasks.length) * 100}%` }} /></div>
@@ -349,7 +355,7 @@ function exitLearningMode() {
                 task.contentType === 'matching' ? (task.payload as MatchingPayload).leftItems.some((item) => !matching[item.id]) : false
               }>Antwort prüfen</button>
             ) : (
-              <div className={`answer-feedback ${result ? 'is-correct' : 'is-incorrect'}`} role="status">
+              <div id="knowledge-feedback" tabIndex={-1} className={`answer-feedback ${result ? 'is-correct' : 'is-incorrect'}`} role="status">
                 <strong>{result ? 'Richtig beantwortet.' : 'Noch nicht richtig.'}</strong>
                 <button className="primary-action feedback-next-action" onClick={nextTask} disabled={savingResult}>{savingResult ? 'Ergebnis wird gespeichert …' : taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
                 {!result && task.contentType !== 'single-choice' && <p className="correct-answer-details"><strong>Gesuchte Lösung:</strong> {correctAnswerText(task)}</p>}
@@ -363,7 +369,7 @@ function exitLearningMode() {
           </section>
         )}
         {!loading && !loadError && finished && (
-          <section className="panel pilot-result"><div className="card-overline">{retryMode ? "WIEDERHOLUNG ABGESCHLOSSEN" : "WISSENSWELT ABGESCHLOSSEN"}</div><h2>{retryMode ? "Dein Wiederholungsergebnis" : "Dein Ergebnis"}</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Sitzung. Ursprüngliche Ergebnisse bleiben erhalten; Wiederholungen werden separat gespeichert.</p>{selectionNotice && <p className="field-hint" role="status">{selectionNotice}</p>}<button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>{retryMode ? 'Wiederholung erneut starten' : 'Noch einmal starten'}</button></section>
+          <section className="panel pilot-result"><div className="card-overline">{retryMode ? "WIEDERHOLUNG ABGESCHLOSSEN" : "WISSENSWELT ABGESCHLOSSEN"}</div><h2 id="knowledge-result-title" tabIndex={-1}>{retryMode ? "Dein Wiederholungsergebnis" : "Dein Ergebnis"}</h2><p className="pilot-score">{score} <span>von {tasks.length}</span></p><p>Richtige Antworten in dieser Sitzung. Ursprüngliche Ergebnisse bleiben erhalten; Wiederholungen werden separat gespeichert.</p>{selectionNotice && <p className="field-hint" role="status">{selectionNotice}</p>}<button className="primary-action" onClick={() => { setTasks((items) => shuffleArray(items)); setTaskIndex(0); setScore(0); setFinished(false); }}>{retryMode ? 'Wiederholung erneut starten' : 'Noch einmal starten'}</button></section>
         )}
       </>
     );
@@ -384,7 +390,7 @@ function exitLearningMode() {
               params.set('world', world.key);
               window.history.pushState(null, '', `${window.location.pathname}?${params.toString()}#wissen`);
               setLearningMode(true);
-            }}>{stats?.count ? 'Aufgaben öffnen' : 'Noch keine freigegebenen Aufgaben'}</button>
+            }}>{stats?.count ? 'Aufgaben öffnen' : 'Noch keine freigegebenen Aufgaben'}<span className="visually-hidden">: {world.label}</span></button>
           </section>
         );
       })}

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
-import { PageHeading } from '../shared';
+import { PageHeading, useMoveFocus } from '../shared';
 import type { DifficultyLevel } from '../../storage/learning';
 import { saveTaskResult } from '../../storage/learning';
 import { orderThinkingTasks } from '../../engine/thinkingTaskOrder';
@@ -27,6 +27,7 @@ export function ThinkingPage() {
   const [finished, setFinished] = useState(false);
   const [storageWarning, setStorageWarning] = useState('');
   const [saving, setSaving] = useState(false);
+  const [checkCount, setCheckCount] = useState(0);
 
   useEffect(() => {
     if (!selectedCategory) {
@@ -78,6 +79,7 @@ export function ThinkingPage() {
       correct = isAcceptedAnswer(shortAnswer, task.payload.acceptedAnswers, task.payload.normalization);
     }
     setResult(correct);
+    setCheckCount((count) => count + 1);
     if (correct) setScore((current) => current + 1);
     setSaving(true);
     try {
@@ -100,6 +102,12 @@ export function ThinkingPage() {
       setSaving(false);
     }
   }
+
+  useMoveFocus('thinking-picker-title', !loading && !selectedCategory ? 'picker' : null);
+  useMoveFocus('thinking-category-title', !loading && !loadError && selectedCategory && !started && !finished ? selectedCategory.id : null);
+  useMoveFocus('thinking-task-title', started && task && !finished ? `${task.id}-${taskIndex}` : null);
+  useMoveFocus('thinking-feedback', result !== null ? `check-${checkCount}` : null);
+  useMoveFocus('thinking-result-title', finished ? 'finished' : null);
 
   function nextTask() {
     if (taskIndex >= tasks.length - 1) {
@@ -140,7 +148,7 @@ export function ThinkingPage() {
       {!loading && !loadError && !started && !finished && !selectedCategory && (
         <section className="pilot-panel thinking-category-picker">
           <div className="eyebrow">DENKWERKSTATT</div>
-          <h2>Wähle deinen Denkbereich</h2>
+          <h2 id="thinking-picker-title" tabIndex={-1}>Wähle deinen Denkbereich</h2>
           <p>Trainiere unterschiedliche Denkfähigkeiten in fünf eigenständigen Bereichen.</p>
           <div className="thinking-category-grid">
             {THINKING_CATEGORIES.map((category) => (
@@ -155,7 +163,7 @@ export function ThinkingPage() {
       {!loading && !loadError && !started && !finished && selectedCategory && (
         <section className="pilot-panel">
           <div className="eyebrow">DENKWERKSTATT</div>
-          <h2>{selectedCategory.label}</h2>
+          <h2 id="thinking-category-title" tabIndex={-1}>{selectedCategory.label}</h2>
           <p>{selectedCategory.description}</p>
           <div className="task-meta">{tasks.length} veröffentlichte Aufgaben</div>
           {tasks.length === 0 ? (
@@ -175,7 +183,7 @@ export function ThinkingPage() {
           <div className="pilot-progress-row">
             <div>
               <div className="eyebrow">{selectedCategory?.label.toLocaleUpperCase('de-DE')}</div>
-              <h2 id="thinking-task-title">{task.title ?? 'Denkaufgabe'}</h2>
+              <h2 id="thinking-task-title" tabIndex={-1}>{task.title ?? 'Denkaufgabe'}</h2>
             </div>
             <span className="task-meta">{taskIndex + 1} / {tasks.length}</span>
           </div>
@@ -236,7 +244,7 @@ export function ThinkingPage() {
           )}
 
           {result !== null && (
-            <div className={`answer-feedback ${result ? 'is-correct' : 'is-incorrect'}`} aria-live="polite">
+            <div id="thinking-feedback" tabIndex={-1} className={`answer-feedback ${result ? 'is-correct' : 'is-incorrect'}`} role="status">
               <strong>{result ? 'Richtig gelöst.' : 'Noch nicht richtig.'}</strong>
               <p>{task.explanation}</p>
               {task.contentType === 'short-answer' && !result && <p>Gesuchte Lösung: <strong>{task.payload.expectedAnswer}</strong></p>}
@@ -250,7 +258,7 @@ export function ThinkingPage() {
       {finished && (
         <section className="pilot-result">
           <div className="eyebrow">DENKBEREICH ABGESCHLOSSEN</div>
-          <h2>Dein Denk-Ergebnis</h2>
+          <h2 id="thinking-result-title" tabIndex={-1}>Dein Denk-Ergebnis</h2>
           <p className="pilot-score">{score} <span>/ {tasks.length} richtig</span></p>
           <p>Du hast den Bereich {selectedCategory?.label} abgeschlossen. Entscheidend ist nicht nur das Ergebnis, sondern auch, wie du Hinweise nutzt und Regeln nachvollziehst.</p>
           {storageWarning && <p role="status">{storageWarning}</p>}

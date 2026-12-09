@@ -1,3 +1,4 @@
+import { useEffect, useRef } from 'react';
 import type { PageId } from '../types';
 import { PAGE_META } from '../types';
 import { Icon, type IconName } from '../components/Icon';
@@ -25,4 +26,20 @@ export function EmptyPanel({ icon, title, text }: { icon: IconName; title: strin
       </div>
     </section>
   );
+}
+
+/**
+ * Moves keyboard and screen reader focus to the element with `elementId` whenever `key` changes to a
+ * non-empty value (for example when a new task, feedback or result appears). Without this, focus is lost
+ * to the document body when the focused button disappears. The initial mount is skipped so that opening a
+ * page never steals focus from the navigation.
+ */
+export function useMoveFocus(elementId: string, key: string | null) {
+  const mounted = useRef(false);
+  useEffect(() => {
+    if (!mounted.current) { mounted.current = true; return; }
+    if (key === null) return;
+    const element = document.getElementById(elementId);
+    if (element) element.focus();
+  }, [elementId, key]);
 }

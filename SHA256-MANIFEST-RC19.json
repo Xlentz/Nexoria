@@ -1,11 +1,11 @@
 {
   "project": "Nexoria",
-  "version": "0.9.6-rc.18",
+  "version": "0.9.6-rc.19",
   "generatedAt": "2026-12-09",
   "algorithm": "SHA-256",
-  "fileCount": 702,
+  "fileCount": 722,
   "exclusions": [
-    "SHA256-MANIFEST-RC18.json itself",
+    "SHA256-MANIFEST-RC19.json itself",
     ".git/",
     "node_modules/",
     "dist/",
@@ -33,13 +33,18 @@
       "sizeBytes": 1958
     },
     {
+      "path": ".gitignore",
+      "sha256": "86429461a31074da74c158fbede3a5e2fa2889fc28bd2387bd5c911c17f3b870",
+      "sizeBytes": 65
+    },
+    {
       "path": "CLAUDE.md",
       "sha256": "aed3941a3ee848cdbce5d8c9527d246f267f2ec386e5a45bde05f272e35f8a8d",
       "sizeBytes": 1906
     },
     {
       "path": "GITHUB-START-HIER.md",
-      "sha256": "df7cce8ee3703c5cb161b62a706efea341ac1e54cb8e1f9167879b56be992085",
+      "sha256": "adedd1f585220e5d8397ffd2e48afd5d9c3365b92fdf1d3e035c7ebdd5c2138a",
       "sizeBytes": 1940
     },
     {
@@ -54,13 +59,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "199c0dc7e31990630378a3fa8c0efcb1ed88a37d8df611d255579bff2b793676",
-      "sizeBytes": 13178
+      "sha256": "639c93b2c31242ca78803a1c5bf404b757bcc1c6219bb3a9edc317f96229b4bc",
+      "sizeBytes": 13824
     },
     {
       "path": "RELEASE-GATE-CHECKLIST.md",
-      "sha256": "d0ef4d588977f9fa9807570340d85b8d347f2edae2d6c11aea66662c30d7a940",
-      "sizeBytes": 9223
+      "sha256": "401c75df61f8673a5c431ed713f803f9cb546e61acc262e345808f18c1ffff93",
+      "sizeBytes": 9411
     },
     {
       "path": "RELEASE-NOTES-V0.9.6-RC13.md",
@@ -91,6 +96,11 @@
       "path": "RELEASE-NOTES-V0.9.6-RC18.md",
       "sha256": "f1f53b48d20c168419a7dcd6cf42de5037e586fdaa9debc6661d94f256b32a66",
       "sizeBytes": 4666
+    },
+    {
+      "path": "RELEASE-NOTES-V0.9.6-RC19.md",
+      "sha256": "a268ceaf1c17cfdfddd44115e4885447c5e326fc765bb6c74523ae7b2fbca971",
+      "sizeBytes": 4397
     },
     {
       "path": "content/",
@@ -189,8 +199,8 @@
     },
     {
       "path": "content/knowledge/sport-bewegung/tasks.json",
-      "sha256": "d3172e884a31ba85891e26458b498d0311de5f3b38c8b4f952be4fd683f85e4f",
-      "sizeBytes": 225472
+      "sha256": "6d3e313829b844cfec532120bca91a88b7dbc8d16ded8ebe3e81c582be447f42",
+      "sizeBytes": 226094
     },
     {
       "path": "content/knowledge/sprache-kommunikation/",
@@ -419,8 +429,8 @@
     },
     {
       "path": "content/knowledge/wissenschaft-welt/tasks.json",
-      "sha256": "d99bef8a0d50e8e5b4d978cc47329278be012d2c2ad5c055e7d790751a393cb2",
-      "sizeBytes": 193564
+      "sha256": "1a2fb7a9330270e3f7243814ae5151eeb5f367bb40c24753898a9bcc6e33ef06",
+      "sizeBytes": 193624
     },
     {
       "path": "content/knowledge/zahlen-mathematik/",
@@ -524,8 +534,8 @@
     },
     {
       "path": "docs/ARBEITSSTAND.md",
-      "sha256": "a08dd290c210fdd90a9499e80e6d25298c0ef7e72063c508e52b3f25c71a5197",
-      "sizeBytes": 3636
+      "sha256": "ea92df2d0983cd362d397d780b1a26415779441b34f31947de6f55095c7c30aa",
+      "sizeBytes": 4720
     },
     {
       "path": "docs/BUGFIX-BLANKER-BILDSCHIRM-V0.2.2.md",
@@ -1973,6 +1983,96 @@
       "sizeBytes": 2438
     },
     {
+      "path": "docs/verification/RC19/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "docs/verification/RC19/barrierefreiheit-axe.txt",
+      "sha256": "04bb9894cd153dee9cfa3c2a61c7f9113946225510fc2297743b115641ce0662",
+      "sizeBytes": 118
+    },
+    {
+      "path": "docs/verification/RC19/build.txt",
+      "sha256": "330e2301f8c1c3d956a3d71d2c36defce045510a35938812ff2cb46b79a29787",
+      "sizeBytes": 1185
+    },
+    {
+      "path": "docs/verification/RC19/content-mirror.txt",
+      "sha256": "b4ebd9425f503f6df0b85136033bd7395b42166fea2bc8a07a35446eed9e254b",
+      "sizeBytes": 132
+    },
+    {
+      "path": "docs/verification/RC19/content-schema-validation.txt",
+      "sha256": "fb11e445326a878e1d32096f52ab04c7ab93c4ed480f75df14bb47a4e877c4b3",
+      "sizeBytes": 50633
+    },
+    {
+      "path": "docs/verification/RC19/geraete-und-offline.txt",
+      "sha256": "e2a3bec49a134653e6bd8fe24d1679e0c94e6cd65491e5443042dac9e1d2c718",
+      "sizeBytes": 605
+    },
+    {
+      "path": "docs/verification/RC19/quality-gates-alle-welten.txt",
+      "sha256": "1a0190959af90cb74001dcaf0abee39b1f869442e1e9ba9545fabf6a7c2bb6f2",
+      "sizeBytes": 782
+    },
+    {
+      "path": "docs/verification/RC19/quellenlinks.json",
+      "sha256": "b2476f6d0c250aa7a07c4068bba6d4c0cac4b05bcde994ff4e24aa73f173cbe3",
+      "sizeBytes": 135460
+    },
+    {
+      "path": "docs/verification/RC19/quellenlinks.txt",
+      "sha256": "c8be339900f8185e32c80c75228df0177eb77f49e48726315b23705132216b7a",
+      "sizeBytes": 3094
+    },
+    {
+      "path": "docs/verification/RC19/release-gate.txt",
+      "sha256": "cb2d457be698deb76f8dacaaa10301eb31b06ea76d168e3829d66615e2b4ea14",
+      "sizeBytes": 195
+    },
+    {
+      "path": "docs/verification/RC19/tastatur-und-fokus.txt",
+      "sha256": "c7d379348fe8f0e8704b7015ea62ca1d34f04908fef53089f4cae6aaf0f94476",
+      "sizeBytes": 1424
+    },
+    {
+      "path": "docs/verification/RC19/tests.txt",
+      "sha256": "f33b18f6db4c3361ea1e51798cf6ff4dbd6dbf78568157a05a5a0cc99b61560c",
+      "sizeBytes": 31084
+    },
+    {
+      "path": "docs/verification/RC19/typecheck.txt",
+      "sha256": "9cb9ff4c0ddeb2130c732a7dd395438361fd650a208598d0a2484c5316cc9a14",
+      "sizeBytes": 49
+    },
+    {
+      "path": "docs/verification/RC19/werkzeuge/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "docs/verification/RC19/werkzeuge/barrierefreiheit-axe.cjs",
+      "sha256": "3f98a0eb99edc9b33f3074f09a779eac9d366cabff6f2728aab46afdd6f7a4d0",
+      "sizeBytes": 1903
+    },
+    {
+      "path": "docs/verification/RC19/werkzeuge/geraete-und-offline-test.cjs",
+      "sha256": "2cfef3a1195a47998851e29cbc54f32f490eca483777c45fa29ced4f798805e5",
+      "sizeBytes": 3838
+    },
+    {
+      "path": "docs/verification/RC19/werkzeuge/quellenlinks-pruefen.py",
+      "sha256": "3ff8396fd3a3d922e80ca90e77bdcfdb05762462989186bf92e7dc8b04fc9ce1",
+      "sizeBytes": 2438
+    },
+    {
+      "path": "docs/verification/RC19/werkzeuge/tastatur-test.cjs",
+      "sha256": "b0c7d5d0a8e7299223f0d99730a9b0890808ff7e0eb15dff61e3aeacdb0ca26a",
+      "sizeBytes": 4712
+    },
+    {
       "path": "examples/",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sizeBytes": 0
@@ -2034,12 +2134,12 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "4d842d88c1fce24e567bf9ff09c27ab7692f3974b4407c73381303bc41a7abfc",
+      "sha256": "0574272c5a8a48f4542fe63066d528db86abd4d3ca464e1bcc3cff729e7145fb",
       "sizeBytes": 62177
     },
     {
       "path": "package.json",
-      "sha256": "ad85db638a28f9bc549ceede1866f87fe76b99f2649c618a038201517a96693b",
+      "sha256": "01295d33ce094de9cf3251b7e3e4cc38d8c733517b887b48d7329eb233a4ff6b",
       "sizeBytes": 2286
     },
     {
@@ -2449,8 +2549,8 @@
     },
     {
       "path": "public/content/knowledge/sport-bewegung/tasks.json",
-      "sha256": "d3172e884a31ba85891e26458b498d0311de5f3b38c8b4f952be4fd683f85e4f",
-      "sizeBytes": 225472
+      "sha256": "6d3e313829b844cfec532120bca91a88b7dbc8d16ded8ebe3e81c582be447f42",
+      "sizeBytes": 226094
     },
     {
       "path": "public/content/knowledge/sprache-kommunikation/",
@@ -2889,8 +2989,8 @@
     },
     {
       "path": "public/content/knowledge/wissenschaft-welt/tasks.json",
-      "sha256": "d99bef8a0d50e8e5b4d978cc47329278be012d2c2ad5c055e7d790751a393cb2",
-      "sizeBytes": 193564
+      "sha256": "1a2fb7a9330270e3f7243814ae5151eeb5f367bb40c24753898a9bcc6e33ef06",
+      "sizeBytes": 193624
     },
     {
       "path": "public/content/knowledge/zahlen-mathematik/",
@@ -3044,7 +3144,7 @@
     },
     {
       "path": "public/sw.js",
-      "sha256": "2fba053bbe2bf5cd80d0f5c405d10a8f2df1f1473efed05262929c8f7c71d99e",
+      "sha256": "8601ca431015d01a4f43504438312832f08efe2d880eec4cb77aaabf574614e4",
       "sizeBytes": 3369
     },
     {
@@ -3254,8 +3354,8 @@
     },
     {
       "path": "src/features/knowledge/KnowledgePage.tsx",
-      "sha256": "680f3eb97074d4e75a5303cf78c3d92e8aef6b8863e5591d087b42d72c2dc224",
-      "sizeBytes": 24609
+      "sha256": "c1087d32f7213c079e3a3b2b94ceb512735d45174b4fffb80e007cb79f99e587",
+      "sizeBytes": 25146
     },
     {
       "path": "src/features/knowledge/knowledgeContent.ts",
@@ -3269,8 +3369,8 @@
     },
     {
       "path": "src/features/logic/ThinkingPage.tsx",
-      "sha256": "a742369d9d7153e78fcf2ef34bac7233a50711b0618158e22ad7933272c1e6bd",
-      "sizeBytes": 12057
+      "sha256": "259738016d5a09591700f8927117f7b050bb2c84a7f1497c8265ba3342e2912c",
+      "sizeBytes": 12826
     },
     {
       "path": "src/features/logic/thinkingContent.ts",
@@ -3299,8 +3399,8 @@
     },
     {
       "path": "src/features/shared.tsx",
-      "sha256": "4f64de37d4bfcfd8f23dcb2adf4189390beb8a3a94ed7754a19b128e20690443",
-      "sizeBytes": 990
+      "sha256": "4d4d50ce8bcd8acc41780680ac057dabc060a1fc5cca70c4cf6187ccc71e502b",
+      "sizeBytes": 1736
     },
     {
       "path": "src/features/start/",
@@ -3354,8 +3454,8 @@
     },
     {
       "path": "src/styles/app.css",
-      "sha256": "cf4558edc85824ef2d522b3dc79ec9dcbbdeb4a95757c4b9487228a420b296e9",
-      "sizeBytes": 42456
+      "sha256": "0832ee26a377631cebc934d79c6a49b0b8fe59082a34833694b05dd495ee76ec",
+      "sizeBytes": 42812
     },
     {
       "path": "src/types.ts",
@@ -3464,8 +3564,8 @@
     },
     {
       "path": "tests/test_rc16_editorial_review.py",
-      "sha256": "8934a179d9de42319896e325ec948b375d7b259bcacb1578157ce3201787acc6",
-      "sizeBytes": 4924
+      "sha256": "cfde07e34b3c6cce1fe29024504400c6493dcc931cb7119f0a0276d1f3dce492",
+      "sizeBytes": 5484
     },
     {
       "path": "tests/test_release_integrity.py",

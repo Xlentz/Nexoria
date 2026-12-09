@@ -4958,7 +4958,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:d321a1a9-c69b-5099-8007-3aadac3e37ab",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -4981,13 +4981,13 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "IOC: Integrität im Sport",
         "url": "https://www.olympics.com/ioc/integrity",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -5032,7 +5032,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:19a70003-f7c2-51f3-8b5f-7a1e98dc53cd",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5055,7 +5055,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -5100,7 +5100,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:043cb5bd-7425-5394-9a69-d95d46756718",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5123,13 +5123,13 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "IOC: Integrität im Sport",
         "url": "https://www.olympics.com/ioc/integrity",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
@@ -5174,7 +5174,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:842f2c6d-6b1a-5d98-8851-e78b64cb28fe",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5197,7 +5197,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -5242,7 +5242,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7558684b-59b7-53e7-8cda-997822c8e0d7",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5265,7 +5265,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -5310,7 +5310,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ae2db3a0-f527-584c-b96b-653f2425441d",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5333,7 +5333,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "IOC: Integrität im Sport",
         "url": "https://www.olympics.com/ioc/integrity",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
@@ -5378,7 +5378,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:0064ce6d-c3da-50ff-a67b-c514d303ec9c",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5401,13 +5401,13 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "IOC: Prevention of competition manipulation",
         "url": "https://www.olympics.com/ioc/integrity/prevention-competition-manipulation",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "IOC: Integrität im Sport",
         "url": "https://www.olympics.com/ioc/integrity",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
@@ -5514,7 +5514,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:dec48f97-3af5-5da3-bc1b-270aca3008be",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5543,7 +5543,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "IOC: Integrität im Sport",
         "url": "https://www.olympics.com/ioc/integrity",
         "publisher": "International Olympic Committee",
         "checkedAt": "2026-12-07"
@@ -5588,7 +5588,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:be8ac20d-571e-5975-bd0d-964cd76e2f0f",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5611,13 +5611,13 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Safe Sport Code des DOSB",
         "url": "https://www.dosb.de/themen/werte-des-sports/safe-sport/safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -5786,7 +5786,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:aeca9809-aec6-5b7c-8339-a5313104a3c1",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5809,7 +5809,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "FAQs zum Safe Sport Code",
         "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -5854,7 +5854,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:7aa63798-fcd7-5967-a04e-a7b3e4dcb891",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -5877,7 +5877,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "FAQs zum Safe Sport Code",
         "url": "https://www.dosb.de/aktuelles/news/detail/faqs-zum-safe-sport-code",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -6046,7 +6046,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:87a6385c-d3ac-53f6-b265-c4b7464938c7",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6069,7 +6069,7 @@
         "checkedAt": "2026-12-09"
       },
       {
-        "label": "Fachquelle",
+        "label": "Für Unified Partner*innen",
         "url": "https://specialolympics.de/berlin/mitmachen/fuer-unified-partnerinnen",
         "publisher": "Special Olympics Deutschland in Berlin e.V.",
         "checkedAt": "2026-12-07"
@@ -6238,7 +6238,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:484bc43c-fc1e-52a1-88cc-dce761e249dc",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6261,7 +6261,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -6306,7 +6306,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:e69ee9f7-f5cb-56c5-abb4-877e7c541fdf",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6329,7 +6329,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -6374,7 +6374,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:bc2d9f18-a322-5e86-8db8-ca7b073a25a0",
-    "contentVersion": 3,
+    "contentVersion": 4,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6397,7 +6397,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -6442,7 +6442,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:21b306bd-d845-5467-bf47-bac0c3eed8b5",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6465,7 +6465,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -6510,7 +6510,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:a612f83c-b8e4-559b-8bc3-2db0855f7395",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6533,7 +6533,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"
@@ -6578,7 +6578,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:ad47a8e6-f29c-5889-9b56-4100f821fc3b",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.sport-movement",
@@ -6601,7 +6601,7 @@
         "checkedAt": "2026-12-07"
       },
       {
-        "label": "Fachquelle",
+        "label": "Ethik-Code des Deutschen Olympischen Sportbundes",
         "url": "https://cdn.dosb.de/alter_Datenbestand/fm-dosb/downloads/dosb/DOSB_Ethik_Code.pdf",
         "publisher": "Deutscher Olympischer Sportbund",
         "checkedAt": "2026-12-07"

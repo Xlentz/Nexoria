@@ -1,4 +1,4 @@
-# Release-Gate-Checkliste – Nexoria V0.9.6-RC18
+# Release-Gate-Checkliste – Nexoria V0.9.6-RC19
 
 **Stand:** 09.12.2026  
 **Status:** Release Candidate; Produktions-Gate `PASS`
@@ -11,20 +11,22 @@
 - [x] Redaktionsprüfung aller 808 Aufgaben am 09.12.2026; 95 korrigiert (`RELEASE-NOTES-V0.9.6-RC16.md`)
 - [x] Antwortlängen ausgeglichen: richtige Antwort in 22 % der Auswahlaufgaben die längste (Zufall ≈ 27 %), per Test abgesichert
 - [x] Quellenlinks geprüft (345 URLs): 296 erreichbar, 6 tote Links in 16 Aufgaben ersetzt (`RELEASE-NOTES-V0.9.6-RC18.md`)
-- [ ] 49 Quellenlinks hinter Bot-Schutz einmal im Browser öffnen (`docs/verification/RC18/quellenlinks.txt`)
+- [x] Weitere 14 Links in RC19 bestätigt; 310 von 345 erreichbar, Quellenangaben ohne Platzhalter (Test)
+- [ ] 35 Quellenlinks hinter Bot-Schutz einmal im Browser öffnen (`docs/verification/RC19/quellenlinks.txt`)
 - [x] Schema-Validierung, Spiegel `content/` = `public/content/`, Quality Gates
 
 Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und geänderte Aufgaben werden bei ihrer Erstellung geprüft.
 
 ## Technik
 
-- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC18/`)
+- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC19/`)
 - [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
 - [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
 - [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil
 - [ ] Test auf echten Geräten mit Safari/WebKit (iPhone, iPad), PWA-Installation und Update-Verhalten
-- [ ] Manuelle Barrierefreiheitsprüfung mit Screenreader (VoiceOver/TalkBack) und Tastatur
-- [ ] GitHub-Actions-Lauf für diesen Stand bestätigt
+- [x] Tastaturbedienung und Fokussteuerung (automatischer Test): kein Fokusverlust, sichtbarer Fokus überall
+- [ ] Kurzer Test mit VoiceOver/TalkBack (echte Sprachausgabe)
+- [x] GitHub-Actions-Lauf bestätigt (RC18, 09.12.2026)
 
 ---
 

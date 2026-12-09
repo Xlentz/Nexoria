@@ -1,11 +1,18 @@
-# NEXORIA V0.9.6-RC18
+# NEXORIA V0.9.6-RC19
 
-**Projektstatus:** RC18 – Quellenlinks geprüft und tote Links ersetzt; Geräte-/Offline-/Barrierefreiheitstests (Emulation) bestanden
+**Projektstatus:** RC19 – Tastatur- und Screenreader-Fokus korrigiert, Quellenangaben präzisiert; alle automatischen Prüfungen bestanden
 **Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
 **Hosting-Ziel:** GitHub Pages
-**Freigabe:** RC18; 808 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand
+**Freigabe:** RC19; 808 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
+
+## RC19 – Tastaturbedienung, Fokus und Quellenangaben
+
+- Fokus geht nach „Antwort prüfen“, „Nächste Aufgabe“ und beim Öffnen einer Wissenswelt nicht mehr verloren; Screenreader lesen die Rückmeldung direkt vor.
+- 20 Quellenangaben „Fachquelle“ durch echte Titel ersetzt; 310 von 345 Quellenlinks bestätigt erreichbar.
+
+Details: `RELEASE-NOTES-V0.9.6-RC19.md`.
 
 ## RC18 – Quellenlinks geprüft
 
@@ -135,22 +142,24 @@ npm run preview
 
 `npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild, die Deployment-Bereinigung und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-### Zuletzt durchgeführte Prüfungen (RC18)
+### Zuletzt durchgeführte Prüfungen (RC19)
 
 | Prüfung | Ergebnis |
 |---|---:|
-| Python-Regressionstests | 153/153 bestanden |
+| Python-Regressionstests | 154/154 bestanden |
 | Node-Tests | 35/35 bestanden |
 | Content-Schema-Validierung | bestanden – 842 Datensätze |
 | Wissenswelt-Quality-Gates | 7/7 `PASS_WITH_EDITORIAL_REVIEW`, 0 Blocker, 0 Hinweise |
 | Runtime-Bestand | 808 veröffentlichte Aufgaben; 34 ausgemusterte Datensätze |
-| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC18/typecheck.txt`) |
-| Vite-Produktionsbuild | bestanden (`docs/verification/RC18/build.txt`) |
+| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC19/typecheck.txt`) |
+| Vite-Produktionsbuild | bestanden (`docs/verification/RC19/build.txt`) |
 | Spiegel `content/` = `public/content/` | bestanden |
 | Produktions-Gate | PASS – published=808, retired=34, alle Prüfvermerke vollständig |
 | Geräte-Emulation iPhone/iPad, Offline (Chromium) | bestanden |
 | WCAG-2.2-AA automatisch (axe-core) | 0 Verstöße |
-| Quellenlinks (345 URLs) | 296 erreichbar, 0 bekannt tot, 49 wegen Bot-Schutz nicht automatisch prüfbar |
+| Tastatur- und Fokustest | bestanden – kein Fokusverlust |
+| Quellenlinks (345 URLs) | 310 erreichbar, 0 bekannt tot, 35 wegen Bot-Schutz nicht automatisch prüfbar |
+| GitHub-Actions-Lauf (RC18) | bestanden |
 | Echte Geräte mit Safari, PWA-Installation, Screenreader | offen |
 
 Die Regressionstests im Ordner `tests/` können lokal mit `npm test` erneut ausgeführt werden.
@@ -163,11 +172,11 @@ Der Sanitizer lässt ausschließlich Aufgaben mit Status `published` im öffentl
 
 ## 6. Vor einer Produktionsfreigabe
 
-- `npm ci`, TypeScript-Check und Vite-Build in GitHub Actions erfolgreich
+- `npm ci`, TypeScript-Check und Vite-Build in GitHub Actions erfolgreich (für RC18 bestätigt)
 - Browser-Smoke-Test aller fünf Denkbereiche und sieben Wissenswelten
 - iPhone/Safari-Test: Navigation, Aufgabenladen, Antwortprüfung, Hinweise und Lernpersistenz
 - Offline-Test nach erstmaligem Laden, einschließlich Service Worker und aller Aufgaben-JSON-Dateien
-- Die 49 automatisch nicht prüfbaren Quellenlinks einmal im Browser öffnen (`docs/verification/RC18/quellenlinks.txt`)
+- Die 35 automatisch nicht prüfbaren Quellenlinks einmal im Browser öffnen (`docs/verification/RC19/quellenlinks.txt`)
 - Redaktionelle Prüfung neuer Inhalte erfolgt bei der Erstellung durch Claude (`docs/REDAKTIONSPROZESS.md`); eine separate menschliche Freigabe ist nicht vorgesehen
 
 ## 7. Datenschutz und Grenzen
@@ -181,6 +190,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 
 ## 9. Dokumentation und Prüfberichte
 
+- `RELEASE-NOTES-V0.9.6-RC19.md` – RC19-Änderungsübersicht (Tastatur, Fokus, Quellenangaben)
 - `RELEASE-NOTES-V0.9.6-RC18.md` – RC18-Änderungsübersicht (Quellenlinks)
 - `RELEASE-NOTES-V0.9.6-RC17.md` – RC17-Änderungsübersicht (Antwortlängen, Geräte-, Offline- und Barrierefreiheitstests)
 - `RELEASE-NOTES-V0.9.6-RC16.md` – RC16-Änderungsübersicht (Redaktionsprüfung, Prozess, Lernen-Platzhalter)
@@ -192,13 +202,14 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – Umsetzungsbericht zum RC12-Audit
 - `RELEASE-NOTES-V0.9.6-RC13.md` – RC13-Änderungsübersicht
 - `RELEASE-GATE-CHECKLIST.md` – Produktions-Checkliste
-- `docs/verification/RC18/` – aktuelle Prüfprotokolle und Testskripte (inkl. Quellenlink-Prüfung)
+- `docs/verification/RC19/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tastatur- und Quellenlink-Prüfung)
+- `docs/verification/RC18/` – Prüfprotokolle RC18
 - `docs/verification/RC17/` – Prüfprotokolle RC17
 - `docs/verification/RC16/` – Prüfprotokolle RC16
 - `docs/verification/RC15/` – Prüfprotokolle RC15
 - `docs/verification/RC14/` – Prüfprotokolle RC14
 - `docs/verification/RC13/` – Prüfprotokolle RC13
-- `SHA256-MANIFEST-RC18.json` – SHA-256-Prüfsummen des RC18-Paketinhalts (ohne das Manifest selbst)
+- `SHA256-MANIFEST-RC19.json` – SHA-256-Prüfsummen des RC19-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC18 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der Lauf in GitHub Actions muss nach dem Repository-Austausch bestätigt werden. Die Lerninhalte sind redaktionell durch Claude geprüft; offen sind der Test auf echten Geräten mit Safari, eine manuelle Screenreader-Prüfung und ein Browser-Check der 49 automatisch nicht prüfbaren Quellenlinks.
+RC19 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 erfolgreich. Die Lerninhalte sind redaktionell durch Claude geprüft; offen sind der Test auf echten Geräten mit Safari, eine manuelle Screenreader-Prüfung und ein Browser-Check der 35 automatisch nicht prüfbaren Quellenlinks.

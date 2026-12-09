@@ -1317,7 +1317,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:f10e3c56-978f-4293-9135-326344f46c9e",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1338,7 +1338,7 @@
         "checkedAt": "2026-12-04"
       },
       {
-        "label": "Fachquelle",
+        "label": "Star Types – Sterntypen und Sternreste",
         "url": "https://science.nasa.gov/universe/stars/types/",
         "publisher": "NASA",
         "checkedAt": "2026-12-07"
@@ -1489,7 +1489,7 @@
   {
     "schemaVersion": "1.3",
     "id": "nexoria:knowledge:47ab88ff-443a-4eaa-8625-d3cfb677895f",
-    "contentVersion": 2,
+    "contentVersion": 3,
     "locale": "de-DE",
     "domain": "knowledge",
     "categoryId": "knowledge.science-space",
@@ -1510,7 +1510,7 @@
         "checkedAt": "2026-12-04"
       },
       {
-        "label": "Fachquelle",
+        "label": "Star Types – Sterntypen und Sternreste",
         "url": "https://science.nasa.gov/universe/stars/types/",
         "publisher": "NASA",
         "checkedAt": "2026-12-07"

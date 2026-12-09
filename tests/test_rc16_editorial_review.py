@@ -103,5 +103,19 @@ class AnswerLengthBalanceTests(unittest.TestCase):
         self.assertLessEqual(shortest / len(items), 0.25)
 
 
+class SourceLabelTests(unittest.TestCase):
+    """RC19: Quellenangaben nennen den Titel der Quelle, keine Platzhalter."""
+
+    def test_published_sources_have_descriptive_labels(self):
+        generic = {'', 'fachquelle', 'quelle', 'link', 'website'}
+        offenders = [
+            (task['id'], source.get('url'))
+            for task in tasks() if task.get('status') == 'published'
+            for source in task.get('sources') or []
+            if (source.get('label') or '').strip().lower() in generic
+        ]
+        self.assertEqual(offenders, [])
+
+
 if __name__ == '__main__':
     unittest.main()

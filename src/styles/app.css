@@ -56,10 +56,13 @@ body {
 }
 button, input { font: inherit; }
 button { color: inherit; }
-button:focus-visible, input:focus-visible {
+button:focus-visible, input:focus-visible, a:focus-visible, select:focus-visible, textarea:focus-visible, [role='button']:focus-visible {
   outline: 3px solid var(--gold);
   outline-offset: 3px;
 }
+/* Headings and feedback panels receive focus programmatically so screen readers continue at the new content. */
+[tabindex='-1']:focus { outline: none; }
+[tabindex='-1']:focus-visible { outline: 2px dashed var(--gold); outline-offset: 4px; border-radius: 4px; }
 button:disabled { cursor: not-allowed; opacity: .5; }
 ::selection { color: #051827; background: #63e3e1; }
 
