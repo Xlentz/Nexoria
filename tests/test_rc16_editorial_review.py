@@ -117,5 +117,25 @@ class SourceLabelTests(unittest.TestCase):
         self.assertEqual(offenders, [])
 
 
+class Rc20RegressionTests(unittest.TestCase):
+    """RC20: Befunde aus dem Gerätetest auf dem iPhone."""
+
+    def test_manifest_is_served_from_site_root(self):
+        # Ein relativer Pfad lässt Vite das Manifest nach assets/ verschieben. start_url "./" zeigt dann auf
+        # assets/ und die Home-Bildschirm-App öffnet eine 404-Seite.
+        index = (ROOT / 'index.html').read_text(encoding='utf-8')
+        self.assertIn('<link rel="manifest" href="/manifest.webmanifest" />', index)
+        manifest = json.loads((ROOT / 'public' / 'manifest.webmanifest').read_text(encoding='utf-8'))
+        self.assertEqual(manifest['start_url'], './')
+
+    def test_learning_objective_only_shown_after_answering(self):
+        # Das Lernziel nennt oft die Lösung und darf erst in der Rückmeldung erscheinen.
+        for name in ('knowledge/KnowledgePage.tsx', 'logic/ThinkingPage.tsx'):
+            source = (ROOT / 'src' / 'features' / name).read_text(encoding='utf-8')
+            lines = [line for line in source.splitlines() if 'task.learningObjective' in line]
+            self.assertTrue(lines, name)
+            self.assertTrue(all('feedback-objective' in line for line in lines), name)
+
+
 if __name__ == '__main__':
     unittest.main()

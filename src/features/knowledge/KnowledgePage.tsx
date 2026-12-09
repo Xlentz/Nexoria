@@ -272,7 +272,6 @@ function exitLearningMode() {
             </div>
             <div className="progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={tasks.length} aria-valuenow={taskIndex + 1} aria-label="Fortschritt in der Wissenswelt"><span style={{ width: `${((taskIndex + 1) / tasks.length) * 100}%` }} /></div>
             <p className="selection-context" role="status">Deine Schwierigkeitspräferenz: {profile.difficultyPreference === 'easy' ? 'Leicht' : profile.difficultyPreference === 'hard' ? 'Schwer' : 'Mittel'} <span>·</span> Diese Aufgabe: {difficultyLabel(task.difficulty)}</p>
-            <div className="task-meta">{task.learningObjective}</div>
             <h3 className="task-prompt">{task.prompt}</h3>
 
             {task.contentType === 'single-choice' && (
@@ -360,6 +359,7 @@ function exitLearningMode() {
                 <button className="primary-action feedback-next-action" onClick={nextTask} disabled={savingResult}>{savingResult ? 'Ergebnis wird gespeichert …' : taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
                 {!result && task.contentType !== 'single-choice' && <p className="correct-answer-details"><strong>Gesuchte Lösung:</strong> {correctAnswerText(task)}</p>}
                 <p>{task.explanation}</p>
+                {task.learningObjective && <p className="feedback-objective"><strong>Lernziel:</strong> {task.learningObjective}</p>}
                 {task.sources.length > 0 && <>
                   <p className="source-disclaimer">Externe Quellen öffnen Websites außerhalb von Nexoria.</p>
                   <div className="source-list">{task.sources.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer">Quelle: {source.label}{source.publisher ? ` · ${source.publisher}` : ''}</a>)}</div>

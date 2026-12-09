@@ -1,0 +1,42 @@
+345 eindeutige Quellen-URLs (Stand RC19)
+  erreichbar (Browser, RC18): 4
+  erreichbar (Web-Abruf, RC19): 14
+  erreichbar (direkt): 292
+  nicht automatisch prüfbar (Bot-Schutz/Sperre): 35
+
+Noch nicht automatisch prüfbar – bitte einmal im Browser öffnen:
+https://bjsm.bmj.com/content/55/7/356
+https://heritagecollections.parliament.uk/stories/the-transatlantic-slave-trade/
+https://maya.nmai.si.edu/calendar/reading-calendar-glyphs
+https://maya.nmai.si.edu/the-maya/maya-world
+https://stillmed.olympics.com/media/Documents/Olympic-Movement/Factsheets/The-Olympic-Movement.pdf
+https://www.ardalpha.de/lernen/alpha-lernen/faecher/deutsch/5-kommentar-journalistische-formen-100.html
+https://www.ardalpha.de/lernen/alpha-lernen/faecher/deutsch/sprachliche-stilmittel-100.html
+https://www.ardalpha.de/lernen/schulfernsehen/fotosynthese-energie-sonnenlicht100.html
+https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-network-switch/
+https://www.cloudflare.com/de-de/learning/network-layer/what-is-a-router/
+https://www.cloudflare.com/en-gb/learning/dns/glossary/what-is-my-ip-address/
+https://www.cloudflare.com/learning/dns/what-is-dns/
+https://www.cloudflare.com/learning/network-layer/how-does-the-internet-work/
+https://www.coe.int/en/web/common-european-framework-reference-languages/mediation
+https://www.coe.int/en/web/common-european-framework-reference-languages/phonological-competence
+https://www.college.police.uk/guidance/conflict-management/conflict-management-skills
+https://www.luebeck.de/de/stadtleben/tourismus/luebeck/geschichte/luebeck-als-koenigin-der-hanse
+https://www.metmuseum.org/de/toah/chronology
+https://www.metmuseum.org/de/toah/ht/02/afe
+https://www.metmuseum.org/de/toah/ht/04/cam.html
+https://www.metmuseum.org/de/toah/ht/04/eusb
+https://www.metmuseum.org/toah/ht/07/afu.html
+https://www.metmuseum.org/toah/ht/08/eusi.html
+https://www.nationalpark-wattenmeer.de/wissen/pflanzen/
+https://www.olympics.com/ioc/1921-founding-of-the-ioc-executive-board
+https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/what-is-the-origin-of-the-olympic-games
+https://www.olympics.com/ioc/faq/history-and-origin-of-the-games/who-was-pierre-de-coubertin
+https://www.olympics.com/ioc/integrity
+https://www.olympics.com/ioc/integrity/prevention-competition-manipulation
+https://www.olympics.com/ioc/prevention-competition-manipulation/intelligence-investigations
+https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/case-study/introduction/the-need-for-reform/
+https://www.parliament.uk/about/living-heritage/transformingsociety/tradeindustry/industrycommunity/overview/earlyindustry/
+https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/kent-case-study/introduction/railways-in-early-nineteenth-century-britain/
+https://www.parliament.uk/about/living-heritage/transformingsociety/transportcomms/roadsrail/overview/fireandsteam/
+https://www.umweltbundesamt.de/umweltatlas/reaktiver-stickstoff/einfuehrung/gestatten-reaktiver-stickstoff/wie-veraendert-der-mensch-den-natuerlichen

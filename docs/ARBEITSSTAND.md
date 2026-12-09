@@ -1,6 +1,6 @@
 # Nexoria – Arbeitsstand und Übergabe
 
-**Stand:** 09.12.2026 · Version 0.9.6-rc.19
+**Stand:** 09.12.2026 · Version 0.9.6-rc.20
 
 Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claude. Sie fasst zusammen, wo das Projekt steht, was offen ist und wie Erweiterungen ablaufen. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Prüfablauf für Aufgaben in `docs/REDAKTIONSPROZESS.md`.
 
@@ -27,18 +27,19 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 **Prüfstand**
 - Jede veröffentlichte Aufgabe wurde von Claude redaktionell geprüft. Eine menschliche Freigabe ist nicht vorgesehen.
 - Antwortlängen sind ausgeglichen. Ein Test stellt sicher, dass die richtige Antwort nicht auffällig oft die längste ist.
-- Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core) sowie Tastatur- und Fokustest.
+- Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core), Tastatur- und Fokustest sowie PWA-Manifest.
 - Quellenlinks: 310 von 345 bestätigt erreichbar, kein Link bekannt tot. 35 sperren automatische Abrufe.
-- Der GitHub-Actions-Lauf für RC18 war erfolgreich; RC18 ist auf GitHub Pages veröffentlicht.
+- Die GitHub-Actions-Läufe für RC18 und RC19 waren erfolgreich.
+- Gerätetest auf dem iPhone (09.12.2026) begonnen. Behoben in RC20: Home-Bildschirm-App zeigte 404; Lernziel verriet die Lösung.
 
 **Verlauf**
-Die Release-Notes RC13 bis RC19 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
+Die Release-Notes RC13 bis RC20 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
-- [ ] Test auf echten Geräten mit Safari (iPhone/iPad), siehe Checkliste unten
+- [ ] Test auf echten Geräten mit Safari (iPhone/iPad) fortsetzen, siehe Checkliste unten. Ein vor RC20 angelegtes Home-Bildschirm-Symbol löschen und neu anlegen.
 - [ ] Kurzer Test mit VoiceOver. Die Tastatur- und Fokussteuerung ist automatisch geprüft, die echte Sprachausgabe nicht.
-- [ ] 35 Quellenlinks einmal im Browser öffnen. Die Websites sperren automatische Abrufe. Liste: `docs/verification/RC19/quellenlinks.txt`
+- [ ] 35 Quellenlinks einmal im Browser öffnen. Die Websites sperren automatische Abrufe. Liste: `docs/verification/RC20/quellenlinks.txt`
 - [ ] Inhalte für den Tab „Lernen“ planen und erstellen
 
 ### Checkliste für den Gerätetest (iPhone oder iPad, etwa 10 Minuten)
@@ -75,11 +76,12 @@ Die Release-Notes RC13 bis RC19 liegen im Hauptordner. Die Prüfprotokolle liege
 ### Neues Release
 
 1. Version in `package.json`, `package-lock.json` und `public/sw.js` (`CACHE_NAME`) erhöhen.
-2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC19/werkzeuge/`:
+2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC20/werkzeuge/`:
    - `geraete-und-offline-test.cjs`: Geräte-Emulation und Offline-Test, mit Playwright gegen `npm run preview`
    - `barrierefreiheit-axe.cjs`: WCAG-Prüfung mit axe-core
    - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen
    - `tastatur-test.cjs`: Tastaturbedienung und Fokussteuerung
+   - `pwa-manifest-test.cjs`: Startadresse und Icons der Home-Bildschirm-App
 3. Release-Notes schreiben und README und `RELEASE-GATE-CHECKLIST.md` aktualisieren.
 4. `SHA256-MANIFEST-<RC>.json` erzeugen; das alte Manifest entfernen.
 

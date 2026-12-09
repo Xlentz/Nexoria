@@ -1,0 +1,4 @@
+
+> nexoria@0.9.6-rc.20 typecheck
+> tsc --noEmit
+

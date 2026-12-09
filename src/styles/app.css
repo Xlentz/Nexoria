@@ -588,6 +588,7 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 /* V0.7.1: visible age and difficulty selection context */
 .selection-context { margin: 12px 0 8px; color: var(--faint); font-size: calc(11px * var(--font-scale)); line-height: 1.5; }
 .selection-context span { padding: 0 5px; }
+.feedback-objective { color: var(--muted, inherit); font-size: calc(14px * var(--font-scale)); }
 
 /* RC5 – Denkbereich-Auswahl */
 .thinking-category-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 20px; }

@@ -190,7 +190,7 @@ export function ThinkingPage() {
           <div className="progress-track" role="progressbar" aria-valuemin={0} aria-valuemax={tasks.length} aria-valuenow={taskIndex + (result !== null ? 1 : 0)} aria-label="Fortschritt im Denkbereich">
             <span style={{ width: `${((taskIndex + (result !== null ? 1 : 0)) / tasks.length) * 100}%` }} />
           </div>
-          <div className="task-meta">{difficultyLabel(task.difficulty)} <span>·</span> {task.learningObjective}</div>
+          <div className="task-meta">{difficultyLabel(task.difficulty)}</div>
           <p className="task-prompt">{task.prompt}</p>
 
           {task.contentType === 'single-choice' && (
@@ -247,6 +247,7 @@ export function ThinkingPage() {
             <div id="thinking-feedback" tabIndex={-1} className={`answer-feedback ${result ? 'is-correct' : 'is-incorrect'}`} role="status">
               <strong>{result ? 'Richtig gelöst.' : 'Noch nicht richtig.'}</strong>
               <p>{task.explanation}</p>
+              {task.learningObjective && <p className="feedback-objective"><strong>Lernziel:</strong> {task.learningObjective}</p>}
               {task.contentType === 'short-answer' && !result && <p>Gesuchte Lösung: <strong>{task.payload.expectedAnswer}</strong></p>}
               {storageWarning && <p role="status">{storageWarning}</p>}
               <button className="primary-action" type="button" onClick={nextTask} disabled={saving}>{taskIndex === tasks.length - 1 ? 'Ergebnis anzeigen' : 'Nächste Aufgabe'}</button>
