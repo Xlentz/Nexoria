@@ -1,11 +1,18 @@
-# NEXORIA V0.9.6-RC22
+# NEXORIA V0.9.6-RC23
 
-**Projektstatus:** RC22 – Tab „Lernen“ mit der ersten Lerneinheit (Deutsch · Klasse 4 · Zeitformen); alle automatischen Prüfungen bestanden
+**Projektstatus:** RC23 – Lerneinheit Zeitformen ausgebaut (73 Übungen, gemischte Runden); iPhone-Test der Lerneinheit bestanden
 **Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
 **Hosting-Ziel:** GitHub Pages
-**Freigabe:** RC22; 850 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 42 Lernen)
+**Freigabe:** RC23; 881 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 73 Lernen)
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
+
+## RC23 – Lerneinheit Zeitformen ausgebaut
+
+- Rückmeldung aus dem iPhone-Test umgesetzt: 36 neue Übungen, vor allem zu Perfekt und Futur; insgesamt 73 Übungen (15 Präsens, 16 Präteritum, 19 Perfekt, 13 Futur, 10 zum Vergleich der Zeitformen).
+- Jede Übungsrunde mischt alle Zeitformen. Die 5 Aufgaben zur reinen Reihenfolge („zuerst“, „zum Schluss“) sind ausgemustert, weil sie nicht zu den Verbformen passen.
+
+Details: `RELEASE-NOTES-V0.9.6-RC23.md`.
 
 ## RC22 – Tab „Lernen“: Deutsch · Klasse 4 · Zeitformen
 
@@ -133,7 +140,7 @@ Der Denkaufgabenbestand umfasst 142 Einträge in den fünf Denkbereichen. Die Ap
 
 | Lerneinheit | Grundlage | Erklärkarten | Übungen |
 |---|---|---:|---:|
-| Deutsch · Klasse 4 · Zeitformen des Verbs | Rahmenlehrplan Berlin-Brandenburg, Teil C Deutsch, Niveaustufe C | 7 | 42 |
+| Deutsch · Klasse 4 · Zeitformen des Verbs | Rahmenlehrplan Berlin-Brandenburg, Teil C Deutsch, Niveaustufe C | 7 | 73 |
 
 Die Lerneinheiten liegen in `public/content/learning/` (Verzeichnis `units.json`, je Einheit `unit.json` und `tasks.json` im Schema 1.5). Sie sind unabhängig von Wissenswelten und Denkraum; der Lernstand wird getrennt im Browser gespeichert.
 
@@ -172,27 +179,27 @@ npm run preview
 
 `npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild, die Deployment-Bereinigung und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-### Zuletzt durchgeführte Prüfungen (RC22)
+### Zuletzt durchgeführte Prüfungen (RC23)
 
 | Prüfung | Ergebnis |
 |---|---:|
-| Python-Regressionstests | 165/165 bestanden |
+| Python-Regressionstests | 167/167 bestanden |
 | Node-Tests | 35/35 bestanden |
-| Content-Schema-Validierung | bestanden – 884 Datensätze |
+| Content-Schema-Validierung | bestanden – 920 Datensätze |
 | Quality-Gates Wissenswelten und Lerneinheit | 8/8 `PASS_WITH_EDITORIAL_REVIEW`, 0 Blocker, 0 Hinweise |
-| Runtime-Bestand | 850 veröffentlichte Aufgaben; 34 ausgemusterte Datensätze |
-| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC22/typecheck.txt`) |
-| Vite-Produktionsbuild | bestanden (`docs/verification/RC22/build.txt`) |
+| Runtime-Bestand | 881 veröffentlichte Aufgaben; 39 ausgemusterte Datensätze |
+| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC23/typecheck.txt`) |
+| Vite-Produktionsbuild | bestanden (`docs/verification/RC23/build.txt`) |
 | Spiegel `content/` = `public/content/` | bestanden |
-| Produktions-Gate | PASS – published=850, retired=34, alle Prüfvermerke vollständig |
+| Produktions-Gate | PASS – published=881, retired=39, alle Prüfvermerke vollständig |
 | Geräte-Emulation iPhone/iPad, Offline (Chromium) | bestanden |
 | WCAG-2.2-AA automatisch (axe-core) | 0 Verstöße |
 | Tastatur- und Fokustest | bestanden – kein Fokusverlust |
 | PWA-Manifest (Startadresse, Icons) | bestanden |
-| Tab „Lernen“ Ende-zu-Ende (Übersicht, Erklärung, Übung, Wiederholung, offline) | bestanden – 97 Einzelprüfungen; alle 42 Übungen lösbar |
+| Tab „Lernen“ Ende-zu-Ende (Übersicht, Erklärung, gemischte Runden, Wiederholung, offline) | bestanden – 133 Einzelprüfungen; alle 73 Übungen lösbar |
 | Quellen | interner Rechercheleg, in der App nicht angezeigt (seit RC21) |
-| GitHub-Actions-Lauf (RC18–RC21) | bestanden |
-| iPhone mit Safari, Home-Bildschirm-App, Offline | bestanden (09.12.2026, RC20); Tab „Lernen“ noch nicht auf dem Gerät angesehen |
+| GitHub-Actions-Lauf (RC18–RC22) | bestanden |
+| iPhone mit Safari, Home-Bildschirm-App, Offline | bestanden (09.12.2026, RC20); Tab „Lernen“ online und offline bestanden (RC22) |
 | Screenreader-Test (VoiceOver) | nicht vorgesehen; Fokussteuerung automatisch geprüft |
 
 Die Regressionstests im Ordner `tests/` können lokal mit `npm test` erneut ausgeführt werden.
@@ -222,6 +229,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 
 ## 9. Dokumentation und Prüfberichte
 
+- `RELEASE-NOTES-V0.9.6-RC23.md` – RC23-Änderungsübersicht (Lerneinheit ausgebaut, gemischte Runden)
 - `RELEASE-NOTES-V0.9.6-RC22.md` – RC22-Änderungsübersicht (Tab „Lernen“, Deutsch Klasse 4)
 - `RELEASE-NOTES-V0.9.6-RC21.md` – RC21-Änderungsübersicht (Quellen nur intern)
 - `RELEASE-NOTES-V0.9.6-RC20.md` – RC20-Änderungsübersicht (Home-Bildschirm-App, Lernziel)
@@ -237,7 +245,8 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – Umsetzungsbericht zum RC12-Audit
 - `RELEASE-NOTES-V0.9.6-RC13.md` – RC13-Änderungsübersicht
 - `RELEASE-GATE-CHECKLIST.md` – Produktions-Checkliste
-- `docs/verification/RC22/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
+- `docs/verification/RC23/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
+- `docs/verification/RC22/` – Prüfprotokolle RC22
 - `docs/verification/RC21/` – Prüfprotokolle RC21
 - `docs/verification/RC20/` – Prüfprotokolle RC20
 - `docs/verification/RC19/` – Prüfprotokolle RC19
@@ -247,7 +256,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `docs/verification/RC15/` – Prüfprotokolle RC15
 - `docs/verification/RC14/` – Prüfprotokolle RC14
 - `docs/verification/RC13/` – Prüfprotokolle RC13
-- `SHA256-MANIFEST-RC22.json` – SHA-256-Prüfsummen des RC22-Paketinhalts (ohne das Manifest selbst)
+- `SHA256-MANIFEST-RC23.json` – SHA-256-Prüfsummen des RC23-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC22 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC21 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.
+RC23 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC22 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.

@@ -120,10 +120,23 @@ export function saveRoundResult(unitId: string, correctTaskIds: string[], score:
   }
 }
 
-/** Übungsrunde: zuerst Aufgaben, die noch nie richtig gelöst wurden, dann die übrigen; jeweils gemischt. */
-export function pickRound<T extends { id: string }>(tasks: T[], solved: string[], size: number, shuffle: (items: T[]) => T[]): T[] {
+/**
+ * Übungsrunde: Aufgaben, die noch nie richtig gelöst wurden, kommen zuerst. Innerhalb davon wird
+ * reihum aus den Themen der Einheit (z. B. je Zeitform) gezogen, damit jede Runde gemischt ist.
+ */
+export function pickRound<T extends { id: string; topicId: string }>(tasks: T[], solved: string[], size: number, shuffle: <U>(items: U[]) => U[]): T[] {
   const solvedSet = new Set(solved);
-  const open = shuffle(tasks.filter((task) => !solvedSet.has(task.id)));
-  const done = shuffle(tasks.filter((task) => solvedSet.has(task.id)));
-  return [...open, ...done].slice(0, size);
+  const interleave = (items: T[]) => {
+    const groups = new Map<string, T[]>();
+    for (const task of shuffle(items)) groups.set(task.topicId, [...(groups.get(task.topicId) ?? []), task]);
+    const queues = shuffle([...groups.values()]);
+    const out: T[] = [];
+    while (queues.some((queue) => queue.length > 0)) {
+      for (const queue of queues) { const next = queue.shift(); if (next) out.push(next); }
+    }
+    return out;
+  };
+  const picked = [...interleave(tasks.filter((task) => !solvedSet.has(task.id))), ...interleave(tasks.filter((task) => solvedSet.has(task.id)))].slice(0, size);
+  // Die Reihenfolge innerhalb der Runde mischen, damit die Themen nicht in festem Takt wechseln.
+  return shuffle(picked);
 }

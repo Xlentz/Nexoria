@@ -6,11 +6,11 @@
       "subject": "Deutsch",
       "grade": 4,
       "title": "Zeitformen des Verbs",
-      "summary": "Präsens, Präteritum, Perfekt und Futur erkennen und bilden, Personalformen und zeitliche Abfolgen.",
+      "summary": "Präsens, Präteritum, Perfekt und Futur erkennen und bilden, mit Grundform und Personalform.",
       "unitPath": "content/learning/deutsch-4-zeitformen/unit.json",
       "tasksPath": "content/learning/deutsch-4-zeitformen/tasks.json",
       "lessonCount": 7,
-      "taskCount": 42
+      "taskCount": 73
     }
   ]
 }

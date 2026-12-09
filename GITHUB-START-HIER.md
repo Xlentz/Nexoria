@@ -1,4 +1,4 @@
-# GitHub – Nexoria RC22
+# GitHub – Nexoria RC23
 
 ## Repository und Deployment
 
@@ -25,7 +25,7 @@ Schlägt einer der Schritte 5–8 fehl, wird nichts veröffentlicht. Die bisher 
 
 ## Inhalte
 
-- Der Runtime-Bestand enthält 850 Aufgaben mit Status `published` (davon 42 im Tab „Lernen“), alle redaktionell durch Claude geprüft (`docs/REDAKTIONSPROZESS.md`).
+- Der Runtime-Bestand enthält 881 Aufgaben mit Status `published` (davon 73 im Tab „Lernen“), alle redaktionell durch Claude geprüft (`docs/REDAKTIONSPROZESS.md`).
 - 34 Datensätze mit Status `retired` werden nicht ausgeliefert.
 - Nicht veröffentlichte Aufgaben und redaktionelle Batch-Arbeitsordner werden beim Build aus der Deployment-Kopie entfernt.
 - `public/content/` ist der maßgebliche Inhaltsstand; `content/` ist ein exakter Spiegel davon (Prüfung im Workflow).

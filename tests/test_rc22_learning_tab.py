@@ -62,9 +62,32 @@ class LearningContentTests(unittest.TestCase):
         # Plusquamperfekt und Futur II gehören laut Rahmenlehrplan erst zu höheren Niveaustufen.
         self.assertNotIn('Plusquamperfekt', text)
         self.assertNotIn('Futur II', text)
-        topics = {t['topicId'].split('.')[-1] for t in tasks}
-        self.assertTrue({'grundform-personalform', 'erkennen', 'bilden', 'abfolge'} <= topics, topics)
-        self.assertEqual(len({t['prompt'] for t in tasks}), len(tasks))
+        published = [t for t in tasks if t['status'] == 'published']
+        self.assertEqual(len({t['prompt'] for t in published}), len(published))
+
+    def test_tenses_are_balanced_and_unit_stays_on_topic(self):
+        # RC23 (Rückmeldung Projektinhaber): jede Zeitform ausreichend vertreten; Aufgaben zur reinen
+        # Reihenfolge („zuerst“, „zum Schluss“) ohne Verbbezug sind ausgemustert.
+        _, unit, tasks = next(u for u in self.units if u[0]['id'] == 'deutsch-4-zeitformen')
+        published = [t for t in tasks if t['status'] == 'published']
+        topics = {}
+        for task in published:
+            topics.setdefault(task['topicId'].split('.')[-1], []).append(task)
+        self.assertEqual(set(topics), {'grundlagen', 'praesens', 'praeteritum', 'perfekt', 'futur'})
+        for name in ('praesens', 'praeteritum', 'perfekt', 'futur'):
+            self.assertGreaterEqual(len(topics[name]), 12, name)
+            self.assertGreaterEqual(len({t['contentType'] for t in topics[name]}), 3, name)
+        self.assertGreaterEqual(len(published), 70)
+        for task in published:
+            self.assertNotIn('zum Schluss', task['prompt'] + json.dumps(task['payload'], ensure_ascii=False))
+        self.assertNotIn('Zeitliche Abfolgen', [lesson['title'] for lesson in unit['lessons']])
+        retired = [t for t in tasks if t['status'] == 'retired']
+        self.assertEqual(len(retired), 5)
+        self.assertTrue(all(t['topicId'].endswith('.abfolge') for t in retired))
+
+    def test_practice_rounds_mix_topics(self):
+        source = (ROOT / 'src/features/academy/learningContent.ts').read_text(encoding='utf-8')
+        self.assertIn('groups.set(task.topicId', source)
 
 
 class LearningRuntimeTests(unittest.TestCase):

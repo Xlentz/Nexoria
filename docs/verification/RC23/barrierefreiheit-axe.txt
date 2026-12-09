@@ -1,0 +1,2 @@
+Barrierefreiheit (axe-core, WCAG 2.2 AA) – RC23, Chromium headless, hell/dunkel × Desktop/iPhone 13; inkl. Tab „Lernen“ (Übersicht, Erklärteil, Übung mit Hinweis, Rückmeldung). Ausgabe {} = keine Verstöße.
+{}

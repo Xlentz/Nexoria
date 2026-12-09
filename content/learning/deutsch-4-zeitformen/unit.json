@@ -2,13 +2,13 @@
   "format": 1,
   "id": "deutsch-4-zeitformen",
   "categoryId": "learning.deutsch-4-zeitformen",
-  "contentVersion": 1,
+  "contentVersion": 2,
   "locale": "de-DE",
   "subject": "Deutsch",
   "grade": 4,
   "title": "Zeitformen des Verbs",
-  "summary": "Präsens, Präteritum, Perfekt und Futur erkennen und bilden, Personalformen und zeitliche Abfolgen.",
-  "curriculum": "Rahmenlehrplan Berlin-Brandenburg, Teil C Deutsch, Niveaustufe C (Jahrgangsstufen 3/4): Verben in der passenden Personalform bilden, verschiedene Tempora unterscheiden, zeitliche Abfolgen mit Konjunktionen und Adverbien darstellen.",
+  "summary": "Präsens, Präteritum, Perfekt und Futur erkennen und bilden, mit Grundform und Personalform.",
+  "curriculum": "Rahmenlehrplan Berlin-Brandenburg, Teil C Deutsch, Niveaustufe C (Jahrgangsstufen 3/4): Verben in der passenden Personalform bilden und verschiedene Tempora unterscheiden.",
   "lessons": [
     {
       "id": "zeitform",
@@ -80,19 +80,18 @@
       "tip": "Steht „werden“ ohne zweites Verb, ist es kein Futur: „Ich werde zehn.“ steht im Präsens."
     },
     {
-      "id": "abfolge",
-      "title": "Zeitliche Abfolgen",
+      "id": "wann",
+      "title": "Welche Zeitform passt wann?",
       "text": [
-        "Wenn du erzählst, was nacheinander passiert, helfen dir Wörter für die Reihenfolge.",
-        "Bindewörter verbinden zwei Sätze und zeigen, wie sie zeitlich zusammenhängen: „bevor“ (das eine passiert vor dem anderen), „während“ (beides passiert gleichzeitig), „als“ (zu diesem Zeitpunkt, in der Vergangenheit)."
+        "Für Dinge, die jetzt oder immer wieder passieren, nimmst du das Präsens. Für Dinge, die noch kommen, das Futur.",
+        "Für Vergangenes gibt es zwei Zeitformen: Wenn du eine Geschichte aufschreibst, nimmst du meist das Präteritum. Wenn du mündlich erzählst, meist das Perfekt."
       ],
       "examples": [
-        "zuerst – dann – danach – anschließend – zum Schluss",
-        "Bevor ich losgehe, packe ich meine Schultasche.",
-        "Während Papa kocht, deckt Ben den Tisch.",
-        "Als es dunkel wurde, gingen wir nach Hause."
+        "Im Aufsatz: Gestern fuhren wir an die Ostsee.",
+        "In der Pause: Gestern sind wir an die Ostsee gefahren.",
+        "Im Märchen: Es war einmal ein König."
       ],
-      "tip": "Bleib beim Schreiben einer Geschichte bei einer Zeitform, meist beim Präteritum."
+      "tip": "Bleib in einer Geschichte bei einer Zeitform. Wechsle nicht ohne Grund zwischen Präteritum und Präsens."
     },
     {
       "id": "ueberblick",

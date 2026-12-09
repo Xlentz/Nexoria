@@ -1,0 +1,7 @@
+npm run build – RC23
+dist/assets/index-COAJmRuw.css              38.21 kB │ gzip:  7.73 kB
+dist/assets/index-Ca8pi2ce.js              235.14 kB │ gzip: 71.24 kB
+✓ built in 857ms
+Deployment bereinigt: 2 Batch-Verzeichnis(se) und 9 Batch-Manifest(e) entfernt; 61 redaktionelle Zusatzdatei(en) entfernt; 13 tasks.json-Datei(en) geprüft; 39 nicht freigegebene Datensätze entfernt; 881 veröffentlichte Datensätze verbleiben.
+Inhaltskatalog erzeugt: 7 Wissenswelten, 671 veröffentlichte Aufgaben.
+Service Worker erzeugt. 29 Precache-Einträge; Cache nexoria-shell-0.9.6-rc.23.

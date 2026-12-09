@@ -1,0 +1,141 @@
+Tab „Lernen“ – Ende-zu-Ende-Test RC23 (iPhone-Größe 390×844): Übersicht, Erklärteil, gemischte Übungsrunde, falsche Antwort, Wiederholung, Lernstand, Zurück-Navigation, Offline
+OK   Übersicht zeigt 73 Übungen
+OK   Übersicht zeigt 7 Erklärkarten
+OK   7 Lernkarten sichtbar
+OK   URL enthält Einheit
+OK   Fokus auf Aufgabentitel
+OK   Lernziel vor der Antwort verborgen
+OK   Aufgabe 1 gefunden: Ergänze das Perfekt von „springen“: Ich bin über d
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 2 gefunden: Setze „laufen“ im Präteritum ein: Tom ___ schnell 
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 3 gefunden: Welche Verbform steht nicht in der Vergangenheit?
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 4 gefunden: Setze „singen“ im Präteritum ein: Die Klasse ___ e
+OK   Rückmeldung short-answer: Noch nicht richtig.
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 5 gefunden: In welcher Zeitform steht der Satz? „Morgen werde 
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 6 gefunden: In welchem Satz ist das Perfekt richtig gebildet?
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 7 gefunden: Wie heißt die Grundform von „sang“?
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 8 gefunden: Setze „erzählen“ im Präsens ein: Jeden Abend ___ O
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 9 gefunden: Setze „fahren“ passend ein: Wir werden im Sommer a
+OK   Rückmeldung short-answer: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Aufgabe 10 gefunden: Welcher Satz steht im Präsens?
+OK   Rückmeldung single-choice: Richtig!
+OK   Fokus auf Rückmeldung
+OK   Runde mischt alle 5 Themen (perfekt, praeteritum, grundlagen, futur, praesens)
+OK   Ergebnis 9 von 10
+OK   Lernstand gespeichert (9 gelöst)
+OK   Wiederholungsrunde mit 1 Aufgabe
+OK   Neue Runde beginnt mit ungelöster Aufgabe
+OK   Browser-Zurück funktioniert
+OK   Offline: Erklärteil lädt
+OK   Offline: Übungen laden
+OK   Kein seitliches Verrutschen (390 px)
+OK   Keine Konsolenfehler 
+ALLE PRÜFUNGEN BESTANDEN
+Exit-Code: 0
+
+Alle 73 Übungen mit der hinterlegten Lösung lösbar (8 Runden; die ersten 5 Runden mischen alle 5 Themen):
+OK   single-choice: Welcher Ausdruck passt in die Lücke? „___ werden wir in den 
+OK   short-answer: Setze „lesen“ in der passenden Personalform im Präsens ein: 
+OK   short-answer: Ergänze das Perfekt von „springen“: Ich bin über den Bach __
+OK   short-answer: Setze „laufen“ im Präteritum ein: Tom ___ schnell nach Hause
+OK   short-answer: Setze „fahren“ passend ein: Wir werden im Sommer ans Meer __
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Du ___ de
+OK   single-choice: In welcher Zeitform steht der Satz? „Nächste Woche wird unse
+OK   single-choice: Welcher Satz steht im Präteritum?
+OK   short-answer: Wie heißt die Grundform von „ist gefahren“?
+OK   single-choice: Welches Wort passt? „Ihr ___ heute sehr fleißig.“
+OK   Runde 1 mischt alle 5 Themen
+OK   single-choice: In welcher Zeitform steht der Satz? „Jeden Morgen frühstückt
+OK   matching: Ordne jedem deutschen Namen den Fachbegriff zu.
+OK   single-choice: In welcher Zeitform steht der Satz? „Der Hund bellte laut am
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Wir ___ e
+OK   short-answer: Setze „sein“ im Präteritum ein: Gestern ___ es sehr kalt.
+OK   single-choice: Wie heißt der Satz „Wir spielen im Garten.“ im Futur?
+OK   single-choice: Welche dieser Verbformen ist die Grundform?
+OK   single-choice: Was sagt der Satz „Wir werden morgen Schlitten fahren.“?
+OK   matching: Ordne jeder Person die passende Form von „gehen“ im Präsens 
+OK   single-choice: In welcher Zeitform steht der Satz? „Ich habe mein Pausenbro
+OK   Runde 2 mischt alle 5 Themen
+OK   single-choice: In welcher Zeitform steht der Satz? „Lina malt ein Bild für 
+OK   single-choice: Welche Präteritumform von „bringen“ ist richtig? „Der Hund _
+OK   short-answer: Ergänze das Perfekt von „bauen“: Wir haben eine Sandburg ___
+OK   matching: Ordne jedem Signalwort die passende Zeit zu.
+OK   short-answer: Setze „rufen“ im Präteritum ein: Mama ___ uns zum Essen.
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Lisa ___ 
+OK   short-answer: Setze „fahren“ im Präsens ein: Paula ___ mit dem Bus zur Sch
+OK   matching: Ordne jeder Person die passende Form von „werden“ zu.
+OK   single-choice: Welche Verbform steht nicht in der Vergangenheit?
+OK   single-choice: In welcher Zeitform steht der Satz? „Oma wird am Wochenende 
+OK   Runde 3 mischt alle 5 Themen
+OK   single-choice: Welcher Satz steht im Präsens?
+OK   single-choice: Jonas erzählt seiner Freundin in der Pause von seinem Wochen
+OK   single-choice: In welcher Zeitform steht der Satz? „Gerade schreibt Mia ein
+OK   single-choice: Welcher Satz steht im Futur?
+OK   single-choice: Welche beiden Zeitformen bildet man mit einem Hilfsverb (hab
+OK   single-choice: In welcher Zeitform steht der Satz? „Gestern sind wir ins Ki
+OK   matching: Ordne jeder Grundform die passende Präteritumform zu.
+OK   single-choice: In welcher Zeitform steht der Satz? „Morgen werde ich mein Z
+OK   single-choice: Welches Wort passt in die Lücke? „___ regnete es den ganzen 
+OK   short-answer: Wie heißt die Grundform von „sang“?
+OK   Runde 4 mischt alle 5 Themen
+OK   short-answer: Setze die passende Form von „werden“ ein: Du ___ morgen best
+OK   single-choice: Die Geschichte soll im Präteritum bleiben. Welche Form passt
+OK   single-choice: In welcher Zeitform steht der Satz? „Tim lief schnell zur Ha
+OK   single-choice: In welcher Zeitform steht der Satz? „Wir sind mit dem Fahrra
+OK   short-answer: Setze „schwimmen“ in der passenden Personalform im Präsens e
+OK   matching: Ordne jedem Satz die passende Zeitform zu.
+OK   matching: Ordne jede Form von „schwimmen“ der passenden Zeitform zu.
+OK   single-choice: In welchem Satz ist das Futur richtig gebildet?
+OK   single-choice: In welcher Zeitform steht der Satz? „Mein Bruder wird morgen
+OK   short-answer: Ergänze das Perfekt von „schreiben“: Ich habe einen Brief __
+OK   Runde 5 mischt alle 5 Themen
+OK   single-choice: In welcher Zeitform steht der Satz? „Bald werden die Blätter
+OK   single-choice: In welcher Zeitform steht der Satz? „Im Winter schneit es of
+OK   single-choice: Woraus wird das Perfekt gebildet?
+OK   short-answer: Setze „singen“ im Präteritum ein: Die Klasse ___ ein Lied.
+OK   short-answer: Setze „lachen“ im Präteritum ein: Gestern ___ wir viel.
+OK   single-choice: „Es war einmal ein König, der hatte drei Töchter.“ In welche
+OK   single-choice: In welchem Satz ist das Perfekt richtig gebildet?
+OK   short-answer: Setze „erzählen“ im Präsens ein: Jeden Abend ___ Oma uns ein
+OK   short-answer: Setze „sprechen“ im Präsens ein: Du ___ sehr deutlich.
+OK   short-answer: Setze die passende Form von „werden“ ein: Ihr ___ das Spiel 
+OK   single-choice: In welcher Zeitform steht der Satz? „Lea hat ihrer Mutter be
+OK   short-answer: Ergänze das Perfekt von „kaufen“: Papa hat Brot ___.
+OK   matching: Ordne jeder Grundform die passende Perfekt-Form zu.
+OK   single-choice: Wie heißt der Satz „Der Vogel fliegt über das Haus.“ im Prät
+OK   single-choice: In welcher Zeitform steht der Satz? „Die Kinder spielten den
+OK   single-choice: Welche Form von „haben“ passt im Präsens? „Mein Opa ___ eine
+OK   short-answer: Setze die passende Form von „werden“ ein: Ich ___ nächstes J
+OK   matching: Ordne jeder Person die passende Form von „laufen“ im Präsens
+OK   single-choice: Welcher Satz steht im Perfekt?
+OK   short-answer: Setze „gehen“ im Präteritum ein: Ich ___ früh ins Bett.
+OK   matching: Ordne jeder Grundform die passende Präteritumform zu.
+OK   matching: Ordne jeder Person die passende Form von „laufen“ im Präsens
+OK   single-choice: „Es war einmal ein König, der hatte drei Töchter.“ In welche
+OK   single-choice: In welcher Zeitform steht der Satz? „Gestern sind wir ins Ki
+OK   single-choice: Welcher Satz steht im Futur?
+OK   short-answer: Setze „sprechen“ im Präsens ein: Du ___ sehr deutlich.
+OK   short-answer: Ergänze „haben“ oder „sein“ in der passenden Form: Die Kinde
+OK   single-choice: Wie heißt der Satz „Ich esse einen Apfel.“ im Perfekt?
+OK   single-choice: Welcher Satz ist richtig gebildet?
+OK   matching: Ordne jede Form von „schwimmen“ der passenden Zeitform zu.
+OK   alle 73 gelöst (73)
+{"single-choice":42,"short-answer":26,"matching":12}
+OK   keine Fehler
+ALLE PRÜFUNGEN BESTANDEN
+Exit-Code: 0

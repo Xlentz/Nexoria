@@ -30,7 +30,7 @@ class EditorialReviewTests(unittest.TestCase):
 
     def test_every_published_task_has_complete_review(self):
         published = [t for t in tasks() if t['status'] == 'published']
-        self.assertEqual(len(published), 850)  # 808 Wissen/Denken + 42 Lernen (RC22)
+        self.assertEqual(len(published), 881)  # 808 Wissen/Denken + 73 Lernen (RC23)
         for task in published:
             self.assertIsNone(release_gate.review_problem(task.get('review')), task['id'])
             self.assertIn('Claude', task['review']['reviewer'])
