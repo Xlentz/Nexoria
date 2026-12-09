@@ -1,11 +1,18 @@
-# NEXORIA V0.9.6-RC20
+# NEXORIA V0.9.6-RC21
 
-**Projektstatus:** RC20 – Befunde aus dem iPhone-Test behoben (Home-Bildschirm-App, Lernziel); alle automatischen Prüfungen bestanden
+**Projektstatus:** RC21 – Quellen nur noch interner Rechercheleg; iPhone-Test und alle automatischen Prüfungen bestanden
 **Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
 **Hosting-Ziel:** GitHub Pages
-**Freigabe:** RC20; 808 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand
+**Freigabe:** RC21; 808 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
+
+## RC21 – Quellen nur noch intern
+
+- Quellenlinks werden in der App nicht mehr angezeigt; das Feld `sources` bleibt als interner Rechercheleg in jeder Aufgabe und ist für neue Wissensaufgaben Pflicht.
+- iPhone-Gerätetest (Safari, Home-Bildschirm-App, Offline) bestanden.
+
+Details: `RELEASE-NOTES-V0.9.6-RC21.md`.
 
 ## RC20 – Befunde aus dem iPhone-Test
 
@@ -149,25 +156,25 @@ npm run preview
 
 `npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild, die Deployment-Bereinigung und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-### Zuletzt durchgeführte Prüfungen (RC20)
+### Zuletzt durchgeführte Prüfungen (RC21)
 
 | Prüfung | Ergebnis |
 |---|---:|
-| Python-Regressionstests | 156/156 bestanden |
+| Python-Regressionstests | 158/158 bestanden |
 | Node-Tests | 35/35 bestanden |
 | Content-Schema-Validierung | bestanden – 842 Datensätze |
 | Wissenswelt-Quality-Gates | 7/7 `PASS_WITH_EDITORIAL_REVIEW`, 0 Blocker, 0 Hinweise |
 | Runtime-Bestand | 808 veröffentlichte Aufgaben; 34 ausgemusterte Datensätze |
-| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC20/typecheck.txt`) |
-| Vite-Produktionsbuild | bestanden (`docs/verification/RC20/build.txt`) |
+| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC21/typecheck.txt`) |
+| Vite-Produktionsbuild | bestanden (`docs/verification/RC21/build.txt`) |
 | Spiegel `content/` = `public/content/` | bestanden |
 | Produktions-Gate | PASS – published=808, retired=34, alle Prüfvermerke vollständig |
 | Geräte-Emulation iPhone/iPad, Offline (Chromium) | bestanden |
 | WCAG-2.2-AA automatisch (axe-core) | 0 Verstöße |
 | Tastatur- und Fokustest | bestanden – kein Fokusverlust |
 | PWA-Manifest (Startadresse, Icons) | bestanden |
-| Quellenlinks (345 URLs) | 310 erreichbar, 0 bekannt tot, 35 wegen Bot-Schutz nicht automatisch prüfbar |
-| GitHub-Actions-Lauf (RC18, RC19) | bestanden |
+| Quellen | interner Rechercheleg, in der App nicht angezeigt (seit RC21) |
+| GitHub-Actions-Lauf (RC18–RC20) | bestanden |
 | iPhone mit Safari, Home-Bildschirm-App, Offline | bestanden (09.12.2026) |
 | Screenreader-Test (VoiceOver) | nicht vorgesehen; Fokussteuerung automatisch geprüft |
 
@@ -185,7 +192,6 @@ Der Sanitizer lässt ausschließlich Aufgaben mit Status `published` im öffentl
 - Browser-Smoke-Test aller fünf Denkbereiche und sieben Wissenswelten
 - iPhone/Safari-Test: Navigation, Aufgabenladen, Antwortprüfung, Hinweise und Lernpersistenz (für RC20 bestanden; nach größeren Oberflächenänderungen wiederholen)
 - Offline-Test nach erstmaligem Laden, einschließlich Service Worker und aller Aufgaben-JSON-Dateien
-- Die 35 automatisch nicht prüfbaren Quellenlinks einmal im Browser öffnen (`docs/verification/RC20/quellenlinks.txt`)
 - Redaktionelle Prüfung neuer Inhalte erfolgt bei der Erstellung durch Claude (`docs/REDAKTIONSPROZESS.md`); eine separate menschliche Freigabe ist nicht vorgesehen
 
 ## 7. Datenschutz und Grenzen
@@ -199,6 +205,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 
 ## 9. Dokumentation und Prüfberichte
 
+- `RELEASE-NOTES-V0.9.6-RC21.md` – RC21-Änderungsübersicht (Quellen nur intern)
 - `RELEASE-NOTES-V0.9.6-RC20.md` – RC20-Änderungsübersicht (Home-Bildschirm-App, Lernziel)
 - `RELEASE-NOTES-V0.9.6-RC19.md` – RC19-Änderungsübersicht (Tastatur, Fokus, Quellenangaben)
 - `RELEASE-NOTES-V0.9.6-RC18.md` – RC18-Änderungsübersicht (Quellenlinks)
@@ -212,7 +219,8 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – Umsetzungsbericht zum RC12-Audit
 - `RELEASE-NOTES-V0.9.6-RC13.md` – RC13-Änderungsübersicht
 - `RELEASE-GATE-CHECKLIST.md` – Produktions-Checkliste
-- `docs/verification/RC20/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tastatur-, PWA- und Quellenlink-Prüfung)
+- `docs/verification/RC21/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tastatur-, PWA- und Quellenlink-Prüfung)
+- `docs/verification/RC20/` – Prüfprotokolle RC20
 - `docs/verification/RC19/` – Prüfprotokolle RC19
 - `docs/verification/RC18/` – Prüfprotokolle RC18
 - `docs/verification/RC17/` – Prüfprotokolle RC17
@@ -220,7 +228,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `docs/verification/RC15/` – Prüfprotokolle RC15
 - `docs/verification/RC14/` – Prüfprotokolle RC14
 - `docs/verification/RC13/` – Prüfprotokolle RC13
-- `SHA256-MANIFEST-RC20.json` – SHA-256-Prüfsummen des RC20-Paketinhalts (ohne das Manifest selbst)
+- `SHA256-MANIFEST-RC21.json` – SHA-256-Prüfsummen des RC21-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC20 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC20 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Die Lerninhalte sind redaktionell durch Claude geprüft; offen ist ein Browser-Check der 35 automatisch nicht prüfbaren Quellenlinks.
+RC21 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC20 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Die Lerninhalte sind redaktionell durch Claude geprüft. Offen sind nur die Inhalte für den Tab „Lernen“.

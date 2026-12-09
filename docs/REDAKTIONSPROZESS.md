@@ -62,4 +62,5 @@ Eine Aufgabe, die nicht mehr gezeigt werden soll, wird auf `retired` gesetzt und
 ## Grenzen
 
 - Quellen-URLs werden bei der Erstellung geprüft, soweit ein Netzzugang besteht. Ob die Links später noch erreichbar sind, wird nicht laufend überwacht.
+- Seit RC21 sind Quellen ein interner Rechercheleg: Sie bleiben im Feld `sources` jeder Aufgabe gespeichert und sind für neue Wissensaufgaben Pflicht, werden in der App aber nicht angezeigt. Sie dienen der Prüfung beim Erstellen und der Nachprüfung bei Rückfragen oder veralteten Fakten.
 - Die Lernakademie (Tab „Lernen“) ist für eigenständige schulische Lernthemen vorgesehen. Für ihre Inhalte gilt derselbe Prozess.

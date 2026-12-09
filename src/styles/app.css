@@ -442,8 +442,6 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .answer-feedback.is-incorrect { border-color: rgba(247, 189, 77, .35); }
 .answer-feedback > strong { font-size: calc(14px * var(--font-scale)); }
 .answer-feedback > p, .pilot-result > p { color: var(--muted); font-size: calc(12px * var(--font-scale)); line-height: 1.65; }
-.source-list { display: grid; gap: 6px; margin-top: 12px; }
-.source-list a { color: var(--teal); font-size: calc(10px * var(--font-scale)); line-height: 1.4; text-decoration: underline; text-underline-offset: 3px; }
 .answer-feedback .primary-action { margin-top: 16px; }
 .pilot-result h2 { margin: 8px 0; font-family: Manrope, sans-serif; font-size: calc(25px * var(--font-scale)); }
 .pilot-score { margin: 12px 0 !important; color: var(--teal) !important; font-family: Manrope, sans-serif; font-size: calc(38px * var(--font-scale)) !important; font-weight: 900; }
@@ -600,7 +598,6 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .thinking-category-picker > p { color: var(--muted); }
 @media (max-width: 540px) { .thinking-category-grid { grid-template-columns: 1fr; } .thinking-category-card { min-height: 125px; } }
 
-.source-disclaimer { margin: 10px 0 6px; color: var(--text-muted, #9fb0c2); font-size: .82rem; }
 
 /* RC15: Lernhistorie mit Aufgabentitel, Lernakademie */
 .history-task-label { font-size:.9rem; color:var(--text,inherit); overflow-wrap:anywhere; }

@@ -1,4 +1,4 @@
-# Release-Gate-Checkliste – Nexoria V0.9.6-RC20
+# Release-Gate-Checkliste – Nexoria V0.9.6-RC21
 
 **Stand:** 09.12.2026  
 **Status:** Release Candidate; Produktions-Gate `PASS`
@@ -12,14 +12,14 @@
 - [x] Antwortlängen ausgeglichen: richtige Antwort in 22 % der Auswahlaufgaben die längste (Zufall ≈ 27 %), per Test abgesichert
 - [x] Quellenlinks geprüft (345 URLs): 296 erreichbar, 6 tote Links in 16 Aufgaben ersetzt (`RELEASE-NOTES-V0.9.6-RC18.md`)
 - [x] Weitere 14 Links in RC19 bestätigt; 310 von 345 erreichbar, Quellenangaben ohne Platzhalter (Test)
-- [ ] 35 Quellenlinks hinter Bot-Schutz einmal im Browser öffnen (`docs/verification/RC20/quellenlinks.txt`)
+- [x] Quellen seit RC21 nur interner Rechercheleg, in der App nicht angezeigt; Linkprüfung kein Release-Kriterium mehr
 - [x] Schema-Validierung, Spiegel `content/` = `public/content/`, Quality Gates
 
 Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und geänderte Aufgaben werden bei ihrer Erstellung geprüft.
 
 ## Technik
 
-- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC20/`)
+- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC21/`)
 - [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
 - [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
 - [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil

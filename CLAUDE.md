@@ -12,6 +12,7 @@ Zuerst `docs/ARBEITSSTAND.md` lesen: aktueller Stand, offene Punkte, Ablauf für
   - Antwortlogik;
   - Dubletten;
   - technisch.
+- Quellen (`sources`) sind interner Rechercheleg: bei jeder Wissensaufgabe Pflicht und beim Erstellen abgerufen und abgeglichen, aber nicht in der App angezeigt. Als Bezeichnung den Titel der Quelle eintragen.
 - Es gibt keine nachgelagerte menschliche Freigabe. Keine Vermerke wie „Vier-Augen-Prüfung ausstehend“ oder „pending“ setzen.
 - Eine Aufgabe, die eine Prüfung nicht besteht, korrigieren oder auf `retired` setzen. Sie nicht mit offenem Vermerk veröffentlichen.
 - Bei jeder inhaltlichen Änderung `contentVersion` erhöhen und das `review`-Feld mit dem aktuellen Datum setzen. Als Prüfer eintragen: „Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)“.

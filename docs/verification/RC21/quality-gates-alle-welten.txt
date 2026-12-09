@@ -1,0 +1,7 @@
+geschichte-welt          Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+natur-umwelt             Aufgaben: 98 | IDs: 98 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+sport-bewegung           Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+sprache-kommunikation    Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+technik-digitales        Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+wissenschaft-welt        Aufgaben: 102 | IDs: 102 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW
+zahlen-mathematik        Aufgaben: 100 | IDs: 100 | Blocker: 0 | Hinweise: 0 | Gate: PASS_WITH_EDITORIAL_REVIEW

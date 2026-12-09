@@ -1,6 +1,6 @@
 # Nexoria – Arbeitsstand und Übergabe
 
-**Stand:** 09.12.2026 · Version 0.9.6-rc.20
+**Stand:** 09.12.2026 · Version 0.9.6-rc.21
 
 Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claude. Sie fasst zusammen, wo das Projekt steht, was offen ist und wie Erweiterungen ablaufen. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Prüfablauf für Aufgaben in `docs/REDAKTIONSPROZESS.md`.
 
@@ -28,17 +28,16 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 - Jede veröffentlichte Aufgabe wurde von Claude redaktionell geprüft. Eine menschliche Freigabe ist nicht vorgesehen.
 - Antwortlängen sind ausgeglichen. Ein Test stellt sicher, dass die richtige Antwort nicht auffällig oft die längste ist.
 - Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core), Tastatur- und Fokustest sowie PWA-Manifest.
-- Quellenlinks: 310 von 345 bestätigt erreichbar, kein Link bekannt tot. 35 sperren automatische Abrufe.
+- Quellen sind seit RC21 interner Rechercheleg: in jeder Aufgabe gespeichert, in der App nicht angezeigt. Stand der letzten Linkprüfung: 310 von 345 erreichbar, kein Link bekannt tot.
 - Die GitHub-Actions-Läufe für RC18 und RC19 waren erfolgreich.
 - Gerätetest auf dem iPhone am 09.12.2026 abgeschlossen: Safari, Home-Bildschirm-App und Offline-Betrieb funktionieren. Die beiden Befunde (Home-Bildschirm-App zeigte 404, Lernziel verriet die Lösung) sind in RC20 behoben.
 - Ein VoiceOver-Test ist nach Entscheidung des Projektinhabers nicht erforderlich. Die Tastatur- und Fokussteuerung ist automatisch geprüft.
 
 **Verlauf**
-Die Release-Notes RC13 bis RC20 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
+Die Release-Notes RC13 bis RC21 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
-- [ ] 35 Quellenlinks einmal im Browser öffnen. Die Websites sperren automatische Abrufe. Liste: `docs/verification/RC20/quellenlinks.txt`
 - [ ] Inhalte für den Tab „Lernen“ planen und erstellen
 
 ### Checkliste für den Gerätetest (iPhone oder iPad, etwa 10 Minuten)
@@ -66,7 +65,7 @@ Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installatio
    - technisch.
 3. Das `review`-Feld setzen: Datum und Prüfer „Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)“.
 4. Bei Auswahlaufgaben die Ablenker ähnlich lang wie die richtige Antwort halten.
-5. Jede Quelle abrufen und mit der Aussage abgleichen. Als Quellenangabe den Titel der Seite eintragen, keine Platzhalter wie „Fachquelle“.
+5. Jede Quelle abrufen und mit der Aussage abgleichen. Als Quellenangabe den Titel der Seite eintragen, keine Platzhalter wie „Fachquelle“. Quellen sind interner Rechercheleg und erscheinen nicht in der App.
 6. `npm run sync:content` ausführen.
 7. Prüfläufe starten:
    - `npm run validate:content`
@@ -77,10 +76,10 @@ Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installatio
 ### Neues Release
 
 1. Version in `package.json`, `package-lock.json` und `public/sw.js` (`CACHE_NAME`) erhöhen.
-2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC20/werkzeuge/`:
+2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC21/werkzeuge/`:
    - `geraete-und-offline-test.cjs`: Geräte-Emulation und Offline-Test, mit Playwright gegen `npm run preview`
    - `barrierefreiheit-axe.cjs`: WCAG-Prüfung mit axe-core
-   - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen
+   - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen (gelegentliche Wartung, kein Release-Kriterium)
    - `tastatur-test.cjs`: Tastaturbedienung und Fokussteuerung
    - `pwa-manifest-test.cjs`: Startadresse und Icons der Home-Bildschirm-App
 3. Release-Notes schreiben und README und `RELEASE-GATE-CHECKLIST.md` aktualisieren.

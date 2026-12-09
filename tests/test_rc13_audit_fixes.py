@@ -58,9 +58,10 @@ class RC13AuditFixesTests(unittest.TestCase):
         task = self.logic_by_id['nexoria:thinking:4495e303-2d3d-463a-acfc-39481d7d4e13']
         self.assertIn('hat den Leseraum betreten', task['prompt'])
 
-    def test_external_source_links_are_identified_as_external(self):
-        self.assertIn('Externe Quellen öffnen Websites außerhalb von Nexoria.', self.knowledge_page)
-        self.assertIn('rel="noopener noreferrer"', self.knowledge_page)
+    def test_no_external_source_links_in_the_app(self):
+        # Seit RC21 sind Quellen interner Rechercheleg und werden nicht mehr verlinkt.
+        # Falls künftig externe Links erscheinen, müssen sie rel="noopener noreferrer" tragen.
+        self.assertNotIn('target="_blank"', self.knowledge_page)
 
     def test_navigation_uses_canonical_page_hash_without_test_query_mode(self):
         self.assertIn("window.history.pushState(null, '', `${window.location.pathname}#wissen`)", self.knowledge_page)

@@ -137,5 +137,17 @@ class Rc20RegressionTests(unittest.TestCase):
             self.assertTrue(all('feedback-objective' in line for line in lines), name)
 
 
+class Rc21SourceVisibilityTests(unittest.TestCase):
+    """RC21: Quellen sind interne Rechercheleg und werden in der App nicht angezeigt."""
+
+    def test_sources_are_not_rendered_in_the_app(self):
+        for path in (ROOT / 'src').rglob('*.tsx'):
+            self.assertNotIn('.sources', path.read_text(encoding='utf-8'), path.name)
+
+    def test_published_tasks_keep_sources_as_research_record(self):
+        missing = [t['id'] for t in tasks() if t.get('status') == 'published' and t.get('domain') == 'knowledge' and not t.get('sources')]
+        self.assertEqual(missing, [])
+
+
 if __name__ == '__main__':
     unittest.main()

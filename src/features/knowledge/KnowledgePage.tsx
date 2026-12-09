@@ -360,10 +360,6 @@ function exitLearningMode() {
                 {!result && task.contentType !== 'single-choice' && <p className="correct-answer-details"><strong>Gesuchte Lösung:</strong> {correctAnswerText(task)}</p>}
                 <p>{task.explanation}</p>
                 {task.learningObjective && <p className="feedback-objective"><strong>Lernziel:</strong> {task.learningObjective}</p>}
-                {task.sources.length > 0 && <>
-                  <p className="source-disclaimer">Externe Quellen öffnen Websites außerhalb von Nexoria.</p>
-                  <div className="source-list">{task.sources.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer">Quelle: {source.label}{source.publisher ? ` · ${source.publisher}` : ''}</a>)}</div>
-                </>}
               </div>
             )}
           </section>
