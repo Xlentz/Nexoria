@@ -3,7 +3,7 @@
 **Datum:** 10.12.2026 · Anlass: Rückmeldung aus dem Test im Denkraum (L10 „Der rote Ball“)
 
 ## Eintippaufgaben: höchstens zwei Wörter
-Neue Regel: Muss man eine Antwort eintippen, besteht die Lösung aus höchstens zwei Wörtern. Geprüft wurden alle 195 Eintippaufgaben (jetzt 191). Vier Denkraum-Aufgaben hatten längere Lösungen und sind umgebaut:
+Neue Regel: Muss man eine Antwort eintippen, besteht die Lösung aus höchstens zwei Wörtern. Geprüft wurden alle 194 Eintippaufgaben (jetzt 191). Vier Denkraum-Aufgaben hatten längere Lösungen und sind umgebaut:
 
 | Aufgabe | vorher | jetzt |
 |---|---|---|
