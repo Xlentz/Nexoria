@@ -1,6 +1,6 @@
 # Nexoria – Arbeitsstand und Übergabe
 
-**Stand:** 10.12.2026 · Version 0.9.6-rc.26
+**Stand:** 10.12.2026 · Version 0.9.6-rc.27
 
 Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claude. Sie fasst zusammen, wo das Projekt steht, was offen ist und wie Erweiterungen ablaufen. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Prüfablauf für Aufgaben in `docs/REDAKTIONSPROZESS.md`.
 
@@ -40,13 +40,14 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 - Antwortlängen sind ausgeglichen. Ein Test stellt sicher, dass die richtige Antwort nicht auffällig oft die längste ist.
 - Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core), Tastatur- und Fokustest sowie PWA-Manifest.
 - Quellen sind seit RC21 interner Rechercheleg: in jeder Aufgabe gespeichert, in der App nicht angezeigt. Stand der letzten Linkprüfung: 310 von 345 erreichbar, kein Link bekannt tot.
-- Die GitHub-Actions-Läufe für RC18 bis RC25 waren erfolgreich.
+- Die GitHub-Actions-Läufe für RC18 bis RC26 waren erfolgreich.
+- Eintippaufgaben (seit RC27): Die Lösung hat höchstens zwei Wörter (Vorgabe des Projektinhabers nach dem Test im Denkraum). Längere Lösungen werden enger gefragt oder als Auswahlaufgabe gestellt; `tests/test_rc27_short_answers.py` prüft das.
 - Tab „Lernen“ auf dem iPhone online und offline getestet (09.12.2026, RC22). Befunde (eine unpassende Aufgabe, zu wenig Perfekt/Futur) in RC23 behoben. Nach dem Test von RC23: eine zu abstrakte Aufgabe und der Wunsch nach Gliederung nach Fächern, beides in RC24 umgesetzt.
 - Gerätetest auf dem iPhone am 09.12.2026 abgeschlossen: Safari, Home-Bildschirm-App und Offline-Betrieb funktionieren. Die beiden Befunde (Home-Bildschirm-App zeigte 404, Lernziel verriet die Lösung) sind in RC20 behoben.
 - Ein VoiceOver-Test ist nach Entscheidung des Projektinhabers nicht erforderlich. Die Tastatur- und Fokussteuerung ist automatisch geprüft.
 
 **Verlauf**
-Die Release-Notes RC13 bis RC26 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
+Die Release-Notes RC13 bis RC27 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
@@ -102,14 +103,14 @@ Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installatio
 4. Jede Übung wie oben redaktionell prüfen. Quellen: Rahmenlehrplan plus eine fachliche Quelle (bei Deutsch z. B. grammis des IDS).
 5. Kurzantworten höchstens zwei Wörter; Satzumformungen als Auswahlaufgabe mit typischen Fehlern als Ablenker.
 6. Den Mirror ergänzen (`content/learning/…`, gleiche Dateien wie in `public/content/learning/`) und `npm run check:content-mirror` ausführen.
-7. Im Browser prüfen: `docs/verification/RC26/werkzeuge/lernen-alle-loesbar.cjs` löst jede Übung aller Einheiten mit der hinterlegten Lösung. In `lernen-e2e.cjs` die erwarteten Zahlen der Fachseite (Einheiten, Übungen) anpassen.
+7. Im Browser prüfen: `docs/verification/RC27/werkzeuge/lernen-alle-loesbar.cjs` löst jede Übung aller Einheiten mit der hinterlegten Lösung. In `lernen-e2e.cjs` die erwarteten Zahlen der Fachseite (Einheiten, Übungen) anpassen.
 
-Die Erzeugung der Einheiten ist als Skript festgehalten: `build_learning_unit.py` (Zeitformen) sowie `learning_lib.py` mit `build_unit_faelle.py` und `build_unit_satzglieder.py` in `docs/verification/RC26/werkzeuge/`. Für eine neue Einheit `learning_lib.py` nutzen (deterministische IDs, Prüfungen auf doppelte Aufgaben, Kurzantworten mit höchstens zwei Wörtern, Fragen mit höchstens 28 Wörtern). Neue Ordner unter `public/content/learning/` von Hand nach `content/learning/` kopieren; `sync:content` übernimmt nur vorhandene Dateien. Maßgeblich sind aber die JSON-Dateien; das Skript nicht erneut über geänderte Inhalte laufen lassen.
+Die Erzeugung der Einheiten ist als Skript festgehalten: `build_learning_unit.py` (Zeitformen) sowie `learning_lib.py` mit `build_unit_faelle.py` und `build_unit_satzglieder.py` in `docs/verification/RC27/werkzeuge/`. Für eine neue Einheit `learning_lib.py` nutzen (deterministische IDs, Prüfungen auf doppelte Aufgaben, Kurzantworten mit höchstens zwei Wörtern, Fragen mit höchstens 28 Wörtern). Neue Ordner unter `public/content/learning/` von Hand nach `content/learning/` kopieren; `sync:content` übernimmt nur vorhandene Dateien. Maßgeblich sind aber die JSON-Dateien; das Skript nicht erneut über geänderte Inhalte laufen lassen.
 
 ### Neues Release
 
 1. Version in `package.json`, `package-lock.json` und `public/sw.js` (`CACHE_NAME`) erhöhen. `npm run build` schreibt `public/sw.js` neu (mit Build-Dateinamen); danach `git checkout public/sw.js` und nur `CACHE_NAME` anpassen. Ändert sich `scripts/generate-sw.mjs`, die Code-Änderung auch in `public/sw.js` nachziehen.
-2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC26/werkzeuge/`:
+2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC27/werkzeuge/`:
    - `geraete-und-offline-test.cjs`: Geräte-Emulation und Offline-Test, mit Playwright gegen `npm run preview`
    - `barrierefreiheit-axe.cjs`: WCAG-Prüfung mit axe-core
    - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen (gelegentliche Wartung, kein Release-Kriterium)
@@ -117,6 +118,7 @@ Die Erzeugung der Einheiten ist als Skript festgehalten: `build_learning_unit.py
    - `pwa-manifest-test.cjs`: Startadresse und Icons der Home-Bildschirm-App
    - `lernen-e2e.cjs` und `lernen-alle-loesbar.cjs`: Tab „Lernen“ von der Übersicht bis offline; jede Übung lösbar
    - `update-ablauf-test.cjs`: Update-Suche mit zwei Builds A und B (Anleitung im Kopf der Datei)
+   - `denkraum-antwortfeld-test.cjs`: eine ganze Runde Logik mit den hinterlegten Lösungen, Antwortfeld
 3. Release-Notes schreiben und README und `RELEASE-GATE-CHECKLIST.md` aktualisieren.
 4. `SHA256-MANIFEST-<RC>.json` erzeugen; das alte Manifest entfernen.
 

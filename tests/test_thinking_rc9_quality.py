@@ -37,7 +37,7 @@ class ThinkingRC9QualityTests(unittest.TestCase):
         self.assertIn('thinkingTaskOrder',self.page)
 
     def test_ui_does_not_enforce_two_word_answer_limit(self):
-        self.assertIn('Deine Antwort</span>',self.page)
+        self.assertEqual(self.page.count('Deine Antwort'),1)  # RC27: nur als Beschriftung, nicht zusätzlich als Platzhalter
         self.assertNotIn('maximal zwei Wörter',self.page)
         self.assertIn('maxLength={120}',self.page)
 

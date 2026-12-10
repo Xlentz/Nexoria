@@ -49,7 +49,9 @@ class RC13AuditFixesTests(unittest.TestCase):
 
     def test_short_answer_normalization_and_variants(self):
         task = self.logic_by_id['nexoria:thinking:a7d6a602-d004-4af9-92b7-8abab0c22673']
-        self.assertIn('Der rote Ball liegt nicht in der Kiste', task['payload']['acceptedAnswers'])
+        # RC27: als Auswahlaufgabe, damit niemand einen ganzen Satz eintippen muss
+        correct = task['payload']['correctOptionIds'][0]
+        self.assertEqual(next(o['text'] for o in task['payload']['options'] if o['id'] == correct), 'Der rote Ball liegt nicht in der Kiste.')
         for task in self.logic:
             if task['contentType'] == 'short-answer':
                 self.assertIn('collapse-whitespace', task['payload']['normalization'], task['title'])

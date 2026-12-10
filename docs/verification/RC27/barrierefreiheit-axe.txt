@@ -1,0 +1,2 @@
+Barrierefreiheit (axe-core, WCAG 2.2 AA) – RC27, hell/dunkel × Desktop/iPhone 13. Ausgabe {} = keine Verstöße.
+{}

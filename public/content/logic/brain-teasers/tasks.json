@@ -494,15 +494,15 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:d69e8244-956b-4e01-b3cb-64ba39c40968",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.brain-teasers",
     "topicId": "thinking.brainteasers.matchstick-puzzles",
     "competenceId": "thinking.brainteasers.four-pile-equalization",
-    "contentType": "short-answer",
+    "contentType": "single-choice",
     "title": "K10 – Vier Streichholzhaufen",
-    "prompt": "Vier Haufen enthalten A = 2, B = 4, C = 3 und D = 3 Streichhölzer. Du darfst genau ein Streichholz umlegen. Von welchem Haufen zu welchem Haufen musst du es legen, damit alle Haufen gleich groß sind?",
+    "prompt": "Vier Haufen enthalten A = 2, B = 4, C = 3 und D = 3 Streichhölzer. Du darfst genau ein Streichholz umlegen. Welcher Zug macht alle Haufen gleich groß?",
     "explanation": "Lege ein Streichholz von B nach A. Danach enthalten alle vier Haufen jeweils drei Streichhölzer.",
     "difficulty": "medium",
     "learningObjective": "Eine Mengenverteilung durch einen gezielten Transfer ausgleichen.",
@@ -513,7 +513,7 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-09",
+      "reviewedAt": "2026-12-10",
       "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
@@ -524,20 +524,26 @@
       }
     },
     "payload": {
-      "expectedAnswer": "B nach A",
-      "acceptedAnswers": [
-        "B nach A",
-        "von B nach A",
-        "B zu A",
-        "B auf A",
-        "von B zu A",
-        "B → A",
-        "B->A"
+      "options": [
+        {
+          "id": "k10-opt-a",
+          "text": "Von B nach C"
+        },
+        {
+          "id": "k10-opt-b",
+          "text": "Von C nach A"
+        },
+        {
+          "id": "k10-opt-c",
+          "text": "Von B nach A"
+        },
+        {
+          "id": "k10-opt-d",
+          "text": "Von D nach B"
+        }
       ],
-      "normalization": [
-        "trim",
-        "case-insensitive",
-        "collapse-whitespace"
+      "correctOptionIds": [
+        "k10-opt-c"
       ]
     },
     "ageRange": {

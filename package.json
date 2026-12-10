@@ -1,7 +1,7 @@
 {
   "name": "nexoria",
   "private": true,
-  "version": "0.9.6-rc.26",
+  "version": "0.9.6-rc.27",
   "type": "module",
   "scripts": {
     "dev": "vite",

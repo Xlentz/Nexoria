@@ -25,7 +25,7 @@ class BrainTeasersIntegrationTests(unittest.TestCase):
         self.assertEqual(len(ids),len(set(ids))); self.assertFalse(set(ids)&old)
         self.assertTrue(all(re.fullmatch(r'nexoria:thinking:[0-9a-f-]{36}',x) for x in ids))
     def test_supported_types_and_answer_references(self):
-        self.assertEqual(Counter(x['contentType'] for x in self.records),{'single-choice':14,'short-answer':14})
+        self.assertEqual(Counter(x['contentType'] for x in self.records),{'single-choice':15,'short-answer':13})
         for task in self.records:
             p=task['payload']
             if task['contentType']=='single-choice':

@@ -84,7 +84,8 @@ class ThinkingIntegrationTests(unittest.TestCase):
                 valid.append(taker)
         self.assertEqual(valid, ["Alex", "Ben"])
         task = next(x for x in self.records if x["title"].startswith("L22 –"))
-        self.assertEqual(task["payload"]["expectedAnswer"], "Das lässt sich nicht eindeutig bestimmen.")
+        correct = task["payload"]["correctOptionIds"][0]  # RC27: Auswahlaufgabe
+        self.assertEqual(next(o["text"] for o in task["payload"]["options"] if o["id"] == correct), "Es lässt sich nicht bestimmen.")
 
     def test_contradictory_pet_assignment_is_detected(self):
         # Mia=cat; Noah!=dog; Leon!=dog; all pets distinct. No permutation satisfies all constraints.

@@ -58,7 +58,6 @@ class ContentTests(unittest.TestCase):
     def test_selected_short_answers_accept_variants(self):  # Punkt 8
         by_suffix = {t['id'][-12:]: t for t in published('short-answer')}
         self.assertIn('Erdmond', by_suffix['36d7fe66ee41']['payload']['acceptedAnswers'])
-        self.assertIn('nicht eindeutig', by_suffix['40e33edbbf28']['payload']['acceptedAnswers'])
         self.assertIn('3. newtonsches Gesetz', by_suffix['ebb30f655f28']['payload']['acceptedAnswers'])
 
 

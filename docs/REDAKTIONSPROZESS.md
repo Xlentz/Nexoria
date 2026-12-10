@@ -16,7 +16,7 @@ Die Prüfung ist eine sorgfältige KI-Redaktionsprüfung. Sie wird nicht als men
 |---|---|
 | `factual` | Die Aussage ist fachlich richtig und durch die angegebene Quelle gedeckt. Die Quelle ist seriös und passt zum Inhalt. |
 | `didactic` | Frage, Hinweise und Erklärung sind verständlich und altersgerecht. Hinweise helfen, ohne die Lösung zu verraten. Die Erklärung begründet die Lösung. Lernziel, Schwierigkeit und Kompetenz passen zur Frage. |
-| `answerLogic` | Es gibt genau eine eindeutig richtige Lösung. Bei Kurzantworten sind gleichwertige Schreibweisen akzeptiert. Die Ablenker sind plausibel, aber eindeutig falsch. Die richtige Antwort fällt nicht durch ihre Länge auf. Die Frage verrät die Antwort nicht. |
+| `answerLogic` | Es gibt genau eine eindeutig richtige Lösung. Eintippaufgaben (Kurzantwort) haben eine Lösung aus höchstens zwei Wörtern, z. B. „Leon“, „45 Minuten“; gleichwertige Schreibweisen sind akzeptiert. Braucht die Lösung einen Satz oder zwei Angaben, wird die Frage enger gestellt oder es wird eine Auswahlaufgabe. Die Ablenker sind plausibel, aber eindeutig falsch. Die richtige Antwort fällt nicht durch ihre Länge auf. Die Frage verrät die Antwort nicht. |
 | `duplicates` | Es gibt keine inhaltliche Dublette in derselben Welt, auch nicht in umgekehrter Richtung (Begriff → Definition und Definition → Begriff). |
 | `technical` | Die Aufgabe ist schemakonform. IDs, Payload-Verweise, Status und `contentVersion` stimmen. Es gibt keine Redaktionsnotizen im Nutzertext. |
 

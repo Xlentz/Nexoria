@@ -1,0 +1,6 @@
+Denkraum – Antwortfeld und umgebaute Aufgaben (RC27), Chromium headless, iPhone 13; ganze Runde Logik mit den hinterlegten Lösungen
+OK   Antwortfeld: Beschriftung „Deine Antwort“, Platzhalter „Antwort eingeben …“
+OK   Antwortfeld im App-Stil (Hintergrund rgb(10, 32, 59))
+OK   L10 ist Auswahlaufgabe mit 3 Antworten
+OK   Eintipp- und L10-Aufgabe gesehen
+OK   keine Fehler 

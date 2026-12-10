@@ -466,45 +466,45 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:a7d6a602-d004-4af9-92b7-8abab0c22673",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
     "topicId": "thinking.logic.statements",
     "competenceId": "thinking.logic.statements.inference",
-    "contentType": "short-answer",
+    "contentType": "single-choice",
     "title": "L10 – Der rote Ball",
-    "prompt": "In einer Kiste liegen ausschließlich blaue und grüne Bälle. Ein Ball ist rot. Was kannst du sicher folgern?",
+    "prompt": "In einer Kiste liegen ausschließlich blaue und grüne Bälle. Ein Ball ist rot. Welche Aussage kannst du sicher folgern?",
     "explanation": "In der Kiste gibt es nur blaue und grüne Bälle. Ein roter Ball gehört daher nicht zu dieser Kiste.",
     "difficulty": "easy",
     "learningObjective": "Eine Aussage durch Ausschluss prüfen.",
     "hints": [
-      "Prüfe, welche Farben in der Kiste überhaupt vorkommen dürfen.",
-      "Vergleiche die beschriebene Kugel mit dieser vollständigen Farbliste."
+      "Prüfe, welche Farben in der Kiste überhaupt vorkommen.",
+      "Vergleiche den roten Ball mit dieser vollständigen Farbliste."
     ],
     "sources": [],
     "status": "published",
     "payload": {
-      "expectedAnswer": "Der rote Ball liegt nicht in der Kiste.",
-      "acceptedAnswers": [
-        "Der rote Ball liegt nicht in der Kiste.",
-        "Der rote Ball liegt nicht in der Kiste",
-        "nicht in der Kiste",
-        "liegt nicht in der Kiste",
-        "Er liegt nicht in der Kiste",
-        "Er ist nicht in der Kiste",
-        "Der Ball ist nicht in der Kiste",
-        "Der rote Ball ist nicht in der Kiste",
-        "Er gehört nicht in die Kiste"
+      "options": [
+        {
+          "id": "l10-opt-a",
+          "text": "Der rote Ball liegt ganz unten in der Kiste."
+        },
+        {
+          "id": "l10-opt-b",
+          "text": "Der rote Ball liegt nicht in der Kiste."
+        },
+        {
+          "id": "l10-opt-c",
+          "text": "In der Kiste liegt auch ein roter Ball."
+        }
       ],
-      "normalization": [
-        "trim",
-        "case-insensitive",
-        "collapse-whitespace"
+      "correctOptionIds": [
+        "l10-opt-b"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-09",
+      "reviewedAt": "2026-12-10",
       "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
@@ -1090,15 +1090,15 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:620e90d2-4b33-402c-b05f-40e33edbbf28",
-    "contentVersion": 5,
+    "contentVersion": 6,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.logic-reasoning",
     "topicId": "thinking.logic.truth-lies",
     "competenceId": "thinking.logic.truth-lies.consistency",
-    "contentType": "short-answer",
+    "contentType": "single-choice",
     "title": "L22 – Der verschwundene Keks",
-    "prompt": "Genau eine Person hat den Keks genommen. Alex sagt: „Ben war es.“ Ben sagt: „Ich war es nicht.“ Es ist bekannt, dass genau eine dieser beiden Aussagen wahr ist. Wer hat den Keks genommen?",
+    "prompt": "Genau eine Person hat den Keks genommen. Alex sagt: „Ben war es.“ Ben sagt: „Ich war es nicht.“ Es ist bekannt, dass genau eine dieser beiden Aussagen wahr ist. Was folgt daraus?",
     "explanation": "Die Hinweise reichen nicht aus. Wenn Ben den Keks nahm, ist Alex’ Aussage wahr und Bens Aussage falsch. Wenn Alex oder eine dritte Person den Keks nahm, ist Alex’ Aussage falsch und Bens Aussage wahr. In allen Fällen ist genau eine Aussage wahr. Deshalb lässt sich nicht entscheiden, wer den Keks nahm.",
     "difficulty": "medium",
     "learningObjective": "Erkennen, wenn eine Bedingung mehrere mögliche Lösungen zulässt.",
@@ -1109,26 +1109,30 @@
     "sources": [],
     "status": "published",
     "payload": {
-      "expectedAnswer": "Das lässt sich nicht eindeutig bestimmen.",
-      "acceptedAnswers": [
-        "Das lässt sich nicht eindeutig bestimmen.",
-        "nicht eindeutig",
-        "nicht eindeutig bestimmbar",
-        "nicht bestimmbar",
-        "das lässt sich nicht bestimmen",
-        "kann man nicht sagen",
-        "man kann es nicht wissen",
-        "unklar",
-        "unbestimmt"
+      "options": [
+        {
+          "id": "l22-opt-a",
+          "text": "Ben hat den Keks genommen."
+        },
+        {
+          "id": "l22-opt-b",
+          "text": "Alex hat den Keks genommen."
+        },
+        {
+          "id": "l22-opt-c",
+          "text": "Es lässt sich nicht bestimmen."
+        },
+        {
+          "id": "l22-opt-d",
+          "text": "Eine dritte Person hat ihn genommen."
+        }
       ],
-      "normalization": [
-        "trim",
-        "case-insensitive",
-        "collapse-whitespace"
+      "correctOptionIds": [
+        "l22-opt-c"
       ]
     },
     "review": {
-      "reviewedAt": "2026-12-09",
+      "reviewedAt": "2026-12-10",
       "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,

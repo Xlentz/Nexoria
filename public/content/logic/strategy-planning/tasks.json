@@ -788,7 +788,7 @@
   {
     "schemaVersion": "1.4",
     "id": "nexoria:thinking:5015a459-7329-4280-9e56-940dd49c8d68",
-    "contentVersion": 4,
+    "contentVersion": 5,
     "locale": "de-DE",
     "domain": "thinking",
     "categoryId": "thinking.strategy-planning",
@@ -796,7 +796,7 @@
     "competenceId": "thinking.strategy.resources.allocation",
     "contentType": "short-answer",
     "title": "S16 – Vorrat für mehrere Runden",
-    "prompt": "Du hast 27 Spielmarken. In jeder Runde werden 5 Marken gebraucht. Wie viele vollständige Runden kannst du spielen und wie viele Marken bleiben übrig?",
+    "prompt": "Du hast 27 Spielmarken. In jeder Runde werden 5 Marken gebraucht. Du spielst so viele vollständige Runden wie möglich. Wie viele Marken bleiben übrig?",
     "explanation": "Fünf Runden benötigen 25 Marken. Für eine sechste Runde reichen die 2 übrigen Marken nicht. Es bleiben 2 Marken.",
     "difficulty": "medium",
     "learningObjective": "Reichweite eines begrenzten Vorrats bestimmen.",
@@ -807,7 +807,7 @@
     "sources": [],
     "status": "published",
     "review": {
-      "reviewedAt": "2026-12-09",
+      "reviewedAt": "2026-12-10",
       "reviewer": "Nexoria-Redaktion – Claude (KI-Redaktionsprüfung)",
       "checks": {
         "factual": true,
@@ -818,18 +818,12 @@
       }
     },
     "payload": {
-      "expectedAnswer": "5 Runden, 2 übrig",
+      "expectedAnswer": "2",
       "acceptedAnswers": [
-        "5 runden 2 übrig",
-        "5 runden und 2 übrig",
-        "5 und 2",
-        "5 Runden, 2 übrig",
-        "5 Runden und 2 Marken übrig",
-        "5 Runden, 2 Marken übrig",
-        "5 Runden 2 Marken",
-        "5, 2",
-        "5 Runden 2 Rest",
-        "5 Runden, Rest 2"
+        "2",
+        "zwei",
+        "2 Marken",
+        "zwei Marken"
       ],
       "normalization": [
         "trim",

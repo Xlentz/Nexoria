@@ -1,0 +1,7 @@
+npm run build – RC27
+dist/assets/index-Bd6zn0Qi.css              46.08 kB │ gzip:  8.88 kB
+dist/assets/index-BiFbIWkv.js              241.68 kB │ gzip: 73.74 kB
+✓ built in 1.03s
+Deployment bereinigt: 2 Batch-Verzeichnis(se) und 9 Batch-Manifest(e) entfernt; 68 redaktionelle Zusatzdatei(en) entfernt; 15 tasks.json-Datei(en) geprüft; 39 nicht freigegebene Datensätze entfernt; 1011 veröffentlichte Datensätze verbleiben.
+version.json erzeugt: 0.9.6-rc.27 · index-BiFbIWkv
+Service Worker erzeugt. 33 Precache-Einträge; Cache nexoria-shell-0.9.6-rc.27.

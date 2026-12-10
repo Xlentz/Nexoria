@@ -212,14 +212,13 @@ export function ThinkingPage() {
           )}
 
           {task.contentType === 'short-answer' && (
-            <label className="task-input-label">
-              <span className="field-hint">Deine Antwort</span>
+            <label className="field-label task-input-label">Deine Antwort
               <input
-                className="task-answer-input"
+                className="text-input task-answer-input"
                 type="text"
                 value={shortAnswer}
                 onChange={(event) => setShortAnswer(event.target.value)}
-                placeholder="Deine Antwort …"
+                placeholder="Antwort eingeben …"
                 maxLength={120}
                 disabled={result !== null}
               />
