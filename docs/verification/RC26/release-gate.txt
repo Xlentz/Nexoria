@@ -1,0 +1,4 @@
+npm run release:gate – RC26
+Content-Dateien: 15 | Aufgaben: 1050 | eindeutige IDs: 1050
+Statusverteilung: published=1011, retired=39
+PRODUKTIONS-GATE: PASS

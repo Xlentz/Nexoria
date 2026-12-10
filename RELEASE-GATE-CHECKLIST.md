@@ -1,4 +1,4 @@
-# Release-Gate-Checkliste – Nexoria V0.9.6-RC25
+# Release-Gate-Checkliste – Nexoria V0.9.6-RC26
 
 **Stand:** 09.12.2026  
 **Status:** Release Candidate; Produktions-Gate `PASS`
@@ -21,7 +21,7 @@ Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und 
 
 ## Technik
 
-- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC25/`)
+- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC26/`)
 - [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
 - [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
 - [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil
@@ -33,6 +33,7 @@ Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und 
 - [x] Lernziel erscheint erst nach dem Beantworten (RC20, auch im Tab „Lernen“)
 - [x] Tab „Lernen“: Ende-zu-Ende-Test, alle 73 Übungen lösbar, jede Runde mischt alle Zeitformen, offline nutzbar, axe 0 Verstöße, Tastatur ohne Fokusverlust (RC23)
 - [x] Tab „Lernen“ nach Fächern gegliedert: Fächer → Fach (Einheiten nach Klasse) → Einheit; Rückwege mit Fokus auf dem zuletzt gewählten Element, axe auch für die Fachseite 0 Verstöße (RC24)
+- [x] Startseite neu (drei Bereiche, Weitermachen, Lernstand), Profil neu gegliedert, „Nach Updates suchen“ im Profil; Update-Ablauf im Browser geprüft (RC26)
 - [x] Alle 203 Übungen der drei Deutsch-Einheiten lösbar, jede Runde mischt alle Themen der Einheit, neue Einheiten offline nutzbar, axe 0 Verstöße (RC25)
 - [x] Tab „Lernen“ auf dem iPhone online und offline getestet (09.12.2026, RC22)
 

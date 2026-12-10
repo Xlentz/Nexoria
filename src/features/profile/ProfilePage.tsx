@@ -5,6 +5,8 @@ import { createPortal } from 'react-dom';
 import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
 import { useDialogAccessibility } from '../../utils/useDialogAccessibility';
 import { useTaskLabels } from '../taskLabels';
+import { getUnitProgress, loadLearningUnits, type LearningUnitSummary } from '../academy/learningContent';
+import { APP_VERSION, checkForUpdate, getRunningBuild, useAppUpdate } from '../../services/appUpdate';
 
 interface ProfilePageProps {
   profile: UserProfile;
@@ -19,10 +21,10 @@ const themeOptions: Array<{ value: ThemePreference; label: string; icon: 'moon' 
   { value: 'system', label: 'System', icon: 'monitor', detail: 'Geräteeinstellung übernehmen' },
 ];
 
-const difficultyOptions: Array<{ value: DifficultyPreference; label: string; detail: string }> = [
-  { value: 'easy', label: 'Leicht', detail: 'Leichte Aufgaben werden zuerst angeboten.' },
-  { value: 'medium', label: 'Mittel', detail: 'Mittlere Aufgaben werden zuerst angeboten.' },
-  { value: 'hard', label: 'Schwer', detail: 'Schwere Aufgaben werden zuerst angeboten.' },
+const difficultyOptions: Array<{ value: DifficultyPreference; label: string }> = [
+  { value: 'easy', label: 'Leicht' },
+  { value: 'medium', label: 'Mittel' },
+  { value: 'hard', label: 'Schwer' },
 ];
 
 const textOptions: Array<{ value: TextScale; label: string }> = [
@@ -58,6 +60,15 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
   const [resetError, setResetError] = useState('');
   const taskLabels = useTaskLabels(historyOpen);
   const [resetting, setResetting] = useState(false);
+  const [units, setUnits] = useState<LearningUnitSummary[]>([]);
+  const update = useAppUpdate();
+  const runningBuild = getRunningBuild();
+
+  useEffect(() => {
+    let active = true;
+    loadLearningUnits().then((items) => { if (active) setUnits(items); }).catch(() => undefined);
+    return () => { active = false; };
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -93,6 +104,21 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
     const correct = items.filter((item) => item.outcome !== 'incorrect').length;
     return { ...area, total: items.length, correct, percent: items.length ? Math.round(correct / items.length * 100) : null };
   }), [currentResults]);
+  const groups = useMemo(() => {
+    const summarize = (rows: Array<{ total: number; correct: number }>) => {
+      const total = rows.reduce((sum, row) => sum + row.total, 0);
+      const correct = rows.reduce((sum, row) => sum + row.correct, 0);
+      return { total, correct, percent: total ? Math.round(correct / total * 100) : null };
+    };
+    const knowledge = areaStats.filter((area) => area.domain === 'Wissenswelt');
+    const thinking = areaStats.filter((area) => area.domain === 'Denkbereich');
+    const learning = units.map((unit) => {
+      const solved = Math.min(getUnitProgress(unit.id).solved.length, unit.taskCount);
+      return { id: unit.id, label: `${unit.subject} · Klasse ${unit.grade} · ${unit.title}`, solved, total: unit.taskCount, percent: unit.taskCount ? Math.round(solved / unit.taskCount * 100) : 0 };
+    });
+    return { knowledge, thinking, learning, knowledgeSum: summarize(knowledge), thinkingSum: summarize(thinking),
+      learningSolved: learning.reduce((sum, row) => sum + row.solved, 0), learningTotal: learning.reduce((sum, row) => sum + row.total, 0) };
+  }, [areaStats, units]);
   const overallTotal = currentResults.length;
   const overallCorrect = currentResults.filter((item) => item.outcome !== 'incorrect').length;
   const overallPercent = overallTotal ? Math.round(overallCorrect / overallTotal * 100) : null;
@@ -110,43 +136,48 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
       setResetting(false);
     }
   }
+  const areaRow = (key: string, label: string, result: string, percent: number | null) => (
+    <div className="profile-area-row" key={key}>
+      <div className="profile-area-topline">
+        <strong>{label}</strong>
+        <span className="profile-area-result">{result}</span>
+      </div>
+      <div className="profile-progress-track"><span style={{ width: `${percent ?? 0}%` }} /></div>
+    </div>
+  );
+  const sumText = (sum: { total: number; correct: number; percent: number | null }) => sum.percent === null ? 'Noch nicht begonnen' : `${sum.percent} % · ${sum.correct}/${sum.total} richtig`;
+  const updateText = update.status === 'checking' ? 'Suche nach Updates …'
+    : update.status === 'updating' ? `Version ${update.remote?.version ?? ''} wird geladen …`
+    : update.status === 'current' ? 'Nexoria ist auf dem neuesten Stand.'
+    : update.status === 'available' ? `Neue Version ${update.remote?.version ?? ''} gefunden.`
+    : update.message || 'Nexoria sucht beim Öffnen automatisch nach Updates. Du kannst auch selbst nachsehen.';
   return (
     <>
       <div className="page-heading">
         <div className="eyebrow">NEXORIA / PROFIL</div>
         <h1>Dein Profil</h1>
-        <p>Gestalte deinen persönlichen Lernraum. Deine Angaben werden nur auf diesem Gerät gespeichert.</p>
+        <p>Dein Name, dein Lernstand und deine Einstellungen. Alles bleibt auf diesem Gerät.</p>
       </div>
 
-      <section className="profile-intro panel">
-        <div className="profile-avatar-large" aria-hidden="true">{profile.avatar}</div>
-        <div>
-          <span className="card-overline">DEIN PROFIL</span>
-          <h2>{profile.name.trim() || 'Dein Name'}</h2>
-          <p>Ein Profil für diese Installation.</p>
+      <section className="settings-panel panel profile-about" aria-labelledby="personal-heading">
+        <div className="profile-about-top">
+          <div className="profile-avatar-large" aria-hidden="true">{profile.avatar}</div>
+          <div className="profile-about-name">
+            <h2 id="personal-heading">Über dich</h2>
+            <label className="field-label" htmlFor="profile-name">Anzeigename</label>
+            <input
+              id="profile-name"
+              className="text-input"
+              type="text"
+              autoComplete="nickname"
+              maxLength={24}
+              value={profile.name}
+              onChange={(event) => onChange({ name: event.currentTarget.value })}
+              placeholder="Wie möchtest du genannt werden?"
+            />
+          </div>
         </div>
-      </section>
-
-      <section className="settings-panel panel" aria-labelledby="personal-heading">
-        <div className="panel-heading">
-          <div className="settings-symbol"><Icon name="user" size={20} /></div>
-          <div><h2 id="personal-heading">Persönliche Angaben</h2><p>Name und Avatar</p></div>
-        </div>
-        <label className="field-label" htmlFor="profile-name">Anzeigename</label>
-        <input
-          id="profile-name"
-          className="text-input"
-          type="text"
-          autoComplete="nickname"
-          maxLength={24}
-          value={profile.name}
-          onChange={(event) => onChange({ name: event.currentTarget.value })}
-          placeholder="Wie möchtest du genannt werden?"
-        />
-        <div className="field-row-heading">
-          <span className="field-label">Avatar auswählen</span>
-          <span className="field-hint">Nur vorgegebene Motive</span>
-        </div>
+        <span className="field-label">Avatar</span>
         <div className="avatar-picker" role="group" aria-label="Avatar auswählen">
           {AVATAR_OPTIONS.map((avatar) => (
             <button
@@ -162,35 +193,69 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
         </div>
       </section>
 
-      <section className="settings-panel panel" aria-labelledby="appearance-heading">
+      <section className="settings-panel panel" aria-labelledby="learning-status-heading">
         <div className="panel-heading">
-          <div className="settings-symbol"><Icon name="sun" size={20} /></div>
-          <div><h2 id="appearance-heading">Darstellung</h2><p>So sieht Nexoria auf deinem Gerät aus</p></div>
+          <div className="settings-symbol"><Icon name="chart" size={20} /></div>
+          <div><h2 id="learning-status-heading">Mein Lernstand</h2><p>Wissen, Denken und Lernen auf einen Blick</p></div>
         </div>
-        <div className="theme-options" role="group" aria-label="Erscheinungsbild auswählen">
+        <div className="profile-overall-progress">
+          <div className="profile-overall-value">
+            <strong>{overallPercent === null ? '–' : `${overallPercent} %`}</strong>
+            <span>{overallTotal ? `${overallCorrect} von ${overallTotal} Aufgaben in Wissen und Denken richtig` : 'Noch keine Aufgaben in Wissen und Denken'}</span>
+          </div>
+          <div className="profile-progress-track"><span style={{ width: `${overallPercent ?? 0}%` }} /></div>
+        </div>
+        <details className="profile-group">
+          <summary><span><Icon name="book" size={18} /> Wissen</span><span className="profile-group-result">{sumText(groups.knowledgeSum)}</span></summary>
+          <div className="profile-area-list">
+            {groups.knowledge.map((area) => areaRow(area.id, area.label, area.percent === null ? 'Noch nicht begonnen' : `${area.percent} % · ${area.correct}/${area.total}`, area.percent))}
+          </div>
+        </details>
+        <details className="profile-group">
+          <summary><span><Icon name="brain" size={18} /> Denken</span><span className="profile-group-result">{sumText(groups.thinkingSum)}</span></summary>
+          <div className="profile-area-list">
+            {groups.thinking.map((area) => areaRow(area.id, area.label, area.percent === null ? 'Noch nicht begonnen' : `${area.percent} % · ${area.correct}/${area.total}`, area.percent))}
+          </div>
+        </details>
+        <details className="profile-group">
+          <summary><span><Icon name="graduation" size={18} /> Lernen</span><span className="profile-group-result">{groups.learningTotal ? `${groups.learningSolved} von ${groups.learningTotal} Übungen gelöst` : 'Wird geladen …'}</span></summary>
+          <div className="profile-area-list">
+            {groups.learning.map((unit) => areaRow(unit.id, unit.label, unit.solved ? `${unit.solved}/${unit.total} gelöst` : 'Noch nicht begonnen', unit.percent))}
+          </div>
+        </details>
+        <p className="field-hint">In Wissen und Denken zählt jede Aufgabe mit ihrem letzten Ergebnis. In „Lernen“ zählt jede Übung, sobald du sie einmal richtig gelöst hast.</p>
+        <div className="profile-history-row">
+          <span><strong>Lernhistorie</strong><small>{allResults.length} gespeicherte Bearbeitungen in Wissen und Denken</small></span>
+          <button className="secondary-action" onClick={() => setHistoryOpen(true)}>Anzeigen <Icon name="chevron" size={16} /></button>
+        </div>
+      </section>
+
+      <section className="settings-panel panel" aria-labelledby="settings-heading">
+        <div className="panel-heading">
+          <div className="settings-symbol"><Icon name="settings" size={20} /></div>
+          <div><h2 id="settings-heading">Einstellungen</h2><p>Darstellung und Aufgaben</p></div>
+        </div>
+        <span className="field-label" id="appearance-heading">Erscheinungsbild</span>
+        <div className="segmented-options" role="group" aria-labelledby="appearance-heading">
           {themeOptions.map((option) => (
             <button
               key={option.value}
-              className={`theme-option${profile.theme === option.value ? ' selected' : ''}`}
+              className={`segmented-option${profile.theme === option.value ? ' selected' : ''}`}
               onClick={() => onChange({ theme: option.value })}
               aria-pressed={profile.theme === option.value}
+              title={option.detail}
             >
-              <Icon name={option.icon} size={19} />
-              <strong>{option.label}</strong>
-              <small>{option.detail}</small>
+              <Icon name={option.icon} size={17} />
+              {option.label}
             </button>
           ))}
         </div>
-        <div className="setting-divider" />
-        <div className="field-row-heading">
-          <span className="field-label">Textgröße</span>
-          <span className="field-hint">Kann jederzeit geändert werden</span>
-        </div>
-        <div className="text-scale-options" role="group" aria-label="Textgröße auswählen">
+        <span className="field-label" id="text-scale-heading">Textgröße</span>
+        <div className="segmented-options" role="group" aria-labelledby="text-scale-heading">
           {textOptions.map((option) => (
             <button
               key={option.value}
-              className={`scale-option${profile.textScale === option.value ? ' selected' : ''}`}
+              className={`segmented-option${profile.textScale === option.value ? ' selected' : ''}`}
               onClick={() => onChange({ textScale: option.value })}
               aria-pressed={profile.textScale === option.value}
             >
@@ -198,69 +263,47 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
             </button>
           ))}
         </div>
-      </section>
-
-      <section className="settings-panel panel" aria-labelledby="difficulty-heading">
-        <div className="panel-heading">
-          <div className="settings-symbol"><Icon name="settings" size={20} /></div>
-          <div><h2 id="difficulty-heading">Schwierigkeitspräferenz</h2><p>Priorisierung der Aufgaben in den Wissenswelten</p></div>
-        </div>
-        <div className="difficulty-preference-options" role="group" aria-label="Schwierigkeitspräferenz auswählen">
+        <span className="field-label" id="difficulty-heading">Schwierigkeit in den Wissenswelten</span>
+        <div className="segmented-options" role="group" aria-labelledby="difficulty-heading">
           {difficultyOptions.map((option) => (
             <button
               key={option.value}
-              className={`difficulty-preference-option${profile.difficultyPreference === option.value ? ' selected' : ''}`}
+              className={`segmented-option${profile.difficultyPreference === option.value ? ' selected' : ''}`}
               onClick={() => onChange({ difficultyPreference: option.value })}
               aria-pressed={profile.difficultyPreference === option.value}
             >
-              <span className="difficulty-preference-radio" aria-hidden="true" />
-              <span><strong>{option.label}</strong><small>{option.detail}</small></span>
+              {option.label}
             </button>
           ))}
         </div>
-        <p className="field-hint difficulty-note">Die gewählte Stufe priorisiert passende Aufgaben in den Wissenswelten. Andere Schwierigkeitsstufen bleiben verfügbar. Die Denkwerkstatt folgt weiterhin einer festen Progression von Leicht über Mittel zu Schwer.</p>
+        <p className="field-hint">Aufgaben dieser Stufe kommen zuerst, die anderen bleiben verfügbar. Die Denkwerkstatt geht immer von Leicht über Mittel zu Schwer.</p>
       </section>
 
-      <section className="settings-panel panel" aria-labelledby="learning-status-heading">
+      <section className="settings-panel panel" aria-labelledby="app-heading">
         <div className="panel-heading">
-          <div className="settings-symbol"><Icon name="chart" size={20} /></div>
-          <div><h2 id="learning-status-heading">Mein Lernstand</h2><p>Alle sieben Wissenswelten und fünf Denkbereiche</p></div>
+          <div className="settings-symbol"><Icon name="sparkles" size={20} /></div>
+          <div><h2 id="app-heading">App und Updates</h2><p>Version {APP_VERSION}{runningBuild ? ` · Build ${runningBuild.replace(/^index-/, '')}` : ''}</p></div>
         </div>
-        <div className="profile-overall-progress">
-          <div className="profile-overall-value">
-            <strong>{overallPercent === null ? '–' : `${overallPercent} %`}</strong>
-            <span>{overallTotal ? `${overallCorrect} von ${overallTotal} Aufgaben aktuell richtig` : 'Noch keine Lernaktivitäten'}</span>
+        <p className={`update-status is-${update.status}`} role="status" aria-live="polite">{updateText}</p>
+        {update.checkedAt && <p className="field-hint">Zuletzt gesucht: {new Date(update.checkedAt).toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' })} Uhr</p>}
+        <button className="secondary-action profile-update-button" type="button" onClick={() => void checkForUpdate(true)} disabled={update.status === 'checking' || update.status === 'updating'}>
+          {update.status === 'checking' ? 'Suche läuft …' : update.status === 'updating' ? 'Update wird geladen …' : 'Nach Updates suchen'}
+        </button>
+        <div className="local-data-note">
+          <span className={`local-status-dot${storageAvailable ? '' : ' unavailable'}`} />
+          <div>
+            <strong>{storageAvailable ? 'Lokal gespeichert' : 'Lokale Speicherung nicht verfügbar'}</strong>
+            <p>{storageAvailable ? 'Name, Avatar, Einstellungen und Lernstand bleiben in diesem Browser auf diesem Gerät.' : 'Dein Browser blockiert die Speicherung. Änderungen können nach dem Schließen verloren gehen.'}</p>
           </div>
-          <div className="profile-progress-track"><span style={{ width: `${overallPercent ?? 0}%` }} /></div>
+          <Icon name="shield" size={20} />
         </div>
-        <div className="profile-area-list">
-          {areaStats.map((area) => (
-            <div className="profile-area-row" key={area.id}>
-              <div className="profile-area-topline">
-                <span><small>{area.domain}</small><strong>{area.label}</strong></span>
-                <span className="profile-area-result">{area.percent === null ? 'Noch nicht begonnen' : `${area.percent} % · ${area.correct}/${area.total}`}</span>
-              </div>
-              <div className="profile-progress-track"><span style={{ width: `${area.percent ?? 0}%` }} /></div>
-            </div>
-          ))}
-        </div>
-        <p className="field-hint">Gezählt wird jede Aufgabe einmal anhand ihres zuletzt gespeicherten Ergebnisses. Wiederholungen bleiben in der Historie erhalten.</p>
-      </section>
-
-      <section className="settings-panel panel" aria-labelledby="history-heading">
-        <div className="panel-heading">
-          <div className="settings-symbol"><Icon name="history" size={20} /></div>
-          <div><h2 id="history-heading">Lernhistorie</h2><p>{allResults.length} gespeicherte Lernereignisse und Wiederholungen</p></div>
-        </div>
-        <button className="secondary-action" onClick={() => setHistoryOpen(true)}>Lernhistorie anzeigen <Icon name="chevron" size={16} /></button>
       </section>
 
       <section className="settings-panel panel profile-danger-zone" aria-labelledby="reset-heading">
         <div className="panel-heading">
           <div className="settings-symbol danger-symbol"><Icon name="alert-triangle" size={20} /></div>
-          <div><h2 id="reset-heading">Profil vollständig zurücksetzen</h2><p>Alle persönlichen Daten und Lernfortschritte löschen</p></div>
+          <div><h2 id="reset-heading">Alles zurücksetzen</h2><p>Name, Einstellungen und den gesamten Lernstand löschen</p></div>
         </div>
-        <p>Du beginnst anschließend mit einem leeren Standardprofil von vorn.</p>
         <button className="danger-outline-action" onClick={() => { setResetPhrase(''); setResetError(''); setResetOpen(true); }}>Alles zurücksetzen</button>
       </section>
 
@@ -300,7 +343,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
             <p id="reset-dialog-description">Dabei werden dauerhaft gelöscht:</p>
             <ul>
               <li>Profilname, Avatar und sämtliche Einstellungen</li>
-              <li>Lernstände aus allen Wissenswelten und Denkbereichen</li>
+              <li>Lernstände aus allen Wissenswelten, Denkbereichen und Lerneinheiten</li>
               <li>Alle Lernereignisse, Fehlversuche und Wiederholungen</li>
               <li>Adaptive Leistungs- und Schwierigkeitsdaten</li>
             </ul>
@@ -317,14 +360,6 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
         document.body
       )}
 
-      <section className="local-data-note" aria-live="polite">
-        <span className={`local-status-dot${storageAvailable ? '' : ' unavailable'}`} />
-        <div>
-          <strong>{storageAvailable ? 'Lokal gespeichert' : 'Lokale Speicherung nicht verfügbar'}</strong>
-          <p>{storageAvailable ? 'Profilname, Avatar und Einstellungen bleiben in diesem Browser auf diesem Gerät.' : 'Dein Browser blockiert die Speicherung. Änderungen können nach dem Schließen verloren gehen.'}</p>
-        </div>
-        <Icon name="shield" size={20} />
-      </section>
     </>
   );
 }

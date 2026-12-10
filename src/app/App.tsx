@@ -8,6 +8,8 @@ import { LearningPage } from '../features/academy/LearningPage';
 import { ProfilePage } from '../features/profile/ProfilePage';
 import { loadProfile, saveProfile } from '../storage/profile';
 import { ErrorBoundary } from '../components/ErrorBoundary';
+import { UpdateBanner } from '../components/UpdateBanner';
+import { consumeUpdateNotice, startAutomaticUpdateChecks } from '../services/appUpdate';
 import { resetAllLearningData } from '../storage/learning';
 import { LEARNING_PROGRESS_KEY } from '../features/academy/learningContent';
 import { DEFAULT_PROFILE, PAGE_META, type PageId, type UserProfile } from '../types';
@@ -78,20 +80,27 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
-    void navigator.serviceWorker.register('./sw.js').catch((error: unknown) => {
-      console.error('Nexoria Service Worker konnte nicht registriert werden.', error);
-    });
+    if (!import.meta.env.PROD) return;
+    if ('serviceWorker' in navigator) {
+      // updateViaCache 'none': sw.js wird beim Server nachgefragt, nicht aus dem Browser-Zwischenspeicher genommen.
+      void navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).catch((error: unknown) => {
+        console.error('Nexoria Service Worker konnte nicht registriert werden.', error);
+      });
+    }
+    consumeUpdateNotice();
+    return startAutomaticUpdateChecks();
   }, []);
 
-  const startWrongAnswerReview = useCallback(() => {
-    setActivePage('wissen');
+  /** Öffnet eine Seite mit Adressparametern, z. B. eine bestimmte Wissenswelt (?world=…#wissen). */
+  const openWithParams = useCallback((page: PageId, entries: Record<string, string>) => {
+    setActivePage(page);
     setRouteRevision((revision) => revision + 1);
-    const params = new URLSearchParams();
-    params.set('repeat', 'wrong');
-    window.history.pushState(null, '', `${window.location.pathname}?${params.toString()}#wissen`);
+    const params = new URLSearchParams(entries);
+    window.history.pushState(null, '', `${window.location.pathname}?${params.toString()}#${page}`);
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
+
+  const startWrongAnswerReview = useCallback(() => openWithParams('wissen', { repeat: 'wrong' }), [openWithParams]);
 
   const navigate = useCallback((page: PageId) => {
     setActivePage(page);
@@ -152,11 +161,12 @@ export default function App() {
           </div>
         </header>
 
+        <UpdateBanner />
         <main className="main-content" id="main-content" tabIndex={-1} key={`${activePage}:${routeRevision}`}>
           <div className="mobile-page-label"><span className="mobile-page-symbol" />{pageTitle}</div>
           {/* Each page has its own error boundary, so navigation stays usable if one page fails. */}
           <ErrorBoundary scope="page">
-            {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} onRepeatWrong={startWrongAnswerReview} />}
+            {activePage === 'start' && <StartPage profile={profile} onNavigate={navigate} onRepeatWrong={startWrongAnswerReview} onOpen={openWithParams} />}
             {activePage === 'wissen' && <KnowledgePage profile={profile} />}
             {activePage === 'denken' && <ThinkingPage />}
             {activePage === 'lernen' && <LearningPage />}

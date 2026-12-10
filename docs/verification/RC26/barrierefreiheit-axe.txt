@@ -1,0 +1,2 @@
+Barrierefreiheit (axe-core, WCAG 2.2 AA) – RC26, hell/dunkel × Desktop/iPhone 13, alle Hauptseiten inkl. neuer Startseite und neuem Profil. Ausgabe {} = keine Verstöße.
+{}

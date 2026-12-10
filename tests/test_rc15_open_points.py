@@ -111,7 +111,7 @@ class RuntimeTests(unittest.TestCase):
         self.assertIn('über die Navigation', self.boundary)
 
     def test_history_shows_task_labels(self):  # niedrig
-        for source in (self.start, self.profile):
+        for source in (self.profile,):  # Startseite ab RC26 ohne Verlauf; Verlauf im Profil
             self.assertIn('useTaskLabels(historyOpen)', source)
             self.assertIn('history-task-label', source)
 

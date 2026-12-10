@@ -1,4 +1,4 @@
-# GitHub – Nexoria RC25
+# GitHub – Nexoria RC26
 
 ## Repository und Deployment
 

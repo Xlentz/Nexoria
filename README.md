@@ -1,11 +1,19 @@
-# NEXORIA V0.9.6-RC25
+# NEXORIA V0.9.6-RC26
 
-**Projektstatus:** RC25 – zwei neue Deutsch-Einheiten für Klasse 4: „Die vier Fälle“ und „Satzglieder“
+**Projektstatus:** RC26 – neue Startseite, neu gegliedertes Profil und Update-Suche
 **Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
 **Hosting-Ziel:** GitHub Pages
-**Freigabe:** RC25; 1011 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 203 Lernen)
+**Freigabe:** RC26; 1011 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 203 Lernen)
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
+
+## RC26 – Startseite, Profil und Update-Suche
+
+- **Startseite:** Begrüßung, „Weitermachen“ (offene Wiederholungen oder zuletzt bearbeiteter Bereich), drei Karten „Wissen entdecken“, „Denken trainieren“, „Für die Schule lernen“ mit Umfang und Fortschritt, kurzer Lernstand. Doppelter Profil-Button, große Logo-Karte und Lernhistorie sind entfernt.
+- **Profil:** fünf Abschnitte – Über dich, Mein Lernstand (Wissen, Denken, Lernen aufklappbar; Lernhistorie), Einstellungen (Umschalter), App und Updates, Alles zurücksetzen.
+- **Update-Suche:** Der Build schreibt `version.json`. Die App prüft beim Öffnen, beim Zurückkehren und alle 30 Minuten; „Nach Updates suchen“ im Profil prüft sofort und lädt eine neue Version. Hinweisleiste „Neue Version verfügbar“ und nach dem Laden „Nexoria ist aktualisiert“.
+
+Details: `RELEASE-NOTES-V0.9.6-RC26.md`.
 
 ## RC25 – Deutsch Klasse 4: Die vier Fälle und Satzglieder
 
@@ -196,23 +204,24 @@ npm run preview
 
 `npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild, die Deployment-Bereinigung und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-### Zuletzt durchgeführte Prüfungen (RC25)
+### Zuletzt durchgeführte Prüfungen (RC26)
 
 | Prüfung | Ergebnis |
 |---|---:|
-| Python-Regressionstests | 175/175 bestanden |
+| Python-Regressionstests | 185/185 bestanden |
 | Node-Tests | 35/35 bestanden |
 | Content-Schema-Validierung | bestanden – 1050 Datensätze |
 | Quality-Gates Wissenswelten und Lerneinheiten | 10/10 `PASS_WITH_EDITORIAL_REVIEW`, 0 Blocker, 0 Hinweise |
 | Runtime-Bestand | 1011 veröffentlichte Aufgaben; 39 ausgemusterte Datensätze |
-| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC25/typecheck.txt`) |
-| Vite-Produktionsbuild | bestanden (`docs/verification/RC25/build.txt`) |
+| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC26/typecheck.txt`) |
+| Vite-Produktionsbuild | bestanden (`docs/verification/RC26/build.txt`) |
 | Spiegel `content/` = `public/content/` | bestanden |
 | Produktions-Gate | PASS – published=1011, retired=39, alle Prüfvermerke vollständig |
 | Geräte-Emulation iPhone/iPad, Offline (Chromium) | bestanden |
 | WCAG-2.2-AA automatisch (axe-core) | 0 Verstöße |
 | Tastatur- und Fokustest | bestanden – kein Fokusverlust |
 | PWA-Manifest (Startadresse, Icons) | bestanden |
+| Update-Ablauf (aktuell, Update laden, automatische Erkennung, offline) | bestanden (`docs/verification/RC26/update-ablauf.txt`) |
 | Tab „Lernen“ Ende-zu-Ende (Fächer, Fach mit 3 Einheiten, Erklärung, gemischte Runden, Wiederholung, Rückwege, offline) | bestanden – 302 Einzelprüfungen; alle 203 Übungen der drei Einheiten lösbar |
 | Quellen | interner Rechercheleg, in der App nicht angezeigt (seit RC21) |
 | GitHub-Actions-Lauf (RC18–RC22) | bestanden |
@@ -246,6 +255,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 
 ## 9. Dokumentation und Prüfberichte
 
+- `RELEASE-NOTES-V0.9.6-RC26.md` – RC26-Änderungsübersicht (Startseite, Profil, Update-Suche)
 - `RELEASE-NOTES-V0.9.6-RC25.md` – RC25-Änderungsübersicht (Lerneinheiten Die vier Fälle und Satzglieder)
 - `RELEASE-NOTES-V0.9.6-RC24.md` – RC24-Änderungsübersicht (Fächer im Tab „Lernen“, konkretere Aufgaben)
 - `RELEASE-NOTES-V0.9.6-RC23.md` – RC23-Änderungsübersicht (Lerneinheit ausgebaut, gemischte Runden)
@@ -264,7 +274,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – Umsetzungsbericht zum RC12-Audit
 - `RELEASE-NOTES-V0.9.6-RC13.md` – RC13-Änderungsübersicht
 - `RELEASE-GATE-CHECKLIST.md` – Produktions-Checkliste
-- `docs/verification/RC25/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
+- `docs/verification/RC26/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
 - `docs/verification/RC22/` – Prüfprotokolle RC22
 - `docs/verification/RC21/` – Prüfprotokolle RC21
 - `docs/verification/RC20/` – Prüfprotokolle RC20
@@ -275,7 +285,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `docs/verification/RC15/` – Prüfprotokolle RC15
 - `docs/verification/RC14/` – Prüfprotokolle RC14
 - `docs/verification/RC13/` – Prüfprotokolle RC13
-- `SHA256-MANIFEST-RC25.json` – SHA-256-Prüfsummen des RC25-Paketinhalts (ohne das Manifest selbst)
+- `SHA256-MANIFEST-RC26.json` – SHA-256-Prüfsummen des RC26-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC25 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC24 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.
+RC26 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC25 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.

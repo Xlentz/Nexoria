@@ -1,0 +1,12 @@
+Update-Ablauf – RC26, Chromium headless: Build A ausgeliefert → Suche meldet aktuell; Server auf Build B getauscht → Knopf lädt B, Hinweis „aktualisiert“; Server zurück auf anderen Build → automatische Suche zeigt „Neue Version verfügbar“; offline: Meldung, App startet aus dem Speicher.
+  Status: Nexoria ist auf dem neuesten Stand.
+OK   Gleiche Version: "aktuell" gemeldet
+OK   Läuft Build A
+OK   Nach Klick neu geladen, Build B läuft
+  Banner: Nexoria ist aktualisiert. Du nutzt jetzt Version 0.9.6-rc.26. | × 
+OK   Hinweis "Nexoria ist aktualisiert" erscheint
+  Banner auto: Neue Version verfügbar. Version 0.9.6-rc.26 ist bereit. | Jetzt aktualisieren | Später
+OK   Automatische Suche zeigt "Neue Version verfügbar"
+  Offline: Keine Verbindung. Nach Updates kann nur online gesucht werden.
+OK   Offline-Meldung
+OK   Offline startet die App weiter (Build B aus dem Speicher)
