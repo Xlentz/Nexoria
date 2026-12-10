@@ -12,6 +12,7 @@ import { UpdateBanner } from '../components/UpdateBanner';
 import { consumeUpdateNotice, startAutomaticUpdateChecks } from '../services/appUpdate';
 import { resetAllLearningData } from '../storage/learning';
 import { LEARNING_PROGRESS_KEY } from '../features/academy/learningContent';
+import { THINKING_PROGRESS_KEY } from '../features/logic/thinkingProgress';
 import { DEFAULT_PROFILE, PAGE_META, type PageId, type UserProfile } from '../types';
 
 const validPages: PageId[] = ['start', 'wissen', 'denken', 'lernen', 'profil'];
@@ -124,6 +125,7 @@ export default function App() {
     try {
       window.localStorage.removeItem('nexoria.profile.v1');
       window.localStorage.removeItem(LEARNING_PROGRESS_KEY);
+      window.localStorage.removeItem(THINKING_PROGRESS_KEY);
     } catch (error) {
       learningResetError ??= error;
     }

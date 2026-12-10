@@ -1,0 +1,6 @@
+npm test – RC28
+Ran 194 tests in 0.908s
+OK
+# tests 35
+# pass 35
+# fail 0

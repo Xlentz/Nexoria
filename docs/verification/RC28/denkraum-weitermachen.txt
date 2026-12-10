@@ -1,0 +1,12 @@
+Denkraum – Weitermachen nach dem Schließen (RC28), Chromium headless, iPhone 13
+OK   Übersicht zeigt „Weiter bei Aufgabe 4“
+OK   Bereichsseite: „Du warst bei Aufgabe 4 von 30 · 2 richtig bisher“
+OK   Weiter bei Aufgabe 4
+OK   Aufgabe 4: L07 – Welche Kugelfarbe bleibt?
+OK   Adresse enthält den Bereich
+OK   Nach Neuladen weiter im Bereich, Fortschritt da
+OK   Startseite „Weitermachen“ öffnet Logik & Schlussfolgern mit Fortschritt
+OK   Von vorne: Aufgabe 1
+OK   Ergebnisseite erreicht
+OK   Nach dem Abschluss ist der Fortschritt gelöscht
+OK   keine Fehler 

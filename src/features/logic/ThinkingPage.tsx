@@ -6,6 +6,7 @@ import { orderThinkingTasks } from '../../engine/thinkingTaskOrder';
 import { isAcceptedAnswer } from '../../engine/answerMatching';
 import { shuffleArray } from '../../engine/shuffle';
 import { THINKING_CATEGORIES, loadPublishedThinkingTasks, type ThinkingTask } from './thinkingContent';
+import { clearThinkingProgress, loadThinkingProgress, resumeIndex, saveThinkingProgress, type ThinkingProgress } from './thinkingProgress';
 
 function difficultyLabel(value: DifficultyLevel) {
   return value === 'easy' ? 'Leicht' : value === 'medium' ? 'Mittel' : 'Schwer';
@@ -13,7 +14,11 @@ function difficultyLabel(value: DifficultyLevel) {
 
 export function ThinkingPage() {
   const [tasks, setTasks] = useState<ThinkingTask[]>([]);
-  const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(null);
+  // ?bereich=<id>#denken öffnet einen Denkbereich direkt (z. B. „Weitermachen“ auf der Startseite)
+  const [selectedCategoryId, setSelectedCategoryId] = useState<string | null>(() => {
+    const id = new URLSearchParams(window.location.search).get('bereich');
+    return THINKING_CATEGORIES.some((category) => category.id === id) ? id : null;
+  });
   const selectedCategory = THINKING_CATEGORIES.find((category) => category.id === selectedCategoryId) ?? null;
   const [loading, setLoading] = useState(false);
   const [loadError, setLoadError] = useState('');
@@ -28,6 +33,22 @@ export function ThinkingPage() {
   const [storageWarning, setStorageWarning] = useState('');
   const [saving, setSaving] = useState(false);
   const [checkCount, setCheckCount] = useState(0);
+  const [savedProgress, setSavedProgress] = useState<ThinkingProgress | null>(null);
+  const [progressByCategory, setProgressByCategory] = useState<Record<string, ThinkingProgress | null>>({});
+
+  useEffect(() => {
+    if (selectedCategoryId) return;
+    setProgressByCategory(Object.fromEntries(THINKING_CATEGORIES.map((category) => [category.id, loadThinkingProgress(category.id)])));
+  }, [selectedCategoryId]);
+
+  useEffect(() => {
+    setSavedProgress(selectedCategoryId ? loadThinkingProgress(selectedCategoryId) : null);
+    // Gewählten Bereich in der Adresse halten, damit Neuladen im selben Bereich bleibt.
+    const url = new URL(window.location.href);
+    if (selectedCategoryId) url.searchParams.set('bereich', selectedCategoryId);
+    else url.searchParams.delete('bereich');
+    if (url.href !== window.location.href) window.history.replaceState(window.history.state, '', url);
+  }, [selectedCategoryId]);
 
   useEffect(() => {
     if (!selectedCategory) {
@@ -59,6 +80,7 @@ export function ThinkingPage() {
   }, [task]);
 
   function resetSession() {
+    if (selectedCategoryId) setSavedProgress(loadThinkingProgress(selectedCategoryId));
     setStarted(false);
     setTaskIndex(0);
     setSelectedOption('');
@@ -80,7 +102,11 @@ export function ThinkingPage() {
     }
     setResult(correct);
     setCheckCount((count) => count + 1);
-    if (correct) setScore((current) => current + 1);
+    const newScore = score + (correct ? 1 : 0);
+    setScore(newScore);
+    // Fortschritt sofort sichern: Wer die App jetzt schließt, macht mit der nächsten Aufgabe weiter.
+    if (taskIndex >= tasks.length - 1) clearThinkingProgress(task.categoryId);
+    else saveThinkingProgress(task.categoryId, { nextTaskId: tasks[taskIndex + 1].id, answered: taskIndex + 1, score: newScore, total: tasks.length });
     setSaving(true);
     try {
       await saveTaskResult({
@@ -122,6 +148,24 @@ export function ThinkingPage() {
     setStorageWarning('');
   }
 
+  function startRound(resume: boolean) {
+    if (!selectedCategoryId) return;
+    const progress = resume ? loadThinkingProgress(selectedCategoryId) : null;
+    if (!resume) clearThinkingProgress(selectedCategoryId);
+    const index = resumeIndex(progress, tasks.map((item) => item.id));
+    setTaskIndex(index);
+    setScore(progress ? Math.min(progress.score, index) : 0);
+    setSelectedOption('');
+    setShortAnswer('');
+    setResult(null);
+    setHintIndex(0);
+    setFinished(false);
+    setStorageWarning('');
+    setStarted(true);
+  }
+
+  const resumeAt = savedProgress ? resumeIndex(savedProgress, tasks.map((item) => item.id)) : 0;
+
   const answerReady = task?.contentType === 'single-choice'
     ? selectedOption.length > 0
     : shortAnswer.trim().length > 0;
@@ -132,7 +176,7 @@ export function ThinkingPage() {
       {selectedCategory && <div className="pilot-topline">
         <span className="task-meta">DENKBEREICH · {selectedCategory.label.toLocaleUpperCase('de-DE')}</span>
         {started && !finished
-          ? <button className="text-action" type="button" onClick={resetSession} disabled={saving}>Runde beenden</button>
+          ? <button className="text-action" type="button" onClick={resetSession} disabled={saving}>Unterbrechen</button>
           : <span className="pilot-status">{tasks.length} FREIGEGEBENE AUFGABEN</span>}
       </div>}
 
@@ -153,7 +197,9 @@ export function ThinkingPage() {
           <div className="thinking-category-grid">
             {THINKING_CATEGORIES.map((category) => (
               <button className="thinking-category-card" type="button" key={category.id} onClick={() => { setSelectedCategoryId(category.id); setTaskIndex(0); setScore(0); setFinished(false); setStarted(false); }}>
-                <strong>{category.label}</strong><span>{category.description}</span><small>Bereich öffnen <span aria-hidden="true">→</span></small>
+                <strong>{category.label}</strong><span>{category.description}</span>
+                {progressByCategory[category.id] && <span className="thinking-card-progress">Weiter bei Aufgabe {(progressByCategory[category.id]?.answered ?? 0) + 1} von {progressByCategory[category.id]?.total}</span>}
+                <small>{progressByCategory[category.id] ? 'Weitermachen' : 'Bereich öffnen'} <span aria-hidden="true">→</span></small>
               </button>
             ))}
           </div>
@@ -170,8 +216,16 @@ export function ThinkingPage() {
             <p className="field-hint" role="status">Für diesen Denkbereich sind aktuell noch keine redaktionell freigegebenen Aufgaben veröffentlicht.</p>
           ) : (
             <>
-              <p className="field-hint">Nach jeder Antwort erhältst du eine Erklärung. Hinweise helfen dir weiter und werden als unterstützte Lösung erfasst.</p>
-              <button className="primary-action" type="button" onClick={() => setStarted(true)}>Denkbereich starten</button>
+              <p className="field-hint">Nach jeder Antwort erhältst du eine Erklärung. Hinweise helfen dir weiter und werden als unterstützte Lösung erfasst. Dein Fortschritt wird gespeichert: Du kannst jederzeit unterbrechen und später weitermachen.</p>
+              {savedProgress ? (
+                <div className="thinking-resume">
+                  <p className="thinking-resume-status" role="status">Du warst bei Aufgabe {resumeAt + 1} von {tasks.length} · {Math.min(savedProgress.score, resumeAt)} richtig bisher</p>
+                  <button className="primary-action" type="button" onClick={() => startRound(true)}>Weitermachen bei Aufgabe {resumeAt + 1}</button>
+                  <button className="secondary-action" type="button" onClick={() => startRound(false)}>Von vorne beginnen</button>
+                </div>
+              ) : (
+                <button className="primary-action" type="button" onClick={() => startRound(false)}>Denkbereich starten</button>
+              )}
             </>
           )}
           <button className="secondary-action" type="button" onClick={() => setSelectedCategoryId(null)}>Zurück zu den Denkbereichen</button>
@@ -262,7 +316,7 @@ export function ThinkingPage() {
           <p className="pilot-score">{score} <span>/ {tasks.length} richtig</span></p>
           <p>Du hast den Bereich {selectedCategory?.label} abgeschlossen. Entscheidend ist nicht nur das Ergebnis, sondern auch, wie du Hinweise nutzt und Regeln nachvollziehst.</p>
           {storageWarning && <p role="status">{storageWarning}</p>}
-          <button className="primary-action" type="button" onClick={resetSession}>Noch einmal spielen</button>
+          <button className="primary-action" type="button" onClick={() => { resetSession(); setSavedProgress(null); }}>Noch einmal spielen</button>
           <button className="secondary-action" type="button" onClick={() => { resetSession(); setSelectedCategoryId(null); }}>Zurück zu den Denkbereichen</button>
         </section>
       )}

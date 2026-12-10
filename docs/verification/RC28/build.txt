@@ -1,0 +1,7 @@
+npm run build – RC28
+dist/assets/index-Dx01YFAs.css              46.43 kB │ gzip:  8.94 kB
+dist/assets/index-Bqh_K0z_.js              243.98 kB │ gzip: 74.49 kB
+✓ built in 1.10s
+Deployment bereinigt: 2 Batch-Verzeichnis(se) und 9 Batch-Manifest(e) entfernt; 63 redaktionelle Zusatzdatei(en) entfernt; 15 tasks.json-Datei(en) geprüft; 39 nicht freigegebene Datensätze entfernt; 1011 veröffentlichte Datensätze verbleiben.
+version.json erzeugt: 0.9.6-rc.28 · index-Bqh_K0z_
+Service Worker erzeugt. 33 Precache-Einträge; Cache nexoria-shell-0.9.6-rc.28.

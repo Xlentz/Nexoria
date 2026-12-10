@@ -93,7 +93,7 @@ class RuntimeTests(unittest.TestCase):
         self.assertIn('generate-content-catalog.mjs', self.package['scripts']['build'])
 
     def test_thinking_round_has_exit_hints_and_wrong_marking(self):  # niedrig
-        self.assertIn('Runde beenden', self.thinking)
+        self.assertIn('Unterbrechen', self.thinking)  # RC28: Fortschritt bleibt erhalten, daher nicht mehr „Runde beenden“
         self.assertIn('task.hints.slice(0, hintIndex)', self.thinking)
         self.assertIn("' wrong-answer'", self.thinking)
 

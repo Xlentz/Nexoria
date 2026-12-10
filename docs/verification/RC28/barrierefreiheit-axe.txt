@@ -1,0 +1,4 @@
+Barrierefreiheit (axe-core, WCAG 2.2 AA) – RC28, hell/dunkel × Desktop/iPhone 13; zusätzlich Denkraum mit gespeichertem Fortschritt. Ausgabe {} = keine Verstöße.
+{}
+Denkraum mit Fortschritt:
+{}

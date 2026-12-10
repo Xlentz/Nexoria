@@ -1,11 +1,19 @@
-# NEXORIA V0.9.6-RC27
+# NEXORIA V0.9.6-RC28
 
-**Projektstatus:** RC27 – Eintippaufgaben mit höchstens zwei Wörtern, einheitliches Antwortfeld im Denkraum
+**Projektstatus:** RC28 – Denkraum merkt sich den Fortschritt je Denkbereich
 **Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
 **Hosting-Ziel:** GitHub Pages
-**Freigabe:** RC27; 1011 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 203 Lernen)
+**Freigabe:** RC28; 1011 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 203 Lernen)
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
+
+## RC28 – Denkraum: Weitermachen statt von vorne
+
+- Nach jeder Antwort speichert die Denkwerkstatt den Fortschritt im Denkbereich (`nexoria.denken.v1`). Wer die App schließt, macht später bei der nächsten Aufgabe weiter, mit den bisher richtigen Antworten.
+- Übersicht: „Weiter bei Aufgabe 7 von 30“ auf der Karte. Bereichsseite: „Weitermachen bei Aufgabe 7“ oder „Von vorne beginnen“. „Runde beenden“ heißt jetzt „Unterbrechen“; der Fortschritt bleibt.
+- „Weitermachen“ auf der Startseite öffnet den zuletzt genutzten Denkbereich direkt. Nach dem letzten Rätsel oder mit „Alles zurücksetzen“ wird der Fortschritt gelöscht.
+
+Details: `RELEASE-NOTES-V0.9.6-RC28.md`.
 
 ## RC27 – Kurze Eintippantworten, Antwortfeld im Denkraum
 
@@ -211,17 +219,17 @@ npm run preview
 
 `npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild, die Deployment-Bereinigung und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-### Zuletzt durchgeführte Prüfungen (RC27)
+### Zuletzt durchgeführte Prüfungen (RC28)
 
 | Prüfung | Ergebnis |
 |---|---:|
-| Python-Regressionstests | 189/189 bestanden |
+| Python-Regressionstests | 194/194 bestanden |
 | Node-Tests | 35/35 bestanden |
 | Content-Schema-Validierung | bestanden – 1050 Datensätze |
 | Quality-Gates Wissenswelten und Lerneinheiten | 10/10 `PASS_WITH_EDITORIAL_REVIEW`, 0 Blocker, 0 Hinweise |
 | Runtime-Bestand | 1011 veröffentlichte Aufgaben; 39 ausgemusterte Datensätze |
-| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC27/typecheck.txt`) |
-| Vite-Produktionsbuild | bestanden (`docs/verification/RC27/build.txt`) |
+| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC28/typecheck.txt`) |
+| Vite-Produktionsbuild | bestanden (`docs/verification/RC28/build.txt`) |
 | Spiegel `content/` = `public/content/` | bestanden |
 | Produktions-Gate | PASS – published=1011, retired=39, alle Prüfvermerke vollständig |
 | Geräte-Emulation iPhone/iPad, Offline (Chromium) | bestanden |
@@ -229,7 +237,8 @@ npm run preview
 | Tastatur- und Fokustest | bestanden – kein Fokusverlust |
 | PWA-Manifest (Startadresse, Icons) | bestanden |
 | Update-Ablauf (aktuell, Update laden, automatische Erkennung, offline) | bestanden in RC26 (`docs/verification/RC26/update-ablauf.txt`) |
-| Denkraum: Antwortfeld und umgebaute Aufgaben | bestanden (`docs/verification/RC27/denkraum-antwortfeld.txt`) |
+| Denkraum: Antwortfeld und umgebaute Aufgaben | bestanden (`docs/verification/RC28/denkraum-antwortfeld.txt`) |
+| Denkraum: Weitermachen nach dem Schließen | bestanden (`docs/verification/RC28/denkraum-weitermachen.txt`) |
 | Tab „Lernen“ Ende-zu-Ende (Fächer, Fach mit 3 Einheiten, Erklärung, gemischte Runden, Wiederholung, Rückwege, offline) | bestanden – 302 Einzelprüfungen; alle 203 Übungen der drei Einheiten lösbar |
 | Quellen | interner Rechercheleg, in der App nicht angezeigt (seit RC21) |
 | GitHub-Actions-Lauf (RC18–RC22) | bestanden |
@@ -263,6 +272,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 
 ## 9. Dokumentation und Prüfberichte
 
+- `RELEASE-NOTES-V0.9.6-RC28.md` – RC28-Änderungsübersicht (Weitermachen im Denkraum)
 - `RELEASE-NOTES-V0.9.6-RC27.md` – RC27-Änderungsübersicht (kurze Eintippantworten, Antwortfeld)
 - `RELEASE-NOTES-V0.9.6-RC26.md` – RC26-Änderungsübersicht (Startseite, Profil, Update-Suche)
 - `RELEASE-NOTES-V0.9.6-RC25.md` – RC25-Änderungsübersicht (Lerneinheiten Die vier Fälle und Satzglieder)
@@ -283,7 +293,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – Umsetzungsbericht zum RC12-Audit
 - `RELEASE-NOTES-V0.9.6-RC13.md` – RC13-Änderungsübersicht
 - `RELEASE-GATE-CHECKLIST.md` – Produktions-Checkliste
-- `docs/verification/RC27/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
+- `docs/verification/RC28/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
 - `docs/verification/RC22/` – Prüfprotokolle RC22
 - `docs/verification/RC21/` – Prüfprotokolle RC21
 - `docs/verification/RC20/` – Prüfprotokolle RC20
@@ -294,7 +304,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `docs/verification/RC15/` – Prüfprotokolle RC15
 - `docs/verification/RC14/` – Prüfprotokolle RC14
 - `docs/verification/RC13/` – Prüfprotokolle RC13
-- `SHA256-MANIFEST-RC27.json` – SHA-256-Prüfsummen des RC27-Paketinhalts (ohne das Manifest selbst)
+- `SHA256-MANIFEST-RC28.json` – SHA-256-Prüfsummen des RC28-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC27 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC26 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.
+RC28 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC27 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.

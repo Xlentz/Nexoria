@@ -722,3 +722,8 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .profile-history-row small { color: var(--muted); font-size: calc(11px * var(--font-scale)); }
 .segmented-option { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
 .profile-group > summary > span:first-child, .profile-group > summary strong { display: inline-flex; align-items: center; gap: 8px; }
+
+/* RC28 – Denkwerkstatt: Weitermachen */
+.thinking-card-progress { display: inline-block; margin-top: 8px; color: var(--teal); font-size: calc(12px * var(--font-scale)); font-weight: 700; }
+.thinking-resume { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 14px 0; }
+.thinking-resume-status { flex-basis: 100%; margin: 0; color: var(--text); font-size: calc(13px * var(--font-scale)); font-weight: 600; }

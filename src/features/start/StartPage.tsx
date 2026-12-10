@@ -122,7 +122,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong, onOpen }: StartP
           </div>
           {openIncorrectCount > 0
             ? <button className="primary-action" type="button" onClick={onRepeatWrong}>Jetzt wiederholen</button>
-            : <button className="primary-action" type="button" onClick={() => latestWorld ? onOpen('wissen', { world: latestWorld.key }) : onNavigate(latestThinking ? 'denken' : 'wissen')}>Weitermachen</button>}
+            : <button className="primary-action" type="button" onClick={() => latestWorld ? onOpen('wissen', { world: latestWorld.key }) : (latestThinking ? onOpen('denken', { bereich: latestThinking.id }) : onNavigate('wissen'))}>Weitermachen</button>}
         </section>
       )}
 
