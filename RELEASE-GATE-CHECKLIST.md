@@ -1,4 +1,4 @@
-# Release-Gate-Checkliste – Nexoria V0.9.6-RC28
+# Release-Gate-Checkliste – Nexoria V0.9.6-RC29
 
 **Stand:** 09.12.2026  
 **Status:** Release Candidate; Produktions-Gate `PASS`
@@ -21,7 +21,7 @@ Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und 
 
 ## Technik
 
-- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC28/`)
+- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC29/`)
 - [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
 - [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
 - [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil
@@ -33,6 +33,8 @@ Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und 
 - [x] Lernziel erscheint erst nach dem Beantworten (RC20, auch im Tab „Lernen“)
 - [x] Tab „Lernen“: Ende-zu-Ende-Test, alle 73 Übungen lösbar, jede Runde mischt alle Zeitformen, offline nutzbar, axe 0 Verstöße, Tastatur ohne Fokusverlust (RC23)
 - [x] Tab „Lernen“ nach Fächern gegliedert: Fächer → Fach (Einheiten nach Klasse) → Einheit; Rückwege mit Fokus auf dem zuletzt gewählten Element, axe auch für die Fachseite 0 Verstöße (RC24)
+- [x] „Nexoria teilen“ im Profil und auf der Startseite; Teilen-Menü und Kopieren im Browser geprüft (RC29)
+- [x] Update per Knopf auf dem iPhone bestätigt (RC26 → RC27)
 - [x] Denkraum speichert den Fortschritt je Bereich; Weitermachen nach Schließen, Neuladen und von der Startseite im Browser geprüft (RC28)
 - [x] Alle Eintippaufgaben mit Lösung aus höchstens zwei Wörtern (Test `test_rc27_short_answers.py`); vier Denkraum-Aufgaben umgebaut; Antwortfeld im Denkraum einheitlich (RC27)
 - [x] Startseite neu (drei Bereiche, Weitermachen, Lernstand), Profil neu gegliedert, „Nach Updates suchen“ im Profil; Update-Ablauf im Browser geprüft (RC26)

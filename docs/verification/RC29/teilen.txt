@@ -1,0 +1,8 @@
+Nexoria teilen (RC29), Chromium headless: mit Teilen-Menü (iPhone 13, navigator.share simuliert) und ohne (Desktop, Zwischenablage)
+OK   Profil zeigt Link http://localhost:4325/ (ohne Parameter und Unterseite)
+OK   Teilen-Menü erhält Titel, Text und Link
+OK   Rückmeldung nach dem Teilen
+OK   Startseite: „Nexoria teilen“ öffnet das Teilen-Menü
+OK   Ohne Teilen-Menü nur „Link kopieren“
+OK   Link in der Zwischenablage
+OK   Rückmeldung „Link kopiert“

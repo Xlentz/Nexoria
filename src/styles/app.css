@@ -727,3 +727,12 @@ button:disabled { cursor: not-allowed; opacity: .5; }
 .thinking-card-progress { display: inline-block; margin-top: 8px; color: var(--teal); font-size: calc(12px * var(--font-scale)); font-weight: 700; }
 .thinking-resume { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 14px 0; }
 .thinking-resume-status { flex-basis: 100%; margin: 0; color: var(--text); font-size: calc(13px * var(--font-scale)); font-weight: 600; }
+
+/* RC29 – Nexoria teilen */
+.share-url-label { display: block; max-width: 560px; }
+.share-url { width: 100%; margin-top: 8px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: calc(13px * var(--font-scale)); }
+.share-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.share-actions button, .share-inline .text-action { display: inline-flex; align-items: center; gap: 8px; }
+.share-status { min-height: 1.2em; margin: 10px 0 0; color: var(--text); font-size: calc(12px * var(--font-scale)); }
+.share-inline { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 14px; }
+.share-inline .share-status { margin: 0; }

@@ -1,0 +1,7 @@
+npm run build – RC29
+dist/assets/index-BcBJ_0sj.css              47.01 kB │ gzip:  9.04 kB
+dist/assets/index-VHofBtOg.js              247.00 kB │ gzip: 75.36 kB
+✓ built in 897ms
+Deployment bereinigt: 2 Batch-Verzeichnis(se) und 9 Batch-Manifest(e) entfernt; 63 redaktionelle Zusatzdatei(en) entfernt; 15 tasks.json-Datei(en) geprüft; 39 nicht freigegebene Datensätze entfernt; 1011 veröffentlichte Datensätze verbleiben.
+version.json erzeugt: 0.9.6-rc.29 · index-VHofBtOg
+Service Worker erzeugt. 33 Precache-Einträge; Cache nexoria-shell-0.9.6-rc.29.

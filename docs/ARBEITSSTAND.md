@@ -1,6 +1,6 @@
 # Nexoria – Arbeitsstand und Übergabe
 
-**Stand:** 10.12.2026 · Version 0.9.6-rc.28
+**Stand:** 12.12.2026 · Version 0.9.6-rc.29
 
 Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claude. Sie fasst zusammen, wo das Projekt steht, was offen ist und wie Erweiterungen ablaufen. Die verbindlichen Arbeitsregeln stehen in `CLAUDE.md`, der Prüfablauf für Aufgaben in `docs/REDAKTIONSPROZESS.md`.
 
@@ -33,6 +33,7 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 **Oberfläche (seit RC26)**
 - Startseite (`src/features/start/StartPage.tsx`): Begrüßung, „Weitermachen“, drei Bereichskarten (Wissen, Denken, Lernen) mit Umfang und Fortschritt, kurzer Lernstand mit Link ins Profil. Die Zahlen kommen aus dem Katalog und `units.json`; neue Wissenswelten, Denkbereiche oder Lerneinheiten erscheinen dort automatisch.
 - Denkwerkstatt (seit RC28): Die Aufgaben laufen weiter in fester Reihenfolge (Leicht → Mittel → Schwer). Nach jeder Antwort wird der Fortschritt je Denkbereich gespeichert (`src/features/logic/thinkingProgress.ts`, `localStorage`-Schlüssel `nexoria.denken.v1`: nächste Aufgabe als ID, Zahl beantwortet und richtig). Fortsetzen über die ID, damit geänderte Aufgabenlisten nicht verrutschen. `?bereich=<id>#denken` öffnet einen Bereich direkt. Nach dem letzten Rätsel und bei „Alles zurücksetzen“ wird der Fortschritt gelöscht.
+- Teilen (seit RC29, `src/services/shareApp.ts`, `src/components/ShareApp.tsx`): Abschnitt „Nexoria teilen“ im Profil und Knopf auf der Startseite. Nutzt das Teilen-Menü des Geräts (`navigator.share`), sonst die Zwischenablage. Geteilt wird die Startadresse der App (`BASE_URL`), ohne Parameter.
 - Profil (`src/features/profile/ProfilePage.tsx`): Über dich · Mein Lernstand (Wissen, Denken, Lernen aufklappbar, Lernhistorie) · Einstellungen · App und Updates · Alles zurücksetzen.
 - Update-Suche (`src/services/appUpdate.ts`, `src/components/UpdateBanner.tsx`): `scripts/generate-sw.mjs` schreibt beim Build `dist/version.json` mit Version und Build (Name des Einstiegsskripts). Die App vergleicht diesen Build mit dem laufenden – beim Öffnen, beim Zurückkehren in die App (höchstens einmal pro Minute), alle 30 Minuten und wenn das Netz zurückkommt. Der Service Worker speichert `version.json` nie und fragt die Startseite immer beim Server nach (`no-cache`). Der Knopf „Nach Updates suchen“ prüft sofort und lädt eine neue Version direkt; ein Schleifenschutz verhindert wiederholtes Neuladen.
 
@@ -41,19 +42,19 @@ Diese Datei ist der Einstiegspunkt für jede neue Arbeitssitzung, auch mit Claud
 - Antwortlängen sind ausgeglichen. Ein Test stellt sicher, dass die richtige Antwort nicht auffällig oft die längste ist.
 - Automatisch bestanden: Tests, Produktions-Gate, Build, Geräte-Emulation, Offline-Betrieb, WCAG 2.2 AA (axe-core), Tastatur- und Fokustest sowie PWA-Manifest.
 - Quellen sind seit RC21 interner Rechercheleg: in jeder Aufgabe gespeichert, in der App nicht angezeigt. Stand der letzten Linkprüfung: 310 von 345 erreichbar, kein Link bekannt tot.
-- Die GitHub-Actions-Läufe für RC18 bis RC27 waren erfolgreich.
+- Die GitHub-Actions-Läufe für RC18 bis RC28 waren erfolgreich.
+- Update per Knopf auf dem iPhone bestätigt (RC26 → RC27, 10.12.2026).
 - Eintippaufgaben (seit RC27): Die Lösung hat höchstens zwei Wörter (Vorgabe des Projektinhabers nach dem Test im Denkraum). Längere Lösungen werden enger gefragt oder als Auswahlaufgabe gestellt; `tests/test_rc27_short_answers.py` prüft das.
 - Tab „Lernen“ auf dem iPhone online und offline getestet (09.12.2026, RC22). Befunde (eine unpassende Aufgabe, zu wenig Perfekt/Futur) in RC23 behoben. Nach dem Test von RC23: eine zu abstrakte Aufgabe und der Wunsch nach Gliederung nach Fächern, beides in RC24 umgesetzt.
 - Gerätetest auf dem iPhone am 09.12.2026 abgeschlossen: Safari, Home-Bildschirm-App und Offline-Betrieb funktionieren. Die beiden Befunde (Home-Bildschirm-App zeigte 404, Lernziel verriet die Lösung) sind in RC20 behoben.
 - Ein VoiceOver-Test ist nach Entscheidung des Projektinhabers nicht erforderlich. Die Tastatur- und Fokussteuerung ist automatisch geprüft.
 
 **Verlauf**
-Die Release-Notes RC13 bis RC28 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
+Die Release-Notes RC13 bis RC29 liegen im Hauptordner. Die Prüfprotokolle liegen in `docs/verification/<RC>/`.
 
 ## 2. Offene Punkte
 
 - [ ] Weitere Lerneinheiten für den Tab „Lernen“, sobald der Projektinhaber Fach, Thema und Klassenstufe nennt
-- [ ] Update-Knopf auf dem iPhone ausprobieren (nach dem nächsten Release nach RC26): Profil → „Nach Updates suchen“; die Home-Bildschirm-App sollte die neue Version laden und „Nexoria ist aktualisiert“ zeigen
 
 ### Checkliste für den Gerätetest (iPhone oder iPad, etwa 10 Minuten)
 
@@ -104,14 +105,14 @@ Nach größeren Änderungen an Oberfläche, Offline-Betrieb oder App-Installatio
 4. Jede Übung wie oben redaktionell prüfen. Quellen: Rahmenlehrplan plus eine fachliche Quelle (bei Deutsch z. B. grammis des IDS).
 5. Kurzantworten höchstens zwei Wörter; Satzumformungen als Auswahlaufgabe mit typischen Fehlern als Ablenker.
 6. Den Mirror ergänzen (`content/learning/…`, gleiche Dateien wie in `public/content/learning/`) und `npm run check:content-mirror` ausführen.
-7. Im Browser prüfen: `docs/verification/RC28/werkzeuge/lernen-alle-loesbar.cjs` löst jede Übung aller Einheiten mit der hinterlegten Lösung. In `lernen-e2e.cjs` die erwarteten Zahlen der Fachseite (Einheiten, Übungen) anpassen.
+7. Im Browser prüfen: `docs/verification/RC29/werkzeuge/lernen-alle-loesbar.cjs` löst jede Übung aller Einheiten mit der hinterlegten Lösung. In `lernen-e2e.cjs` die erwarteten Zahlen der Fachseite (Einheiten, Übungen) anpassen.
 
-Die Erzeugung der Einheiten ist als Skript festgehalten: `build_learning_unit.py` (Zeitformen) sowie `learning_lib.py` mit `build_unit_faelle.py` und `build_unit_satzglieder.py` in `docs/verification/RC28/werkzeuge/`. Für eine neue Einheit `learning_lib.py` nutzen (deterministische IDs, Prüfungen auf doppelte Aufgaben, Kurzantworten mit höchstens zwei Wörtern, Fragen mit höchstens 28 Wörtern). Neue Ordner unter `public/content/learning/` von Hand nach `content/learning/` kopieren; `sync:content` übernimmt nur vorhandene Dateien. Maßgeblich sind aber die JSON-Dateien; das Skript nicht erneut über geänderte Inhalte laufen lassen.
+Die Erzeugung der Einheiten ist als Skript festgehalten: `build_learning_unit.py` (Zeitformen) sowie `learning_lib.py` mit `build_unit_faelle.py` und `build_unit_satzglieder.py` in `docs/verification/RC29/werkzeuge/`. Für eine neue Einheit `learning_lib.py` nutzen (deterministische IDs, Prüfungen auf doppelte Aufgaben, Kurzantworten mit höchstens zwei Wörtern, Fragen mit höchstens 28 Wörtern). Neue Ordner unter `public/content/learning/` von Hand nach `content/learning/` kopieren; `sync:content` übernimmt nur vorhandene Dateien. Maßgeblich sind aber die JSON-Dateien; das Skript nicht erneut über geänderte Inhalte laufen lassen.
 
 ### Neues Release
 
 1. Version in `package.json`, `package-lock.json` und `public/sw.js` (`CACHE_NAME`) erhöhen. `npm run build` schreibt `public/sw.js` neu (mit Build-Dateinamen); danach `git checkout public/sw.js` und nur `CACHE_NAME` anpassen. Ändert sich `scripts/generate-sw.mjs`, die Code-Änderung auch in `public/sw.js` nachziehen.
-2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC28/werkzeuge/`:
+2. Prüfprotokolle nach `docs/verification/<RC>/` legen. Werkzeuge dafür liegen in `docs/verification/RC29/werkzeuge/`:
    - `geraete-und-offline-test.cjs`: Geräte-Emulation und Offline-Test, mit Playwright gegen `npm run preview`
    - `barrierefreiheit-axe.cjs`: WCAG-Prüfung mit axe-core
    - `quellenlinks-pruefen.py`: Erreichbarkeit aller Quellen (gelegentliche Wartung, kein Release-Kriterium)
@@ -120,6 +121,7 @@ Die Erzeugung der Einheiten ist als Skript festgehalten: `build_learning_unit.py
    - `lernen-e2e.cjs` und `lernen-alle-loesbar.cjs`: Tab „Lernen“ von der Übersicht bis offline; jede Übung lösbar
    - `update-ablauf-test.cjs`: Update-Suche mit zwei Builds A und B (Anleitung im Kopf der Datei)
    - `denkraum-antwortfeld-test.cjs`: eine ganze Runde Logik mit den hinterlegten Lösungen, Antwortfeld
+   - `teilen-test.cjs`: Nexoria teilen mit und ohne Teilen-Menü
    - `denkraum-weitermachen-test.cjs`: Fortschritt nach Schließen, Neuladen und von der Startseite; Von vorne; Abschluss löscht den Fortschritt
 3. Release-Notes schreiben und README und `RELEASE-GATE-CHECKLIST.md` aktualisieren.
 4. `SHA256-MANIFEST-<RC>.json` erzeugen; das alte Manifest entfernen.

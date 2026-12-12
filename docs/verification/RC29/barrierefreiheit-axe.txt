@@ -1,0 +1,4 @@
+Barrierefreiheit (axe-core, WCAG 2.2 AA) – RC29, hell/dunkel × Desktop/iPhone 13 (Profil mit „Nexoria teilen“, Startseite mit Teilen-Knopf); zusätzlich Denkraum mit Fortschritt. Ausgabe {} = keine Verstöße.
+{}
+Denkraum mit Fortschritt:
+{}
