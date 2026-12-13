@@ -1,0 +1,16 @@
+Tab „Lernen“ – Ende-zu-Ende (RC31)
+OK   Fachkarte zeigt Zahl der Lerneinheiten (3)
+OK   Fachkarte zählt Übungen aller Deutsch-Einheiten (203)
+OK   Fachseite zeigt 73 Übungen (Zeitformen)
+OK   Fachseite zeigt 64 Übungen (Die vier Fälle)
+OK   Fachseite zeigt 66 Übungen (Satzglieder)
+OK   Fachseite listet 3 Lerneinheiten
+OK   Offline: Übungen laden
+OK   Offline: deutsch-4-faelle – Übungen laden
+OK   Offline: deutsch-4-satzglieder – Übungen laden
+ALLE PRÜFUNGEN BESTANDEN
+Alle Übungen lösbar
+OK   deutsch-4-zeitformen: alle 73 gelöst (73)
+OK   deutsch-4-faelle: alle 64 gelöst (64)
+OK   deutsch-4-satzglieder: alle 66 gelöst (66)
+ALLE PRÜFUNGEN BESTANDEN

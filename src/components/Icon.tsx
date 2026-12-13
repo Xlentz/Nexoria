@@ -1,6 +1,6 @@
 import type { ReactNode, SVGProps } from 'react';
 
-export type IconName = 'home' | 'book' | 'brain' | 'graduation' | 'user' | 'sparkles' | 'chevron' | 'sun' | 'moon' | 'monitor' | 'shield' | 'compass' | 'layers' | 'target' | 'settings' | 'history' | 'chart' | 'alert-triangle' | 'share' | 'copy';
+export type IconName = 'home' | 'book' | 'brain' | 'graduation' | 'user' | 'sparkles' | 'chevron' | 'sun' | 'moon' | 'monitor' | 'shield' | 'compass' | 'layers' | 'target' | 'settings' | 'history' | 'chart' | 'alert-triangle' | 'share' | 'copy' | 'download' | 'check';
 
 const paths: Record<IconName, ReactNode> = {
   home: <><path d="m3 10 9-7 9 7"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></>,
@@ -10,6 +10,8 @@ const paths: Record<IconName, ReactNode> = {
   user: <><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.7-4 3-6 7-6s6.3 2 7 6"/></>,
   sparkles: <><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7z"/><path d="m19 16 .8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/><path d="m5 3 .7 2L8 6l-2.3.8L5 9l-.7-2.2L2 6l2.3-1z"/></>,
   chevron: <path d="m9 18 6-6-6-6"/>,
+  download: <><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></>,
+  check: <path d="m5 12 5 5 9-10"/>,
   sun: <><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></>,
   moon: <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/>,
   monitor: <><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></>,

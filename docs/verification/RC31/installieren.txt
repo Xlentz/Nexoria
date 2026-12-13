@@ -1,0 +1,17 @@
+Home-Bildschirm-Anleitung (RC31), Chromium headless: iPhone 13, Pixel 7 mit simuliertem Installationsangebot, Desktop, installiert (standalone).
+OK   iPhone: Anleitung für iPhone und iPad zuerst
+OK   iPhone: Schritte Safari → Teilen → Zum Home-Bildschirm → Hinzufügen
+OK   iPhone: kein Installieren-Knopf (Safari bietet keinen)
+OK   Hinweis auf getrennten Speicher der Home-Bildschirm-App
+OK   Andere Geräte zunächst eingeklappt
+OK   Aufgeklappt: Android und Computer
+OK   Startseite: Hinweis eingeklappt
+OK   Startseite: aufgeklappt mit iPhone-Schritten
+OK   Android: Anleitung für Android, dazu Knopf
+OK   Android: „Jetzt installieren“ öffnet das Installationsfenster des Browsers
+OK   Android: Rückmeldung nach Bestätigung
+OK   Android: Angebot nur einmal nutzbar, Knopf verschwindet
+OK   Computer: Anleitung für Chrome/Edge
+OK   Installiert: Profil meldet „bereits als App“
+OK   Installiert: kein Hinweis auf der Startseite
+OK   Keine Skriptfehler 

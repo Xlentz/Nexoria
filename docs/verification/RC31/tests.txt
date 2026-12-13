@@ -1,0 +1,6 @@
+npm test – RC31
+Ran 201 tests in 0.720s
+OK
+# tests 35
+# pass 35
+# fail 0

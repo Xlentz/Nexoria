@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import type { PageId, UserProfile } from '../../types';
 import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
 import { Icon, type IconName } from '../../components/Icon';
-import { ShareAppButton } from '../../components/ShareApp';
+import { InstallAppHint, ShareAppButton } from '../../components/ShareApp';
 import { getOpenKnowledgeFailureCount } from '../../engine/taskSelection';
 import { KNOWLEDGE_WORLDS, loadPublishedKnowledgeTaskIds, loadWorldSummaries } from '../knowledge/knowledgeContent';
 import { THINKING_CATEGORIES } from '../logic/thinkingContent';
@@ -165,6 +165,7 @@ export function StartPage({ profile, onNavigate, onRepeatWrong, onOpen }: StartP
         <li><Icon name="shield" size={17} /> Deine Daten bleiben auf diesem Gerät</li>
       </ul>
       <ShareAppButton />
+      <InstallAppHint />
     </div>
   );
 }

@@ -1,6 +1,6 @@
 import { AVATAR_OPTIONS, type UserProfile, type ThemePreference, type TextScale, type DifficultyPreference } from '../../types';
 import { Icon } from '../../components/Icon';
-import { ShareAppPanel } from '../../components/ShareApp';
+import { InstallAppPanel, ShareAppPanel } from '../../components/ShareApp';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { getAllTaskResults, getLatestResultPerTask, type StoredTaskResult } from '../../storage/learning';
@@ -281,6 +281,7 @@ export function ProfilePage({ profile, onChange, storageAvailable, onResetAll }:
       </section>
 
       <ShareAppPanel />
+      <InstallAppPanel />
 
       <section className="settings-panel panel" aria-labelledby="app-heading">
         <div className="panel-heading">

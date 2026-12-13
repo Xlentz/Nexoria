@@ -1,11 +1,20 @@
-# NEXORIA V0.9.6-RC29
+# NEXORIA V0.9.6-RC31
 
-**Projektstatus:** RC29 – Link zur App teilen
+**Projektstatus:** RC31 – Kurzanleitung „Auf den Home-Bildschirm“
 **Technische Basis:** React 18 · TypeScript strict · Vite · PWA · lokale Speicherung
 **Hosting-Ziel:** GitHub Pages
-**Freigabe:** RC29; 1011 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 203 Lernen)
+**Freigabe:** RC31; 1011 veröffentlichte, redaktionell geprüfte Aufgaben im Runtime-Bestand (808 Wissen/Denken, 203 Lernen)
 
 Nexoria ist eine modulare Wissens-, Lern- und Denkplattform. Die App läuft ohne Anmeldung und Backend im Browser. Profil- und Lerninformationen werden lokal auf dem jeweiligen Gerät gespeichert.
+
+## RC31 – Auf den Home-Bildschirm
+
+- Im Profil gibt es unter „Nexoria teilen“ den Abschnitt „Auf den Home-Bildschirm“: eine Kurzanleitung passend zum Gerät (iPhone/iPad, Android, Computer), die anderen Geräte aufklappbar. Wo der Browser die Installation selbst anbietet (Chrome, Edge), gibt es den Knopf „Jetzt installieren“.
+- Auf der Startseite steht unter „Nexoria teilen“ der aufklappbare Hinweis „Als App auf den Home-Bildschirm“.
+- Läuft Nexoria schon vom Home-Bildschirm, entfällt der Hinweis auf der Startseite; das Profil meldet „bereits als App“.
+- Die Nummer RC30 wird nicht verwendet (zurückgezogenes Release).
+
+Details: `RELEASE-NOTES-V0.9.6-RC31.md`.
 
 ## RC29 – Nexoria teilen
 
@@ -226,17 +235,17 @@ npm run preview
 
 `npm run build` führt zuerst den TypeScript-Check, danach den Vite-Produktionsbuild, die Deployment-Bereinigung und zuletzt die Generierung von `dist/sw.js` aus. Das auszuliefernde Verzeichnis ist `dist/`.
 
-### Zuletzt durchgeführte Prüfungen (RC29)
+### Zuletzt durchgeführte Prüfungen (RC31)
 
 | Prüfung | Ergebnis |
 |---|---:|
-| Python-Regressionstests | 197/197 bestanden |
+| Python-Regressionstests | 201/201 bestanden |
 | Node-Tests | 35/35 bestanden |
 | Content-Schema-Validierung | bestanden – 1050 Datensätze |
 | Quality-Gates Wissenswelten und Lerneinheiten | 10/10 `PASS_WITH_EDITORIAL_REVIEW`, 0 Blocker, 0 Hinweise |
 | Runtime-Bestand | 1011 veröffentlichte Aufgaben; 39 ausgemusterte Datensätze |
-| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC29/typecheck.txt`) |
-| Vite-Produktionsbuild | bestanden (`docs/verification/RC29/build.txt`) |
+| TypeScript-Check mit Projektabhängigkeiten | bestanden – 0 Fehler (`docs/verification/RC31/typecheck.txt`) |
+| Vite-Produktionsbuild | bestanden (`docs/verification/RC31/build.txt`) |
 | Spiegel `content/` = `public/content/` | bestanden |
 | Produktions-Gate | PASS – published=1011, retired=39, alle Prüfvermerke vollständig |
 | Geräte-Emulation iPhone/iPad, Offline (Chromium) | bestanden |
@@ -244,12 +253,13 @@ npm run preview
 | Tastatur- und Fokustest | bestanden – kein Fokusverlust |
 | PWA-Manifest (Startadresse, Icons) | bestanden |
 | Update-Ablauf (aktuell, Update laden, automatische Erkennung, offline) | bestanden in RC26 (`docs/verification/RC26/update-ablauf.txt`) |
-| Denkraum: Antwortfeld und umgebaute Aufgaben | bestanden (`docs/verification/RC29/denkraum-antwortfeld.txt`) |
-| Denkraum: Weitermachen nach dem Schließen | bestanden (`docs/verification/RC29/denkraum-weitermachen.txt`) |
-| Nexoria teilen (Teilen-Menü und Kopieren) | bestanden (`docs/verification/RC29/teilen.txt`) |
+| Denkraum: Antwortfeld und umgebaute Aufgaben | bestanden (`docs/verification/RC31/denkraum-antwortfeld.txt`) |
+| Denkraum: Weitermachen nach dem Schließen | bestanden (`docs/verification/RC31/denkraum-weitermachen.txt`) |
+| Nexoria teilen (Teilen-Menü und Kopieren) | bestanden (`docs/verification/RC31/teilen.txt`) |
+| Home-Bildschirm-Anleitung (iPhone, Android mit Installationsangebot, Computer, bereits installiert) | bestanden (`docs/verification/RC31/installieren.txt`) |
 | Tab „Lernen“ Ende-zu-Ende (Fächer, Fach mit 3 Einheiten, Erklärung, gemischte Runden, Wiederholung, Rückwege, offline) | bestanden – 302 Einzelprüfungen; alle 203 Übungen der drei Einheiten lösbar |
 | Quellen | interner Rechercheleg, in der App nicht angezeigt (seit RC21) |
-| GitHub-Actions-Lauf (RC18–RC22) | bestanden |
+| GitHub-Actions-Lauf (RC18–RC29) | bestanden |
 | iPhone mit Safari, Home-Bildschirm-App, Offline | bestanden (09.12.2026, RC20); Tab „Lernen“ online und offline bestanden (RC22) |
 | Screenreader-Test (VoiceOver) | nicht vorgesehen; Fokussteuerung automatisch geprüft |
 
@@ -280,6 +290,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 
 ## 9. Dokumentation und Prüfberichte
 
+- `RELEASE-NOTES-V0.9.6-RC31.md` – RC31-Änderungsübersicht (Auf den Home-Bildschirm)
 - `RELEASE-NOTES-V0.9.6-RC29.md` – RC29-Änderungsübersicht (Nexoria teilen)
 - `RELEASE-NOTES-V0.9.6-RC28.md` – RC28-Änderungsübersicht (Weitermachen im Denkraum)
 - `RELEASE-NOTES-V0.9.6-RC27.md` – RC27-Änderungsübersicht (kurze Eintippantworten, Antwortfeld)
@@ -302,7 +313,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `NEXORIA-RC12-AUDIT-UMSETZUNG-RC13.md` – Umsetzungsbericht zum RC12-Audit
 - `RELEASE-NOTES-V0.9.6-RC13.md` – RC13-Änderungsübersicht
 - `RELEASE-GATE-CHECKLIST.md` – Produktions-Checkliste
-- `docs/verification/RC29/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
+- `docs/verification/RC31/` – aktuelle Prüfprotokolle und Testskripte (inkl. Tab „Lernen“, Tastatur-, PWA- und Quellenlink-Prüfung)
 - `docs/verification/RC22/` – Prüfprotokolle RC22
 - `docs/verification/RC21/` – Prüfprotokolle RC21
 - `docs/verification/RC20/` – Prüfprotokolle RC20
@@ -313,7 +324,7 @@ Dieses Paket enthält den vollständigen Quellcode der React-/Vite-App. `index.h
 - `docs/verification/RC15/` – Prüfprotokolle RC15
 - `docs/verification/RC14/` – Prüfprotokolle RC14
 - `docs/verification/RC13/` – Prüfprotokolle RC13
-- `SHA256-MANIFEST-RC29.json` – SHA-256-Prüfsummen des RC29-Paketinhalts (ohne das Manifest selbst)
+- `SHA256-MANIFEST-RC31.json` – SHA-256-Prüfsummen des RC31-Paketinhalts (ohne das Manifest selbst)
 - `docs/archive/` – historische Release-Notes, Audits und ältere Testberichte
 
-RC29 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC28 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.
+RC31 bleibt ein Release Candidate. TypeScript-Check und Vite-Build sind lokal nachgewiesen; der GitHub-Actions-Lauf war für RC18 bis RC29 erfolgreich, der Gerätetest auf dem iPhone ist bestanden. Alle Inhalte sind redaktionell durch Claude geprüft. Weitere Lerneinheiten folgen nach Vorgabe des Projektinhabers.

@@ -1,11 +1,11 @@
 {
   "project": "Nexoria",
-  "version": "0.9.6-rc.29",
-  "generatedAt": "2026-12-12",
+  "version": "0.9.6-rc.31",
+  "generatedAt": "2026-12-13",
   "algorithm": "SHA-256",
-  "fileCount": 1021,
+  "fileCount": 1059,
   "exclusions": [
-    "SHA256-MANIFEST-RC29.json itself",
+    "SHA256-MANIFEST-RC31.json itself",
     ".git/",
     "node_modules/",
     "dist/",
@@ -44,7 +44,7 @@
     },
     {
       "path": "GITHUB-START-HIER.md",
-      "sha256": "1145b28eb9bfa3f6c49cbb3ca4d2521c223d435012cb05601c9e96f9fca83795",
+      "sha256": "56a614beb7eeeb5a404a0e16a01aff61c5c09c783d35435f5f04d93dc3f056c5",
       "sizeBytes": 2015
     },
     {
@@ -59,13 +59,13 @@
     },
     {
       "path": "README.md",
-      "sha256": "206eef9701a847fdf7b4acb644eb67de2bd1d052c4808fb6cc6c89abafa56570",
-      "sizeBytes": 22085
+      "sha256": "a96bdd659ad5c2d63829122fcf3b100ed9f6dfb45cbde82e93391de10bec5214",
+      "sizeBytes": 23055
     },
     {
       "path": "RELEASE-GATE-CHECKLIST.md",
-      "sha256": "00d46bb555bc458fe0c01e2a6b7446f35b57ae7bf7da6931bd5af74b4aed3a6c",
-      "sizeBytes": 11567
+      "sha256": "dd7e3b342b6b9bb05392c1dc87bddd3d31e3f94fd04bf22b3a0850166889e796",
+      "sizeBytes": 11777
     },
     {
       "path": "RELEASE-NOTES-V0.9.6-RC13.md",
@@ -151,6 +151,11 @@
       "path": "RELEASE-NOTES-V0.9.6-RC29.md",
       "sha256": "ec23358ba76fababf590e694af7330130629644e7693180f4f60f8887855cf66",
       "sizeBytes": 1410
+    },
+    {
+      "path": "RELEASE-NOTES-V0.9.6-RC31.md",
+      "sha256": "76413c3544190535955ac62ad7f72c0f77c27d1719b2d11ba84a64aebce6aefe",
+      "sizeBytes": 2149
     },
     {
       "path": "content/",
@@ -654,8 +659,8 @@
     },
     {
       "path": "docs/ARBEITSSTAND.md",
-      "sha256": "c696d8d7bdaea87a8a60a83c2709866294cacfc3493a9d157d3475511d3309eb",
-      "sizeBytes": 13822
+      "sha256": "111e28f0bfac3e6a7024fe3aef497bc8403f64fbf8a14f84fcc6094916502c00",
+      "sizeBytes": 15180
     },
     {
       "path": "docs/BUGFIX-BLANKER-BILDSCHIRM-V0.2.2.md",
@@ -3433,6 +3438,181 @@
       "sizeBytes": 2922
     },
     {
+      "path": "docs/verification/RC31/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "docs/verification/RC31/barrierefreiheit-axe.txt",
+      "sha256": "6e8c075f647d00bae68cc1d34b58c9838d155110fa3141cc7fee31b4789fd8e6",
+      "sizeBytes": 183
+    },
+    {
+      "path": "docs/verification/RC31/build.txt",
+      "sha256": "567ee2f8bff72606b3fb9861880da36f94ccf6bf362c6a43735de63cd31e4b97",
+      "sizeBytes": 565
+    },
+    {
+      "path": "docs/verification/RC31/content-mirror.txt",
+      "sha256": "aa7d9c3c485b566c80a95f76d2c8dd293679f46e31b005636b09dfd9f5957f91",
+      "sizeBytes": 75
+    },
+    {
+      "path": "docs/verification/RC31/content-schema-validation.txt",
+      "sha256": "bfbb874e8b74dca943dc9f228ea25a3c5fd2d86a043f43f772a44e1453439509",
+      "sizeBytes": 123
+    },
+    {
+      "path": "docs/verification/RC31/denkraum-antwortfeld.txt",
+      "sha256": "1f1ff4e02a6c9f8f258b355fb09447b4437f1127a57a8750658335e76c4bb551",
+      "sizeBytes": 283
+    },
+    {
+      "path": "docs/verification/RC31/denkraum-weitermachen.txt",
+      "sha256": "6713c9f8581402e3d83052cbfeb762ffda7e540938223477d87800b53371d8f2",
+      "sizeBytes": 530
+    },
+    {
+      "path": "docs/verification/RC31/geraete-und-offline.txt",
+      "sha256": "71c319dc6d088668df1df0b7525cfe42ca2ca456c32e81662d72b03ec950eee2",
+      "sizeBytes": 640
+    },
+    {
+      "path": "docs/verification/RC31/installieren.txt",
+      "sha256": "8932fb36fec0fc291d2ab59ec6b25b7621e6b184fca32a6df0b2eab009dad6d8",
+      "sizeBytes": 976
+    },
+    {
+      "path": "docs/verification/RC31/lernen-ende-zu-ende.txt",
+      "sha256": "fe6dc98622e71df1a27a95c052e911dad7d4e466f7a3d12bef1e82c56e3c38f2",
+      "sizeBytes": 681
+    },
+    {
+      "path": "docs/verification/RC31/pwa-manifest.txt",
+      "sha256": "c7d1dbffbc143c4f249bc3fc8c8f877353683b8d6d3772897c22767d2e2bd17c",
+      "sizeBytes": 289
+    },
+    {
+      "path": "docs/verification/RC31/quality-gates-alle-welten.txt",
+      "sha256": "77430a866f7e7dfd161058451689549ab2dace1c23b01e9c65ec571b67eb5669",
+      "sizeBytes": 1269
+    },
+    {
+      "path": "docs/verification/RC31/release-gate.txt",
+      "sha256": "2539fbb89cedef24e0b0d6e5f145706b5a10cf3c23dc5d59dba96d1565b3f93a",
+      "sizeBytes": 158
+    },
+    {
+      "path": "docs/verification/RC31/tastatur-und-fokus.txt",
+      "sha256": "99eebd65f704ad3d7245fdf0fa637511919c887f5c136045f9083bac0013f349",
+      "sizeBytes": 2504
+    },
+    {
+      "path": "docs/verification/RC31/teilen.txt",
+      "sha256": "4fd7949e2450a4ba004da58c83502dc1c287d708c1a8b4f9e3f4a7b3de058d2a",
+      "sizeBytes": 360
+    },
+    {
+      "path": "docs/verification/RC31/tests.txt",
+      "sha256": "8e778cb5d714418a9f3a54f39f29d42389a0f0370a395eb6ee3599d132cea057",
+      "sizeBytes": 75
+    },
+    {
+      "path": "docs/verification/RC31/typecheck.txt",
+      "sha256": "6a93dc2911e21de033be5736587c7c8ee6fd3980d18204845753222f68f3b827",
+      "sizeBytes": 45
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sizeBytes": 0
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/barrierefreiheit-axe.cjs",
+      "sha256": "d3f8545ce357f57afa41d1034b096f678f2cf79cd854e4f5ebe82ad37e68c0b8",
+      "sizeBytes": 3613
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/barrierefreiheit-weitermachen-axe.cjs",
+      "sha256": "82c9feb884d1c1a4f30c8e7942bbc14bde83200676149717e0d9d117734d531a",
+      "sizeBytes": 1516
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/build_learning_unit.py",
+      "sha256": "7d1d24cf5cde48994edcb25f2ca384dcf22166741b551f807668c64f0bcb5f8a",
+      "sizeBytes": 53604
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/build_unit_faelle.py",
+      "sha256": "7be5347cf838e40ae9fb8d6a29ada4bb762b79f5915957150743bebd38edd117",
+      "sizeBytes": 33140
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/build_unit_satzglieder.py",
+      "sha256": "42866244f1893cce8d10fb5ea0b2ffc3c5131e39c7112d62b55289e54d1209ec",
+      "sizeBytes": 35265
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/denkraum-antwortfeld-test.cjs",
+      "sha256": "8c3f1d5fbdddbb7852477566a9edead66e0783b5ef5c1f35007b424858b4c895",
+      "sizeBytes": 2904
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/denkraum-weitermachen-test.cjs",
+      "sha256": "7c4f45ede3eb8b70172525cb01889129722ed9f68a394bf3c80fea47a6831e11",
+      "sizeBytes": 4535
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/geraete-und-offline-test.cjs",
+      "sha256": "bd66caf7fe7897d4143b4b2b59a1ae2ad7e408c4c4824d87677c210ed9ce0515",
+      "sizeBytes": 3837
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/installieren-test.cjs",
+      "sha256": "25ecca592a625597a0871c434c64979c4e6f914e0eba7eedbe21c85000ec4c82",
+      "sizeBytes": 5278
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/learning_lib.py",
+      "sha256": "bdca3fa8a77eda5c79b618145d303630e2b6161b54236293e2c76d7cdbfd4d1a",
+      "sizeBytes": 6425
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/lernen-alle-loesbar.cjs",
+      "sha256": "b28f34c037d7449644bd8b52dc72f61ee4064a42f882a51b9088e763f05d80d1",
+      "sizeBytes": 4230
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/lernen-e2e.cjs",
+      "sha256": "26867456d0de48a265aac0627933710b1f15a0df1345a211968e6d65215b23f9",
+      "sizeBytes": 10021
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/pwa-manifest-test.cjs",
+      "sha256": "872606c9a9774cce3caf7f60a44ef53785c8faae28c70f52a9a00c39b4eb7fb3",
+      "sizeBytes": 1384
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/quellenlinks-pruefen.py",
+      "sha256": "4d39ed88744fd4789d851ce5775e1864c8625a933a6777d16d070bfb3b2ed09e",
+      "sizeBytes": 2438
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/tastatur-test.cjs",
+      "sha256": "dbdabdb000cfb039c947548a40cc5ff655f6ab06383717116c5888d543ea5123",
+      "sizeBytes": 6671
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/teilen-test.cjs",
+      "sha256": "e90ea37d69008cf963eec61ca0ecb675a916cb01e5f2e1d9a2aa907e3abd989b",
+      "sizeBytes": 2708
+    },
+    {
+      "path": "docs/verification/RC31/werkzeuge/update-ablauf-test.cjs",
+      "sha256": "9912b55fe3da1ae8f89261ab32423f9d426b9522e231f74bbcd5b556d9bd8790",
+      "sizeBytes": 2922
+    },
+    {
       "path": "examples/",
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "sizeBytes": 0
@@ -3494,12 +3674,12 @@
     },
     {
       "path": "package-lock.json",
-      "sha256": "714a0c013b858e1fc488ceb4317a79d2f373e65aa03473e9230c4dc3434e2b9a",
+      "sha256": "3788237bdb7893dc423874181335bc7c4576b0c9d2fa7a6525a9d44f5394d988",
       "sizeBytes": 62177
     },
     {
       "path": "package.json",
-      "sha256": "49e8116fdf6ba59254517771784c1b4ee157140f568b62b1efe0c43ca68239ec",
+      "sha256": "261f3abc4e65e2807dabf6e85dacc478b8882652ed01538517af259b7337c2f5",
       "sizeBytes": 2451
     },
     {
@@ -4569,7 +4749,7 @@
     },
     {
       "path": "public/sw.js",
-      "sha256": "5179612e8faa4c9857b6962277f601fba5ad1e65db3c6e321a5ed46828343f2b",
+      "sha256": "7ba3c58f7c270a3338395928b0fa1fc89174e7433488f65a956be754c0624de6",
       "sizeBytes": 3818
     },
     {
@@ -4674,8 +4854,8 @@
     },
     {
       "path": "src/components/Icon.tsx",
-      "sha256": "7c31b2a5ad28621d9bf38ae5808dc209cc344a225525ab979449fdf96b0f7f77",
-      "sizeBytes": 3393
+      "sha256": "d34ca42e1fa9d98fd250ad6d61755078f9196578506a4912889c5522597e7b51",
+      "sizeBytes": 3537
     },
     {
       "path": "src/components/Navigation.tsx",
@@ -4684,8 +4864,8 @@
     },
     {
       "path": "src/components/ShareApp.tsx",
-      "sha256": "5ce71790788eb0577cee9a151cb65b0874c2cbeaf9ac7f50273093044133b9f9",
-      "sizeBytes": 2043
+      "sha256": "eb71c54c87ba7d030d61d6a10dae62b051f55b393cfee05e6ecab01e97d2fd14",
+      "sizeBytes": 6239
     },
     {
       "path": "src/components/UpdateBanner.tsx",
@@ -4834,8 +5014,8 @@
     },
     {
       "path": "src/features/profile/ProfilePage.tsx",
-      "sha256": "cc809ab61c48257c32831ad0dff36856c499063c7cbe4fb849d99b8eaa5fbb0c",
-      "sizeBytes": 22231
+      "sha256": "5d0de896e0fc36b555ebef39e39744dad61c76fdb65aaa8d8c5d9ad0c4087a27",
+      "sizeBytes": 22274
     },
     {
       "path": "src/features/progress/",
@@ -4859,8 +5039,8 @@
     },
     {
       "path": "src/features/start/StartPage.tsx",
-      "sha256": "23bf6a7f7ba34ad09687551d0dd9fba322c8adc0ea8127720a2d0eb0e2160bcc",
-      "sizeBytes": 9480
+      "sha256": "4d962b158ae6af12b624b28f06467c85e2667c754173dc6f508dad39ffc6fdc0",
+      "sizeBytes": 9521
     },
     {
       "path": "src/features/taskLabels.ts",
@@ -4886,6 +5066,11 @@
       "path": "src/services/appUpdate.ts",
       "sha256": "cf5bbca385975a35ef2ddc73f9386e85d8e6f262b7b51876eb6a0b01986d6fdf",
       "sizeBytes": 8021
+    },
+    {
+      "path": "src/services/installApp.ts",
+      "sha256": "9b0398e1ad93f7430efc60e11e5cd782d634cf8ad8865215bc01832200d59821",
+      "sizeBytes": 3424
     },
     {
       "path": "src/services/shareApp.ts",
@@ -4914,8 +5099,8 @@
     },
     {
       "path": "src/styles/app.css",
-      "sha256": "bd5ae895fac23c0cab9404d92bc39ef8d706aea4f52d1b1f9fc2356a8bd5f8fa",
-      "sizeBytes": 55050
+      "sha256": "0bd9d9245110a39e866e9b7df3096d0a17a7a6fad117e2d991d5fa4127b564ad",
+      "sizeBytes": 55984
     },
     {
       "path": "src/types.ts",
@@ -5061,6 +5246,11 @@
       "path": "tests/test_rc29_share_app.py",
       "sha256": "393989dd009402bc836496825036702c9b14f70d5da16d1c2a0bc839564b4730",
       "sizeBytes": 1225
+    },
+    {
+      "path": "tests/test_rc31_install_guide.py",
+      "sha256": "0d3d2370adab5b7a9b079ebc9132f9c5c5c70999b2db2c0af564e4a84ef51a8a",
+      "sizeBytes": 1808
     },
     {
       "path": "tests/test_release_integrity.py",

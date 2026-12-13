@@ -1,4 +1,4 @@
-# Release-Gate-Checkliste – Nexoria V0.9.6-RC29
+# Release-Gate-Checkliste – Nexoria V0.9.6-RC31
 
 **Stand:** 09.12.2026  
 **Status:** Release Candidate; Produktions-Gate `PASS`
@@ -21,18 +21,19 @@ Eine separate menschliche redaktionelle Freigabe ist nicht vorgesehen. Neue und 
 
 ## Technik
 
-- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC29/`)
+- [x] `npm test`, `npm run typecheck`, `npm run build` lokal bestanden (`docs/verification/RC31/`)
 - [x] Smoke-Test in Geräte-Emulation (Chromium): iPhone 13, iPhone SE, iPad hoch/quer – Navigation, Wissenswelt, Denkbereich, kein horizontales Scrollen, Touch-Ziele ≥ 44 px
 - [x] Offline (Chromium, Service Worker): App-Start, bereits geöffnete und noch nie geöffnete Wissenswelt offline nutzbar
 - [x] Automatische WCAG-2.2-AA-Prüfung (axe-core): 0 Verstöße auf allen Hauptseiten, helles und dunkles Design, Desktop und Mobil
 - [x] Test auf dem iPhone mit Safari, Home-Bildschirm-App und Offline-Betrieb (09.12.2026, RC20)
 - [x] Tastaturbedienung und Fokussteuerung (automatischer Test): kein Fokusverlust, sichtbarer Fokus überall
 - [x] VoiceOver-Test: nicht vorgesehen (Entscheidung Projektinhaber); Fokussteuerung automatisch geprüft
-- [x] GitHub-Actions-Lauf bestätigt (RC18 bis RC24, 09.12.2026)
+- [x] GitHub-Actions-Lauf bestätigt (RC18 bis RC29)
 - [x] PWA-Manifest: Startadresse und Icons erreichbar (RC20, nach 404-Befund auf dem iPhone)
 - [x] Lernziel erscheint erst nach dem Beantworten (RC20, auch im Tab „Lernen“)
 - [x] Tab „Lernen“: Ende-zu-Ende-Test, alle 73 Übungen lösbar, jede Runde mischt alle Zeitformen, offline nutzbar, axe 0 Verstöße, Tastatur ohne Fokusverlust (RC23)
 - [x] Tab „Lernen“ nach Fächern gegliedert: Fächer → Fach (Einheiten nach Klasse) → Einheit; Rückwege mit Fokus auf dem zuletzt gewählten Element, axe auch für die Fachseite 0 Verstöße (RC24)
+- [x] Kurzanleitung „Auf den Home-Bildschirm“ im Profil und auf der Startseite; Gerät erkannt (iPhone, Android, Computer, bereits installiert), „Jetzt installieren“ mit simuliertem Browser-Angebot geprüft (RC31)
 - [x] „Nexoria teilen“ im Profil und auf der Startseite; Teilen-Menü und Kopieren im Browser geprüft (RC29)
 - [x] Update per Knopf auf dem iPhone bestätigt (RC26 → RC27)
 - [x] Denkraum speichert den Fortschritt je Bereich; Weitermachen nach Schließen, Neuladen und von der Startseite im Browser geprüft (RC28)

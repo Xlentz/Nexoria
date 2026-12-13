@@ -1,0 +1,2 @@
+Barrierefreiheit (axe-core, WCAG 2.2 AA) – RC31, hell/dunkel, Desktop/iPhone 13; Profil und Startseite enthalten die Home-Bildschirm-Anleitung. Leeres Objekt = keine Verstöße.
+{}
